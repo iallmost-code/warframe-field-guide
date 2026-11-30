@@ -6,20 +6,40 @@
     "description": "A practical route from your first login to a stronger starter loadout and a second Warframe.",
     "sections": [
       {
-        "title": "Build one reliable loadout",
-        "body": "Finish Vor’s Prize, then The Teacher. In the Arsenal, open Upgrade on your favorite weapon, fit the base damage mod for its class and add an element. Spend a little Endo and Credits to rank those mods before trying to fill every slot.",
+        "title": "Unlock your ship and learn to upgrade one weapon",
+        "body": "From a fresh account, follow this order. On an existing account, resume at the first step you have open.",
         "bullets": [
-          "For a rifle, start with Serration. For melee, start with Pressure Point. The Teacher supplies several of these fundamentals.",
-          "Slot Vitality or Redirection on the starter Warframe if incoming damage is the problem. Use the lower-left capacity number to decide how far to upgrade."
+          "1. Finish Awakening and Vor’s Prize. Follow the active quest marker in Navigation whenever Ordis sends you back to the ship.",
+          "2. Open Codex → Quests and start The Teacher. It teaches status and elemental combinations and leaves you with the Thornbak rifle, starter mods, Credits and Endo.",
+          "3. Open Arsenal → your primary weapon → Upgrade. Fit Serration, then try one element such as Cryo Rounds. On your melee weapon, fit Pressure Point and Fury if capacity allows.",
+          "4. Open the Mods console, select Serration or Pressure Point and choose Fusion. Buy a few ranks with Endo and Credits. Return to Upgrade and check that the stronger mod still fits."
         ]
       },
       {
-        "title": "Follow the route in Navigation",
-        "body": "Clear nodes toward the next Junction, inspect its objectives, then complete the challenges and defeat the Specter. The Orbiter’s Tenno Guide and the Codex Main Quests list give you the next story objective.",
+        "title": "Open Venus and get a companion",
+        "body": "Navigation’s Tenno Guide points to the suggested objective. Open the Venus Junction itself to see which checklist items you still owe.",
         "bullets": [
-          "After The Teacher, Cetus is available. Keep the Venus route moving if your goal is the main story.",
-          "For an early second frame, play Fossa on Venus for Rhino’s three component blueprints, then get his main blueprint for Credits in the Market. Build each component when its required planet resources become available.",
-          "Use Nightwave for practical upgrades such as Nitain Extract or a Catalyst when the relevant credit offerings are available."
+          "1. Claim task rewards as they appear. Put Dreamer’s Bond in the Warframe Aura slot and use Fusion to upgrade it when the Junction asks.",
+          "2. Get the Taxon blueprint from the Junction tasks. Open the Foundry, search Taxon and start building it for the checklist.",
+          "3. Finish the remaining tasks and fight the Junction Specter. Claim Taxon and equip it in the Arsenal companion slot. Equip Vacuum on Taxon to pull eligible pickups toward you."
+        ]
+      },
+      {
+        "title": "Turn your first Venus run into a second Warframe",
+        "body": "Follow the Mercury Junction checklist. The Rhino crafting project teaches the Market, Assassinations and Foundry at the same time.",
+        "bullets": [
+          "1. Visit Fortuna and do Vox Solaris when the Junction asks. Check the rest of the tasks in Navigation.",
+          "2. At Fossa on Venus, defeat Jackal for a Rhino component blueprint. In Market, search Rhino and select the credit-priced Blueprint option.",
+          "3. Start any Rhino component in the Foundry. Farm the other two exact component blueprints when you want the complete frame. His required materials are available on Earth and Venus."
+        ]
+      },
+      {
+        "title": "Check your first-session progress",
+        "body": "A good stopping point is one weapon with an upgraded damage mod, a completed or clearly marked Junction task, and a Foundry job underway.",
+        "bullets": [
+          "If you are dying on regular nodes, fit Vitality or Redirection and practice rolling or moving between cover while reloading.",
+          "If gear claims say there is no room, open Inventory to check slots. Save starting Platinum for slots if you plan to expand your collection.",
+          "If your next map objective is unclear, open Codex → Quests, select the unfinished main quest and make it active."
         ]
       }
     ],
@@ -35,6 +55,28 @@
       {
         "label": "Update 39 · Junction, Arbitration and Railjack changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
       }
     ]
   },
@@ -45,20 +87,32 @@
     "description": "Use the Junction checklist to advance through planets, find missing resources and reach the key quest gates.",
     "sections": [
       {
-        "title": "Work toward one Junction",
-        "body": "From a completed node, clear the branches toward the next Junction. Hover it before the session and write down any requirements you can combine. Some Junctions are optional branches, but they still open useful materials, gear and later completion progress.",
+        "title": "Open the next planet",
+        "body": "A Junction is a gate between regions. Its challenge panel tells you what to do before you can enter.",
         "bullets": [
-          "Venus and Mercury are early destinations after Earth. Continue toward Mars, then Phobos or Deimos as needed, and onward through the main sequence.",
-          "The Saturn-to-Uranus Junction opens The Duviri Paradox. Neptune takes you through Natah and toward The Second Dream.",
-          "From Pluto, complete the Eris Junction for Arbitrations. Follow Eris onward to Sedna for the late Star Chart route."
+          "1. Open Navigation, select the current planet and hover or select the Junction icon.",
+          "2. Read the incomplete tasks, then clear connected blue nodes toward it. Complete and extract from the mission that satisfies each task.",
+          "3. Return to Navigation, check that the tasks are marked complete and use the Junction to face its Specter.",
+          "4. Equip your upgraded primary or melee weapon. Use cover and your frame’s defensive ability during the duel. Interact with the Junction terminal after the win to open the path."
         ]
       },
       {
-        "title": "When a task will not count",
-        "body": "Read the task wording in Navigation. Requirements can specify a particular node, only one weapon type, a single continuous mission, or a specific quest. Earn the credit in the required mode and complete the mission before checking the Junction again.",
+        "title": "Early waypoints worth recognizing",
+        "body": "Start Earth → Venus → Mercury → Mars. Use the active quest and the current Junction checklist for the route through the rest of the map.",
         "bullets": [
-          "Use the resource/extractor panel of a planet to confirm what drops in its missions.",
-          "If a Specter survives comfortably, upgrade your weapon or use a crowd-control ability and fight from cover."
+          "Venus teaches Aura mods and the Taxon Foundry job. Mercury teaches the Rhino blueprint, Fossa Assassination and starting a component.",
+          "Mars introduces the Relic Segment through Once Awake. The Archwing and Heart of Deimos enter your quest log through the route.",
+          "Phobos, Ceres and Europa are useful side branches. Follow the Phobos tasks for relic practice, Ceres for Ayatan and Syndicate basics, and Europa for Simaris, Dojo and Forma tasks.",
+          "Past Saturn, Uranus opens The Duviri Paradox. Follow Natah and Neptune toward The Second Dream, then Pluto toward The War Within. The Eris Junction has the Focus Lens task that unlocks Arbitrations."
+        ]
+      },
+      {
+        "title": "When a task stays unchecked",
+        "body": "Read every qualifier in the live checklist. It may require a particular node or weapon, a number of waves in one mission, or a separate click in the Codex.",
+        "bullets": [
+          "Example: a requirement for six Defense waves in one mission means finishing wave six in a single visit, then extracting at an offered checkpoint.",
+          "A material name on a blueprint sends you to the planet’s resource panel. Select an unlocked node whose mission type you can clear safely.",
+          "The next region should show as selectable after you activate the Junction terminal, and the Junction rewards should appear on the account."
         ]
       }
     ],
@@ -75,6 +129,32 @@
         "label": "Update 40 · The Teacher and new player changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
       }
+    ],
+    "related": [
+      {
+        "label": "Quest Checklist · Awakening to Archwing",
+        "query": "Quest Checklist · Awakening to Archwing"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Void Relics, Forma and Prime Parts",
+        "query": "Void Relics, Forma and Prime Parts"
+      },
+      {
+        "label": "Relay Syndicates · Pledges and Ranks",
+        "query": "Relay Syndicates · Pledges and Ranks"
+      },
+      {
+        "label": "Arbitrations · Vitus Essence and Galvanized Mods",
+        "query": "Arbitrations · Vitus Essence and Galvanized Mods"
+      }
     ]
   },
   {
@@ -84,20 +164,33 @@
     "description": "Find your next unlock without rebuilding your account from scratch.",
     "sections": [
       {
-        "title": "Use your last finished quest",
-        "body": "Open Codex → Quests and check the Main Quests list. If you stopped before The Second Dream, get your weapon mods in shape and resume the Junction route. If you finished it, check The War Within and Rising Tide next.",
+        "title": "Find your next unlock in five minutes",
+        "body": "Keep the account and gear you already earned. Find the last finished main quest and use it as your starting point.",
         "bullets": [
-          "Finished The Sacrifice? Complete Prelude to War and check The New War’s requirements in the Codex.",
-          "Finished The New War? Open Angels of the Zariman for gear and Whispers in the Walls for the Sanctum storyline.",
-          "Finished The Hex and The Old Peace? Open the permanent Prologue to Tau in the Codex."
+          "1. Open Inbox for returning or retroactive rewards, then Codex → Quests → Main Quests. Select the next unfinished available main quest.",
+          "2. Read its prerequisites, then open Navigation and follow the Tenno Guide or the newly active quest marker.",
+          "3. Take one familiar Warframe and one dependable weapon into a regular mission near your current route. Fix damage, survival or energy in Arsenal before trying a harder unlock."
         ]
       },
       {
-        "title": "Check the systems you remember",
-        "body": "Pledge to a Relay Syndicate from the Orbiter terminal, complete Eris Junction for Arbitrations, and check Teshin for the Steel Path after the required connected nodes. Revisit your favorite build in the Simulacrum or a familiar mission before committing Forma.",
+        "title": "Pick the row that matches your account",
+        "body": "Use the destination you want to decide which part of the game to catch up on.",
         "bullets": [
-          "Pick one current reward and one progression objective per session. A daily limit is a ceiling you can skip.",
-          "If you return specifically for Iceblade of Narin, finish Angels of the Zariman and Whispers in the Walls to access Yuvan’s Peak on Earth. Entropic Eximus and Melica’s wares are the Narin acquisition loop."
+          "If you stopped before The Second Dream, check Junctions and pick back up at Natah or the next available main story quest.",
+          "After The Second Dream, continue to The War Within. Keep Rising Tide on the list when you need a personal Railjack.",
+          "After The Sacrifice, finish Prelude to War, check The New War prerequisites and prepare the Railjack and Necramech before choosing Begin.",
+          "After The New War, Angels of the Zariman opens Holdfasts and early Incarnons. Whispers in the Walls opens Sanctum Anatomica and the Cavia path.",
+          "After The Hex and The Old Peace, look for the permanent Prologue to Tau in the Codex. For Iceblade of Narin, check Yuvan’s Peak after Angels of the Zariman and Whispers in the Walls."
+        ]
+      },
+      {
+        "title": "Check what changed while you were away",
+        "body": "Open the Syndicates console to verify your active pledge. Open the Fissures tab to check current missions, and Prime Resurgence in the Market to see the rotating vaulted stock.",
+        "bullets": [
+          "Older Syndicate sigils are cosmetic. Change your pledge at the terminal when you want a different faction’s Affinity conversion.",
+          "Arbitrations unlock from the Eris Junction Focus Lens task. For Steel Path, check the required connected Star Chart nodes and then talk to Teshin.",
+          "An old relic in your inventory may still be opened in a matching Fissure. Look at the exact reward and vault status before spending it.",
+          "End the session with one completed unlock or one clearly identified Codex prerequisite for next time."
         ]
       }
     ],
@@ -122,6 +215,28 @@
         "label": "Digital Extremes · Warframe: Tau",
         "url": "https://www.warframe.com/en/tau"
       }
+    ],
+    "related": [
+      {
+        "label": "Quest Checklist · The New War",
+        "query": "Quest Checklist · The New War"
+      },
+      {
+        "label": "Quest Checklist · Sanctum, 1999 and Tau Prologue",
+        "query": "Quest Checklist · Sanctum, 1999 and Tau Prologue"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      },
+      {
+        "label": "Relay Syndicates · Pledges and Ranks",
+        "query": "Relay Syndicates · Pledges and Ranks"
+      },
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      }
     ]
   },
   {
@@ -131,20 +246,29 @@
     "description": "Early main quest gates, immediate rewards and optional Cetus detours.",
     "sections": [
       {
-        "title": "Orbiter and modding",
-        "body": "Complete Awakening and Vor’s Prize. After Vor’s Prize, choose The Teacher in the Codex for the mod tutorial, starter mods and Mod Segment.",
+        "title": "Awakening through Mercury",
+        "body": "Use Codex → Quests to select the quest, then Navigation to launch the marked mission.",
         "bullets": [
-          "Open Cetus after The Teacher. Saya’s Vigil is a Plains introduction with Gara’s main blueprint. See Konzu and follow the bounty prompt if you choose to do this side quest.",
-          "Defeat the Venus Junction Specter once you meet the shown requirements."
+          "1. Finish Awakening to reach your ship and Vor’s Prize to open its starter systems. Run The Teacher for the Mod Segment and starter upgrade kit.",
+          "2. Complete the Venus Junction tasks and activate it after the duel. If you want a Plains introduction, visit Konzu in Cetus for Saya’s Vigil.",
+          "3. On Venus, finish Vox Solaris in Fortuna, buy a Rhino blueprint for Credits, defeat Jackal at Fossa and start one Rhino component. Use the Mercury Junction afterward."
         ]
       },
       {
-        "title": "Planets and vehicles",
-        "body": "Continue through Vox Solaris, Once Awake, Heart of Deimos and The Archwing as their Codex entries become available.",
+        "title": "Mercury through the Mars unlocks",
+        "body": "The early route uses those gear checks to teach regular, repeatable systems.",
         "bullets": [
-          "Vox Solaris opens the Fortuna bounty loop and the route toward Solaris United progression.",
-          "Heart of Deimos opens the Entrati loop from Necralisk.",
-          "The Archwing supplies a vehicle for space and submersible missions. The Archwing Launcher goes in your Gear Wheel for supported open landscapes."
+          "1. Finish Once Awake when it opens to satisfy the relevant Mars task and acquire the Relic Segment reward.",
+          "2. Check the remaining Mars tasks. The Codex Side Quests tab, a mission with Boltor equipped and purchasing an MK1 weapon can each advance the checklist.",
+          "3. Complete the Junction. Start The Archwing for the space vehicle and Heart of Deimos for the Necralisk and Entrati route as each becomes available."
+        ]
+      },
+      {
+        "title": "Find the next prompt or claim",
+        "body": "Check Quest Details for a prerequisite if Begin is unavailable. If the active quest marker vanishes between stages, return to the ship and open Inbox or the Foundry for an item the quest just granted.",
+        "bullets": [
+          "Put the crafted Archwing Launcher in Arsenal → Gear, using a free Gear Wheel slot, when a later Junction specifically asks for it.",
+          "An open landscape has its own ranks, resources and activities. You can resume the next Junction whenever the current quest objective is complete."
         ]
       }
     ],
@@ -160,6 +284,32 @@
       {
         "label": "Update 39 · Junction, Arbitration and Railjack changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Start Here · First Hours",
+        "query": "Start Here · First Hours"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Void Relics, Forma and Prime Parts",
+        "query": "Void Relics, Forma and Prime Parts"
+      },
+      {
+        "label": "The Archwing",
+        "query": "The Archwing"
+      },
+      {
+        "label": "Entrati · Deimos",
+        "query": "Entrati · Deimos"
       }
     ]
   },
@@ -1155,20 +1305,33 @@
     "description": "Build weapons and frames around a job, then test them before spending upgrade resources.",
     "sections": [
       {
-        "title": "Spend capacity on results",
-        "body": "Match a mod’s top-right polarity to the slot to roughly halve its cost. A Catalyst doubles capacity on a weapon and a Reactor does the same on a Warframe. Forma changes a slot polarity and normally resets gear rank. Rank a useful core before adding expensive upgrades.",
+        "title": "Make your first working build",
+        "body": "Mods are equipment upgrades. Account Mastery and weapon rank help with available capacity. The mods you equip determine much of the weapon’s damage.",
         "bullets": [
-          "Start with base damage or an equivalent source and multishot where applicable. Choose crit chance and crit damage on a weapon with strong crit stats, or use status and element mods on a weapon that applies effects reliably.",
-          "Element order is read across the top row and then the bottom row. Check the combined damage types in the Arsenal before committing.",
-          "Choose Warframe range, duration, efficiency or strength from the actual descriptions of the abilities you use. Keep a survivability plan you can execute."
+          "1. Open Arsenal → choose a weapon → Upgrade. Search for Serration on a rifle, Point Blank on a shotgun, Hornet Strike on a secondary, or Pressure Point on melee.",
+          "2. Drag the base damage mod into a matching symbol slot if available. A matching polarity cuts regular mod drain in half, rounded up. A mismatched symbol can raise drain.",
+          "3. Add an element for the enemies you are fighting. Add multishot on compatible guns when you have the mod and capacity. Check the left-side damage list after each change.",
+          "4. Open Mods → select a mod → Fusion. Raise it a few ranks, review both costs and confirm. Reopen every affected loadout if the game warns that the higher drain disrupts another build."
         ]
       },
       {
-        "title": "Troubleshoot with a mission",
-        "body": "If standard enemies live too long, inspect the target faction’s suggested vulnerabilities in Navigation and tune one build variable at a time. If Eximus units are the problem, focus their Overguard before relying on crowd control.",
+        "title": "Starter builds you can copy",
+        "body": "Use the mods from The Teacher and reserve some capacity for defenses or the weapon type you usually use.",
         "bullets": [
-          "The matching Galvanized mod is a later upgrade once Arbitrations are open. It usually benefits from maintaining a kill chain.",
-          "Save a separate configuration for bosses or specialized modes if your everyday build braces against the wrong threat."
+          "Thornbak: Serration → Cryo Rounds → Stormbringer. Cold and Electricity combine into Magnetic. To see Cold by itself, take Stormbringer off.",
+          "Starter melee: Pressure Point → Fury. Add an elemental mod or use a matching stance when you have one. The Stance slot adds capacity and changes combos.",
+          "Starter frame: equip Dreamer’s Bond in the Aura slot, then Vitality for health or Redirection for shields. For an ability with an important timer, try Continuity.",
+          "Physical slots read left to right across the top row, then the bottom. Move the elements and inspect the damage list when a different pair forms."
+        ]
+      },
+      {
+        "title": "Make room for mods and test the result",
+        "body": "An Orokin Reactor doubles base capacity on a Warframe. An Orokin Catalyst does that for a weapon. From Upgrade, open Actions to review the permanent install.",
+        "bullets": [
+          "Before using Forma, check if moving or ranking existing mods solves the problem. To add a polarity, use a ranked item through Upgrade → Actions; regular Forma resets equipment rank.",
+          "If a higher-ranked mod will not fit, move it to a matching slot, lower the drain elsewhere or use a separately owned lower-ranked copy.",
+          "If targets still take too long, compare time to defeat them on the same node. Test one change at a time and inspect the faction’s suggested vulnerabilities in Navigation.",
+          "If you rely on crowd control, focus an Eximus unit’s Overguard before using the control ability. For later upgrades, check Arbitration Honors for the applicable Galvanized mod."
         ]
       }
     ],
@@ -1188,6 +1351,32 @@
       {
         "label": "Update 39 · Junction, Arbitration and Railjack changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Digital Extremes · Mods Guide",
+        "url": "https://www.warframe.com/en/news/guia-de-mods"
+      }
+    ],
+    "related": [
+      {
+        "label": "Start Here · First Hours",
+        "query": "Start Here · First Hours"
+      },
+      {
+        "label": "Endo",
+        "query": "Endo"
+      },
+      {
+        "label": "Credits",
+        "query": "Credits"
+      },
+      {
+        "label": "Arbitrations · Vitus Essence and Galvanized Mods",
+        "query": "Arbitrations · Vitus Essence and Galvanized Mods"
+      },
+      {
+        "label": "Orokin Vaults · Dragon Keys and Corrupted Mods",
+        "query": "Orokin Vaults · Dragon Keys and Corrupted Mods"
       }
     ]
   },
@@ -1319,20 +1508,31 @@
     "description": "Spend limited currencies on durable progression and trade through supported in-game menus.",
     "sections": [
       {
-        "title": "Keep crafting affordable",
-        "body": "Use the Market’s blueprint option for Credits where available. Reserve early Platinum for inventory space when lack of slots blocks your next gear build. Let crafting timers finish and claim items when you have room.",
+        "title": "Decide whether you need Credits or Platinum",
+        "body": "Credits pay for Foundry jobs, mod Fusion and trade tax. Platinum is used for slots, Market purchases and player trades where eligible.",
         "bullets": [
-          "Credits pay for crafting, fusing mods and trading taxes. Use Ceres Dark Sectors early, then the Index or Railjack as unlocked.",
-          "Nightwave credit offerings can save Platinum on select upgrades and Nitain Extract.",
-          "Baro Ki’Teer trades rotating stock for Ducats and Credits. Exchange spare Prime parts at a Relay kiosk after checking whether you need them."
+          "For a Market item you want to craft, open its item page and check for a Credit-priced blueprint. Look for the description of where to get components.",
+          "Tradeable Platinum is different from starting or promotional Platinum. The trade window shows what your account can actually offer.",
+          "For slots, read the inventory or Foundry prompt and select the correct kind, such as a weapon slot or Warframe slot."
         ]
       },
       {
-        "title": "Trade with a clear item and price",
-        "body": "At the Dojo Trading Post or Maroo’s Bazaar, verify the full item name, variant, quantity, mod rank and offered Platinum before accepting. Warframe Support lists Mastery Rank 2 and TennoGuard 2FA as prerequisites. For cross-platform trades, check the current account and platform requirements.",
+        "title": "Buy or sell one exact item",
+        "body": "Digital Extremes lists Mastery Rank 2 and TennoGuard 2FA as trading requirements. Look up any account or platform requirements before arranging the trade.",
         "bullets": [
-          "Split tradeable Prime parts and sought-after mods from crafting supplies before you plan trades.",
-          "Starter Platinum and certain promotional Platinum cannot be traded."
+          "1. Agree on the exact part name, quantity and price. For a Prime frame, use the full blueprint name so everyone can match it.",
+          "2. Have one player invite the other to a Clan Dojo with a Trading Post, or meet at Maroo’s Bazaar on Mars using Set Up Shop from the Gear Wheel.",
+          "3. Open the trade request, add the agreed items and check the Credit tax.",
+          "4. Read both offer columns and quantities before confirming. Verify the item in Inventory afterward."
+        ]
+      },
+      {
+        "title": "When an item cannot be offered",
+        "body": "Trade rules differ by item. Complete crafted Prime Warframes or weapons cannot be transferred as though they were a raw Prime blueprint or eligible weapon component.",
+        "bullets": [
+          "If the item search is empty, check the exact name, whether the part is still a blueprint, and whether the other player meets any applicable restrictions.",
+          "If you are short on Credits, run a reliable Ceres Dark Sector or another unlocked credit route before restarting the trade.",
+          "If you need a missing Prime part only, price that part before paying for a whole set."
         ]
       }
     ],
@@ -1353,6 +1553,20 @@
         "label": "Warframe Wiki · Credits",
         "url": "https://wiki.warframe.com/w/Credits"
       }
+    ],
+    "related": [
+      {
+        "label": "Credits",
+        "query": "Credits"
+      },
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1362,19 +1576,32 @@
     "description": "Pick the right relic, refine it efficiently and open it in the correct Fissure.",
     "sections": [
       {
-        "title": "Farm the relic you need",
-        "body": "Search the Prime part in the official drops. In the Orbiter’s Relic console, inspect that relic’s source and reward rarity before spending time on a node. Hepit in the Void is a fast Lith route. Ukko is a fast mixed Meso and Neo route. Apollo on Lua is an Axi route through Disruption reward tiers.",
+        "title": "Find the exact relic for your part",
+        "body": "Lith, Meso, Neo and Axi are relic tiers. The letters and numbers after the tier identify the individual reward pool.",
         "bullets": [
-          "Check whether the relic still drops. Prime Resurgence offers rotating vaulted relics for Aya.",
-          "Helene/Hydron-style leveling can gather mixed relics while you work on equipment. Choose a capture when a listed capture pool fits your target."
+          "1. Search the exact Prime part in the Field Guide drop lookup or official drop table. Write down the relic name and the part’s common, uncommon or rare reward tier.",
+          "2. Open the Void Relic console in the Orbiter. Inspect that relic’s rewards and whether you own it. If the console is locked, check the Void Relic Segment reward on the early Junction route.",
+          "3. Search the official Mission Rewards table for currently dropping relics. Hepit in the Void is a Lith capture route. Ukko mixes Meso and Neo. Apollo on Lua is a Disruption route for Axi if the target is in its current pool.",
+          "4. If the exact relic is vaulted, use an owned copy, check Varzia’s rotating stock, or recruit someone with the relic. Existing copies can still open."
         ]
       },
       {
-        "title": "Open and refine",
-        "body": "Choose a matching-tier Fissure, equip a relic and collect ten Reactant. Wait for nearby enemies to become Corrupted before clearing them if reactant is running low.",
+        "title": "Open a relic in a Void Fissure",
+        "body": "Launch the node from the Fissures activity list in Navigation to equip and open your relic.",
         "bullets": [
-          "For a rare part, use Void Traces to make your relic Radiant and recruit a full squad bringing the same radiant relic. For a common part, intact is usually the better starting point.",
-          "For Forma, choose its blueprint when it shows up in the reward screen, then craft it in the Foundry."
+          "1. Choose the tier matching your relic and confirm the relic when the launch prompt appears. Pick a short mission you can finish comfortably.",
+          "2. Collect ten Reactant from Corrupted enemies before extracting or before the current endless interval ends. Follow the on-screen count, let enemies become Corrupted before clearing them, and regroup if a squadmate is short.",
+          "3. At the reward screen, pick one displayed reward. Squadmates who opened their relics add choices, and more than one player can choose the same reward.",
+          "4. Find the part or blueprint in end-of-mission results. Search it again in the Foundry or Inventory before spending traces on another copy."
+        ]
+      },
+      {
+        "title": "Use refinement for the part you want",
+        "body": "Void Traces refine individual relics at the Orbiter console. Exceptional costs 25, Flawless 50 and Radiant 100 from Intact.",
+        "bullets": [
+          "Keep a relic Intact when targeting a common reward. For a rare reward, consider Radiant and recruit a radshare with the same exact Radiant relic on every player.",
+          "In a radshare, confirm all four equipped relics when launching. Four matching relics give the group four rolls. You can still miss the target.",
+          "For Forma or Ducats, inspect the full reward screen. Forma is a blueprint you craft. To sell spare Prime parts for Ducats, use a Ducat Kiosk in a Relay after checking what you still need."
         ]
       }
     ],
@@ -1390,6 +1617,28 @@
       {
         "label": "Digital Extremes · Prime Resurgence",
         "url": "https://www.warframe.com/en/prime-resurgence"
+      },
+      {
+        "label": "Digital Extremes · Prime Resurgence and vault FAQ",
+        "url": "https://www.warframe.com/en/shop/prime/resurgence"
+      }
+    ],
+    "related": [
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      },
+      {
+        "label": "Aya and Prime Resurgence",
+        "query": "Aya and Prime Resurgence"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Forma and Ducats · Make Use of Extra Relic Rewards",
+        "query": "Forma and Ducats · Make Use of Extra Relic Rewards"
       }
     ]
   },
@@ -1400,16 +1649,22 @@
     "description": "Stockpile the currency that pays for Foundry jobs, mod fusion and trade taxes.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Gabii or Seimeni on Ceres offer Dark Sector completion payouts. Pick Survival if you can keep life support comfortably above zero, or Defense if you prefer waves."
+        "title": "Run an early repeatable Credit mission",
+        "body": "Dark Sectors are Infested missions with a completion payout. Gabii and Seimeni on Ceres are easy to compare once both are open.",
+        "bullets": [
+          "1. Open Navigation → Ceres and choose Gabii for Survival or Seimeni for Defense. Bring a reliable weapon and a defensive ability if you need it.",
+          "2. In Survival, keep life support healthy and leave after an eligible five-minute interval. In Defense, protect the objective and choose Extract at the end-of-wave checkpoint.",
+          "3. Check mission results for the Credit payout and then your balance in Foundry. Repeat the route you can finish comfortably."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "After reaching Neptune, use the Index. Stake an amount you can afford and bank points before a death. A durable point carrier and one reliable killer make the run smoother."
-      },
-      {
-        "title": "What to watch",
-        "body": "Railjack is a productive later alternative if you also want wreckage, Intrinsics and Endo. For a short session, take whichever route you can clear reliably."
+        "title": "Later routes",
+        "body": "Once Neptune is open, the Index offers a wagered Credit run. Start with an entry cost you can afford to lose.",
+        "bullets": [
+          "Score enemy Index Points at the goal marker. Carrying too many makes your Warframe easier to lose, so bank before you get overwhelmed.",
+          "Railjack is an alternative if you also want wreckage, Intrinsics and Endo.",
+          "For a Foundry or trade budget, add the immediate price and Credit tax first. Leave once you reach that total."
+        ]
       }
     ],
     "sources": [
@@ -1425,6 +1680,24 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Endo",
+        "query": "Endo"
+      },
+      {
+        "label": "Credits, Platinum and Trading",
+        "query": "Credits, Platinum and Trading"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Railjack · The First Personal Ship",
+        "query": "Railjack · The First Personal Ship"
+      }
     ]
   },
   {
@@ -1434,16 +1707,30 @@
     "description": "Convert duplicates and Ayatan Sculptures into upgrades, then use endgame reward pools for larger batches.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Run Maroo’s weekly Ayatan hunt at the Bazaar on Mars. Insert Stars into the Sculpture from the Mods console before trading it to Maroo."
+        "title": "Turn duplicate mods into starter Endo",
+        "body": "Fusion consumes Endo and Credits together. Look at the quote on the mod you want to upgrade before choosing a farm.",
+        "bullets": [
+          "1. Open the Orbiter Mods console and select the Duplicates filter. Keep a usable copy and any extra copy you plan to use at a different rank or trade.",
+          "2. Select spares and choose Dissolve, then verify the selected cards and the Endo total before confirming.",
+          "3. Select the mod to upgrade, choose Fusion and buy the number of ranks that fit your Credit budget and current loadout."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Dissolve duplicate Mods after keeping one for your build and anything you plan to trade. Scrapping spare Railjack wreckage also returns Endo."
+        "title": "Run Maroo’s weekly Ayatan hunt",
+        "body": "Set matchmaking to a pace you are comfortable with for the timed challenge room. Practice parkour before attempting the timed door if needed.",
+        "bullets": [
+          "1. Select Maroo’s Bazaar on Mars and speak to Maroo about an Ayatan Treasure Hunt. Find and complete the timed obstacle room, take the sculpture and extract.",
+          "2. At the Orbiter Mods console, open Ayatan Treasures. Select the sculpture and insert the Cyan or Amber Stars requested by its sockets.",
+          "3. Return to Maroo and exchange the sculpture for Endo. Verify the quote and reserve any sculpture or Star you need for Junctions or other goals."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Arbitrations pay Endo and Ayatans as you stay through rewards. Dedicated Sedna Arena groups farm enemy Endo drops, which respond to a Mod Drop Chance Booster. Compare credits on hand before bringing a ten-rank mod to max."
+        "title": "Where to go next",
+        "body": "Arbitrations reward Endo and Ayatans on their intervals. Scrapping unused Railjack wreckage also returns Endo.",
+        "bullets": [
+          "For a Junction task, finish the requested sequence in order, including filling the sculpture with Stars before handing it to Maroo.",
+          "When you still cannot afford Fusion, compare the Credit and Endo numbers independently. Ranking a core mod a few steps can cost less than trying to finish one ten-rank mod at once."
+        ]
       }
     ],
     "sources": [
@@ -1458,6 +1745,28 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Update 39 · Junctions and Rhino crafting",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Credits",
+        "query": "Credits"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      },
+      {
+        "label": "Arbitrations · Vitus Essence and Galvanized Mods",
+        "query": "Arbitrations · Vitus Essence and Galvanized Mods"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
       }
     ]
   },
@@ -1468,16 +1777,21 @@
     "description": "Use Nightwave Cred for a direct source of this crafting material.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Open Nightwave Cred Offerings and look for the five-pack of Nitain Extract. Earn Cred by completing enough acts to reach the appropriate track rewards."
+        "title": "Buy the Nightwave bundle",
+        "body": "Open Nightwave from the Orbiter or the Nightwave entry in Navigation. Go to Cred Offerings and look up Nitain Extract.",
+        "bullets": [
+          "1. If you need Cred, return to Acts and select challenges you can finish on unlocked missions. Inspect the reward track for the next Cred grant.",
+          "2. Complete acts, check the Nightwave rank and return to Cred Offerings. Buy the five-pack of Nitain Extract when your balance covers it.",
+          "3. Open the required Foundry recipe and verify its Nitain line. Keep enough for the current project before spending other Cred."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Void/Sabotage cache and other secondary sources are low-probability. Use the drop table if you intend to try one while farming another reward."
-      },
-      {
-        "title": "What to watch",
-        "body": "Read the recipes of planned Warframes and weapons before spending the remaining Cred."
+        "title": "If you are short on Cred",
+        "body": "Read the active track and the store currency. A previous series’ Cred cannot pay the current store.",
+        "bullets": [
+          "The drop table includes low-probability Nitain sources such as some Sabotage cache reward pools. Check the exact mission and cache tier before taking that route.",
+          "If the missing item is an Orokin Reactor or Catalyst, inspect the separate Nightwave offer and compare how much Cred you need for both projects."
+        ]
       }
     ],
     "sources": [
@@ -1492,6 +1806,20 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Digital Extremes · Nightwave",
+        "url": "https://www.warframe.com/en/nightwave"
+      }
+    ],
+    "related": [
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
       }
     ]
   },
@@ -1502,16 +1830,20 @@
     "description": "Farm rare planetary drops used in Prime and regular crafting.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Run Gabii on Ceres if it is your earliest access. On Saturn, use Piscinas for sustained kills or Helene for Defense waves and leveling. Look for Cell Arrays and mark them if you are in a squad."
+        "title": "Find a few Orokin Cells on Ceres or Saturn",
+        "body": "Choose Gabii on Ceres if it is your earliest accessible Dark Sector. Saturn options include Piscinas Survival or Helene Defense.",
+        "bullets": [
+          "1. Equip a weapon that can clear groups and Vacuum or Fetch if available. Loot radar helps when checking side rooms.",
+          "2. Look for and break Cell Arrays and pick up Cells from enemies, especially near an Assassination boss on an appropriate planet. Mark the drop in a squad.",
+          "3. Extract when you have enough, then check the Orokin Cell count in mission results and the Foundry."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "If you prefer short runs, try an Assassination on an eligible planet or search containers along a short node. Ceres, Saturn and Deimos all have cells in their regional resource pools."
-      },
-      {
-        "title": "What to watch",
-        "body": "Kill and container drops are independent of rotation. Use loot radar or a loot-oriented Warframe if it helps you collect them without slowing extraction."
+        "title": "Another route and what to check",
+        "body": "Ceres, Saturn and Deimos have Cells in their regional pools. Use short container or boss runs for one or two. Use an endless mission for more collection time or simultaneous gear leveling.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1527,6 +1859,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Credits",
+        "query": "Credits"
+      },
+      {
+        "label": "Plastids",
+        "query": "Plastids"
+      }
     ]
   },
   {
@@ -1536,16 +1882,20 @@
     "description": "Find Neuroptic Masses and uncommon enemy drops on early and late planets.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "On Earth try Tikal or run a short mission at your own pace, searching side rooms for Neuroptic Masses. A companion with loot radar makes destructible clusters much easier to spot."
+        "title": "Get the early Neurodes for Rhino",
+        "body": "Start on an accessible Earth node so you can search the Grineer Forest. Tikal is an Excavation option if you already have it and can defend drills.",
+        "bullets": [
+          "1. Bring a reliable weapon and loot radar or Vacuum when available. For a container hunt, Solo gives you time to search each branch.",
+          "2. Look for a breakable Neuroptic Mass in side rooms and around the route. Collect any Neurodes from enemy drops as you go.",
+          "3. Extract and compare the amount with the job. Rhino uses one for Neuroptics and one in the main Blueprint."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "If you can access Deimos, combine Neurodes with Nano Spores in Terrorem or try Lephantis at Magnacidium. Lua and Eris also have Neurodes in their resource pools."
-      },
-      {
-        "title": "What to watch",
-        "body": "Use a loot-focused frame for steady kills or go Solo to search containers without racing the squad."
+        "title": "Another route and what to check",
+        "body": "Try Terrorem on Deimos for a longer run with Nano Spores, or Lephantis at Magnacidium when you want to combine the hunt with an Assassination. Lua and Eris have Neurodes in their regional pools.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1561,6 +1911,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
+      },
+      {
+        "label": "Nano Spores",
+        "query": "Nano Spores"
+      }
     ]
   },
   {
@@ -1570,16 +1934,20 @@
     "description": "Collect this decaying Void resource when your recipe is nearly ready to start.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Take Hepit in the Void for a fast objective and search side rooms for Argon Pegmatites. Bring loot radar and a crate-breaking ability if available."
+        "title": "Get Argon just before starting a Foundry job",
+        "body": "Pick Hepit in the Void for Capture. If it is locked, follow the Star Chart branch toward a connected Void mission.",
+        "bullets": [
+          "1. Bring loot radar and a weapon that can break crates quickly. Read your recipe’s required Argon count before launching.",
+          "2. Complete the Capture objective, then search side rooms for breakable Argon Pegmatites and check your pickups before extracting.",
+          "3. Open Foundry and start the job soon after you return. Argon stored in Inventory decays on the game’s daily timer."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Teshub Exterminate or a Void Survival offers more enemies and rooms. Capture works well when you can search methodically between objectives."
-      },
-      {
-        "title": "What to watch",
-        "body": "Gather only what you plan to put into the Foundry soon. Stored Argon decays on the game’s daily timer."
+        "title": "Another route and what to check",
+        "body": "Try Teshub Exterminate or a Void Survival if you want to fight more enemies and search more rooms. Gather Control Modules at the same time when either recipe needs them.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1595,6 +1963,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Control Modules",
+        "query": "Control Modules"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      }
     ]
   },
   {
@@ -1604,16 +1986,20 @@
     "description": "Run Jupiter missions or a short Assassination for this rare crafting resource.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Play Themisto on Jupiter and check the Alad V fight drops. Break Neural Arrays and containers along the route as well."
+        "title": "Farm Neural Sensors on Jupiter",
+        "body": "Themisto is the Jupiter Assassination for Alad V and Zanuka. Choose a regular node instead if the battle takes longer than you can comfortably repeat.",
+        "bullets": [
+          "1. Equip a modded weapon and loot radar if available. Watch for Neural Arrays among containers on the route.",
+          "2. Complete the boss fight and collect physical drops in the arena before you leave. Break any Neural Arrays you find.",
+          "3. Check results for Neural Sensors and compare your count with the Foundry recipe."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "For sustained farming, Cameria Survival or Elara on Jupiter lets you collect regional drops while completing other goals such as Hexenon."
-      },
-      {
-        "title": "What to watch",
-        "body": "If the Assassination takes much longer than your nearby regular missions, try a loot-focused run to compare your results."
+        "title": "Another route and what to check",
+        "body": "Cameria or Elara Survival lets you collect Jupiter materials across several rounds. Use one if you also need Hexenon.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1629,6 +2015,16 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Hexenon",
+        "query": "Hexenon"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1638,16 +2034,20 @@
     "description": "Target eligible Archwing or Submersible missions for a rare drop.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Try Ophelia, Uranus. Its Submersible classification allows enemies to drop Tellurium even during ordinary ground combat. It also gives Plastids and Polymer Bundle."
+        "title": "Use a Submersible mission on Uranus",
+        "body": "Choose Ophelia Survival. Its Submersible classification makes it useful even while you fight on the dry sections.",
+        "bullets": [
+          "1. Bring a weapon that can keep up with enemy spawns and a companion with pickup support if available.",
+          "2. Group up, keep life support healthy and collect physical drops as you clear rooms. Note whether you also need Polymer Bundle or Plastids.",
+          "3. At extraction, compare the Tellurium result with your recipe. It can take multiple intervals or runs."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Play an Archwing node such as Salacia on Neptune if you want Archwing Affinity at the same time. Check current Neptune Junction task rewards for an early guaranteed batch if unclaimed."
-      },
-      {
-        "title": "What to watch",
-        "body": "This is a pickup farm. Clear continuously, watch for drops and extract when you have enough."
+        "title": "Another route and what to check",
+        "body": "Salacia on Neptune is an Archwing alternative. Look for Tellurium in your active Junction task rewards before farming if your completion was recent.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1663,6 +2063,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Polymer Bundle",
+        "query": "Polymer Bundle"
+      },
+      {
+        "label": "Plastids",
+        "query": "Plastids"
+      },
+      {
+        "label": "The Archwing",
+        "query": "The Archwing"
+      }
     ]
   },
   {
@@ -1672,16 +2086,20 @@
     "description": "Kill Oxium Ospreys before their self-destruct charge pays out nothing.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Play a Corpus mission that spawns Oxium Ospreys, such as Io on Jupiter. Focus them at range as soon as you spot them."
+        "title": "Defeat an Oxium Osprey before it self-destructs",
+        "body": "Choose a Corpus node like Io Defense on Jupiter or a Corpus Survival where the named Osprey can appear.",
+        "bullets": [
+          "1. Bring a ranged weapon that can quickly take down a flying enemy. Fit ranked base damage and a suitable element before entering.",
+          "2. Watch for the flying enemy named Oxium Osprey. Focus it early in the wave, before its charge and self-destruct, then collect the dropped Oxium.",
+          "3. Extract at an offered checkpoint and compare mission-results pickups with the blueprint quantity."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Elara on Jupiter is a Survival alternative when you want the same planet’s Neural Sensors or Hexenon. Look specifically for the Oxium variant of Osprey."
-      },
-      {
-        "title": "What to watch",
-        "body": "Use a weapon that reliably bursts them down. Oxium from Ospreys is a pickup, so collect it before moving rooms."
+        "title": "Another route and what to check",
+        "body": "Try Elara on Jupiter if you also need drops from the planet’s material pool. A different Osprey variant can look similar, so read the enemy name.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1697,6 +2115,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Hexenon",
+        "query": "Hexenon"
+      },
+      {
+        "label": "Neural Sensors",
+        "query": "Neural Sensors"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      }
     ]
   },
   {
@@ -1706,16 +2138,20 @@
     "description": "Power Excavators with cells and finish the drills.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Try Everest on Earth for easy levels or Hieracon on Pluto when you also want later rewards. A normal, fully completed Excavator pays 100 Cryotic before applicable modifiers."
+        "title": "Complete one or more Excavators",
+        "body": "Start with Everest on Earth for an accessible Excavation. A fully completed normal Excavator pays 100 Cryotic before applicable modifiers.",
+        "bullets": [
+          "1. Equip an area-control ability or a weapon that can clear enemies around the drill. Bring a loadout capable of surviving while carrying power cells.",
+          "2. Activate one Excavator, kill power-cell carriers and bring their cells to keep it running. Move to a second drill after the first has power unless your squad agrees to split.",
+          "3. Check each completed drill’s reward and extract once you have enough."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Defeat the power-cell carriers and replenish the current drill before starting another unless your squad can reliably defend both."
-      },
-      {
-        "title": "What to watch",
-        "body": "Check the drop table before timing a long run for an additional reward. Cryotic itself accumulates from excavation progress."
+        "title": "Another route and what to check",
+        "body": "Use Hieracon on Pluto if you can defend reliably at higher levels and also want its reward table. For a separate rotation reward, check the listed round requirements in advance.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1731,6 +2167,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Mission Types · Reward Rotations",
+        "query": "Mission Types · Reward Rotations"
+      },
+      {
+        "label": "Squads · Control Crowds and Objectives",
+        "query": "Squads · Control Crowds and Objectives"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1740,16 +2190,20 @@
     "description": "Farm this Jupiter resource alongside the planet’s other crafting materials.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Try Cameria Survival or Ganymede Disruption. Sustained enemy kills and opened containers give more chances per session than rushing straight to extraction."
+        "title": "Get Hexenon from Jupiter pickups",
+        "body": "Play Cameria or Elara Survival for sustained combat. Ganymede Disruption is an alternative if you also want its mission rewards.",
+        "bullets": [
+          "1. Choose a reliable area-clear weapon and pickup support. For Disruption bring a focused damage source for Demolishers.",
+          "2. Open containers and collect enemy pickups. In Disruption, use the key that matches an available conduit and defeat the approaching Demolisher.",
+          "3. Check Hexenon in mission results. Compare rotation rewards separately for a relic or blueprint you also wanted."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Elara is a straightforward Survival alternative when it has the reward loop you want."
-      },
-      {
-        "title": "What to watch",
-        "body": "Keep Hexenon pickups separate from any rotation result you are targeting. In Disruption, defend conduits until the round payout."
+        "title": "Another route and what to check",
+        "body": "Check Jupiter’s panel and run Themisto if the other rare material you need is Neural Sensors. Collect Hexenon along the way.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1765,6 +2219,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Neural Sensors",
+        "query": "Neural Sensors"
+      },
+      {
+        "label": "Oxium",
+        "query": "Oxium"
+      },
+      {
+        "label": "Mission Types · Reward Rotations",
+        "query": "Mission Types · Reward Rotations"
+      }
     ]
   },
   {
@@ -1774,16 +2242,20 @@
     "description": "Farm on Phobos early, then combine with Cells or Tellurium later.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Start with Zeugma on Phobos or break Plastid Carapaces on accessible Phobos missions."
+        "title": "Start with Phobos, then combine farms",
+        "body": "On early Phobos, choose an accessible mission to search for Plastid Carapaces. Pick Zeugma Survival when you have the node and want more enemy drops.",
+        "bullets": [
+          "1. Equip a good room-clearing weapon and available loot pickup support. Prefer a short unlocked mission if you only need a small amount.",
+          "2. Break the Carapaces and collect nearby drops. In Survival, stay with the squad, clear enemies together and keep life support available.",
+          "3. Extract at an eligible checkpoint and check the Plastids count against the recipe."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Piscinas on Saturn pairs Plastids with Orokin Cells. Ophelia on Uranus pairs them with Polymer Bundle and a Tellurium chance."
-      },
-      {
-        "title": "What to watch",
-        "body": "A loot frame helps if your bottleneck is enemy drops. For a small quantity, search containers on an already-unlocked mission."
+        "title": "Another route and what to check",
+        "body": "Piscinas on Saturn pairs Plastids with Orokin Cells. Ophelia on Uranus pairs them with Polymer Bundle and occasional Tellurium.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1799,6 +2271,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Orokin Cells",
+        "query": "Orokin Cells"
+      },
+      {
+        "label": "Polymer Bundle",
+        "query": "Polymer Bundle"
+      },
+      {
+        "label": "Tellurium",
+        "query": "Tellurium"
+      }
     ]
   },
   {
@@ -1808,16 +2294,20 @@
     "description": "Get an early supply on Venus or Mercury and farm it in bulk on Uranus.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Use a Venus or Mercury mission to meet a small early recipe requirement. Malva on Venus is an early Survival option."
+        "title": "Get an early batch on Venus or Mercury",
+        "body": "For Rhino or another early recipe, choose an unlocked Venus node. Malva is a Survival option once accessible.",
+        "bullets": [
+          "1. Equip loot pickup support if available and note the exact quantity the Foundry asks for.",
+          "2. Break resource containers and collect drops from nearby enemies. In Survival, keep the group together and leave at a safe checkpoint.",
+          "3. Check the mission summary and your Foundry recipe. For Rhino, return for another Venus run if Circuits or Alloy Plate is the remaining ingredient."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "For larger batches, Ophelia on Uranus offers a sustained farm with other useful regional materials. Assur is another Uranus Survival option."
-      },
-      {
-        "title": "What to watch",
-        "body": "Move through rooms with loot radar or have your squad group up for sustained kills and collect the drops together."
+        "title": "Another route and what to check",
+        "body": "Ophelia or Assur on Uranus works for larger batches. Ophelia also offers Plastids and a chance at Tellurium while collecting regional materials.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1833,6 +2323,24 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Plastids",
+        "query": "Plastids"
+      },
+      {
+        "label": "Tellurium",
+        "query": "Tellurium"
+      }
     ]
   },
   {
@@ -1842,16 +2350,20 @@
     "description": "Collect bulk crafting supplies from sustained Infested missions.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Use Terrorem or Hyf on Deimos if you already opened the region. Break Spore Cultures and containers between fights."
+        "title": "Pick up Nano Spores while doing an open Deimos node",
+        "body": "Use Terrorem Survival or Hyf Defense if you opened Deimos. Select the mission you can clear and extract reliably.",
+        "bullets": [
+          "1. Equip Vacuum or Fetch if available. Bring a group-clearing weapon and loot radar for searching hallways.",
+          "2. Break Spore Cultures and crates and collect the drops. In Survival, keep your collection route near life support and teammates.",
+          "3. Check your mission results and the Foundry before repeating. A longer run can also provide Neurodes."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "On Saturn try Piscinas. On Eris, Akkad is a Defense alternative if you want predictable waves."
-      },
-      {
-        "title": "What to watch",
-        "body": "For many recipes, bringing home a batch while farming another desired regional resource saves an extra run."
+        "title": "Another route and what to check",
+        "body": "Piscinas on Saturn and Akkad Defense on Eris are alternatives if their other rewards better match your current projects.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1867,6 +2379,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Neurodes",
+        "query": "Neurodes"
+      },
+      {
+        "label": "Orokin Cells",
+        "query": "Orokin Cells"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1876,16 +2402,20 @@
     "description": "Find rare resource drops on Mars or Uranus.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Run War on Mars to defeat Lieutenant Lech Kril. Check the boss drop and search for Gallium Deposits in nearby rooms."
+        "title": "Pick up Gallium in the Mars Assassination",
+        "body": "Select War on Mars, where Lieutenant Lech Kril is the assassination target.",
+        "bullets": [
+          "1. Bring a dependable ranged weapon. Watch the boss’s back for the cooling system when the phase makes it vulnerable.",
+          "2. Check the arena for drops after the fight and break Gallium Deposits you spot along the route.",
+          "3. Extract and check the Gallium count against the build materials."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Assur on Uranus is a sustained alternative, especially if you need Polymer Bundle and Plastids too."
-      },
-      {
-        "title": "What to watch",
-        "body": "Target the boss when you only need a few and can clear phases quickly. Use the Survival route if you already want the region’s other drops."
+        "title": "Another route and what to check",
+        "body": "Uranus missions also have Gallium in the regional resource pool. Try Assur when you also want an extended Polymer Bundle or Plastids farm.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1901,6 +2431,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Polymer Bundle",
+        "query": "Polymer Bundle"
+      },
+      {
+        "label": "Plastids",
+        "query": "Plastids"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1910,16 +2454,20 @@
     "description": "Build a starter supply from Mercury and Mars.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Try Captain Vor at Tolstoj on Mercury or search nearby nodes for Morphics Stabilizers."
+        "title": "Find Morphics on Mercury or Mars",
+        "body": "Run Tolstoj on Mercury if you want Captain Vor’s boss fight, or choose another unlocked mission from the same planet.",
+        "bullets": [
+          "1. Equip a comfortable weapon and loot radar if you have it. Confirm the Foundry quantity before entering.",
+          "2. Search side rooms for a Morphics Stabilizer. For the boss route, finish the encounter and collect pickups in the arena before heading to extraction.",
+          "3. Confirm Morphics in the end-of-mission resources. Check both the credits and the materials in the Foundry before doing another run."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Wahiba on Mars is a Survival alternative. Apollodorus on Mercury also gives time to defeat more enemies while looking for pickups."
-      },
-      {
-        "title": "What to watch",
-        "body": "Check planet resources in Navigation before departing. Loot radar helps on a container hunt."
+        "title": "Another route and what to check",
+        "body": "Wahiba on Mars or Apollodorus on Mercury gives you a Survival route with more time to clear enemies and collect resources. Choose which other regional drops you want first.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1935,6 +2483,16 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
+      }
     ]
   },
   {
@@ -1944,16 +2502,20 @@
     "description": "Collect this rare resource most easily in the Void’s connected missions.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Take a Void Survival or Defense and collect enemy drops. Check the planet resource list in Navigation."
+        "title": "Choose an accessible Void mission",
+        "body": "Check Navigation for the nearest unlocked Void branch. Defense and Survival give more opportunities for enemy drops if you can clear an interval.",
+        "bullets": [
+          "1. Equip pickup support and a weapon that clears comfortably at the node’s level. Read your Foundry requirements for Control Modules and Argon.",
+          "2. Collect enemy and container pickups as you work through the mission. Break resource formations and crates in rooms you already pass.",
+          "3. Extract and verify the Control Module count. If you also brought home Argon, build that recipe soon."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Hyena Pack at Psamathe on Neptune and Raptors at Naamah on Europa are boss alternatives if those are closer to your progression."
-      },
-      {
-        "title": "What to watch",
-        "body": "Stack this hunt with Argon when you already need both and are ready to craft."
+        "title": "Another route and what to check",
+        "body": "Psamathe on Neptune or Naamah on Europa is an Assassination alternative when that route is closer to your progression.",
+        "bullets": [
+          "Check the planet’s resource panel or the exact mission reward list before a longer run. Reopen the Foundry after extraction to see whether the recipe is ready."
+        ]
       }
     ],
     "sources": [
@@ -1969,6 +2531,20 @@
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
       }
+    ],
+    "related": [
+      {
+        "label": "Argon Crystals",
+        "query": "Argon Crystals"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      }
     ]
   },
   {
@@ -1978,16 +2554,30 @@
     "description": "Find bulk materials early without paying Platinum for single resources.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Use Earth or Mercury for Ferrite, Mars for Salvage, Venus or Ceres for Alloy Plate, Earth or Phobos for Rubedo, and Venus or Ceres for Circuits."
+        "title": "Read the recipe, then pick the planet",
+        "body": "Open the Foundry and write down the resources you lack. Check each one against an unlocked planet’s resource list.",
+        "bullets": [
+          "1. Start on Earth for Ferrite and Rubedo. Check a short node you already unlocked or Tikal if you can defend Excavators.",
+          "2. Take a Venus mission such as Malva Survival for Alloy Plate, Circuits and Polymer Bundle. Ceres combines Alloy Plate and Circuits with Dark Sector Credits when you unlock it.",
+          "3. Check Mars for Salvage. For a small request, break crates and open lockers in a mission you already need for progress."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Ceres Dark Sectors combine alloy and circuit pickup chances with Credits. Tikal on Earth is an early Ferrite route."
+        "title": "Equip pickup help",
+        "body": "Bring your comfortable weapon so you can search the route without struggling with the objective.",
+        "bullets": [
+          "After crafting Taxon, equip Vacuum on it at Arsenal → Companion → Upgrade. If your companion supports Fetch, it can fill the same pickup role.",
+          "If you own loot radar, equip it before a container route. Break crates and larger resource formations that appear along side corridors.",
+          "For a large batch, choose a low-level endless mission, stay near teammates and move through rooms to collect drops before extracting."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Use the resource panel on your unlocked planets to check which materials overlap. Break named resource nodes and keep Vacuum or Fetch equipped if you have it."
+        "title": "Check the material actually arrived",
+        "body": "Read the resource list in mission results and reopen the exact Foundry recipe. If it still does not start, check the remaining ingredient and the Credit cost.",
+        "bullets": [
+          "For Rhino, start on Earth for Ferrite, Rubedo and Neurodes. Use Venus for Circuits, Alloy Plate and Polymer Bundle.",
+          "If a map’s resource panel lists the material but you found none, take a route with more time to break containers or fight enemies."
+        ]
       }
     ],
     "sources": [
@@ -1998,6 +2588,32 @@
       {
         "label": "Digital Extremes official drop tables",
         "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Update 39 · Junctions and Rhino crafting",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Polymer Bundle",
+        "query": "Polymer Bundle"
+      },
+      {
+        "label": "Neurodes",
+        "query": "Neurodes"
+      },
+      {
+        "label": "Credits",
+        "query": "Credits"
       }
     ]
   },
@@ -2008,16 +2624,23 @@
     "description": "Find Aya through Void missions or bounties and exchange it for currently rotating relics.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "Check Varzia in Maroo’s Bazaar or the Prime Resurgence interface to see the available relics. Aya exchanges buy relics, which still need to be opened for a reward."
+        "title": "Check the relic first, then earn Aya",
+        "body": "Aya is the in-game currency used for rotating Prime Resurgence relics.",
+        "bullets": [
+          "1. Find Varzia in Maroo’s Bazaar on Mars or open Market → Prime Resurgence. Identify the relic name and inspect its reward list.",
+          "2. For Aya, check eligible Void mission rewards in the official drop tables or inspect the reward preview at a bounty vendor. Bring a loadout that can reliably complete the chosen mission or bounty tier.",
+          "3. Run the mission to completion or finish the bounty stages. Check the mission results for Aya. You can also check Syndicate Offerings for a relic pack with a possible Aya roll.",
+          "4. Return to Varzia, exchange Aya for the desired relic and open it through the matching-tier Void Fissure."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Check the in-game bounty reward preview for Aya, or farm Void mission pools listed in the official drop table. Syndicate relic packs can also give Aya."
-      },
-      {
-        "title": "What to watch",
-        "body": "If a Prime is out of rotation, keep your Aya for a future rotation, trade for the part if eligible or look for teammates who already own its relic."
+        "title": "Keep Aya, Regal Aya and the relic distinct",
+        "body": "Regular Aya buys the rotating relic. The relic then rolls a reward during a Fissure. Regal Aya is a separate premium purchase path for currently offered finished gear or cosmetics.",
+        "bullets": [
+          "The amount listed at the shop is the relic’s price, and any desired part still has its listed reward rarity.",
+          "If the targeted relic is gone from the shop, check owned relics, alternate relic sources and eligible trades before farming more Aya.",
+          "Verify that your Aya balance went down and the exact relic appeared in the Orbiter’s Void Relic console after the exchange."
+        ]
       }
     ],
     "sources": [
@@ -2028,6 +2651,24 @@
       {
         "label": "Digital Extremes official drop tables",
         "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Prime Resurgence and vault FAQ",
+        "url": "https://www.warframe.com/en/shop/prime/resurgence"
+      }
+    ],
+    "related": [
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      },
+      {
+        "label": "Void Relics, Forma and Prime Parts",
+        "query": "Void Relics, Forma and Prime Parts"
+      },
+      {
+        "label": "Relay Syndicates · Pledges and Ranks",
+        "query": "Relay Syndicates · Pledges and Ranks"
       }
     ]
   },
@@ -2207,21 +2848,32 @@
     "description": "Make progress with the six Relay factions while playing your normal missions.",
     "sections": [
       {
-        "title": "Pledge at Mastery Rank 3",
-        "body": "Use the Syndicate console to the left of Navigation. Inspect each faction’s offerings and relationship panel, then pledge to one. Some earned Affinity becomes standing, with gains for your ally and losses among opponents.",
+        "title": "Pledge once, then earn standing in missions",
+        "body": "At Mastery Rank 3, the six Relay factions become available through the Syndicates console to the left of Navigation.",
         "bullets": [
-          "At Rank 1, daily Syndicate missions appear. Explore them for medallions and redeem them at the matching Relay room.",
-          "Each rank requires standing and a first-time sacrifice. Look at the next rank’s items before spending standing on other wares.",
-          "Buy the specific augment you want or trade for it where eligible. That keeps you from switching pledges just for one mod."
+          "1. Select a faction and inspect Offerings. Find one item you actually want, such as an augment for your frame or a relic pack.",
+          "2. On the same screen, check its ally, opposed faction and enemy. A pledge earns 50% with its ally and deducts 50% with the opposed faction and 100% with the enemy.",
+          "3. Confirm Pledge and play a normal mission. Check the terminal or mission summary for standing gained under your active pledge. The faction’s sigil is cosmetic."
         ]
       },
       {
-        "title": "Managing standing",
-        "body": "Check each faction’s Rank and daily cap in the terminal. Rotate pledges only after reading the downstream relationship effects. Your equipment’s Syndicate Sigil is cosmetic under the pledge system.",
+        "title": "Earn a rank and use Medallions",
+        "body": "Standing is reputation you can spend. Rank increases by reaching the standing threshold and offering the listed first-time sacrifice.",
         "bullets": [
-          "Two negative ranks can require recovery sacrifices. Opposed factions may send a Death Squad into your mission.",
-          "Faction Syndicate standing and local hub Syndicate standing use different acquisition methods.",
-          "Pledged standing gives 50% to your allied faction and costs 50% with the opposed faction and 100% with its enemy. View the relationship panel before switching."
+          "1. In the terminal, review the next rank’s cost before using standing in Offerings.",
+          "2. Reach the threshold and confirm Rank Up with the required Credits or items. Check that the rank badge changes and inspect the newly available wares.",
+          "3. Once at Rank 1, check the Syndicate missions tab in Navigation. Search the tiles for hidden Medallions as you complete the mission.",
+          "4. Visit the matching faction room in a Relay to turn those Medallions into Standing. Check the reward on the turn-in screen."
+        ]
+      },
+      {
+        "title": "Example and common problems",
+        "body": "If you want Steel Meridian’s offerings, pledge to Steel Meridian and see Red Veil gain allied standing while Perrin Sequence and New Loka lose it.",
+        "bullets": [
+          "If the daily conversion limit is full, keep playing for other rewards or use eligible Medallion turn-ins.",
+          "If your faction is negative, a pledge can build standing back toward zero. Inspect the listed recovery sacrifice before planning the return.",
+          "If you need one tradeable augment from an enemy faction, compare player trading before giving up standing with your main faction.",
+          "Cetus, Fortuna, Deimos and later hubs have their own standing systems. Visit the local vendor or bounty board to see the specific currency."
         ]
       }
     ],
@@ -2238,6 +2890,28 @@
         "label": "Warframe Wiki · Syndicate",
         "url": "https://wiki.warframe.com/w/Syndicate"
       }
+    ],
+    "related": [
+      {
+        "label": "Steel Meridian · Relay Syndicate",
+        "query": "Steel Meridian · Relay Syndicate"
+      },
+      {
+        "label": "Red Veil · Relay Syndicate",
+        "query": "Red Veil · Relay Syndicate"
+      },
+      {
+        "label": "Ostron · Cetus",
+        "query": "Ostron · Cetus"
+      },
+      {
+        "label": "Entrati · Deimos",
+        "query": "Entrati · Deimos"
+      },
+      {
+        "label": "Credits, Platinum and Trading",
+        "query": "Credits, Platinum and Trading"
+      }
     ]
   },
   {
@@ -2253,6 +2927,15 @@
           "Save fish parts and refined gems that appear in your next sacrifice. Buy fishing tools or refining blueprints when your recipe needs them.",
           "For Zaws, inspect Hok’s parts and gilding requirements before committing to a build."
         ]
+      },
+      {
+        "title": "Run your first Cetus standing loop",
+        "body": "Complete the Cetus introduction, then speak to Konzu at the Plains gate.",
+        "bullets": [
+          "1. Choose an unlocked bounty tier whose enemy level you handle reliably. Read the featured reward and the enemy level before accepting.",
+          "2. Enter the Plains, complete the marked stages and return through Cetus’s gate when ready to leave. Check the stage payout and standing earned.",
+          "3. Find Konzu in town and inspect the next rank. Reserve required fish parts, gems and the Credits before buying optional equipment."
+        ]
       }
     ],
     "sources": [
@@ -2263,6 +2946,20 @@
       {
         "label": "Warframe Wiki · Ostron",
         "url": "https://wiki.warframe.com/w/Ostron"
+      }
+    ],
+    "related": [
+      {
+        "label": "Saya’s Vigil",
+        "query": "Saya’s Vigil"
+      },
+      {
+        "label": "Fishing, Mining, Conservation and Regional Tokens",
+        "query": "Fishing, Mining, Conservation and Regional Tokens"
+      },
+      {
+        "label": "The Quills · Cetus",
+        "query": "The Quills · Cetus"
       }
     ]
   },
@@ -2279,6 +2976,15 @@
           "Trade spare Sentient Cores for standing and retain the ones listed for your next sacrifice.",
           "Use Plains night cycles if you are gathering Cores from Vomvalysts or organizing Eidolon hunts."
         ]
+      },
+      {
+        "title": "Turn a first batch of Sentient Cores into progress",
+        "body": "Use the Plains day/night display to plan a Vomvalyst run. You can also check whether your Junction rewards granted Cores.",
+        "bullets": [
+          "1. In Cetus, use the Operator to approach the Quills’ door after the required story unlock. Speak to Onkko and check any Amp onboarding prompt.",
+          "2. At night in the Plains, look for Vomvalysts. After making one spectral, finish it with Amp fire and collect its Core.",
+          "3. Return to Onkko. Check the Core value and spend only what you can spare after reading the next rank’s needs."
+        ]
       }
     ],
     "sources": [
@@ -2291,7 +2997,21 @@
         "url": "https://wiki.warframe.com/w/The_Quills"
       }
     ],
-    "spoiler": true
+    "spoiler": true,
+    "related": [
+      {
+        "label": "The War Within",
+        "query": "The War Within"
+      },
+      {
+        "label": "Ostron · Cetus",
+        "query": "Ostron · Cetus"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      }
+    ]
   },
   {
     "id": "solaris-united",
@@ -2306,6 +3026,15 @@
           "Stock the next rank’s Debt-Bonds first. Trade excess or use conservation, fishing and mining turn-ins for daily standing.",
           "Rank 5, Old Mate, opens the standard Profit-Taker Heist path. It also opens late local equipment purchases."
         ]
+      },
+      {
+        "title": "Target one Debt-Bond tier at a time",
+        "body": "Visit Eudico in Fortuna after Vox Solaris. Read the rank-up item names before choosing the reward pool.",
+        "bullets": [
+          "1. Check Eudico’s bounty reward preview for the named Debt-Bond. Equip a frame and weapon that can keep bounty objectives alive at that tier.",
+          "2. Run the bounty and check the reward after each stage. Return through Fortuna’s elevator when you have finished the bounty.",
+          "3. Check Ticker for that exact bond tier before making another run. Compare the offered bond count with the quoted Credits and materials, then keep the rank-up portion in reserve."
+        ]
       }
     ],
     "sources": [
@@ -2316,6 +3045,24 @@
       {
         "label": "Warframe Wiki · Solaris United",
         "url": "https://wiki.warframe.com/w/Solaris_United"
+      }
+    ],
+    "related": [
+      {
+        "label": "Vox Solaris",
+        "query": "Vox Solaris"
+      },
+      {
+        "label": "Vox Solaris · Little Duck",
+        "query": "Vox Solaris · Little Duck"
+      },
+      {
+        "label": "Fishing, Mining, Conservation and Regional Tokens",
+        "query": "Fishing, Mining, Conservation and Regional Tokens"
+      },
+      {
+        "label": "Credits",
+        "query": "Credits"
       }
     ]
   },
@@ -2385,6 +3132,15 @@
           "Rank 3, Associate, unlocks Son’s Helminth Segment blueprint at Mastery Rank 8. It is a useful stopping point if subsuming abilities is your goal.",
           "Do the local fishing or conservation when the next rank calls for it. Keep surplus materials for future crafting."
         ]
+      },
+      {
+        "title": "Go from Necralisk to your next Entrati rank",
+        "body": "Finish Heart of Deimos. Decide if your next target is standing, a rank sacrifice or a recipe before going into Cambion Drift.",
+        "bullets": [
+          "1. Speak to Mother and choose a bounty at a manageable level. Complete its stages and check how many Mother Tokens you received.",
+          "2. In Necralisk, visit Grandmother and choose the token turn-in. Save the specific tokens and materials requested by your next rank.",
+          "3. Return to Mother to review the rank and confirm the required sacrifice. At Associate, check Son’s Offerings for the Helminth Segment and its Mastery requirement."
+        ]
       }
     ],
     "sources": [
@@ -2399,6 +3155,24 @@
       {
         "label": "Warframe Wiki · Helminth",
         "url": "https://wiki.warframe.com/w/Helminth"
+      }
+    ],
+    "related": [
+      {
+        "label": "Heart of Deimos",
+        "query": "Heart of Deimos"
+      },
+      {
+        "label": "Helminth · Subsume and Archon Upgrades",
+        "query": "Helminth · Subsume and Archon Upgrades"
+      },
+      {
+        "label": "Necraloid · Isolation Vaults",
+        "query": "Necraloid · Isolation Vaults"
+      },
+      {
+        "label": "Fishing, Mining, Conservation and Regional Tokens",
+        "query": "Fishing, Mining, Conservation and Regional Tokens"
       }
     ]
   },
@@ -2442,6 +3216,15 @@
           "Cavalero handles Incarnon weapons and adapters. Read each blueprint and evolution task before farming another model.",
           "If a bounty requests an Angel kill, plan around that mechanic and coordinate with the squad before extraction."
         ]
+      },
+      {
+        "title": "Keep the right Plume for the right goal",
+        "body": "Use the Chrysalith after Angels of the Zariman.",
+        "bullets": [
+          "1. Check the rank sacrifice with the Holdfasts and then pick a Quinn bounty that awards the Plume you need.",
+          "2. Finish the bounty objective and inspect side rooms. If you find a Zarium Accolade, carry it to a Melica kiosk for a Quill.",
+          "3. After returning, visit Yonta to exchange surplus plumes. Check whether Cavalero needs the rarer plumes for your next Incarnon."
+        ]
       }
     ],
     "sources": [
@@ -2452,6 +3235,20 @@
       {
         "label": "Warframe Wiki · The Holdfasts",
         "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "related": [
+      {
+        "label": "Angels of the Zariman",
+        "query": "Angels of the Zariman"
+      },
+      {
+        "label": "Voidplumes",
+        "query": "Voidplumes"
+      },
+      {
+        "label": "Incarnon Weapons and Cavalero",
+        "query": "Incarnon Weapons and Cavalero"
       }
     ]
   },
@@ -2468,6 +3265,15 @@
           "Netracells and Deep Archimedea can also give Cavia standing. At Rank 5, Illuminate, check the required completed Netracell to open Deep Archimedea.",
           "Plan Necracoil, Stela and Entrati Lanthorn around both rank sacrifices and crafting."
         ]
+      },
+      {
+        "title": "Use a bounty and targeted Voca turn-ins",
+        "body": "Return to Sanctum Anatomica after Whispers in the Walls.",
+        "bullets": [
+          "1. Read the next Cavia rank requirements before touring the Labs. Pick a manageable Fibonacci bounty and check its extra objective.",
+          "2. Search side rooms for Voca as you complete the normal mission. Mark pickups for your squad when helpful.",
+          "3. Return to Sanctum and use Loid’s trade screen for spare Voca. Keep the rarer Voca or crafting materials shown in the rank sacrifice."
+        ]
       }
     ],
     "sources": [
@@ -2482,6 +3288,20 @@
       {
         "label": "Digital Extremes · Deep Archimedea overview",
         "url": "https://www.warframe.com/en/news/header-devstream-177-overview"
+      }
+    ],
+    "related": [
+      {
+        "label": "Whispers in the Walls",
+        "query": "Whispers in the Walls"
+      },
+      {
+        "label": "Entrati Lanthorn, Necracoil and Stela",
+        "query": "Entrati Lanthorn, Necracoil and Stela"
+      },
+      {
+        "label": "Netracells, Deep and Temporal Archimedea",
+        "query": "Netracells, Deep and Temporal Archimedea"
       }
     ]
   },
@@ -2532,6 +3352,15 @@
           "A stealth scan loop can build standing reliably when you want a full session devoted to Simaris.",
           "If the next step is lots of scanning, consider the Sol-Battery Widget so your Synthesis Scanners no longer use charges. The Simulacrum Access Key opens the Relay testing room."
         ]
+      },
+      {
+        "title": "Complete a first daily Synthesis assignment",
+        "body": "Visit Cephalon Simaris in a Relay and ask about Synthesis. His tutorial shows you which markings to follow and which parts of the target to scan.",
+        "bullets": [
+          "1. Buy and equip Synthesis Scanners in Arsenal → Gear. Bring Kinetic Siphon Traps if you have them and want to stop a target moving.",
+          "2. Bring up the scanner in a mission where the target can spawn. Follow the trail and Simaris’s callout, then scan each illuminated point on the living target.",
+          "3. Repeat until the assignment count is complete. Return to Simaris to report it and inspect the widget or Simulacrum Access Key in Offerings."
+        ]
       }
     ],
     "sources": [
@@ -2542,6 +3371,16 @@
       {
         "label": "Warframe Wiki · Cephalon Simaris",
         "url": "https://wiki.warframe.com/w/Cephalon_Simaris"
+      }
+    ],
+    "related": [
+      {
+        "label": "Operational Syndicates · Other Progression Tracks",
+        "query": "Operational Syndicates · Other Progression Tracks"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
       }
     ]
   },
@@ -3173,5 +4012,355 @@
       }
     ],
     "spoiler": true
+  },
+  {
+    "id": "vaulted-prime",
+    "name": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+    "type": "Farming",
+    "description": "Get a vaulted Prime Warframe or weapon by opening an old relic, buying a rotating relic with Aya, or trading for a missing part.",
+    "sections": [
+      {
+        "title": "Check the exact parts before choosing a route",
+        "body": "The Prime Vault describes access to older Prime relics. A vaulted relic in your Inventory can still open in a matching Fissure.",
+        "bullets": [
+          "1. In this Field Guide, open Vault and search for the exact Prime name. Expand its parts and record the relic and its reward rarity for each item you still need.",
+          "2. In-game, check the Orbiter Void Relic console for the same relic names. Match the whole name, including its tier and code. A Prime Warframe usually needs its main blueprint plus Chassis, Neuroptics and Systems blueprints.",
+          "3. Open Market → Prime Resurgence, or visit Varzia at Maroo’s Bazaar on Mars. Inspect the current stock and the end time shown in-game. Check each relic’s individual rewards before buying."
+        ]
+      },
+      {
+        "title": "Choose a route based on what you have",
+        "body": "Every required part can be solved separately. If one part still has an active source, you can farm it while sourcing the rest another way.",
+        "bullets": [
+          "If you own the relic, use Navigation → Void Fissures and equip it on a matching Lith, Meso, Neo or Axi mission.",
+          "If Varzia sells the relic, earn regular Aya from eligible Void missions, bounties or relic packs. Exchange Aya for the specific relic, then open it for a roll at the part.",
+          "If the relic is outside rotation, use an older copy, join a recruited player who brings one, or trade for the relic or the exact missing blueprint or component where eligible. You can also keep your Aya for a later rotation.",
+          "For an immediate in-rotation unlock, inspect Varzia’s separate Regal Aya offer for the finished item. Regal Aya is a premium currency. Founder rewards such as Excalibur Prime are separate and remain exclusive."
+        ]
+      },
+      {
+        "title": "Open the relic and craft the Prime",
+        "body": "For a rare reward, consider a Radiant relic and a recruited squad with matching rolls. A common reward is usually easier to target with Intact relics.",
+        "bullets": [
+          "1. Select the relic at launch and collect ten Reactant before the round ends. Confirm the correct part on the reward screen if it appears.",
+          "2. If you have every Warframe blueprint, craft the three components in Foundry, claim them, then start the Prime’s main blueprint. Prime weapon recipes often use finished weapon parts and a blueprint.",
+          "3. Check your Foundry’s missing requirements and Mastery or inventory-slot notices. Claim the finished item and equip it in Arsenal."
+        ]
+      },
+      {
+        "title": "If the part still seems unavailable",
+        "body": "Compare the part and relic individually. The same part can appear in several relics, and their sources can differ.",
+        "bullets": [
+          "A relic showing up under Relic Rewards tells you what it contains. To check whether you can farm a new copy, look for the exact relic in the current mission or bounty rewards.",
+          "If you want one missing part, compare eligible part trades against spending multiple relics. Confirm the exact name and quantity, tradeable Platinum and Credit tax in the trade window.",
+          "A Dragon Key Vault on Deimos awards Corrupted Mods. Go to Prime Resurgence or the Void Relic console for vaulted Prime equipment."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Prime Resurgence and vault FAQ",
+        "url": "https://www.warframe.com/en/shop/prime/resurgence"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Support · Trading FAQ",
+        "url": "https://support.warframe.com/hc/en-us/articles/37999066923533-Trading-FAQ-Safe-Trading-Tips"
+      },
+      {
+        "label": "Warframe Wiki · Void Relic mechanics",
+        "url": "https://wiki.warframe.com/w/Void_Relic"
+      }
+    ],
+    "related": [
+      {
+        "label": "Void Relics, Forma and Prime Parts",
+        "query": "Void Relics, Forma and Prime Parts"
+      },
+      {
+        "label": "Aya and Prime Resurgence",
+        "query": "Aya and Prime Resurgence"
+      },
+      {
+        "label": "Credits, Platinum and Trading",
+        "query": "Credits, Platinum and Trading"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Orokin Vaults · Dragon Keys and Corrupted Mods",
+        "query": "Orokin Vaults · Dragon Keys and Corrupted Mods"
+      }
+    ]
+  },
+  {
+    "id": "first-foundry-job",
+    "name": "Foundry · Build, Claim and Equip Your First Item",
+    "type": "Mechanics",
+    "description": "Buy a blueprint for Credits, find missing materials, start crafting and claim the finished gear.",
+    "sections": [
+      {
+        "title": "Get and start a blueprint",
+        "body": "A blueprint is the recipe. It will appear in the Foundry once earned even when the listed materials are incomplete.",
+        "bullets": [
+          "1. For a first job, use the Taxon blueprint from the Venus Junction checklist. For another example, open Market → Rhino and select the Credits Blueprint option.",
+          "2. Open Foundry in the Orbiter. Search the exact name and select the recipe. Compare each required material and the Credits cost with your balance.",
+          "3. If a resource is missing, check the Field Guide for the material and Navigation for a planet that lists it. Extract from your next run and check your total.",
+          "4. Choose Build, then leave the item in progress. You can run missions while the timer counts down."
+        ]
+      },
+      {
+        "title": "Claim and equip",
+        "body": "A Warframe uses three crafted components and a main blueprint. You can craft different components at the same time.",
+        "bullets": [
+          "1. When a component is ready, choose Claim. Start the main blueprint after you have claimed every component and covered its credit and resource cost.",
+          "2. For Taxon or another completed companion, open Arsenal → Companion and select it. For a Warframe, open Arsenal → Warframe and select it.",
+          "3. Check the Upgrade screen for mods. Taxon can use Vacuum to collect eligible nearby drops."
+        ]
+      },
+      {
+        "title": "What the Foundry prompt is telling you",
+        "body": "Read the disabled button or highlighted ingredient to identify the missing part of the job.",
+        "bullets": [
+          "A material total below the recipe count is a farming task. A component blueprint must be built and claimed before the finished component satisfies the main recipe.",
+          "If the completed item asks for an empty slot, free the corresponding inventory space or acquire that slot type. The job can remain ready to claim while you decide.",
+          "If a Junction asks you to start crafting something, check the Junction as soon as you select Build."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 39 · Junctions and Rhino crafting",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Digital Extremes · Quick Start Guide",
+        "url": "https://www.warframe.com/en/game/quickstart"
+      }
+    ],
+    "related": [
+      {
+        "label": "Start Here · First Hours",
+        "query": "Start Here · First Hours"
+      },
+      {
+        "label": "Get Rhino · Jackal at Fossa and Crafting",
+        "query": "Get Rhino · Jackal at Fossa and Crafting"
+      },
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
+      },
+      {
+        "label": "Credits",
+        "query": "Credits"
+      }
+    ]
+  },
+  {
+    "id": "get-rhino",
+    "name": "Get Rhino · Jackal at Fossa and Crafting",
+    "type": "Progression",
+    "description": "Get Rhino’s three blueprints at Fossa, buy the main blueprint for Credits and farm the ingredients on Earth and Venus.",
+    "sections": [
+      {
+        "title": "Get the main blueprint and defeat Jackal",
+        "body": "Finish the Venus Junction and clear connected missions to Fossa. Take a reliable gun with a ranked base damage mod.",
+        "bullets": [
+          "1. In Market, search Rhino. Choose the credit-priced Blueprint on the Rhino page.",
+          "2. In Navigation → Venus → Fossa, enter the Assassination. Damage a vulnerable leg until Jackal drops, then approach for the Parazon prompt.",
+          "3. When it rises and sweeps the room, keep moving around the hazards and wait for it to become vulnerable again. Repeat the leg and Parazon sequence when prompted.",
+          "4. Finish and extract. Check mission rewards for Rhino Chassis, Neuroptics or Systems Blueprint. Replay until you own each distinct blueprint."
+        ]
+      },
+      {
+        "title": "Collect the Earth and Venus ingredients",
+        "body": "Use the Foundry’s live recipe if a future update changes counts. These Earth and Venus requirements were introduced in Update 39.",
+        "bullets": [
+          "Systems uses Ferrite, Circuits and Polymer Bundle. Try it first if your Mercury Junction just needs one component started and you already have those materials.",
+          "Chassis uses Ferrite, Circuits and Rubedo. Look on Earth for Ferrite and Rubedo and on Venus for Circuits.",
+          "Neuroptics uses Alloy Plate, Polymer Bundle, Rubedo and a Neurode. Save a second Neurode for the main blueprint. Earth covers the Neurodes and Rubedo, while Venus covers Alloy Plate and Polymer Bundle."
+        ]
+      },
+      {
+        "title": "Build then equip Rhino",
+        "body": "The Mercury Junction build task checks that one Rhino component was started. Completing the whole frame is a separate Foundry project.",
+        "bullets": [
+          "1. Build and claim all three components, then select Rhino’s main blueprint in Foundry and build it.",
+          "2. Claim Rhino and equip him in the Arsenal. Rank him in familiar missions and use Iron Skin once the ability is available.",
+          "3. If crafting stalls, compare the red ingredients with your Inventory and check for a free Warframe slot when the finished frame is ready."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 39 · Junctions and Rhino crafting",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Rhino",
+        "url": "https://www.warframe.com/en/game/warframes/rhino"
+      }
+    ],
+    "related": [
+      {
+        "label": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+        "query": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits"
+      },
+      {
+        "label": "Polymer Bundle",
+        "query": "Polymer Bundle"
+      },
+      {
+        "label": "Neurodes",
+        "query": "Neurodes"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      }
+    ]
+  },
+  {
+    "id": "orokin-vaults",
+    "name": "Orokin Vaults · Dragon Keys and Corrupted Mods",
+    "type": "Farming",
+    "description": "Find the locked Derelict vault on Deimos, open it with the correct Dragon Key and extract with a Corrupted Mod.",
+    "sections": [
+      {
+        "title": "Prepare the Gear Wheel",
+        "body": "The vault on Deimos is a locked mission door. A Dragon Key opens it. Each equipped Key also applies a penalty during the mission.",
+        "bullets": [
+          "1. Get the Dragon Key blueprints from the Orokin Lab in a Clan Dojo, or check whether your Eris Junction gives you the Dragon Key Bundle.",
+          "2. Craft Keys in the Foundry and equip them under Arsenal → Gear. The four types are Bleeding, Decaying, Extinguished and Hobbled.",
+          "3. For a squad run, assign one different key per player and confirm that all four are covered. Solo players can carry all four and should bring a frame and weapon they can use with the stacking penalties."
+        ]
+      },
+      {
+        "title": "Find the door, take the artifact and finish",
+        "body": "Phlegyas on Deimos is Digital Extremes’ example for finding the vault. Select the regular mission so the vault is the only activity variant you need to track.",
+        "bullets": [
+          "1. Do the mission objective and search the side rooms of the Derelict tiles for the large, ornate locked door bearing a dragon emblem.",
+          "2. Interact if you have the requested Dragon Key equipped. The matching Key is consumed when the door opens.",
+          "3. Pick up the artifact inside, complete the normal objective and extract. Check the end-of-mission reward for the Corrupted Mod."
+        ]
+      },
+      {
+        "title": "Two goals use the same door",
+        "body": "If you want to satisfy the Eris Junction task, locate the locked vault. Digital Extremes describes opening it as optional for that Junction requirement.",
+        "bullets": [
+          "If you want a mod, open the door and take the artifact through extraction. This is a random drop, so you may need several runs for a specific mod such as Blind Rage.",
+          "Remove the Keys from the Gear Wheel after your run so their penalties are gone on unrelated missions.",
+          "For Necramech rewards, visit Mother for an Isolation Vault bounty. For older Prime gear, use the Prime Vault guide."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 39 · Junctions and Rhino crafting",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Orokin Vault and Dragon Key mechanics",
+        "url": "https://wiki.warframe.com/w/Orokin_Vault"
+      }
+    ],
+    "related": [
+      {
+        "label": "Junctions and the Star Chart",
+        "query": "Junctions and the Star Chart"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      },
+      {
+        "label": "Necraloid · Isolation Vaults",
+        "query": "Necraloid · Isolation Vaults"
+      },
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      }
+    ]
+  },
+  {
+    "id": "forma-ducats",
+    "name": "Forma and Ducats · Make Use of Extra Relic Rewards",
+    "type": "Farming",
+    "description": "Choose useful rewards when a relic misses your target, then craft Forma or turn spare Prime parts into Baro’s currency.",
+    "sections": [
+      {
+        "title": "Choose for your next project",
+        "body": "After cracking a relic, compare all eligible squad rewards before the selection timer expires.",
+        "bullets": [
+          "If the exact part belongs to a project you still plan to build or trade, keep it.",
+          "If you need an upcoming polarity change, select a Forma Blueprint when offered. Open Foundry and check the crafting requirements before starting it.",
+          "Spare eligible Prime components can be exchanged for Ducats. Compare the actual amount displayed at the kiosk before selling."
+        ]
+      },
+      {
+        "title": "Trade spare parts for Ducats",
+        "body": "Baro Ki’Teer’s inventory rotates. Check the active Relay and what the desired item costs in both Ducats and Credits.",
+        "bullets": [
+          "1. Go to an accessible Relay and open a Ducat Kiosk.",
+          "2. Select only the parts or blueprints you plan to exchange. The kiosk previews the total Ducats.",
+          "3. Confirm the sale and check the balance. Visit Baro at the Relay shown in-game while he is active to redeem Ducats and Credits."
+        ]
+      },
+      {
+        "title": "When the resource is scarce",
+        "body": "For Forma, run a Fissure using relics with the blueprint in their reward list. For Ducats, prioritize spare rewards without spending a vaulted relic you want for a later project."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Void Relic mechanics",
+        "url": "https://wiki.warframe.com/w/Void_Relic"
+      },
+      {
+        "label": "Warframe Wiki · Ducats and Relay kiosks",
+        "url": "https://wiki.warframe.com/w/Orokin_Ducats"
+      }
+    ],
+    "related": [
+      {
+        "label": "Void Relics, Forma and Prime Parts",
+        "query": "Void Relics, Forma and Prime Parts"
+      },
+      {
+        "label": "Foundry · Build, Claim and Equip Your First Item",
+        "query": "Foundry · Build, Claim and Equip Your First Item"
+      },
+      {
+        "label": "Modding · Capacity, Forma and Damage",
+        "query": "Modding · Capacity, Forma and Damage"
+      },
+      {
+        "label": "Get a Vaulted Prime · Vault, Resurgence and Trading",
+        "query": "Get a Vaulted Prime · Vault, Resurgence and Trading"
+      }
+    ]
   }
 ]

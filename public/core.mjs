@@ -13,6 +13,11 @@ export function searchEntries(entries, query, type = '') {
   }).sort((a, b) => b.score - a.score || a.entry.name.localeCompare(b.entry.name)).map(({ entry }) => entry);
 }
 
+export function findGuides(guides, query, type = '') {
+  if (normalize(query)) return searchEntries(guides, query, type);
+  return type ? guides.filter(guide => guide.type === type) : guides.slice();
+}
+
 export function matchDrops(rows, query, section = '') {
   const tokens = normalize(query).split(' ').filter(Boolean);
   return rows.filter(row => {

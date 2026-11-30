@@ -7,7 +7,7 @@ const api = await import('../public/core.mjs').catch(() => ({}));
 test('fresh deployments use revisioned app and stylesheet URLs that are available offline', async () => {
   const page = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
   const shell = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
-  for (const asset of ['./app.mjs', './style.css']) {
+  for (const asset of ['./app.mjs', './style.css', './editorial.css']) {
     const match = page.match(new RegExp(`["'](${asset.replaceAll('.', '\\.')}\\?v=[a-zA-Z0-9_-]+)["']`));
     assert.ok(match, `Missing revision on ${asset}`);
     assert.ok(shell.includes(`'${match[1]}'`), `Missing offline entry for ${match[1]}`);
@@ -36,4 +36,12 @@ test('searches structured drop fields by item and location', () => {
   assert.equal(typeof api.matchDrops, 'function');
   const rows = [{ name: 'Endo', location: 'Sedna/ Vodyanoi' }, { name: 'Rubedo', location: 'Sedna/ Kelpie' }];
   assert.deepEqual(api.matchDrops(rows, 'endo vodyanoi'), [rows[0]]);
+});
+
+test('guide browsing keeps the curated quest order while searches still prioritize exact matches', () => {
+  assert.equal(typeof api.findGuides, 'function');
+  const guide = (name, type) => ({ name, type, group: 'guides' });
+  const authored = [guide('Quest Checklist', 'Quest'), guide('Vor’s Prize', 'Quest'), guide('The Teacher', 'Quest'), guide('Awakening', 'Progression')];
+  assert.deepEqual(api.findGuides(authored, '', 'Quest').map(x => x.name), ['Quest Checklist', 'Vor’s Prize', 'The Teacher']);
+  assert.deepEqual(api.findGuides(authored, 'teacher', '').map(x => x.name), ['The Teacher']);
 });

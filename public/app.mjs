@@ -1,10 +1,19 @@
-import { matchDrops, normalize, searchEntries } from './core.mjs';
-import { renderMarket, renderWorld } from './live.mjs';
-import { escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs';
+import { findGuides, matchDrops, normalize, searchEntries } from './core.mjs?v=3';
+import { renderMarket, renderWorld } from './live.mjs?v=3';
+import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs?v=3';
 
 const main = document.querySelector('main');
 const queryBox = document.querySelector('#global-search');
 const theme = document.querySelector('#theme');
+const menuToggle = document.querySelector('#menu-toggle');
+const guideGroups = {
+  Progression: ['progression', 'Progression', 'Start fresh or pick up after a break.'],
+  Quest: ['quest', 'Quest checklist', 'Follow the story in order and track completed quests.'],
+  Farming: ['farming', 'Farming', 'Find a resource, pick a mission, and see what to bring.'],
+  Syndicates: ['syndicates', 'Syndicates', 'Find faction unlocks, Standing, and rank rewards.'],
+  Mechanics: ['hero', 'Modding & mechanics', 'Understand your gear and the systems you use to upgrade it.'],
+  Endgame: ['endgame', 'Endgame', 'See what unlocks harder activities and what they reward.'],
+};
 const categories = {
   warframes: 'Warframes', weapons: 'Weapons', mods: 'Mods', relics: 'Relics & Primes',
   resources: 'Resources', arcanes: 'Arcanes', companions: 'Companions', archwing: 'Archwing',
@@ -31,6 +40,13 @@ function searchLink(value) {
   return '#search/' + encodeURIComponent(value);
 }
 
+const guideLink = id => '#guide/' + encodeURIComponent(id);
+const guideCategory = type => '#guides/' + encodeURIComponent(type);
+
+function credits() {
+  return `<p class="footnote source-line">Unofficial Warframe fan guide · Artwork © Digital Extremes · <a href="#offline">Data &amp; artwork sources</a></p>`;
+}
+
 const dropLink = value => `<a href="#drops/${encodeURIComponent(value)}">${escape(value)}</a>`;
 
 function queryLink(value) {
@@ -45,32 +61,25 @@ function formatDate(value) {
 
 function cover() {
   const count = group => (catalog.groups[group]?.length ?? 0).toLocaleString();
-  const tiles = [
-    ['Warframes', 'Abilities, base stats, blueprints and Prime variants.', '#codex/warframes', `${count('warframes')} entries`],
-    ['Weapons', 'Compare weapon stats, variants and Mastery requirements.', '#codex/weapons', `${count('weapons')} entries`],
-    ['Mods', 'Find mod stats, polarity, and where each mod drops.', '#codex/mods', `${count('mods')} entries`],
-    ['Relics & Primes', 'Follow a Prime part back to its relic and farm.', '#codex/relics', `${count('relics')} relics`],
-    ['Drop tables', 'Search Digital Extremes’ published rewards by item or mission.', '#drops', 'Official PC drop data'],
-    ['Progression guides', 'Find your next quest, unlock, Syndicate rank, or farm.', '#guides', `${guides.length} guides`],
+  const reference = [['Warframes', 'warframes'], ['Weapons', 'weapons'], ['Mods', 'mods'], ['Relics & Primes', 'relics']];
+  const routes = [
+    ['progression', 'Start or return', 'Pick up the story and find your next unlock.', '#guides'],
+    ['farming', 'Find a farm', 'Find the mission for a resource or reward you need.', guideCategory('Farming')],
+    ['vault', 'Open the Prime Vault', 'See vaulted gear and what Varzia is offering now.', '#vault'],
   ];
-  main.innerHTML = `
-    <section class="hero" aria-labelledby="hero-title">
-      <img src="./assets/excalibur.jpg" alt="" fetchpriority="high" width="1920" height="933">
-      <div class="hero-copy"><h1 id="hero-title">Warframe<br>Field Guide</h1>
-        <p>Find your next quest, track down a drop, or plan your next build.</p>
-        <div class="buttons"><a class="primary-button" href="#guides/Progression">Start progressing</a>
-        <a class="secondary-button" href="#codex/warframes">Browse the Codex</a></div>
-      </div>
-    </section>
-    <div class="group-heading"><h2>Explore the Codex</h2><a href="#search">Search all entries</a></div>
-    <div class="home-grid">${tiles.map(([title, desc, route, label]) => `<a class="home-tile" href="${route}"><strong>${title}</strong><span>${desc}</span>${loaded ? `<small>${label}</small>` : ''}</a>`).join('')}</div>
+  main.innerHTML = artHeading('hero', 'Warframe Field Guide', 'Find your next quest, get the gear you want, and see exactly how to build it.', {
+    large: true, primary: [guideLink('first-hours'), 'Start the guide'], secondary: ['#search', 'Search the Codex'],
+  }) + `
+    <div class="group-heading"><h2>What do you want to do?</h2></div>
+    <div class="art-grid">${routes.map(artCard).join('')}</div>
+    <div class="group-heading"><h2>Browse the Codex</h2><a href="#drops">Official drop tables</a></div>
+    <div class="reference-grid">${reference.map(([label, group]) => `<a class="reference-link" href="#codex/${group}"><strong>${label}</strong>${loaded && !catalogError ? `<span>${count(group)} entries</span>` : ''}</a>`).join('')}</div>
     <div class="group-heading"><h2>Player tools</h2></div>
-    <div class="home-grid">
-      <a class="home-tile" href="#build"><strong>Build calculator</strong><span>Plan mod ranks, polarity, capacity and Forma.</span></a>
-      <a class="home-tile" href="#mastery"><strong>Mastery tracker</strong><span>Mark gear as owned, leveled or mastered.</span></a>
-      <a class="home-tile" href="#live"><strong>World state</strong><span>Check active fissures, rotations and alerts.</span></a>
-    </div>
-    <p class="footnote">Independent Warframe fan guide. Artwork © Digital Extremes. ${link('https://www.warframe.com/en/game/warframes/excalibur', 'Excalibur artwork')} · ${link('https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes', 'In-game themes')}</p>`;
+    <div class="art-grid">${[
+      ['endgame', 'Build calculator', 'Plan mod ranks, capacity, polarity and Forma.', '#build'],
+      ['syndicates', 'Mastery tracker', 'Keep track of gear you own and the ranks you’ve earned.', '#mastery'],
+      ['live', 'World state', 'Check active fissures, time-limited alerts, and rotations.', '#live'],
+    ].map(artCard).join('')}</div>${credits()}`;
 }
 
 function catalogEntries(data) {
@@ -134,7 +143,11 @@ function renderCard(item) {
   const card = document.createElement('details');
   card.className = 'entry-card';
   const image = imageSrc(item);
-  card.innerHTML = `<summary>${image ? `<img class="entry-thumb" src="${image}" alt="" width="60" height="54" loading="lazy">` : ''}<span class="entry-meta"><strong>${escape(item.name)}</strong><small>${escape(item.category === item.type ? item.type : [item.type, item.category].filter(Boolean).join(' · '))}${Number.isFinite(item.masteryReq) ? ` · MR ${item.masteryReq}` : ''}</small></span></summary>`;
+  const guide = item.group === 'guides';
+  const status = item.vaulted === true ? '<span class="entry-status">Vaulted</span>' : '';
+  const complete = item.type === 'Quest' && item.id.startsWith('quest-') && questProgress[item.id] ? '<span class="entry-status complete" data-quest-complete>Complete</span>' : '';
+  if (guide) card.classList.add('guide-entry');
+  card.innerHTML = `<summary>${image ? `<img class="entry-thumb" src="${image}" alt="" width="60" height="54" loading="lazy">` : ''}<span class="entry-meta"><strong>${escape(item.name)}</strong><small>${escape(item.category === item.type ? item.type : [item.type, item.category].filter(Boolean).join(' · '))}${Number.isFinite(item.masteryReq) ? ` · MR ${item.masteryReq}` : ''}</small>${guide && item.description ? `<span class="guide-preview">${escape(item.description)}</span>` : ''}</span>${status}${complete}</summary>`;
   const thumb = card.querySelector('img');
   thumb?.addEventListener('error', () => thumb.remove(), { once: true });
   card.addEventListener('toggle', () => {
@@ -149,14 +162,46 @@ function renderCard(item) {
 }
 
 function renderGuide(detail, item) {
-  detail.innerHTML = (item.spoiler ? '<p class="muted">Contains story spoilers.</p>' : '') +
-    (item.description ? `<p>${escape(item.description)}</p>` : '') +
-    (item.type === 'Quest' ? `<label class="quest-check"><input type="checkbox" ${questProgress[item.id] ? 'checked' : ''}> Mark quest complete</label>` : '') +
-    (item.sections ?? []).map(s => `<section><h3>${escape(s.title)}</h3><p>${escape(s.body)}</p>${s.bullets?.length ? `<ul>${s.bullets.map(b => `<li>${escape(b)}</li>`).join('')}</ul>` : ''}</section>`).join('') +
+  const standalone = detail.classList.contains('reading-body');
+  const chapters = item.sections ?? [];
+  const sectionList = chapters.map((s, index) => {
+    const tag = s.ordered || /step.by.step|walkthrough/i.test(s.title) ? 'ol' : 'ul';
+    return `<section class="guide-section" data-guide-section="${index}" tabindex="-1"><h3>${escape(s.title)}</h3>
+      ${s.body ? `<p>${escape(s.body)}</p>` : ''}${s.bullets?.length ? `<${tag}>${s.bullets.map(b => `<li>${escape(b)}</li>`).join('')}</${tag}>` : ''}</section>`;
+  }).join('');
+  const chapterNav = chapters.length >= 3 ? `<nav class="chapter-links" aria-label="In this guide">${chapters.map((s, i) => `<button class="filter" type="button" data-chapter="${i}">${escape(s.title)}</button>`).join('')}</nav>` : '';
+  const related = (item.related ?? []).map(x => {
+    const found = guides.find(g => normalize(g.name) === normalize(x.query));
+    return `<a class="secondary-button" href="${escape(found ? guideLink(found.id) : searchLink(x.query))}">${escape(x.label)}</a>`;
+  });
+  detail.innerHTML =
+    (!standalone && item.description ? `<p>${escape(item.description)}</p>` : '') +
+    (item.type === 'Quest' && item.id.startsWith('quest-') ? `<label class="quest-check chapter-check"><input type="checkbox" ${questProgress[item.id] ? 'checked' : ''}> Mark quest complete</label>` : '') +
+    (!standalone ? `<p><a href="${guideLink(item.id)}">Open full guide</a></p>` : '') +
+    (item.spoiler ? `<details class="spoiler-content"><summary>Show walkthrough with story spoilers</summary><div>${chapterNav}${sectionList}</div></details>` : chapterNav + sectionList) +
+    (related.length ? `<section class="guide-next"><h3>Related guides</h3><div class="buttons">${related.join('')}</div></section>` : '') +
     `<p class="footnote">${(item.sources ?? []).map(s => link(s.url, s.label)).join(' · ')}</p>`;
+  for (const button of detail.querySelectorAll('[data-chapter]')) {
+    button.onclick = () => {
+      const target = detail.querySelector(`[data-guide-section="${button.dataset.chapter}"]`);
+      target?.focus({ preventScroll: true });
+      target?.scrollIntoView({ block: 'start' });
+    };
+  }
   detail.querySelector('input')?.addEventListener('change', e => {
     questProgress = { ...questProgress, [item.id]: e.target.checked };
     if (!localWrite('wf-guide-quests', questProgress)) detail.querySelector('.footnote').prepend('Quest status could not be saved on this device. ');
+    const tracker = main.querySelector('.quest-route progress');
+    if (tracker) {
+      const done = guides.filter(g => g.type === 'Quest' && g.id.startsWith('quest-') && questProgress[g.id]).length;
+      tracker.value = done;
+      main.querySelector('.quest-route strong').textContent = `${done} of ${tracker.max}`;
+    }
+    const card = detail.closest('.guide-entry');
+    if (!card) return;
+    const badge = card.querySelector('[data-quest-complete]');
+    if (e.target.checked && !badge) card.querySelector('summary').insertAdjacentHTML('beforeend', '<span class="entry-status complete" data-quest-complete>Complete</span>');
+    else if (!e.target.checked) badge?.remove();
   });
 }
 
@@ -178,9 +223,13 @@ function renderGear(detail, item) {
   const preferred = item.group === 'warframes' || item.group === 'weapons';
   const marketMatch = /\bPrime\b/i.test(item.name) && preferred;
   const crafting = [item.buildPrice ? `${item.buildPrice.toLocaleString()} Credits` : '', item.buildTime ? formatDuration(item.buildTime) : '', item.buildQuantity > 1 ? `Makes ${item.buildQuantity}` : ''].filter(Boolean);
+  const quickKeys = item.group === 'warframes' ? ['Health', 'Armor', 'Shield', 'Power'] : item.group === 'weapons' ? ['Total Damage', 'Critical Chance', 'Status Chance', 'Fire Rate'] : [];
+  const quickStats = quickKeys.map(key => statRows.find(row => row[0].toLowerCase() === key.toLowerCase())).filter(Boolean);
   detail.innerHTML = `${image ? `<img class="hero-detail" src="${image}" alt="${escape(item.name)}" loading="lazy">` : ''}
     ${item.description ? `<p>${itemText(item.description)}</p>` : ''}
     ${item.parentName ? `<p>Gear entry ${queryLink(item.parentName)}</p>` : ''}
+    ${item.vaulted === true ? `<p class="availability-note"><strong>Vaulted</strong> in the catalog. Check the <a href="#vault/${encodeURIComponent(item.name)}">Prime Vault</a> for temporary rotation and other ways to get it.</p>` : ''}
+    ${quickStats.length ? `<dl class="quick-stats">${quickStats.map(([label, value]) => `<div><dt>${label === 'Power' ? 'Energy' : label}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     <div class="buttons">
       ${preferred ? `<a class="secondary-button" href="#build/${encodeURIComponent(item.id)}">Plan a build</a>` : ''}
       <a class="secondary-button" href="#drops/${encodeURIComponent(item.name)}">Search official drops</a>
@@ -209,12 +258,13 @@ function renderGear(detail, item) {
   });
 }
 
-function listPage({ title, intro, records, labelSet, initial = '', query = '', showSearch = true, autoOpen = false }) {
-  main.innerHTML = pageHeading(title, intro) + `
-    ${showSearch ? '<div class="toolbar"><input id="within-search" type="search" placeholder="Filter these results" aria-label="Filter these results"></div>' : ''}
+function listPage({ title, intro, records, labelSet, initial = '', query = '', showSearch = true, autoOpen = false, art, before = '', finder = searchEntries, placeholder = 'Filter these results', onGroup }) {
+  main.innerHTML = (art ? artHeading(art, title, intro) : pageHeading(title, intro)) + before + `
+    ${showSearch ? `<div class="toolbar"><input id="within-search" type="search" placeholder="${escape(placeholder)}" aria-label="Filter these results"></div>` : ''}
     <div class="filters" aria-label="Category filters"></div><p class="count" role="status"></p>
     <div class="card-list"></div><div class="catalog-footer"><button class="secondary-button" data-more>Load more</button></div>`;
   const box = main.querySelector('#within-search');
+  if (box) box.value = query;
   const list = main.querySelector('.card-list');
   const count = main.querySelector('.count');
   const more = main.querySelector('[data-more]');
@@ -223,14 +273,18 @@ function listPage({ title, intro, records, labelSet, initial = '', query = '', s
   let results = [];
   const refresh = () => {
     shown = pageSize;
-    results = searchEntries(records, box?.value || query, group);
+    results = finder(records, box?.value ?? query, group);
     list.replaceChildren(...results.slice(0, shown).map(renderCard));
     count.textContent = results.length ? `Showing ${Math.min(shown, results.length)} of ${results.length.toLocaleString()}` : 'No matching entries.';
     more.hidden = shown >= results.length;
     const first = list.querySelector('details');
     if (autoOpen && query && normalize(results[0]?.name) === normalize(query) && first) first.open = true;
   };
-  filters(main.querySelector('.filters'), labelSet, initial, value => { group = value; refresh(); });
+  filters(main.querySelector('.filters'), labelSet, initial, value => {
+    if (onGroup) { onGroup(value, box?.value); return; }
+    group = value;
+    refresh();
+  });
   box?.addEventListener('input', refresh);
   more.addEventListener('click', () => {
     list.append(...results.slice(shown, shown + pageSize).map(renderCard));
@@ -239,6 +293,54 @@ function listPage({ title, intro, records, labelSet, initial = '', query = '', s
     more.hidden = shown >= results.length;
   });
   refresh();
+}
+
+function guideHub(type, query) {
+  const subject = guideGroups[type];
+  const routes = [
+    ['progression', 'New to Warframe', 'Start with the first few hours, your Foundry, and a build you can afford.', guideLink('first-hours')],
+    ['quest', 'Follow the quest path', 'See story milestones in order and check off completed quests.', guideCategory('Quest')],
+    ['endgame', 'Returning player', 'Match your last quest to a route back into the game.', guideLink('returning-tenno')],
+    ['farming', 'Farm resources', 'Find the mission, what to bring, and when to extract.', guideCategory('Farming')],
+    ['syndicates', 'Rank up Syndicates', 'Figure out where to start and what each faction unlocks.', guideCategory('Syndicates')],
+    ['vault', 'Get a vaulted Prime', 'Check which gear rotates and which relics you can still open.', '#vault'],
+  ];
+  let before = '';
+  if (type === 'Quest') {
+    const quests = guides.filter(item => item.type === 'Quest' && item.id.startsWith('quest-'));
+    const done = quests.filter(item => questProgress[item.id]).length;
+    const featuredIds = ['quest-awakening', 'quest-the-second-dream', 'quest-the-new-war', 'quest-prologue-to-tau'];
+    const milestones = featuredIds.map(id => guides.find(g => g.id === id)).filter(Boolean);
+    before = `<section class="quest-route"><div>
+      <h2>Main story milestones</h2><p><strong>${done} of ${quests.length}</strong> listed quests complete</p><progress aria-label="Quest progress" value="${done}" max="${Math.max(1, quests.length)}"></progress>
+      </div><ol>${milestones.map(g => `<li><a href="${guideLink(g.id)}">${escape(g.name)}</a></li>`).join('')}</ol></section>`;
+  } else if (!subject) {
+    before = `<div class="art-grid guide-paths">${routes.map(artCard).join('')}</div><div class="group-heading"><h2>All guides</h2></div>`;
+  } else {
+    before = '<p class="browse-back"><a href="#guides">Browse all guide topics</a></p>';
+  }
+  const records = entries.filter(e => e.group === 'guides');
+  const options = [['', 'All guides'], ...Object.entries(guideGroups).filter(([value]) => records.some(g => g.type === value)).map(([value, group]) => [value, group[1]])];
+  listPage({
+    title: subject?.[1] ?? 'Guides & quests',
+    intro: guidesError ? 'The guide snapshot failed to load.' : subject?.[2] ?? 'Choose the route that matches where you are in the game.',
+    art: subject?.[0] ?? 'guides',
+    records, labelSet: options, initial: subject ? type : '', query, before, finder: findGuides, placeholder: 'Find a guide or quest',
+    onGroup: (next, search) => { location.hash = '#guides' + (next || search ? '/' + encodeURIComponent(next) : '') + (search ? '/' + encodeURIComponent(search) : ''); },
+  });
+}
+
+function readGuide(id) {
+  const item = guides.find(record => record.id === id);
+  if (!item) {
+    main.innerHTML = pageHeading('Guide unavailable', 'Open the guide library to find another route.') + '<a href="#guides">Browse guides</a>';
+    return;
+  }
+  const group = guideGroups[item.type];
+  main.innerHTML = `<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#guides">Guides</a>${group ? `<a href="${guideCategory(item.type)}">${escape(group[1])}</a>` : ''}</nav>` +
+    artHeading(group?.[0] ?? 'progression', item.name, item.description, { label: group?.[1] }) +
+    '<article class="reading-body"></article>' + credits();
+  renderGuide(main.querySelector('.reading-body'), item);
 }
 
 let dropPromise;
@@ -267,11 +369,12 @@ function formatDuration(seconds) {
 }
 
 async function dropsPage(query, current) {
-  main.innerHTML = pageHeading('Official drop tables', 'Search by reward, node, enemy, rotation or reward pool.') + '<p class="loading" role="status">Loading published PC drop data…</p>';
+  main.innerHTML = artHeading('farming', 'Official drop tables', 'Search by reward, node, enemy, rotation or reward pool.') + '<p class="loading" role="status">Loading published PC drop data…</p>';
   const data = await loadDrops();
   if (!current()) return;
   const rows = data.sections?.flatMap(s => (s.rows ?? []).map(row => ({ ...row, name: row.name ?? row.item, section: s.name }))) ?? [];
-  main.innerHTML = pageHeading('Official drop tables', 'Published PC reward probabilities from Digital Extremes. Coverage varies by system and patch.') + `
+  main.innerHTML = artHeading('farming', 'Official drop tables', 'Enter an item to find where it drops, or enter a mission name to see its reward pool.') + `
+    <p class="browse-back"><a href="${guideCategory('Farming')}">Open farming guides</a> for recommended missions, rotation tips, and alternatives.</p>
     <div class="toolbar"><input id="drop-search" type="search" aria-label="Search drop tables" placeholder="Try Orokin Cell or Hydron">
       <select id="drop-section" aria-label="Drop category"><option value="">All drop categories</option>${(data.sections ?? []).map(s => `<option>${escape(s.name)}</option>`).join('')}</select></div>
     <p class="count" role="status"></p><div data-results></div><button class="secondary-button" data-more>Load more</button>
@@ -317,7 +420,18 @@ function offlinePage() {
     <section class="panel"><h2>Data sources</h2><p>${link('https://www.warframe.com/droptables', 'Official drop tables')} ·
     ${link('https://github.com/WFCD/warframe-items', 'WFCD Warframe Items')} ·
     ${link('https://www.warframe.com/en/guides/quest-guide', 'Official quest guide')}</p>
-    <p>Keep a separate backup of saved builds and Mastery from their respective tools. Browser storage can be cleared by browser settings.</p></section>`;
+    <p>Keep a separate backup of saved builds and Mastery from their respective tools. Browser storage can be cleared by browser settings.</p></section>
+    <section class="panel"><h2>Artwork &amp; themes</h2><p>Warframe art and screenshots © Digital Extremes.</p>
+    <p>${link('https://www.warframe.com/en/news/warframe-fansite-kit', 'Digital Extremes Fan Kit')} ·
+    ${link('https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes', 'In-game theme references')}</p>
+    <details class="spoiler-content"><summary>Credits for section artwork</summary><ul data-art-credits><li>Loading artwork credits…</li></ul></details></section>`;
+  const creditList = main.querySelector('[data-art-credits]');
+  fetch('./assets/visuals/sources.json', { signal: AbortSignal.timeout(8000) }).then(response => {
+    if (!response.ok) throw new Error('Credit list unavailable');
+    return response.json();
+  }).then(art => {
+    creditList.innerHTML = art.map(item => `<li>${link(item.source, item.description)}</li>`).join('');
+  }).catch(() => { creditList.innerHTML = '<li><a href="./assets/visuals/sources.json">Open the artwork source list</a></li>'; });
   const status = main.querySelector('[data-offline-status]');
   const button = main.querySelector('[data-save]');
   if (!('serviceWorker' in navigator)) {
@@ -359,7 +473,7 @@ async function route() {
   const [view, arg, extra] = hashRoute().split('/');
   const value = decode(arg);
   for (const nav of document.querySelectorAll('[data-route]')) {
-    const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view);
+    const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
     if (active) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
@@ -369,9 +483,21 @@ async function route() {
   if (view === 'market') return renderMarket(main, value, current);
   if (view === 'offline') return offlinePage();
   if (!loaded) { main.innerHTML = '<p class="loading" role="status">Loading the Codex…</p>'; return; }
+  if (view === 'guide') return readGuide(value);
+  if (view === 'vault') {
+    main.innerHTML = artHeading('vault', 'Prime Vault', 'Browse vaulted Prime gear and relics.') + '<p class="loading" role="status">Loading Vault records…</p>';
+    try {
+      const { renderVault } = await import('./vault.mjs?v=3');
+      if (current()) await renderVault(main, catalog, current, value);
+    } catch (error) {
+      if (current()) main.insertAdjacentHTML('beforeend', '<p>The Prime Vault could not load. Reload the page to try again.</p>');
+      console.error(error);
+    }
+    return;
+  }
   if (view === 'build' || view === 'mastery') {
     const build = view === 'build';
-    main.innerHTML = pageHeading(build ? 'Build calculator' : 'Mastery tracker', build ? 'Plan your mod slots, capacity and gear stats.' : 'Track your gear collection and Mastery progress on this device.') + '<div data-player></div>';
+    main.innerHTML = artHeading(build ? 'endgame' : 'syndicates', build ? 'Build calculator' : 'Mastery tracker', build ? 'Choose your gear, then add mods to see how much capacity and Forma the build needs.' : 'Mark the gear you own and record the highest rank you’ve earned on each item.') + '<div data-player></div>';
     try {
       const tools = await import('./player.mjs');
       if (!current()) return;
@@ -388,19 +514,18 @@ async function route() {
     return listPage({
       title: value ? `Search results for “${value}”` : 'Search the Codex',
       intro: 'Search uses item names, descriptions and linked components. Use the top search box to change the query.',
-    records: entries, labelSet: [['', 'All'], ...Object.entries(categories), ['primes', 'Prime parts'], ['guides', 'Guides']],
+      records: entries, labelSet: [['', 'All'], ...Object.entries(categories), ['primes', 'Prime parts'], ['guides', 'Guides']],
       query: value, showSearch: false, autoOpen: true,
     });
   }
-  if (view === 'guides') {
-    const options = [['', 'All guides'], ...[...new Set(guides.map(g => g.type))].sort().map(type => [type, type])];
-    return listPage({ title: 'Guides', intro: guidesError ? 'The guide snapshot failed to load.' : 'Follow the quest path, check Syndicate requirements, and find practical farms.', records: entries.filter(e => e.group === 'guides'), labelSet: options, initial: options.some(([v]) => v === value) ? value : '', query: decode(extra) });
-  }
+  if (view === 'guides') return guideHub(value, decode(extra));
   if (view === 'codex' && categories[value]) {
     const records = entries.filter(e => e.group === value || (value === 'relics' && (e.group === 'primes' || (e.group === 'warframes' || e.group === 'weapons') && e.isPrime)));
     const types = [...new Set(records.map(e => e.type).filter(Boolean))].sort();
     return listPage({
       title: categories[value], intro: catalogError ? 'The catalog snapshot failed to load.' : `Open an entry for stats and acquisition sources. ${catalog.updatedAt ? `Catalog retrieved ${formatDate(catalog.updatedAt)}.` : ''}`,
+      art: value === 'relics' ? 'vault' : value === 'resources' ? 'farming' : value === 'warframes' ? 'hero' : 'endgame',
+      before: value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '',
       records, labelSet: [['', 'All'], ...types.map(type => [type, type])], query: decode(extra),
     });
   }
@@ -419,6 +544,16 @@ theme.addEventListener('change', () => {
   applyTheme();
   localWrite('wf-guide-theme', theme.value);
 });
+function setMenu(open) {
+  menuToggle.setAttribute('aria-expanded', String(open));
+  document.body.classList.toggle('menu-open', open);
+}
+menuToggle.onclick = () => setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+document.querySelector('#nav').addEventListener('click', event => {
+  if (!event.target.closest('a')) return;
+  if (menuToggle.getAttribute('aria-expanded') === 'true' && location.hash === event.target.closest('a').hash) menuToggle.focus();
+  setMenu(false);
+});
 document.querySelector('#global-form').addEventListener('submit', event => {
   event.preventDefault();
   const target = searchLink(queryBox.value.trim());
@@ -426,6 +561,10 @@ document.querySelector('#global-form').addEventListener('submit', event => {
   else location.hash = target;
 });
 document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menuToggle.focus();
+  }
   if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.target.closest?.('input,textarea,select,[contenteditable]')) {
     event.preventDefault();
     queryBox.focus();
@@ -434,6 +573,7 @@ document.addEventListener('keydown', event => {
 window.addEventListener('hashchange', () => {
   if (location.hash === '#main') return;
   window.scrollTo(0, 0);
+  setMenu(false);
   route();
   main.focus({ preventScroll: true });
 });
@@ -446,5 +586,5 @@ Promise.allSettled([readData('catalog'), readData('guides')]).then(([catalogResu
   else guidesError = true;
   loaded = true;
   entries = catalogEntries(catalog);
-  if (/^(home|codex|guides|search|build|mastery)(\/|$)/.test(hashRoute())) route();
+  if (/^(home|codex|guides|guide|vault|search|build|mastery)(\/|$)/.test(hashRoute())) route();
 });

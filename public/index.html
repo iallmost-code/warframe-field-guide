@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#121019">
   <meta name="description" content="A searchable Warframe field guide, gear codex, farming reference, build calculator, and Mastery tracker.">
   <title>Warframe Field Guide</title>
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script type="module" src="./app.mjs?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <link rel="stylesheet" href="./editorial.css?v=3">
+  <script type="module" src="./app.mjs?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -15,26 +16,29 @@
     <a class="brand" href="#home"><strong>Warframe</strong><span>Field Guide</span></a>
     <form id="global-form" class="global-search" role="search">
       <span aria-hidden="true" class="search-icon"></span>
-      <input id="global-search" type="search" aria-label="Search all gear and guides" placeholder="Search gear, mods, relics, or guides" autocomplete="off">
+      <input id="global-search" type="search" aria-label="Search all gear and guides" placeholder="Search gear, mods, relics, or guides" autocomplete="off" enterkeyhint="search">
       <kbd>/</kbd>
+      <button class="global-submit" type="submit">Search</button>
     </form>
     <label class="theme-label"><img id="theme-icon" src="./assets/DarkLotusTheme.png" width="36" height="36" alt=""><span>Theme</span><select id="theme" aria-label="Visual theme">
       <option value="lotus">Dark Lotus</option><option value="vitruvian">Vitruvian</option><option value="pom">Pom-2</option>
     </select></label>
+    <button id="menu-toggle" class="secondary-button" type="button" aria-controls="sidebar" aria-expanded="false">Sections</button>
   </header>
   <div class="layout">
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar">
       <nav id="nav" aria-label="Guide navigation">
         <a class="nav-link" href="#home" data-route="home"><span aria-hidden="true">⌂</span>Overview</a>
+        <a class="nav-link" href="#guides" data-route="guides"><span aria-hidden="true">▤</span>Guides</a>
         <div class="nav-heading">Codex</div>
         <a class="nav-link" href="#codex/warframes" data-route="codex/warframes"><span aria-hidden="true">◇</span>Warframes</a>
         <a class="nav-link" href="#codex/weapons" data-route="codex/weapons"><span aria-hidden="true">╱</span>Weapons</a>
         <a class="nav-link" href="#codex/mods" data-route="codex/mods"><span aria-hidden="true">♢</span>Mods</a>
         <a class="nav-link" href="#codex/relics" data-route="codex/relics"><span aria-hidden="true">⬡</span>Relics &amp; Primes</a>
+        <a class="nav-link nav-vault" href="#vault" data-route="vault"><span aria-hidden="true">◈</span>Prime Vault</a>
         <a class="nav-link" href="#codex/resources" data-route="codex/resources"><span aria-hidden="true">⊞</span>Resources</a>
         <a class="nav-link" href="#drops" data-route="drops"><span aria-hidden="true">≡</span>Drop tables</a>
         <div class="nav-heading">Operations</div>
-        <a class="nav-link" href="#guides" data-route="guides"><span aria-hidden="true">▤</span>Guides</a>
         <a class="nav-link" href="#live" data-route="live"><span aria-hidden="true">◉</span>World state</a>
         <a class="nav-link" href="#market" data-route="market"><span aria-hidden="true">♧</span>Platinum prices</a>
         <div class="nav-heading">Tools</div>

@@ -11,6 +11,23 @@ export function pageHeading(title, text) {
   return `<header class="page-heading"><h1>${escape(title)}</h1><p>${escape(text)}</p></header>`;
 }
 
+export function artHeading(art, title, text, options = {}) {
+  const { primary, secondary, large = false, label = '' } = options;
+  const action = (item, style) => item ? `<a class="${style}" href="${escape(item[0])}">${escape(item[1])}</a>` : '';
+  return `<header class="art-header art-${escape(art)}${large ? ' art-large' : ''}">
+    <div class="art-copy">${label ? `<p class="art-label">${escape(label)}</p>` : ''}
+      <h1>${escape(title)}</h1><p class="art-intro">${escape(text)}</p>
+      ${primary || secondary ? `<div class="buttons">${action(primary, 'primary-button')}${action(secondary, 'secondary-button')}</div>` : ''}
+    </div>
+  </header>`;
+}
+
+export function artCard([art, title, text, route]) {
+  return `<a class="art-card art-${escape(art)}" href="${escape(route)}">
+    <div><strong>${escape(title)}</strong><span>${escape(text)}</span></div>
+  </a>`;
+}
+
 export function table(columns, rows) {
   return `<div class="tool-table-scroll"><table class="data-table"><thead><tr>${columns.map(label => `<th scope="col">${escape(label)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(value => `<td>${value}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }

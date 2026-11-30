@@ -1,5 +1,5 @@
-import { normalize, timeLeft } from './core.mjs';
-import { escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs';
+import { normalize, timeLeft } from './core.mjs?v=3';
+import { artHeading, escape, link, localRead, localWrite, readData, table } from './view.mjs?v=3';
 
 const worldSource = 'https://api.warframestat.us/pc';
 const marketSource = 'https://warframe.market/items/';
@@ -34,7 +34,7 @@ function list(rows, empty) {
 }
 
 export async function renderWorld(root, current) {
-  root.innerHTML = pageHeading('World state', 'Active PC alerts, fissures, vendors and world cycles.') +
+  root.innerHTML = artHeading('live', 'World state', 'See what’s active in Warframe now, from Void Fissures and alerts to the next world cycle.') +
     `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
     <div data-world></div><p class="footnote">${link('https://docs.warframestat.us/', 'WarframeStat.us community API')}</p>`;
   const target = root.querySelector('[data-world]');
@@ -123,7 +123,7 @@ function observations(item) {
 }
 
 export async function renderMarket(root, query, current) {
-  const heading = pageHeading('Platinum prices', 'Compare Prime set listings sampled from the PC crossplay market.');
+  const heading = artHeading('vault', 'Platinum prices', 'Look up a Prime set to compare sampled PC crossplay asks and bids.');
   root.innerHTML = heading + '<p class="loading" role="status">Loading price snapshots…</p>';
   let data;
   try { data = await readData('market'); } catch {

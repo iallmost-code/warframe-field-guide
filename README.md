@@ -1,6 +1,6 @@
 # Warframe Field Guide
 
-An unofficial, free Warframe fan guide with a searchable Codex, official PC drop tables, progression and farming guides, the live PC world state, Prime set price observations, a build calculator, and local Mastery tracking.
+An unofficial, free Warframe fan guide with a searchable Codex, official PC drop tables, progression and farming guides, a Prime Vault browser, the live PC world state, Prime set price observations, a build calculator, and local Mastery tracking.
 
 ## Run locally
 
@@ -17,6 +17,6 @@ Use the Offline database page to store the catalog, guides, drop tables and pric
 
 ## Sources
 
-Digital Extremes owns the Warframe name and imagery. The overview uses the [official Excalibur artwork](https://www.warframe.com/en/game/warframes/excalibur). Catalog artwork is attributed in entries to the [WFCD Warframe Items archive](https://github.com/WFCD/warframe-items). The app uses [Digital Extremes' published PC drop tables](https://www.warframe.com/droptables), the [WarframeStat.us API](https://docs.warframestat.us/) and the [Warframe.market public API](https://docs.warframe.market/docs/api/overview/).
+Digital Extremes owns the Warframe name and imagery. Each section image is attributed in [the artwork manifest](public/assets/visuals/sources.json). Catalog artwork is attributed in entries to the [WFCD Warframe Items archive](https://github.com/WFCD/warframe-items). The app uses [Digital Extremes' published PC drop tables](https://www.warframe.com/droptables), the [WarframeStat.us API](https://docs.warframestat.us/) and the [Warframe.market public API](https://docs.warframe.market/docs/api/overview/).
 
 Theme palettes reference the original in-game Dark Lotus, Vitruvian, and Pom-2 previews. The selector uses the three original [in-game theme icons archived by the Warframe Wiki](https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes).

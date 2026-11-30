@@ -1,6 +1,12 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
-const shell = ['./', './index.html', './style.css?v=2', './app.mjs?v=2', './core.mjs', './view.mjs', './live.mjs', './player.mjs', './assets/excalibur.jpg', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png', './assets/POM-2Theme.png'];
+const shell = [
+  './', './index.html', './style.css?v=3', './editorial.css?v=3', './app.mjs?v=3',
+  './core.mjs?v=3', './view.mjs?v=3', './live.mjs?v=3',
+  './player.mjs', './vault.mjs?v=3', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
+  './assets/POM-2Theme.png', './assets/visuals/sources.json',
+  ...['hero', 'progression', 'guides', 'quest', 'farming', 'syndicates', 'vault', 'endgame', 'live'].map(name => `./assets/visuals/${name}.webp`),
+];
 const database = ['catalog', 'guides', 'drops', 'market', 'world'].map(name => `./data/${name}.json`);
 
 self.addEventListener('install', event => {
