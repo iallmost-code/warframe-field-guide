@@ -1,7 +1,18 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { readFile } from 'node:fs/promises';
 
 const api = await import('../public/core.mjs').catch(() => ({}));
+
+test('fresh deployments use revisioned app and stylesheet URLs that are available offline', async () => {
+  const page = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
+  const shell = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
+  for (const asset of ['./app.mjs', './style.css']) {
+    const match = page.match(new RegExp(`["'](${asset.replaceAll('.', '\\.')}\\?v=[a-zA-Z0-9_-]+)["']`));
+    assert.ok(match, `Missing revision on ${asset}`);
+    assert.ok(shell.includes(`'${match[1]}'`), `Missing offline entry for ${match[1]}`);
+  }
+});
 
 test('finds exact items, then related guide entries without punctuation sensitivity', () => {
   assert.equal(typeof api.searchEntries, 'function');

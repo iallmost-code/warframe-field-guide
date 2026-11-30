@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
-const shell = ['./', './index.html', './style.css', './app.mjs', './core.mjs', './view.mjs', './live.mjs', './player.mjs', './assets/excalibur.jpg', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png', './assets/POM-2Theme.png'];
+const shell = ['./', './index.html', './style.css?v=2', './app.mjs?v=2', './core.mjs', './view.mjs', './live.mjs', './player.mjs', './assets/excalibur.jpg', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png', './assets/POM-2Theme.png'];
 const database = ['catalog', 'guides', 'drops', 'market', 'world'].map(name => `./data/${name}.json`);
 
 self.addEventListener('install', event => {
@@ -17,7 +17,7 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
     try {
-      const response = await fetch(request);
+      const response = await fetch(request, { cache: 'no-cache' });
       if (response.ok) {
         await cache.put(request, response.clone());
         return response;
