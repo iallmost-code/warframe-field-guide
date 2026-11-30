@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="lotus">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121019">
+  <meta name="description" content="A searchable Warframe field guide, gear codex, farming reference, build calculator, and Mastery tracker.">
+  <title>Warframe Field Guide</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#home"><strong>Warframe</strong><span>Field Guide</span></a>
+    <form id="global-form" class="global-search" role="search">
+      <span aria-hidden="true" class="search-icon"></span>
+      <input id="global-search" type="search" aria-label="Search all gear and guides" placeholder="Search gear, mods, relics, or guides" autocomplete="off">
+      <kbd>/</kbd>
+    </form>
+    <label class="theme-label"><span>Theme</span><select id="theme" aria-label="Visual theme">
+      <option value="lotus">Dark Lotus</option><option value="vitruvian">Vitruvian</option><option value="pom">Pom-2</option>
+    </select></label>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav id="nav" aria-label="Guide navigation">
+        <a class="nav-link" href="#home" data-route="home"><span aria-hidden="true">⌂</span>Overview</a>
+        <div class="nav-heading">Codex</div>
+        <a class="nav-link" href="#codex/warframes" data-route="codex/warframes"><span aria-hidden="true">◇</span>Warframes</a>
+        <a class="nav-link" href="#codex/weapons" data-route="codex/weapons"><span aria-hidden="true">╱</span>Weapons</a>
+        <a class="nav-link" href="#codex/mods" data-route="codex/mods"><span aria-hidden="true">♢</span>Mods</a>
+        <a class="nav-link" href="#codex/relics" data-route="codex/relics"><span aria-hidden="true">⬡</span>Relics &amp; Primes</a>
+        <a class="nav-link" href="#codex/resources" data-route="codex/resources"><span aria-hidden="true">⊞</span>Resources</a>
+        <a class="nav-link" href="#drops" data-route="drops"><span aria-hidden="true">≡</span>Drop tables</a>
+        <div class="nav-heading">Operations</div>
+        <a class="nav-link" href="#guides" data-route="guides"><span aria-hidden="true">▤</span>Guides</a>
+        <a class="nav-link" href="#live" data-route="live"><span aria-hidden="true">◉</span>World state</a>
+        <a class="nav-link" href="#market" data-route="market"><span aria-hidden="true">♧</span>Platinum prices</a>
+        <div class="nav-heading">Tools</div>
+        <a class="nav-link" href="#build" data-route="build"><span aria-hidden="true">⊕</span>Build calculator</a>
+        <a class="nav-link" href="#mastery" data-route="mastery"><span aria-hidden="true">✓</span>Mastery tracker</a>
+        <a class="nav-link" href="#offline" data-route="offline"><span aria-hidden="true">↧</span>Offline database</a>
+      </nav>
+      <div class="sidebar-foot">Unofficial fan guide</div>
+    </aside>
+    <main id="main" tabindex="-1"><p class="loading" role="status">Loading the Codex…</p></main>
+  </div>
+  <noscript><p class="loading">Enable JavaScript to browse the Field Guide.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,47 @@
+name: Deploy Field Guide
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: field-guide-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate the app and data
+        run: npm test
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Refresh sampled prices
+        if: github.event_name != 'push'
+        env:
+          PREVIOUS_MARKET_URL: ${{ steps.pages.outputs.base_url }}/data/market.json
+        run: npm run market
+      - name: Refresh the bundled world-state snapshot
+        continue-on-error: true
+        run: node scripts/world.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

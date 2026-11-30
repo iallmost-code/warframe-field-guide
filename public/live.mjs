@@ -1,0 +1,182 @@
+import { normalize, timeLeft } from './core.mjs';
+import { escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs';
+
+const worldSource = 'https://api.warframestat.us/pc';
+const marketSource = 'https://warframe.market/items/';
+const date = value => {
+  const result = new Date(value);
+  return value && Number.isFinite(+result) ? result.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) : 'Unknown';
+};
+
+function reward(value) {
+  if (!value) return '';
+  return [
+    ...(value.items ?? []),
+    ...(value.countedItems ?? []).map(x => `${x.count > 1 ? x.count + ' × ' : ''}${x.type ?? x.key}`),
+    ...(value.credits ? [`${value.credits.toLocaleString()} Credits`] : []),
+  ].filter(Boolean).join(' · ');
+}
+
+function timed(timestamp) {
+  return `<span data-expiry="${escape(timestamp)}">${escape(timeLeft(timestamp))}</span>`;
+}
+
+function splitActive(rows) {
+  return (Array.isArray(rows) ? rows : []).filter(item => !item.completed && (!item.expiry || Date.parse(item.expiry) > Date.now()));
+}
+
+function panel(title, content) {
+  return `<section class="panel"><h2>${escape(title)}</h2>${content}</section>`;
+}
+
+function list(rows, empty) {
+  return rows.length ? `<ul>${rows.map(text => `<li>${text}</li>`).join('')}</ul>` : `<p class="muted">${escape(empty)}</p>`;
+}
+
+export async function renderWorld(root, current) {
+  root.innerHTML = pageHeading('World state', 'Active PC alerts, fissures, vendors and world cycles.') +
+    `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
+    <div data-world></div><p class="footnote">${link('https://docs.warframestat.us/', 'WarframeStat.us community API')}</p>`;
+  const target = root.querySelector('[data-world]');
+  const status = root.querySelector('[data-wire-status]');
+  const button = root.querySelector('[data-refresh]');
+  let data = localRead('wf-guide-world', null);
+  let fissureMode = 'all';
+
+  const paint = () => {
+    if (!data) return;
+    const alerts = splitActive(data.alerts);
+    const fissures = splitActive(data.fissures).filter(f => fissureMode === 'all' || (fissureMode === 'hard' ? f.isHard : fissureMode === 'storm' ? f.isStorm : !f.isHard && !f.isStorm));
+    const invasions = splitActive(data.invasions);
+    const cycles = [['Cetus', data.cetusCycle], ['Orb Vallis', data.vallisCycle], ['Cambion Drift', data.cambionCycle], ['Duviri', data.duviriCycle], ['Zariman', data.zarimanCycle]];
+    const trader = data.voidTrader;
+    const traderText = trader?.active && Date.parse(trader.expiry) > Date.now()
+      ? `<p>${escape(trader.location)} · Leaves in ${timed(trader.expiry)}</p>${list((trader.inventory ?? []).map(i => escape(`${i.item} · ${i.ducats} Ducats · ${i.credits.toLocaleString()} Credits`)), 'No inventory in this response.')}`
+      : trader?.activation && Date.parse(trader.activation) > Date.now() ? `<p>Arrives at ${escape(trader.location)} in ${timed(trader.activation)}.</p>` : '<p class="muted">Next visit is unavailable in this response.</p>';
+    const sortie = data.sortie;
+    const archon = data.archonHunt;
+    target.innerHTML = `<div class="live-grid">${panel('World cycles', list(cycles.filter(([,v]) => v).map(([label, v]) => `<strong>${label}</strong> · ${escape(v.state ?? (v.isCorpus ? 'Corpus' : 'Grineer'))} · ${timed(v.expiry)}`), 'No cycles available.'))}
+      ${panel('Alerts', list(alerts.map(a => `<strong>${escape(a.mission?.description || a.mission?.node || 'Alert')}</strong> · ${escape(a.mission?.node)} · ${escape(reward(a.mission?.reward))} · ${timed(a.expiry)}`), 'No active alerts in this response.'))}
+      ${panel('Void Trader', traderText)}
+      ${panel('The Steel Path', data.steelPath?.currentReward ? `<p>${escape(data.steelPath.currentReward.name)} · ${escape(data.steelPath.currentReward.cost)} Steel Essence · ${timed(data.steelPath.expiry)}</p>` : '<p class="muted">Rotation unavailable.</p>')}
+      ${panel('Sortie', sortie ? `<p>Reset in ${timed(sortie.expiry)}</p>${list((sortie.variants ?? []).map(m => `<strong>${escape(m.node)}</strong> · ${escape(m.missionType)} · ${escape(m.modifier)}`), 'No missions listed.')}` : '<p class="muted">Sortie unavailable.</p>')}
+      ${panel('Archon Hunt', archon ? `<p>Reset in ${timed(archon.expiry)}</p>${list((archon.missions ?? []).map(m => `<strong>${escape(m.node)}</strong> · ${escape(m.type)}`), 'No missions listed.')}` : '<p class="muted">Archon Hunt unavailable.</p>')}
+    </div>
+    ${panel('Void fissures', `<div class="toolbar"><label for="fissure-mode">Show</label><select id="fissure-mode"><option value="all">All fissures</option><option value="normal">Normal</option><option value="hard">Steel Path</option><option value="storm">Void Storm</option></select></div>${fissures.length ? table(['Tier', 'Mission', 'Mode', 'Time left'], fissures.map(f => [escape(f.tier), escape(`${f.node} · ${f.missionType}`), f.isHard ? 'Steel Path' : f.isStorm ? 'Void Storm' : 'Normal', timed(f.expiry)])) : '<p class="muted">No active fissures match.</p>'}`)}
+    ${panel('Invasions', list(invasions.map(i => `<strong>${escape(i.node)}</strong> · ${escape(i.desc)} · ${escape([reward(i.attacker?.reward), reward(i.defender?.reward)].filter(Boolean).join(' / '))}`), 'No active invasions.'))}
+    ${panel('Nightwave', list(splitActive(data.nightwave?.activeChallenges).map(a => `<strong>${escape(a.title)}</strong> · ${escape(a.desc)} · ${escape(a.reputation)} Standing`), 'No active challenges in this response.'))}`;
+    const selector = target.querySelector('#fissure-mode');
+    selector.value = fissureMode;
+    selector.addEventListener('change', () => { fissureMode = selector.value; paint(); target.querySelector('#fissure-mode')?.focus(); });
+  };
+
+  const refresh = async () => {
+    button.disabled = true;
+    status.textContent = 'Contacting WarframeStat.us…';
+    try {
+      const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
+      const response = await fetch(local ? './api/world' : worldSource, { signal: AbortSignal.timeout(11500) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const result = await response.json();
+      if (!result.timestamp) throw new Error('Missing response timestamp');
+      if (!current()) return;
+      data = result;
+      localWrite('wf-guide-world', data);
+      status.textContent = 'World-state timestamp ' + date(data.timestamp);
+      paint();
+    } catch (error) {
+      if (!current()) return;
+      console.warn('WarframeStat.us request failed', error.message);
+      const bundled = await readData('world').catch(() => null);
+      if (!current()) return;
+      if (bundled && (!data || Date.parse(bundled.timestamp) > Date.parse(data.timestamp))) data = bundled;
+      status.textContent = data ? 'Live refresh unavailable. Showing world-state snapshot from ' + date(data.timestamp) : 'World state is unavailable. Try again when connected.';
+      paint();
+    } finally { if (current()) button.disabled = false; }
+  };
+  button.addEventListener('click', refresh);
+  paint();
+  await refresh();
+  if (!current()) return;
+  const interval = setInterval(() => {
+    if (!current()) { clearInterval(interval); return; }
+    for (const el of target.querySelectorAll('[data-expiry]')) el.textContent = timeLeft(el.dataset.expiry);
+  }, 15000);
+  const refreshClock = setInterval(() => {
+    if (!current()) { clearInterval(refreshClock); return; }
+    if (!document.hidden && !button.disabled) refresh();
+  }, 120000);
+}
+
+function price(value) {
+  return Number.isFinite(value) ? `${value.toLocaleString()} Platinum` : '—';
+}
+
+function observations(item) {
+  const source = link(marketSource + encodeURIComponent(item.slug), 'View current listings on Warframe.market');
+  const valid = (item.history ?? []).filter(point => Number.isFinite(point.ask)).slice(-24);
+  const top = Math.max(...valid.map(point => point.ask), 1);
+  const bars = valid.map(point => `<span style="--bar-height:${Math.max(2, Math.round(point.ask / top * 110))}px" title="${escape(date(point.at) + ' · ' + price(point.ask))}"></span>`).join('');
+  return `<p>Sampled ${escape(date(item.sampledAt))}. ${source}</p>
+    ${valid.length > 1 ? `<h4>Lowest observed asks over time</h4><div class="market-bars" aria-hidden="true">${bars}</div>` : ''}
+    ${table(['Observed', 'Lowest asking', 'Highest bid'], (item.history ?? []).slice(-7).reverse().map(point => [escape(date(point.at)), price(point.ask), price(point.bid)]))}`;
+}
+
+export async function renderMarket(root, query, current) {
+  const heading = pageHeading('Platinum prices', 'Compare Prime set listings sampled from the PC crossplay market.');
+  root.innerHTML = heading + '<p class="loading" role="status">Loading price snapshots…</p>';
+  let data;
+  try { data = await readData('market'); } catch {
+    if (current()) root.innerHTML = heading + `<p class="error">The price snapshot is unavailable.</p><p>${link('https://warframe.market/', 'Browse Warframe.market')}</p>`;
+    return;
+  }
+  if (!current()) return;
+  let watch = localRead('wf-guide-price-watch', {});
+  root.innerHTML = heading + `
+    <p class="muted">Prices are asking and bidding samples, not completed trades. Snapshot updated ${escape(date(data.updatedAt))}.</p>
+    <div class="toolbar"><input type="search" id="market-search" aria-label="Filter Platinum prices" placeholder="Find a Prime set">
+    <label class="quest-check"><input type="checkbox" data-watch-only> Watchlist only</label>
+    <select aria-label="Sort prices" id="market-sort"><option value="name">Name</option><option value="lowest">Lowest ask</option><option value="highest">Highest ask</option></select></div>
+    <p class="count" role="status"></p><div class="card-list"></div>
+    <p class="footnote">Provider ${link('https://warframe.market/', 'Warframe.market')}. This guide adds farm and acquisition context. Most recent listings may differ from the sampled prices.</p>`;
+  const search = root.querySelector('#market-search');
+  const sort = root.querySelector('#market-sort');
+  const watchOnly = root.querySelector('[data-watch-only]');
+  const rows = root.querySelector('.card-list');
+  const count = root.querySelector('.count');
+  search.value = query;
+  function paint() {
+    const terms = normalize(search.value).split(' ').filter(Boolean);
+    const items = data.items.filter(item => terms.every(term => normalize(item.name).includes(term)) && (!watchOnly.checked || watch[item.slug])).sort((a, b) => {
+      if (sort.value === 'lowest') return (a.ask ?? Infinity) - (b.ask ?? Infinity) || a.name.localeCompare(b.name);
+      if (sort.value === 'highest') return (b.ask ?? -1) - (a.ask ?? -1) || a.name.localeCompare(b.name);
+      return a.name.localeCompare(b.name);
+    });
+    count.textContent = items.length ? `${items.length} Prime sets` : 'No matching Prime sets.';
+    rows.replaceChildren(...items.map(item => {
+      const detail = document.createElement('details');
+      detail.className = 'entry-card';
+      detail.innerHTML = `<summary><span class="entry-meta"><strong>${escape(item.name)}</strong><small>Ask ${price(item.ask)} · Bid ${price(item.bid)}</small></span></summary>
+        <div class="entry-body"><div class="buttons"><button class="secondary-button" type="button" aria-pressed="${Boolean(watch[item.slug])}">${watch[item.slug] ? 'Remove from watchlist' : 'Add to watchlist'}</button>
+        <a class="secondary-button" href="#search/${encodeURIComponent(item.name.replace(/ set$/i, ''))}">Find this gear and its farms</a></div>
+        ${observations(item)}</div>`;
+      const button = detail.querySelector('button');
+      button.addEventListener('click', () => {
+        watch = { ...watch, [item.slug]: !watch[item.slug] };
+        const saved = localWrite('wf-guide-price-watch', watch);
+        if (watchOnly.checked) { paint(); watchOnly.focus(); }
+        else {
+          button.textContent = watch[item.slug] ? 'Remove from watchlist' : 'Add to watchlist';
+          button.setAttribute('aria-pressed', String(Boolean(watch[item.slug])));
+        }
+        if (!saved) count.textContent = 'Watchlist could not be saved on this device.';
+      });
+      detail.open = items.length === 1;
+      return detail;
+    }));
+  }
+  search.addEventListener('input', paint);
+  sort.addEventListener('change', paint);
+  watchOnly.addEventListener('change', paint);
+  paint();
+}

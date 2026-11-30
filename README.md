@@ -1,0 +1,20 @@
+# Warframe Field Guide
+
+An unofficial, free Warframe fan guide with a searchable Codex, official PC drop tables, progression and farming guides, the live PC world state, Prime set price observations, a build calculator, and local Mastery tracking.
+
+## Run locally
+
+Use Node.js 24 or later and run `node scripts/serve.mjs`. Open the printed local address. The site has no runtime package dependencies.
+
+Use the Offline database page to store the catalog, guides, drop tables and price snapshot. Saves are browser-local and are scoped to the site address. Use the player tools' JSON exports to move progress to another browser or the hosted version.
+
+## Update and publish
+
+- Run `node --test` to check the application logic and data contracts.
+- Run `node scripts/market.mjs` for a new PC crossplay Prime set snapshot. It respects the market API request limit and records asks and bids separately. GitHub Pages refreshes the snapshot on its scheduled workflow, using the preceding deployed snapshot to preserve history.
+- The catalog refresh script documents the official drop table and WFCD inputs. Review the resulting snapshot date, counts and warnings before publishing a refresh.
+- GitHub Pages uses the included workflow. Set the Pages source to GitHub Actions in repository settings. It publishes `public/` without a build step.
+
+## Sources
+
+Digital Extremes owns the Warframe name and imagery. The overview uses the [official Excalibur artwork](https://www.warframe.com/en/game/warframes/excalibur). Catalog artwork is attributed in entries to the [WFCD Warframe Items archive](https://github.com/WFCD/warframe-items). The app uses [Digital Extremes' published PC drop tables](https://www.warframe.com/droptables), the [WarframeStat.us API](https://docs.warframestat.us/) and the [Warframe.market public API](https://docs.warframe.market/docs/api/overview/).

@@ -1,0 +1,3177 @@
+[
+  {
+    "id": "first-hours",
+    "name": "Start Here · First Hours",
+    "type": "Progression",
+    "description": "A practical route from your first login to a stronger starter loadout and a second Warframe.",
+    "sections": [
+      {
+        "title": "Build one reliable loadout",
+        "body": "Finish Vor’s Prize, then The Teacher. In the Arsenal, open Upgrade on your favorite weapon, fit the base damage mod for its class and add an element. Spend a little Endo and Credits to rank those mods before trying to fill every slot.",
+        "bullets": [
+          "For a rifle, start with Serration. For melee, start with Pressure Point. The Teacher supplies several of these fundamentals.",
+          "Slot Vitality or Redirection on the starter Warframe if incoming damage is the problem. Use the lower-left capacity number to decide how far to upgrade."
+        ]
+      },
+      {
+        "title": "Follow the route in Navigation",
+        "body": "Clear nodes toward the next Junction, inspect its objectives, then complete the challenges and defeat the Specter. The Orbiter’s Tenno Guide and the Codex Main Quests list give you the next story objective.",
+        "bullets": [
+          "After The Teacher, Cetus is available. Keep the Venus route moving if your goal is the main story.",
+          "For an early second frame, play Fossa on Venus for Rhino’s three component blueprints, then get his main blueprint for Credits in the Market. Build each component when its required planet resources become available.",
+          "Use Nightwave for practical upgrades such as Nitain Extract or a Catalyst when the relevant credit offerings are available."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Update 40 · The Teacher and new player changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ]
+  },
+  {
+    "id": "star-chart-route",
+    "name": "Junctions and the Star Chart",
+    "type": "Progression",
+    "description": "Use the Junction checklist to advance through planets, find missing resources and reach the key quest gates.",
+    "sections": [
+      {
+        "title": "Work toward one Junction",
+        "body": "From a completed node, clear the branches toward the next Junction. Hover it before the session and write down any requirements you can combine. Some Junctions are optional branches, but they still open useful materials, gear and later completion progress.",
+        "bullets": [
+          "Venus and Mercury are early destinations after Earth. Continue toward Mars, then Phobos or Deimos as needed, and onward through the main sequence.",
+          "The Saturn-to-Uranus Junction opens The Duviri Paradox. Neptune takes you through Natah and toward The Second Dream.",
+          "From Pluto, complete the Eris Junction for Arbitrations. Follow Eris onward to Sedna for the late Star Chart route."
+        ]
+      },
+      {
+        "title": "When a task will not count",
+        "body": "Read the task wording in Navigation. Requirements can specify a particular node, only one weapon type, a single continuous mission, or a specific quest. Earn the credit in the required mode and complete the mission before checking the Junction again.",
+        "bullets": [
+          "Use the resource/extractor panel of a planet to confirm what drops in its missions.",
+          "If a Specter survives comfortably, upgrade your weapon or use a crowd-control ability and fight from cover."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Update 40 · The Teacher and new player changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      }
+    ]
+  },
+  {
+    "id": "returning-tenno",
+    "name": "Returning Player · Choose Your Route",
+    "type": "Progression",
+    "description": "Find your next unlock without rebuilding your account from scratch.",
+    "sections": [
+      {
+        "title": "Use your last finished quest",
+        "body": "Open Codex → Quests and check the Main Quests list. If you stopped before The Second Dream, get your weapon mods in shape and resume the Junction route. If you finished it, check The War Within and Rising Tide next.",
+        "bullets": [
+          "Finished The Sacrifice? Complete Prelude to War and check The New War’s requirements in the Codex.",
+          "Finished The New War? Open Angels of the Zariman for gear and Whispers in the Walls for the Sanctum storyline.",
+          "Finished The Hex and The Old Peace? Open the permanent Prologue to Tau in the Codex."
+        ]
+      },
+      {
+        "title": "Check the systems you remember",
+        "body": "Pledge to a Relay Syndicate from the Orbiter terminal, complete Eris Junction for Arbitrations, and check Teshin for the Steel Path after the required connected nodes. Revisit your favorite build in the Simulacrum or a familiar mission before committing Forma.",
+        "bullets": [
+          "Pick one current reward and one progression objective per session. A daily limit is a ceiling you can skip.",
+          "If you return specifically for Iceblade of Narin, finish Angels of the Zariman and Whispers in the Walls to access Yuvan’s Peak on Earth. Entropic Eximus and Melica’s wares are the Narin acquisition loop."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Update 44 · Iceblade of Narin",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Digital Extremes · Warframe: Tau",
+        "url": "https://www.warframe.com/en/tau"
+      }
+    ]
+  },
+  {
+    "id": "early-quest-checklist",
+    "name": "Quest Checklist · Awakening to Archwing",
+    "type": "Quest",
+    "description": "Early main quest gates, immediate rewards and optional Cetus detours.",
+    "sections": [
+      {
+        "title": "Orbiter and modding",
+        "body": "Complete Awakening and Vor’s Prize. After Vor’s Prize, choose The Teacher in the Codex for the mod tutorial, starter mods and Mod Segment.",
+        "bullets": [
+          "Open Cetus after The Teacher. Saya’s Vigil is a Plains introduction with Gara’s main blueprint. See Konzu and follow the bounty prompt if you choose to do this side quest.",
+          "Defeat the Venus Junction Specter once you meet the shown requirements."
+        ]
+      },
+      {
+        "title": "Planets and vehicles",
+        "body": "Continue through Vox Solaris, Once Awake, Heart of Deimos and The Archwing as their Codex entries become available.",
+        "bullets": [
+          "Vox Solaris opens the Fortuna bounty loop and the route toward Solaris United progression.",
+          "Heart of Deimos opens the Entrati loop from Necralisk.",
+          "The Archwing supplies a vehicle for space and submersible missions. The Archwing Launcher goes in your Gear Wheel for supported open landscapes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Update 40 · The Teacher and new player changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ]
+  },
+  {
+    "id": "second-dream-checklist",
+    "name": "Quest Checklist · Natah to The Sacrifice",
+    "type": "Quest",
+    "description": "The middle story route, Railjack preparation and the systems these quests open.",
+    "sections": [
+      {
+        "title": "Uranus to Lua",
+        "body": "Natah is automatically unlocked after The Archwing. Start its marked mission with Codex Scanners available from the Gear Wheel. Complete Natah and Neptune Junction to reach The Second Dream.",
+        "bullets": [
+          "Complete The Duviri Paradox when it appears from the Saturn-to-Uranus Junction. It introduces replayable Duviri modes and supports the road to later main quests.",
+          "The Second Dream opens Lua and introduces the Focus progression system."
+        ]
+      },
+      {
+        "title": "Pluto and the cinematic chain",
+        "body": "The War Within expands your post–Second Dream abilities and opens Sorties. Rising Tide gives you a personal Railjack. Continue through Chains of Harrow, Apostasy Prologue and The Sacrifice as they appear in the Codex.",
+        "bullets": [
+          "If Chains of Harrow is locked, inspect its Codex requirements and answer the Quills’ invitation for a Mote Amp.",
+          "If the game directs you to the Personal Quarters for Apostasy Prologue, follow the in-game prompt there.",
+          "Keep your strongest general-purpose weapon and a reliable Warframe modded for the next long quest."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Quest Guide · The War Within",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-war-within"
+      },
+      {
+        "label": "Digital Extremes · Preparing for Techrot Encore",
+        "url": "https://www.warframe.com/en/news/how-to-get-ready-for-techrot-encore"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "new-war-checklist",
+    "name": "Quest Checklist · The New War",
+    "type": "Quest",
+    "description": "Prerequisites, preparation and meaningful unlocks from the major solo cinematic quest.",
+    "sections": [
+      {
+        "title": "Before you commit",
+        "body": "Complete The Sacrifice and all three Prelude to War chapters. The quest supplies a loaner Railjack and a loaner Voidrig if you do not own them.",
+        "bullets": [
+          "If you have access to Earth Proxima, one mission can help you practice repairs, ship movement and the Forward Artillery.",
+          "Upgrade one comfortably survivable Warframe and your most dependable weapons. You can take breaks at checkpoints, with regular activities locked until you finish."
+        ]
+      },
+      {
+        "title": "After the finale",
+        "body": "Check your Inbox and Arsenal for rewards, including Nataruk. Follow your Codex toward Angels of the Zariman or the newer main story path through Whispers in the Walls.",
+        "bullets": [
+          "Veilbreaker is a separate post–New War path toward Archon Hunts and Kahl’s Garrison.",
+          "Jade Shadows and its Constellations follow-up are separate story quests. Follow the Codex prerequisites for their missions and gear."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Quest Guide · The New War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-new-war"
+      },
+      {
+        "label": "Digital Extremes · Preparing for Techrot Encore",
+        "url": "https://www.warframe.com/en/news/how-to-get-ready-for-techrot-encore"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Update 43 · Jade Shadows: Constellations",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "latest-quest-checklist",
+    "name": "Quest Checklist · Sanctum, 1999 and Tau Prologue",
+    "type": "Quest",
+    "description": "Reach the current end of the main story through the Sanctum, Höllvania and the Tau prelude.",
+    "sections": [
+      {
+        "title": "Open the greater Origin System",
+        "body": "Angels of the Zariman gives access to the Chrysalith, Holdfasts and Cavalero. Follow the main Codex path through Whispers in the Walls, which opens the Sanctum Anatomica and Cavia systems.",
+        "bullets": [
+          "Work through The Lotus Eaters. It branches toward The Hex and The Old Peace.",
+          "The Hex opens Höllvania’s operations and its standing loop. Keep doing bounties and use KIM when the quest follow-up requests a closer relationship with the group.",
+          "The Old Peace opens missions introduced with that update, including Descendia and Perita Rebellion."
+        ]
+      },
+      {
+        "title": "Prepare for Tau",
+        "body": "Complete both The Hex and The Old Peace to open the permanent Prologue to Tau. Follow the short chapters in the Codex. The prologue is the announced prerequisite for the Tau expansion.",
+        "bullets": [
+          "The official quest guide organizes the story by arc and can display your progress after login.",
+          "Jade Shadows: Constellations opens new Uranus Proxima missions. Complete both Angels of the Zariman and Whispers in the Walls for Iceblade of Narin’s Yuvan’s Peak on Earth."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Update 43 · Jade Shadows: Constellations",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      },
+      {
+        "label": "Update 41 · The Old Peace",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Warframe Quest Guide · Prologue to Tau",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prologue-to-tau"
+      },
+      {
+        "label": "Digital Extremes · Warframe: Tau",
+        "url": "https://www.warframe.com/en/tau"
+      },
+      {
+        "label": "Update 44 · Iceblade of Narin",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-awakening",
+    "name": "Awakening",
+    "type": "Quest",
+    "description": "Start with the introduction and carry your equipment into Vor’s Prize.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Begin a new account and follow the first set of mission markers. Choose your starting Warframe and weapons as the game introduces the controls."
+      },
+      {
+        "title": "On completion",
+        "body": "Your starter loadout is available for Vor’s Prize. You can earn the other starting frames and weapons later."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 42.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ]
+  },
+  {
+    "id": "quest-vors-prize",
+    "name": "Vor’s Prize",
+    "type": "Quest",
+    "description": "Reach the Orbiter and restore its essential functions.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Begin from the new-player introduction and follow the marked missions. Check the Orbiter’s stations as they become available."
+      },
+      {
+        "title": "On completion",
+        "body": "The quest opens the Arsenal, Foundry, Codex and Navigation. Open The Teacher in the Codex after completion."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Vor’s Prize",
+        "url": "https://www.warframe.com/en/guides/quest-guide/vors-prize"
+      }
+    ]
+  },
+  {
+    "id": "quest-the-teacher",
+    "name": "The Teacher",
+    "type": "Quest",
+    "description": "Unlock the Mod Station and learn how to make early gear stronger.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Start it in the Codex immediately after Vor’s Prize. Follow the modding prompts and use the training rifle for the supplied exercises."
+      },
+      {
+        "title": "On completion",
+        "body": "Earn Thornbak, starter Mods and access to the Mod Station. The quest is part of the Venus Junction checklist."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Teacher",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-teacher"
+      }
+    ]
+  },
+  {
+    "id": "quest-sayas-vigil",
+    "name": "Saya’s Vigil",
+    "type": "Quest",
+    "description": "Take the Cetus side quest if you want a Plains introduction and Gara’s main blueprint.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Visit Konzu in Cetus on Earth after opening the hub. Complete the requested bounty, then follow the quest prompt."
+      },
+      {
+        "title": "On completion",
+        "body": "The quest awards Gara’s main blueprint. Her component blueprints are available through Plains bounties."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Support · Quest Tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      },
+      {
+        "label": "Digital Extremes · Saya’s Vigil quest changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      }
+    ]
+  },
+  {
+    "id": "quest-vox-solaris",
+    "name": "Vox Solaris",
+    "type": "Quest",
+    "description": "Introduce yourself to Fortuna and the Orb Vallis bounty loop.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Access Venus, enter Fortuna and speak to Eudico. For the excavation stage, defeat the Power Carriers and deliver cells to the marked drill."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens the Solaris United loop and provides a basic K-Drive for the Vallis."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Vox Solaris",
+        "url": "https://www.warframe.com/en/guides/quest-guide/vox-solaris"
+      }
+    ]
+  },
+  {
+    "id": "quest-once-awake",
+    "name": "Once Awake",
+    "type": "Quest",
+    "description": "Work through Mercury’s early story missions and learn Spy and Defense.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete the Mercury Junction, then choose Once Awake in the Codex. Inside Spy vaults, avoid beams and blast doors and prioritize the terminal if an alarm starts."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion awards the Heat Sword blueprint and Molten Impact. Check the Star Chart and Codex for the next marked objective."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Once Awake",
+        "url": "https://www.warframe.com/en/guides/quest-guide/once-awake"
+      },
+      {
+        "label": "Warframe Support · Quest Tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      }
+    ]
+  },
+  {
+    "id": "quest-heart-of-deimos",
+    "name": "Heart of Deimos",
+    "type": "Quest",
+    "description": "Open the Necralisk and meet the vendors for the Cambion Drift open landscape.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After opening the Mars route and reaching the Deimos quest access, read Loid’s Inbox message and activate the quest. A loaner fishing spear is available during the relevant stage."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens the Entrati progression loop and awards Xaku’s main blueprint. Look for Xaku’s component blueprints in Cambion Drift bounties."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Heart of Deimos",
+        "url": "https://www.warframe.com/en/guides/quest-guide/heart-of-deimos"
+      },
+      {
+        "label": "Warframe Support · Quest Tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      }
+    ]
+  },
+  {
+    "id": "quest-the-archwing",
+    "name": "The Archwing",
+    "type": "Quest",
+    "description": "Build an Odonata and unlock space and submersible missions.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
+      },
+      {
+        "title": "On completion",
+        "body": "Finish the introductory flight to open Archwing missions. Equip the awarded Archwing Launcher in your Gear Wheel for supported open landscapes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Archwing",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-archwing"
+      }
+    ]
+  },
+  {
+    "id": "quest-the-duviri-paradox",
+    "name": "The Duviri Paradox",
+    "type": "Quest",
+    "description": "Open Duviri’s activities when the Uranus Junction becomes available.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Finish the Saturn-to-Uranus Junction and choose the quest in the Codex. You can complete it immediately or return before The Hex."
+      },
+      {
+        "title": "On completion",
+        "body": "The quest opens Duviri’s replayable activities, including the Circuit. Start the Circuit in its normal mode to find weekly Warframe reward paths."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Duviri Paradox",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-duviri-paradox"
+      },
+      {
+        "label": "Digital Extremes · Update 39.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-natah",
+    "name": "Natah",
+    "type": "Quest",
+    "description": "Follow the Codex’s scan mission and complete the requirement for Neptune.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "The Archwing unlocks Natah under the current progression route. Select its marked mission and equip Codex Scanners in the Gear Wheel."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing Natah satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Natah",
+        "url": "https://www.warframe.com/en/guides/quest-guide/natah"
+      },
+      {
+        "label": "Digital Extremes · Update 39.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-second-dream",
+    "name": "The Second Dream",
+    "type": "Quest",
+    "description": "Unlock a major new progression system at the end of the Neptune Junction route.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Open the Codex after unlocking Neptune. Prepare a familiar loadout and set aside time for the cinematic sequence."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing the quest opens Lua and Focus progression. Check the Pluto Junction checklist next."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Second Dream",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-second-dream"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-war-within",
+    "name": "The War Within",
+    "type": "Quest",
+    "description": "Advance after The Second Dream and open daily Sorties.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete The Second Dream and the Neptune-to-Pluto Junction, then start the quest from the Codex."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion expands your abilities and awards the Personal Quarters Segment blueprint. Craft the segment when preparing for Apostasy Prologue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The War Within",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-war-within"
+      },
+      {
+        "label": "Digital Extremes · Update 39.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-rising-tide",
+    "name": "Rising Tide",
+    "type": "Quest",
+    "description": "Build, power and learn to use a personal Railjack.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After the quest appears, read the Inbox for the Railjack Cephalon blueprint. Craft it in the Foundry and install it at a Relay or Dojo Dry Dock."
+      },
+      {
+        "title": "On completion",
+        "body": "Repair the recovered pieces and follow the power-source objective. A personal Railjack opens your own Proxima runs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Rising Tide",
+        "url": "https://www.warframe.com/en/guides/quest-guide/rising-tide"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-chains-of-harrow",
+    "name": "Chains of Harrow",
+    "type": "Quest",
+    "description": "Follow the Codex and complete the solo story mission sequence.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The War Within, check that you have claimed the Mote Amp from the Quills and met the other Codex requirements. Bring Kinetic Siphon Traps from Simaris for the later marked objectives."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion awards Harrow’s main blueprint and opens the route toward Apostasy Prologue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Chains of Harrow",
+        "url": "https://www.warframe.com/en/guides/quest-guide/chains-of-harrow"
+      },
+      {
+        "label": "Warframe Support · Quest Tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-apostasy-prologue",
+    "name": "Apostasy Prologue",
+    "type": "Quest",
+    "description": "Complete the short Orbiter chapter before The Sacrifice.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Finish Chains of Harrow, craft and install the Personal Quarters Segment, and follow the interact prompt in the Quarters."
+      },
+      {
+        "title": "On completion",
+        "body": "The Sacrifice becomes available after the prologue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Apostasy Prologue",
+        "url": "https://www.warframe.com/en/guides/quest-guide/apostasy-prologue"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-sacrifice",
+    "name": "The Sacrifice",
+    "type": "Quest",
+    "description": "Complete the main story quest after Apostasy Prologue.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Start it from the Codex after completing Apostasy Prologue. Read the on-screen puzzle prompts and have your starter Amp equipped if that is the one you own."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing the quest opens Prelude to War. Check your Arsenal and Inbox after the finale for the gear you earned."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Sacrifice",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-sacrifice"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-prelude-to-war",
+    "name": "Prelude to War",
+    "type": "Quest",
+    "description": "Complete the three short chapters that lead into The New War.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The Sacrifice, open Prelude to War under Main Quests in the Codex."
+      },
+      {
+        "title": "On completion",
+        "body": "Complete Chimera Prologue, Erra and The Maker in that order. Finish the entire group to satisfy the Prelude requirement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Prelude to War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-chimera-prologue",
+    "name": "Chimera Prologue",
+    "type": "Quest",
+    "description": "Complete the first chapter of Prelude to War.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The Sacrifice, open Prelude to War in the Codex and select Chimera Prologue."
+      },
+      {
+        "title": "On completion",
+        "body": "The first chapter awards the Paracesis blueprint and opens Erra."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Prelude to War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Support · Quest Tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-erra",
+    "name": "Erra",
+    "type": "Quest",
+    "description": "Complete the second chapter of Prelude to War.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Open Prelude to War in the Codex after finishing Chimera Prologue and choose Erra."
+      },
+      {
+        "title": "On completion",
+        "body": "Finish the cinematic, then return to Prelude to War for The Maker."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Prelude to War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-maker",
+    "name": "The Maker",
+    "type": "Quest",
+    "description": "Finish the final chapter of Prelude to War.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Open Prelude to War in the Codex after completing Erra and choose The Maker."
+      },
+      {
+        "title": "On completion",
+        "body": "Check the Main Quests list for The New War when all three Prelude chapters show as completed."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Prelude to War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-new-war",
+    "name": "The New War",
+    "type": "Quest",
+    "description": "Finish the long solo cinematic and open the post–New War branches.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete Prelude to War and start the quest only when you have time for a longer story. The current official guide confirms loaner Railjack and Necramech equipment if either is missing."
+      },
+      {
+        "title": "On completion",
+        "body": "Normal activities are unavailable until completion, with progress saved in segments. Check your Inbox afterward for Nataruk and the other quest rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The New War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-new-war"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-angels-of-the-zariman",
+    "name": "Angels of the Zariman",
+    "type": "Quest",
+    "description": "Open the Chrysalith, The Holdfasts and the Zariman’s mission modes.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete The New War, then start Angels of the Zariman from the Codex. Follow the tutorial prompts for the marked missions."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens Zariman bounties, Voidplume standing and Cavalero’s Incarnon offerings."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 31.5.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-veilbreaker",
+    "name": "Veilbreaker",
+    "type": "Quest",
+    "description": "Open Archon Hunts and the weekly Kahl’s Garrison loop.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The New War, select Veilbreaker in the Codex and follow the solo mission prompts."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens the Archon Hunt route and starts the camp’s Garrison progression. Check your Inbox and the camp after the quest."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 32.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/32-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-jade-shadows",
+    "name": "Jade Shadows",
+    "type": "Quest",
+    "description": "Complete an optional post–New War cinematic and open the Jade farming loop.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The New War, choose Jade Shadows from the Codex. Reserve time to finish the self-contained quest before doing other activities."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens Ascension at Brutus and the later Jade Shadows: Constellations quest."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Jade Shadows",
+        "url": "https://www.warframe.com/en/guides/quest-guide/jade-shadows"
+      },
+      {
+        "label": "Digital Extremes · Update 36.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/36-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-jade-shadows-constellations",
+    "name": "Jade Shadows: Constellations",
+    "type": "Quest",
+    "description": "Open Uranus Proxima and its Railjack missions after Jade Shadows.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After Jade Shadows, activate Constellations in the Codex. Digital Extremes estimates roughly 30–40 minutes and regular content is unavailable until it is complete."
+      },
+      {
+        "title": "On completion",
+        "body": "Unlock Pontis Tower and two Uranus Proxima missions. Check the Inbox for the Sirius & Orion main blueprint."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 43.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-whispers-in-the-walls",
+    "name": "Whispers in the Walls",
+    "type": "Quest",
+    "description": "Follow the post–New War story to the Sanctum Anatomica.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Finish The New War and Heart of Deimos, then use the Codex to start the quest. Follow the objective markers through its introductory mission modes."
+      },
+      {
+        "title": "On completion",
+        "body": "Earn the Grimoire and open the Sanctum Anatomica, Cavia and associated mission modes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Whispers in the Walls",
+        "url": "https://www.warframe.com/en/guides/quest-guide/whispers-in-the-walls"
+      },
+      {
+        "label": "Digital Extremes · Update 35.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/35-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-lotus-eaters",
+    "name": "The Lotus Eaters",
+    "type": "Quest",
+    "description": "Complete a short prologue that opens two later story branches.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After Whispers in the Walls, start the quest from the Codex. Allow time for a brief cinematic with no demanding combat."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing the quest opens The Old Peace and checks a prerequisite for The Hex."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Lotus Eaters",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-lotus-eaters"
+      },
+      {
+        "label": "Digital Extremes · Update 36.1.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-hex",
+    "name": "The Hex",
+    "type": "Quest",
+    "description": "Open Höllvania and its local progression loop.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete The Lotus Eaters and The Duviri Paradox, then start The Hex in the Codex. Most sections provide gear or characters specific to the quest."
+      },
+      {
+        "title": "On completion",
+        "body": "Check the Inbox for Cyte-09’s blueprint. The Höllvania hub, bounties and Hex relationship system become available."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Hex",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-hex"
+      },
+      {
+        "label": "Digital Extremes · Update 38.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-hex-finale",
+    "name": "The Hex Finale",
+    "type": "Quest",
+    "description": "Continue the Höllvania story and open Hex Rank 4.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The Hex, advance the Syndicate and reach Liked with all six original members using the relationship system. Follow the resulting quest prompt."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing the Finale allows you to reach Rank 4 with The Hex when you meet its other requirements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 38.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-0-0"
+      },
+      {
+        "label": "Warframe Wiki · The Hex Finale",
+        "url": "https://wiki.warframe.com/w/The_Hex_%28Syndicate%29"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-the-old-peace",
+    "name": "The Old Peace",
+    "type": "Quest",
+    "description": "Open Descendia, Perita Rebellion and the next Focus upgrades.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After The Lotus Eaters, choose The Old Peace from the Codex and launch its new Star Chart mission."
+      },
+      {
+        "title": "On completion",
+        "body": "Completion opens the update’s replayable modes and counts toward Prologue to Tau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · The Old Peace",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-old-peace"
+      },
+      {
+        "label": "Digital Extremes · Update 41.0.0",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-prologue-to-tau",
+    "name": "Prologue to Tau",
+    "type": "Quest",
+    "description": "Finish the permanent sequence that connects the Origin System story to Tau.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Finish both The Hex and The Old Peace. Open Prologue to Tau in the Codex and complete Lua, Vessel and Eris Mortem in order."
+      },
+      {
+        "title": "On completion",
+        "body": "Completing the series prepares your account for the next cinematic quest announced for Warframe: Tau."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Quest Guide · Prologue to Tau",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prologue-to-tau"
+      },
+      {
+        "label": "Digital Extremes · Update 44.1.2",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-1-2"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-tau-lua",
+    "name": "Lua · Prologue to Tau",
+    "type": "Quest",
+    "description": "Complete the first of the permanent Prologue to Tau chapters.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete The Hex and The Old Peace, then select Lua from the Prologue to Tau entry in the Codex."
+      },
+      {
+        "title": "On completion",
+        "body": "Return to the Codex afterward for the second chapter, Vessel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44.1.2",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-1-2"
+      },
+      {
+        "label": "Warframe Wiki · Lua · Prologue to Tau",
+        "url": "https://wiki.warframe.com/w/Lua_%28Quest%29"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-tau-vessel",
+    "name": "Vessel · Prologue to Tau",
+    "type": "Quest",
+    "description": "Take the second chapter of the Tau prologue after Lua.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "Complete Lua and start Vessel from the same Prologue to Tau Codex entry."
+      },
+      {
+        "title": "On completion",
+        "body": "Follow the mission’s objective prompts and return to the Codex to continue the series."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Epoch Operation: Taubound",
+        "url": "https://www.warframe.com/en/news/epoch-operation-taubound/"
+      },
+      {
+        "label": "Warframe Wiki · Vessel · Prologue to Tau",
+        "url": "https://wiki.warframe.com/w/Vessel_%28Quest%29"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "quest-tau-eris-mortem",
+    "name": "Eris Mortem · Prologue to Tau",
+    "type": "Quest",
+    "description": "Finish the last chapter of the permanent Prologue to Tau.",
+    "sections": [
+      {
+        "title": "How to start",
+        "body": "After Vessel, start Eris Mortem from Prologue to Tau in the Codex."
+      },
+      {
+        "title": "On completion",
+        "body": "Check that the full Prologue to Tau shows as complete before starting the next Tau story release."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Icebind Hotfix 44.1.4.1",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-1-4"
+      },
+      {
+        "label": "Digital Extremes · Iceblade Known Issues",
+        "url": "https://forums.warframe.com/topic/1523875-known-issues-iceblade-of-narin-updated-nov-12/"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "mods-capacity",
+    "name": "Modding · Capacity, Forma and Damage",
+    "type": "Mechanics",
+    "description": "Build weapons and frames around a job, then test them before spending upgrade resources.",
+    "sections": [
+      {
+        "title": "Spend capacity on results",
+        "body": "Match a mod’s top-right polarity to the slot to roughly halve its cost. A Catalyst doubles capacity on a weapon and a Reactor does the same on a Warframe. Forma changes a slot polarity and normally resets gear rank. Rank a useful core before adding expensive upgrades.",
+        "bullets": [
+          "Start with base damage or an equivalent source and multishot where applicable. Choose crit chance and crit damage on a weapon with strong crit stats, or use status and element mods on a weapon that applies effects reliably.",
+          "Element order is read across the top row and then the bottom row. Check the combined damage types in the Arsenal before committing.",
+          "Choose Warframe range, duration, efficiency or strength from the actual descriptions of the abilities you use. Keep a survivability plan you can execute."
+        ]
+      },
+      {
+        "title": "Troubleshoot with a mission",
+        "body": "If standard enemies live too long, inspect the target faction’s suggested vulnerabilities in Navigation and tune one build variable at a time. If Eximus units are the problem, focus their Overguard before relying on crowd control.",
+        "bullets": [
+          "The matching Galvanized mod is a later upgrade once Arbitrations are open. It usually benefits from maintaining a kill chain.",
+          "Save a separate configuration for bosses or specialized modes if your everyday build braces against the wrong threat."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Update 40 · The Teacher and new player changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Mods",
+        "url": "https://wiki.warframe.com/w/Mod"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ]
+  },
+  {
+    "id": "mastery-affinity",
+    "name": "Mastery Rank · Affinity and Tests",
+    "type": "Mechanics",
+    "description": "Level gear efficiently, advance tests and avoid wasting build slots.",
+    "sections": [
+      {
+        "title": "Level equipment the first time",
+        "body": "Equip unmastered gear and finish missions while it levels. A regular weapon typically gives 100 Mastery points per rank and a Warframe typically gives 200. Fully mastering one copy records that item’s progress. A same-model duplicate or re-leveling with Forma usually gives no further Mastery.",
+        "bullets": [
+          "Check Profile → Equipment before selling a mastered weapon. Check whether it is used as a crafting ingredient.",
+          "Clear new Star Chart nodes for some extra mastery. Unique variants like a Prime can earn their own item mastery.",
+          "Some gear can be polarized toward a higher maximum rank, which adds new ranks to master."
+        ]
+      },
+      {
+        "title": "Build a repeatable loop",
+        "body": "Keep one weapon reliable and use a second slot for equipment you are leveling. In a squad, remain within Affinity range of teammates. For pure leveling, try Sanctuary Onslaught after The New Strange or a Defense run such as Hydron once you reach Sedna.",
+        "bullets": [
+          "Practice a Mastery test from the test screen or with Cephalon Simaris at a Relay before attempting qualification.",
+          "Mastery Rank increases access to gear, your standing caps and other account limits. Mod strength and build choices still govern your mission performance."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Warframe Wiki · Mastery Rank",
+        "url": "https://wiki.warframe.com/w/Mastery_Rank"
+      },
+      {
+        "label": "Warframe Wiki · Affinity",
+        "url": "https://wiki.warframe.com/w/Affinity"
+      }
+    ]
+  },
+  {
+    "id": "mission-rewards",
+    "name": "Mission Types · Reward Rotations",
+    "type": "Mechanics",
+    "description": "Translate A, B and C into the exact wave, time or action required for the reward you want.",
+    "sections": [
+      {
+        "title": "Read the drop source before launching",
+        "body": "Open the official drop table and find the item or node. For most standard Survival rotations, A is five and ten minutes, B is fifteen, and C is twenty. The pattern AABC then repeats. Each reward is a roll from the correct pool.",
+        "bullets": [
+          "Standard Defense now pays a reward every three waves. AABC means A at waves 3 and 6, B at 9, and C at 12.",
+          "In Spy missions, finish all three data vaults to access the third reward tier. Learn the vault routes Solo if alarms are a problem.",
+          "Excavation rewards use completed excavators. Keep cells ready and protect each dig until it completes."
+        ]
+      },
+      {
+        "title": "Check mode-specific exceptions",
+        "body": "Arbitrations use AABB followed by continuing C rotations. Disruption’s table depends on the round and how many conduits survived. Bounties and caches may use A/B/C for their own tables, with different meanings than the Survival clock.",
+        "bullets": [
+          "A mob resource or storage drop can arrive independently of the mission reward rotation. Leave once you have your goal and extraction is available.",
+          "Tell an endless squad your target before extraction. After a host leaves, a migration can interrupt the pace."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Mission Rewards",
+        "url": "https://wiki.warframe.com/w/Mission_Rewards"
+      },
+      {
+        "label": "Warframe Wiki · Arbitrations",
+        "url": "https://wiki.warframe.com/w/Arbitrations"
+      },
+      {
+        "label": "Update 38.5 · Defense wave changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      }
+    ]
+  },
+  {
+    "id": "squad-crowd-control",
+    "name": "Squads · Control Crowds and Objectives",
+    "type": "Mechanics",
+    "description": "Control enemy waves, play around Eximus units and coordinate in public squads.",
+    "sections": [
+      {
+        "title": "Keep pressure off the objective",
+        "body": "For Defense and Excavation, use cover, shields or crowd control near the target and handle dangerous enemies first. For Interception, spread to capture points and watch consoles for enemies actively contesting them.",
+        "bullets": [
+          "Keep a tool for Overguard on tougher Eximus units. When Overguard is broken, follow with your usual crowd control.",
+          "In Survival, stay near teammates and in a room with usable approaches. Enemies scattered across the map slow the group’s kills and life support drops.",
+          "Stay near allies when leveling gear so you can benefit from shared Affinity."
+        ]
+      },
+      {
+        "title": "Set the lobby for the job",
+        "body": "Solo is useful for Spy practice and container hunts at your own pace. Public is useful for Fissure reward choices and extra coverage in defense objectives. Use Recruiting Chat for a specific relic, farming target, rotation or endurance length.",
+        "bullets": [
+          "Mark rare resources or medallions if allies have time to collect them. A waypoint and a short chat message help.",
+          "Check reactant before extraction and give slower arrivals time to finish their 10 pickups."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Warframe Wiki · Affinity",
+        "url": "https://wiki.warframe.com/w/Affinity"
+      },
+      {
+        "label": "Warframe Wiki · Eximus and Overguard",
+        "url": "https://wiki.warframe.com/w/Eximus"
+      }
+    ]
+  },
+  {
+    "id": "trade-economy",
+    "name": "Credits, Platinum and Trading",
+    "type": "Mechanics",
+    "description": "Spend limited currencies on durable progression and trade through supported in-game menus.",
+    "sections": [
+      {
+        "title": "Keep crafting affordable",
+        "body": "Use the Market’s blueprint option for Credits where available. Reserve early Platinum for inventory space when lack of slots blocks your next gear build. Let crafting timers finish and claim items when you have room.",
+        "bullets": [
+          "Credits pay for crafting, fusing mods and trading taxes. Use Ceres Dark Sectors early, then the Index or Railjack as unlocked.",
+          "Nightwave credit offerings can save Platinum on select upgrades and Nitain Extract.",
+          "Baro Ki’Teer trades rotating stock for Ducats and Credits. Exchange spare Prime parts at a Relay kiosk after checking whether you need them."
+        ]
+      },
+      {
+        "title": "Trade with a clear item and price",
+        "body": "At the Dojo Trading Post or Maroo’s Bazaar, verify the full item name, variant, quantity, mod rank and offered Platinum before accepting. Warframe Support lists Mastery Rank 2 and TennoGuard 2FA as prerequisites. For cross-platform trades, check the current account and platform requirements.",
+        "bullets": [
+          "Split tradeable Prime parts and sought-after mods from crafting supplies before you plan trades.",
+          "Starter Platinum and certain promotional Platinum cannot be traded."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe New Player Guide",
+        "url": "https://www.warframe.com/en/news/new-player-guide"
+      },
+      {
+        "label": "Warframe Support · Trading FAQ",
+        "url": "https://support.warframe.com/hc/en-us/articles/37999066923533-Trading-FAQ-Safe-Trading-Tips"
+      },
+      {
+        "label": "Digital Extremes · Cross Platform Save",
+        "url": "https://www.warframe.com/en/crossprogression"
+      },
+      {
+        "label": "Warframe Wiki · Credits",
+        "url": "https://wiki.warframe.com/w/Credits"
+      }
+    ]
+  },
+  {
+    "id": "void-relics",
+    "name": "Void Relics, Forma and Prime Parts",
+    "type": "Farming",
+    "description": "Pick the right relic, refine it efficiently and open it in the correct Fissure.",
+    "sections": [
+      {
+        "title": "Farm the relic you need",
+        "body": "Search the Prime part in the official drops. In the Orbiter’s Relic console, inspect that relic’s source and reward rarity before spending time on a node. Hepit in the Void is a fast Lith route. Ukko is a fast mixed Meso and Neo route. Apollo on Lua is an Axi route through Disruption reward tiers.",
+        "bullets": [
+          "Check whether the relic still drops. Prime Resurgence offers rotating vaulted relics for Aya.",
+          "Helene/Hydron-style leveling can gather mixed relics while you work on equipment. Choose a capture when a listed capture pool fits your target."
+        ]
+      },
+      {
+        "title": "Open and refine",
+        "body": "Choose a matching-tier Fissure, equip a relic and collect ten Reactant. Wait for nearby enemies to become Corrupted before clearing them if reactant is running low.",
+        "bullets": [
+          "For a rare part, use Void Traces to make your relic Radiant and recruit a full squad bringing the same radiant relic. For a common part, intact is usually the better starting point.",
+          "For Forma, choose its blueprint when it shows up in the reward screen, then craft it in the Foundry."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Void Relic",
+        "url": "https://wiki.warframe.com/w/Void_Relic"
+      },
+      {
+        "label": "Digital Extremes · Prime Resurgence",
+        "url": "https://www.warframe.com/en/prime-resurgence"
+      }
+    ]
+  },
+  {
+    "id": "credits",
+    "name": "Credits",
+    "type": "Farming",
+    "description": "Stockpile the currency that pays for Foundry jobs, mod fusion and trade taxes.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Gabii or Seimeni on Ceres offer Dark Sector completion payouts. Pick Survival if you can keep life support comfortably above zero, or Defense if you prefer waves."
+      },
+      {
+        "title": "Alternative route",
+        "body": "After reaching Neptune, use the Index. Stake an amount you can afford and bank points before a death. A durable point carrier and one reliable killer make the run smoother."
+      },
+      {
+        "title": "What to watch",
+        "body": "Railjack is a productive later alternative if you also want wreckage, Intrinsics and Endo. For a short session, take whichever route you can clear reliably."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Credits",
+        "url": "https://wiki.warframe.com/w/Credits"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "endo",
+    "name": "Endo",
+    "type": "Farming",
+    "description": "Convert duplicates and Ayatan Sculptures into upgrades, then use endgame reward pools for larger batches.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Run Maroo’s weekly Ayatan hunt at the Bazaar on Mars. Insert Stars into the Sculpture from the Mods console before trading it to Maroo."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Dissolve duplicate Mods after keeping one for your build and anything you plan to trade. Scrapping spare Railjack wreckage also returns Endo."
+      },
+      {
+        "title": "What to watch",
+        "body": "Arbitrations pay Endo and Ayatans as you stay through rewards. Dedicated Sedna Arena groups farm enemy Endo drops, which respond to a Mod Drop Chance Booster. Compare credits on hand before bringing a ten-rank mod to max."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Endo",
+        "url": "https://wiki.warframe.com/w/Endo"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "nitain",
+    "name": "Nitain Extract",
+    "type": "Farming",
+    "description": "Use Nightwave Cred for a direct source of this crafting material.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Open Nightwave Cred Offerings and look for the five-pack of Nitain Extract. Earn Cred by completing enough acts to reach the appropriate track rewards."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Void/Sabotage cache and other secondary sources are low-probability. Use the drop table if you intend to try one while farming another reward."
+      },
+      {
+        "title": "What to watch",
+        "body": "Read the recipes of planned Warframes and weapons before spending the remaining Cred."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Nitain Extract",
+        "url": "https://wiki.warframe.com/w/Nitain_Extract"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "orokin-cells",
+    "name": "Orokin Cells",
+    "type": "Farming",
+    "description": "Farm rare planetary drops used in Prime and regular crafting.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Run Gabii on Ceres if it is your earliest access. On Saturn, use Piscinas for sustained kills or Helene for Defense waves and leveling. Look for Cell Arrays and mark them if you are in a squad."
+      },
+      {
+        "title": "Alternative route",
+        "body": "If you prefer short runs, try an Assassination on an eligible planet or search containers along a short node. Ceres, Saturn and Deimos all have cells in their regional resource pools."
+      },
+      {
+        "title": "What to watch",
+        "body": "Kill and container drops are independent of rotation. Use loot radar or a loot-oriented Warframe if it helps you collect them without slowing extraction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Orokin Cell",
+        "url": "https://wiki.warframe.com/w/Orokin_Cell"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "neurodes",
+    "name": "Neurodes",
+    "type": "Farming",
+    "description": "Find Neuroptic Masses and uncommon enemy drops on early and late planets.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "On Earth try Tikal or run a short mission at your own pace, searching side rooms for Neuroptic Masses. A companion with loot radar makes destructible clusters much easier to spot."
+      },
+      {
+        "title": "Alternative route",
+        "body": "If you can access Deimos, combine Neurodes with Nano Spores in Terrorem or try Lephantis at Magnacidium. Lua and Eris also have Neurodes in their resource pools."
+      },
+      {
+        "title": "What to watch",
+        "body": "Use a loot-focused frame for steady kills or go Solo to search containers without racing the squad."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Neurodes",
+        "url": "https://wiki.warframe.com/w/Neurodes"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "argon",
+    "name": "Argon Crystals",
+    "type": "Farming",
+    "description": "Collect this decaying Void resource when your recipe is nearly ready to start.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Take Hepit in the Void for a fast objective and search side rooms for Argon Pegmatites. Bring loot radar and a crate-breaking ability if available."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Teshub Exterminate or a Void Survival offers more enemies and rooms. Capture works well when you can search methodically between objectives."
+      },
+      {
+        "title": "What to watch",
+        "body": "Gather only what you plan to put into the Foundry soon. Stored Argon decays on the game’s daily timer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Argon Crystal",
+        "url": "https://wiki.warframe.com/w/Argon_Crystal"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "neural-sensors",
+    "name": "Neural Sensors",
+    "type": "Farming",
+    "description": "Run Jupiter missions or a short Assassination for this rare crafting resource.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Play Themisto on Jupiter and check the Alad V fight drops. Break Neural Arrays and containers along the route as well."
+      },
+      {
+        "title": "Alternative route",
+        "body": "For sustained farming, Cameria Survival or Elara on Jupiter lets you collect regional drops while completing other goals such as Hexenon."
+      },
+      {
+        "title": "What to watch",
+        "body": "If the Assassination takes much longer than your nearby regular missions, try a loot-focused run to compare your results."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Neural Sensors",
+        "url": "https://wiki.warframe.com/w/Neural_Sensors"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "tellurium",
+    "name": "Tellurium",
+    "type": "Farming",
+    "description": "Target eligible Archwing or Submersible missions for a rare drop.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Try Ophelia, Uranus. Its Submersible classification allows enemies to drop Tellurium even during ordinary ground combat. It also gives Plastids and Polymer Bundle."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Play an Archwing node such as Salacia on Neptune if you want Archwing Affinity at the same time. Check current Neptune Junction task rewards for an early guaranteed batch if unclaimed."
+      },
+      {
+        "title": "What to watch",
+        "body": "This is a pickup farm. Clear continuously, watch for drops and extract when you have enough."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Tellurium",
+        "url": "https://wiki.warframe.com/w/Tellurium"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "oxium",
+    "name": "Oxium",
+    "type": "Farming",
+    "description": "Kill Oxium Ospreys before their self-destruct charge pays out nothing.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Play a Corpus mission that spawns Oxium Ospreys, such as Io on Jupiter. Focus them at range as soon as you spot them."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Elara on Jupiter is a Survival alternative when you want the same planet’s Neural Sensors or Hexenon. Look specifically for the Oxium variant of Osprey."
+      },
+      {
+        "title": "What to watch",
+        "body": "Use a weapon that reliably bursts them down. Oxium from Ospreys is a pickup, so collect it before moving rooms."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Oxium",
+        "url": "https://wiki.warframe.com/w/Oxium"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "cryotic",
+    "name": "Cryotic",
+    "type": "Farming",
+    "description": "Power Excavators with cells and finish the drills.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Try Everest on Earth for easy levels or Hieracon on Pluto when you also want later rewards. A normal, fully completed Excavator pays 100 Cryotic before applicable modifiers."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Defeat the power-cell carriers and replenish the current drill before starting another unless your squad can reliably defend both."
+      },
+      {
+        "title": "What to watch",
+        "body": "Check the drop table before timing a long run for an additional reward. Cryotic itself accumulates from excavation progress."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Cryotic",
+        "url": "https://wiki.warframe.com/w/Cryotic"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "hexenon",
+    "name": "Hexenon",
+    "type": "Farming",
+    "description": "Farm this Jupiter resource alongside the planet’s other crafting materials.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Try Cameria Survival or Ganymede Disruption. Sustained enemy kills and opened containers give more chances per session than rushing straight to extraction."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Elara is a straightforward Survival alternative when it has the reward loop you want."
+      },
+      {
+        "title": "What to watch",
+        "body": "Keep Hexenon pickups separate from any rotation result you are targeting. In Disruption, defend conduits until the round payout."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Hexenon",
+        "url": "https://wiki.warframe.com/w/Hexenon"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "plastids",
+    "name": "Plastids",
+    "type": "Farming",
+    "description": "Farm on Phobos early, then combine with Cells or Tellurium later.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Start with Zeugma on Phobos or break Plastid Carapaces on accessible Phobos missions."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Piscinas on Saturn pairs Plastids with Orokin Cells. Ophelia on Uranus pairs them with Polymer Bundle and a Tellurium chance."
+      },
+      {
+        "title": "What to watch",
+        "body": "A loot frame helps if your bottleneck is enemy drops. For a small quantity, search containers on an already-unlocked mission."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Plastids",
+        "url": "https://wiki.warframe.com/w/Plastids"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "polymer-bundle",
+    "name": "Polymer Bundle",
+    "type": "Farming",
+    "description": "Get an early supply on Venus or Mercury and farm it in bulk on Uranus.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Use a Venus or Mercury mission to meet a small early recipe requirement. Malva on Venus is an early Survival option."
+      },
+      {
+        "title": "Alternative route",
+        "body": "For larger batches, Ophelia on Uranus offers a sustained farm with other useful regional materials. Assur is another Uranus Survival option."
+      },
+      {
+        "title": "What to watch",
+        "body": "Move through rooms with loot radar or have your squad group up for sustained kills and collect the drops together."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Polymer Bundle",
+        "url": "https://wiki.warframe.com/w/Polymer_Bundle"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "nano-spores",
+    "name": "Nano Spores",
+    "type": "Farming",
+    "description": "Collect bulk crafting supplies from sustained Infested missions.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Use Terrorem or Hyf on Deimos if you already opened the region. Break Spore Cultures and containers between fights."
+      },
+      {
+        "title": "Alternative route",
+        "body": "On Saturn try Piscinas. On Eris, Akkad is a Defense alternative if you want predictable waves."
+      },
+      {
+        "title": "What to watch",
+        "body": "For many recipes, bringing home a batch while farming another desired regional resource saves an extra run."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Nano Spores",
+        "url": "https://wiki.warframe.com/w/Nano_Spores"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "gallium",
+    "name": "Gallium",
+    "type": "Farming",
+    "description": "Find rare resource drops on Mars or Uranus.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Run War on Mars to defeat Lieutenant Lech Kril. Check the boss drop and search for Gallium Deposits in nearby rooms."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Assur on Uranus is a sustained alternative, especially if you need Polymer Bundle and Plastids too."
+      },
+      {
+        "title": "What to watch",
+        "body": "Target the boss when you only need a few and can clear phases quickly. Use the Survival route if you already want the region’s other drops."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Gallium",
+        "url": "https://wiki.warframe.com/w/Gallium"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "morphics",
+    "name": "Morphics",
+    "type": "Farming",
+    "description": "Build a starter supply from Mercury and Mars.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Try Captain Vor at Tolstoj on Mercury or search nearby nodes for Morphics Stabilizers."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Wahiba on Mars is a Survival alternative. Apollodorus on Mercury also gives time to defeat more enemies while looking for pickups."
+      },
+      {
+        "title": "What to watch",
+        "body": "Check planet resources in Navigation before departing. Loot radar helps on a container hunt."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Morphics",
+        "url": "https://wiki.warframe.com/w/Morphics"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "control-modules",
+    "name": "Control Modules",
+    "type": "Farming",
+    "description": "Collect this rare resource most easily in the Void’s connected missions.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Take a Void Survival or Defense and collect enemy drops. Check the planet resource list in Navigation."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Hyena Pack at Psamathe on Neptune and Raptors at Naamah on Europa are boss alternatives if those are closer to your progression."
+      },
+      {
+        "title": "What to watch",
+        "body": "Stack this hunt with Argon when you already need both and are ready to craft."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Control Module",
+        "url": "https://wiki.warframe.com/w/Control_Module"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "starter-commons",
+    "name": "Ferrite, Salvage, Alloy Plate, Rubedo and Circuits",
+    "type": "Farming",
+    "description": "Find bulk materials early without paying Platinum for single resources.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Use Earth or Mercury for Ferrite, Mars for Salvage, Venus or Ceres for Alloy Plate, Earth or Phobos for Rubedo, and Venus or Ceres for Circuits."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Ceres Dark Sectors combine alloy and circuit pickup chances with Credits. Tikal on Earth is an early Ferrite route."
+      },
+      {
+        "title": "What to watch",
+        "body": "Use the resource panel on your unlocked planets to check which materials overlap. Break named resource nodes and keep Vacuum or Fetch equipped if you have it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "aya",
+    "name": "Aya and Prime Resurgence",
+    "type": "Farming",
+    "description": "Find Aya through Void missions or bounties and exchange it for currently rotating relics.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "Check Varzia in Maroo’s Bazaar or the Prime Resurgence interface to see the available relics. Aya exchanges buy relics, which still need to be opened for a reward."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Check the in-game bounty reward preview for Aya, or farm Void mission pools listed in the official drop table. Syndicate relic packs can also give Aya."
+      },
+      {
+        "title": "What to watch",
+        "body": "If a Prime is out of rotation, keep your Aya for a future rotation, trade for the part if eligible or look for teammates who already own its relic."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Prime Resurgence",
+        "url": "https://www.warframe.com/en/prime-resurgence"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "kuva",
+    "name": "Kuva",
+    "type": "Farming",
+    "description": "Gather a supply for Riven rerolls and recipes through the Kuva Fortress and reward vendors.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "After The War Within, find Kuva Siphon and Kuva Flood alerts, or use Taveuni Survival in the Kuva Fortress where you can convert life-support towers into Kuva Harvesters."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Compare vendor offerings from Arbitration Honors, Teshin and other unlocked vendors against the currencies you need for equipment. Some offers have purchase limits."
+      },
+      {
+        "title": "What to watch",
+        "body": "Keep your current Riven roll if the new roll is worse. Read the disposition and weapon variant before committing to a Riven project."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Kuva",
+        "url": "https://wiki.warframe.com/w/Kuva"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ]
+  },
+  {
+    "id": "voidplumes",
+    "name": "Voidplumes",
+    "type": "Farming",
+    "description": "Collect Zariman tokens for The Holdfasts without emptying your rank-up reserves.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "After Angels of the Zariman, open a Zariman bounty whose Voidplume reward matches your goal. Complete the special bounty objective as well as the mission."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Explore side rooms for hidden Voidplumes, use Zarium Accolades at Cephalon Melica kiosks for a Quill, and fight Void Angels for Pinions."
+      },
+      {
+        "title": "What to watch",
+        "body": "Save the rarer Voidplumes for a rank sacrifice or Incarnon project before spending excess for standing."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplume",
+        "url": "https://wiki.warframe.com/w/Voidplume"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "entrati-lanthorn",
+    "name": "Entrati Lanthorn, Necracoil and Stela",
+    "type": "Farming",
+    "description": "Collect uncommon crafting materials in the late Deimos and Zariman missions.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "On the Zariman, run bounties that list Lanthorns and break containers along the way. In the Sanctum, check Netracell completion and Gruzzling drops as repeatable Lanthorn sources."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Run Labs bounties and collect enemy and environment drops for Necracoils and Stela. Look for destructible Murmur Sarcophages for Stela."
+      },
+      {
+        "title": "What to watch",
+        "body": "Keep the materials required for Cavia or Holdfasts rank sacrifices before building multiple recipes. Check bounty rotation and source first."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Entrati Lanthorn",
+        "url": "https://wiki.warframe.com/w/Entrati_Lanthorn"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "lua-thrax-plasm",
+    "name": "Lua Thrax Plasm",
+    "type": "Farming",
+    "description": "Collect early or higher-level Lua Conjunction Survival rewards.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "After opening the relevant Lua nodes, play Yuvarium for an easier Conjunction Survival or Circulus for the higher-level reward pool."
+      },
+      {
+        "title": "Alternative route",
+        "body": "Plasm comes from the mode’s completion intervals and Thrax drops. Check the official table if you are also targeting a Voruna component in a specific rotation."
+      },
+      {
+        "title": "What to watch",
+        "body": "Use Archimedean Yonta to exchange Plasm for eligible items you are missing instead of waiting for repeated rare drops."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Lua Thrax Plasm",
+        "url": "https://wiki.warframe.com/w/Lua_Thrax_Plasm"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "open-world-materials",
+    "name": "Fishing, Mining, Conservation and Regional Tokens",
+    "type": "Farming",
+    "description": "Collect the materials used by Cetus, Fortuna and Necralisk without spending away rank requirements.",
+    "sections": [
+      {
+        "title": "Where to start",
+        "body": "For ores and gems, equip a Cutter or Sunpoint Plasma Drill and follow deposit cues. Buy individual refining blueprints where your recipe requires a processed material."
+      },
+      {
+        "title": "Alternative route",
+        "body": "For fish, equip the local spear and check the location, weather or cycle, and bait required for the species. Have the vendor cut spare catches for components after reserving rank requirements."
+      },
+      {
+        "title": "What to watch",
+        "body": "For tags, use the local Tranq Rifle and check the named species or subspecies. For Deimos standing, run Mother bounties, then exchange surplus tokens with Grandmother."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Resources",
+        "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "relay-syndicates",
+    "name": "Relay Syndicates · Pledges and Ranks",
+    "type": "Syndicates",
+    "description": "Make progress with the six Relay factions while playing your normal missions.",
+    "sections": [
+      {
+        "title": "Pledge at Mastery Rank 3",
+        "body": "Use the Syndicate console to the left of Navigation. Inspect each faction’s offerings and relationship panel, then pledge to one. Some earned Affinity becomes standing, with gains for your ally and losses among opponents.",
+        "bullets": [
+          "At Rank 1, daily Syndicate missions appear. Explore them for medallions and redeem them at the matching Relay room.",
+          "Each rank requires standing and a first-time sacrifice. Look at the next rank’s items before spending standing on other wares.",
+          "Buy the specific augment you want or trade for it where eligible. That keeps you from switching pledges just for one mod."
+        ]
+      },
+      {
+        "title": "Managing standing",
+        "body": "Check each faction’s Rank and daily cap in the terminal. Rotate pledges only after reading the downstream relationship effects. Your equipment’s Syndicate Sigil is cosmetic under the pledge system.",
+        "bullets": [
+          "Two negative ranks can require recovery sacrifices. Opposed factions may send a Death Squad into your mission.",
+          "Faction Syndicate standing and local hub Syndicate standing use different acquisition methods.",
+          "Pledged standing gives 50% to your allied faction and costs 50% with the opposed faction and 100% with its enemy. View the relationship panel before switching."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · Syndicate",
+        "url": "https://wiki.warframe.com/w/Syndicate"
+      }
+    ]
+  },
+  {
+    "id": "ostron",
+    "name": "Ostron · Cetus",
+    "type": "Syndicates",
+    "description": "Cetus standing unlocks Plains equipment, Zaw parts and access to higher-tier local wares.",
+    "sections": [
+      {
+        "title": "Earn standing in the Plains",
+        "body": "Run Konzu’s bounties, turn in fish or gems to the appropriate local vendor, or complete conservation captures. Read bounty stages first so you can combine them with other Plains goals.",
+        "bullets": [
+          "Save fish parts and refined gems that appear in your next sacrifice. Buy fishing tools or refining blueprints when your recipe needs them.",
+          "For Zaws, inspect Hok’s parts and gilding requirements before committing to a build."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Wiki · Ostron",
+        "url": "https://wiki.warframe.com/w/Ostron"
+      }
+    ]
+  },
+  {
+    "id": "quills",
+    "name": "The Quills · Cetus",
+    "type": "Syndicates",
+    "description": "Start Amp progression with core turn-ins at the Quills’ room.",
+    "sections": [
+      {
+        "title": "Claim your first Amp",
+        "body": "After The War Within, check the Quills’ invitation and enter their room in Cetus as directed. The first visit can give you the Mote Amp. Improve it with a crafted Amp as you unlock parts.",
+        "bullets": [
+          "Trade spare Sentient Cores for standing and retain the ones listed for your next sacrifice.",
+          "Use Plains night cycles if you are gathering Cores from Vomvalysts or organizing Eidolon hunts."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Warframe Wiki · The Quills",
+        "url": "https://wiki.warframe.com/w/The_Quills"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "solaris-united",
+    "name": "Solaris United · Fortuna",
+    "type": "Syndicates",
+    "description": "Build an Orb Vallis standing loop and reserve your Debt-Bonds for promotion.",
+    "sections": [
+      {
+        "title": "Complete Vox Solaris",
+        "body": "Run Eudico’s bounties to earn standing and check their reward preview for the Debt-Bond tier you need. Visit Ticker for rotating debt offers paid with Credits and materials.",
+        "bullets": [
+          "Stock the next rank’s Debt-Bonds first. Trade excess or use conservation, fishing and mining turn-ins for daily standing.",
+          "Rank 5, Old Mate, opens the standard Profit-Taker Heist path. It also opens late local equipment purchases."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Wiki · Solaris United",
+        "url": "https://wiki.warframe.com/w/Solaris_United"
+      }
+    ]
+  },
+  {
+    "id": "vox-solaris",
+    "name": "Vox Solaris · Little Duck",
+    "type": "Syndicates",
+    "description": "Progress a separate Fortuna Syndicate for Amp parts, Arcanes and higher-tier items.",
+    "sections": [
+      {
+        "title": "Start with rewards you can repeat",
+        "body": "Speak to Little Duck using the required character mode after the relevant quests. Redeem Toroids or other eligible items for standing and check which systems each rank requires.",
+        "bullets": [
+          "For basic Toroids, Corpus facility farms in the Vallis are useful. Check the official table for the boss-specific Toroids and which Heist phase drops a requested component.",
+          "Solaris United ranks govern access to some Heists. Advance that standing loop alongside your Vox Solaris targets."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Wiki · Vox Solaris (Syndicate)",
+        "url": "https://wiki.warframe.com/w/Vox_Solaris_(Syndicate)"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "ventkids",
+    "name": "Ventkids · K-Drive",
+    "type": "Syndicates",
+    "description": "Advance K-Drive gear through Fortuna’s trick and race standing loop.",
+    "sections": [
+      {
+        "title": "Start with races",
+        "body": "Enter Orb Vallis with K-Drive access and look for active races or use terrain to chain tricks. Repeating a short route you can finish cleanly makes a good standing session.",
+        "bullets": [
+          "Spend early standing on a complete modular board setup if that is your goal. Save higher-rank standing for the specific K-Drive mods and parts you want.",
+          "Waverider asks for specific maneuvers. Read each page goal and practice that maneuver away from enemy traffic."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Standing",
+        "url": "https://wiki.warframe.com/w/Standing"
+      },
+      {
+        "label": "Warframe Wiki · Ventkids",
+        "url": "https://wiki.warframe.com/w/Ventkids"
+      }
+    ]
+  },
+  {
+    "id": "entrati",
+    "name": "Entrati · Deimos",
+    "type": "Syndicates",
+    "description": "Use Mother Tokens and targeted conservation or fishing to climb the Necralisk ranks.",
+    "sections": [
+      {
+        "title": "Turn in only what you need",
+        "body": "Run Mother bounties in Cambion Drift and exchange tokens with Grandmother up to your cap. Check the next rank’s sacrifice first, since several ranks ask for a mix of specific tags, tokens and blueprints.",
+        "bullets": [
+          "Rank 3, Associate, unlocks Son’s Helminth Segment blueprint at Mastery Rank 8. It is a useful stopping point if subsuming abilities is your goal.",
+          "Do the local fishing or conservation when the next rank calls for it. Keep surplus materials for future crafting."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 41 · The Old Peace",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entrati",
+        "url": "https://wiki.warframe.com/w/Entrati"
+      },
+      {
+        "label": "Warframe Wiki · Helminth",
+        "url": "https://wiki.warframe.com/w/Helminth"
+      }
+    ]
+  },
+  {
+    "id": "necraloid",
+    "name": "Necraloid · Isolation Vaults",
+    "type": "Syndicates",
+    "description": "Earn Necraloid standing and groundwork for owning a Necramech.",
+    "sections": [
+      {
+        "title": "Run Isolation Vaults",
+        "body": "After the appropriate Deimos and story unlocks, speak to Loid in the Necralisk through the side entrance in the required character mode. Complete Isolation Vault bounties and collect Orokin Matrices from their Necramechs.",
+        "bullets": [
+          "Trade the right matrices to Loid for standing and preserve what the next sacrifice asks for.",
+          "Read Foundry requirements for damaged components and refined materials before targeting a complete Voidrig build. The New War supplies a loaner if you do the quest first."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Preparing for Techrot Encore",
+        "url": "https://www.warframe.com/en/news/how-to-get-ready-for-techrot-encore"
+      },
+      {
+        "label": "Warframe Wiki · Necraloid",
+        "url": "https://wiki.warframe.com/w/Necraloid"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "holdfasts",
+    "name": "The Holdfasts · Zariman",
+    "type": "Syndicates",
+    "description": "Rank through Zariman bounties and Voidplumes to build Incarnon weapons and access higher-tier wares.",
+    "sections": [
+      {
+        "title": "Establish a Voidplume reserve",
+        "body": "After Angels of the Zariman, run Quinn’s bounties and make time to find environmental plumes. Trade extras for standing with Yonta and retain Pinions, Crests and other sacrifices for later ranks.",
+        "bullets": [
+          "Cavalero handles Incarnon weapons and adapters. Read each blueprint and evolution task before farming another model.",
+          "If a bounty requests an Angel kill, plan around that mechanic and coordinate with the squad before extraction."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ]
+  },
+  {
+    "id": "cavia",
+    "name": "Cavia · Sanctum Anatomica",
+    "type": "Syndicates",
+    "description": "Rank the Sanctum for Labs vendors, melee Arcanes and Deep Archimedea.",
+    "sections": [
+      {
+        "title": "Run bounties and collect Voca",
+        "body": "After Whispers in the Walls, use Fibonacci’s bounties and pick up Shrill, Bellow and Echo Voca in the Labs. Trade spares to Loid. Keep the next sacrifice’s Voca and Lab resources in reserve.",
+        "bullets": [
+          "Netracells and Deep Archimedea can also give Cavia standing. At Rank 5, Illuminate, check the required completed Netracell to open Deep Archimedea.",
+          "Plan Necracoil, Stela and Entrati Lanthorn around both rank sacrifices and crafting."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Warframe Wiki · Cavia",
+        "url": "https://wiki.warframe.com/w/Cavia"
+      },
+      {
+        "label": "Digital Extremes · Deep Archimedea overview",
+        "url": "https://www.warframe.com/en/news/header-devstream-177-overview"
+      }
+    ]
+  },
+  {
+    "id": "hex",
+    "name": "The Hex · Höllvania",
+    "type": "Syndicates",
+    "description": "Build Hex standing for 1999 vendor gear and Temporal Archimedea.",
+    "sections": [
+      {
+        "title": "Combine bounties and pickups",
+        "body": "After The Hex, take Höllvania bounties, look for Syndicate treasures and trade eligible ones with Leticia. Reserve the requested rank-up items before trading them away.",
+        "bullets": [
+          "Reach Liked with all six original members to trigger The Hex Finale and open Rank 4. Use daily KIM conversations, gifts or the relevant bounties alongside regular standing.",
+          "Rank 5, Pizza Party, opens Temporal Archimedea. Talk to Kaya and plan your shared Search Pulses before spending them on other activities."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Update 38.5 · Techrot Encore",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Warframe Wiki · The Hex",
+        "url": "https://wiki.warframe.com/w/The_Hex_%28Syndicate%29"
+      },
+      {
+        "label": "Digital Extremes · Seeking The Hex",
+        "url": "https://www.warframe.com/en/news/seeking-the-hex"
+      }
+    ]
+  },
+  {
+    "id": "simaris",
+    "name": "Cephalon Simaris · Synthesis",
+    "type": "Syndicates",
+    "description": "Earn standing for useful scanner widgets, the Simulacrum and select quest rewards.",
+    "sections": [
+      {
+        "title": "Scan actively",
+        "body": "Buy Synthesis Scanners and equip them in the Gear Wheel. Simaris gives a daily Synthesis assignment. Track its targets and scan the highlighted points.",
+        "bullets": [
+          "A stealth scan loop can build standing reliably when you want a full session devoted to Simaris.",
+          "If the next step is lots of scanning, consider the Sol-Battery Widget so your Synthesis Scanners no longer use charges. The Simulacrum Access Key opens the Relay testing room."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Wiki · Cephalon Simaris",
+        "url": "https://wiki.warframe.com/w/Cephalon_Simaris"
+      }
+    ]
+  },
+  {
+    "id": "kahl-garrison",
+    "name": "Kahl’s Garrison · Break Narmer",
+    "type": "Syndicates",
+    "description": "Unlock a weekly Stock loop through Veilbreaker.",
+    "sections": [
+      {
+        "title": "Complete a weekly mission",
+        "body": "Finish Veilbreaker after The New War and visit Kahl at the camp. Break Narmer missions advance the Garrison through weekly completions, with challenge objectives that contribute Stock.",
+        "bullets": [
+          "Inspect this week’s prerequisites before committing to the run. Mark progression using the Garrison rank screen.",
+          "Chipper’s catalog includes Archon Mods and other gear, with purchase requirements shown in-game."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Warframe Wiki · Kahl's Garrison",
+        "url": "https://wiki.warframe.com/w/Kahl%27s_Garrison"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "operational-syndicates",
+    "name": "Operational Syndicates · Other Progression Tracks",
+    "type": "Syndicates",
+    "description": "Find local reward tracks outside regular Relay pledges.",
+    "sections": [
+      {
+        "title": "Open each system from its own hub",
+        "body": "The Ostron, Solaris United, Entrati, Holdfasts, Cavia and Hex operate their own loops. Other tracks include Conclave for supported competitive activities, Nightwave’s act-based rewards, and the Vallis Undermind’s Nightcap mushroom research.",
+        "bullets": [
+          "Visit the relevant vendor or activity panel and read what actually advances its rank. Completion, standing, research and reward-track progress may be separate.",
+          "Keep one local track active alongside the quest path to avoid a long list of daily chores."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Update 40 · The Teacher and new player changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Standing",
+        "url": "https://wiki.warframe.com/w/Standing"
+      }
+    ]
+  },
+  {
+    "id": "steel-meridian",
+    "name": "Steel Meridian · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and Steel Meridian gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to Steel Meridian helps Red Veil. It reduces standing with New Loka at 50% and The Perrin Sequence at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Vaykor Hek or Vaykor Marelok. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · Steel Meridian",
+        "url": "https://wiki.warframe.com/w/Steel_Meridian"
+      }
+    ]
+  },
+  {
+    "id": "arbiters-hexis",
+    "name": "Arbiters of Hexis · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and Arbiters of Hexis gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to Arbiters of Hexis helps Cephalon Suda. It reduces standing with The Perrin Sequence at 50% and Red Veil at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Telos Boltor or Telos Akbolto. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · Arbiters of Hexis",
+        "url": "https://wiki.warframe.com/w/Arbiters_of_Hexis"
+      }
+    ]
+  },
+  {
+    "id": "cephalon-suda",
+    "name": "Cephalon Suda · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and Cephalon Suda gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to Cephalon Suda helps Arbiters of Hexis. It reduces standing with Red Veil at 50% and New Loka at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Synoid Simulor or Synoid Gammacor. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · Cephalon Suda",
+        "url": "https://wiki.warframe.com/w/Cephalon_Suda"
+      }
+    ]
+  },
+  {
+    "id": "perrin-sequence",
+    "name": "The Perrin Sequence · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and The Perrin Sequence gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to The Perrin Sequence helps New Loka. It reduces standing with Arbiters of Hexis at 50% and Steel Meridian at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Secura Penta or Secura Dual Cestra. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · The Perrin Sequence",
+        "url": "https://wiki.warframe.com/w/The_Perrin_Sequence"
+      }
+    ]
+  },
+  {
+    "id": "red-veil",
+    "name": "Red Veil · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and Red Veil gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to Red Veil helps Steel Meridian. It reduces standing with Cephalon Suda at 50% and Arbiters of Hexis at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Rakta Cernos or Rakta Ballistica. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · Red Veil",
+        "url": "https://wiki.warframe.com/w/Red_Veil"
+      }
+    ]
+  },
+  {
+    "id": "new-loka",
+    "name": "New Loka · Relay Syndicate",
+    "type": "Syndicates",
+    "description": "Pledge for faction augments, relic packs and New Loka gear.",
+    "sections": [
+      {
+        "title": "Standing and allies",
+        "body": "A pledge to New Loka helps The Perrin Sequence. It reduces standing with Steel Meridian at 50% and Cephalon Suda at 100%. Check existing faction ranks before changing a pledge.",
+        "bullets": [
+          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
+          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+        ]
+      },
+      {
+        "title": "Reward goals",
+        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Sancti Tigris or Sancti Castanas. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Syndicates Guide",
+        "url": "https://www.warframe.com/en/news/warframe-syndicates-guide"
+      },
+      {
+        "label": "Warframe Support · Syndicates",
+        "url": "https://support.warframe.com/hc/en-us/articles/38802406697229-Syndicates"
+      },
+      {
+        "label": "Warframe Wiki · New Loka",
+        "url": "https://wiki.warframe.com/w/New_Loka"
+      }
+    ]
+  },
+  {
+    "id": "arbitrations",
+    "name": "Arbitrations · Vitus Essence and Galvanized Mods",
+    "type": "Endgame",
+    "description": "Turn the Eris Junction unlock into a bridge to tougher missions.",
+    "sections": [
+      {
+        "title": "Open the mode",
+        "body": "Complete the Pluto-to-Eris Junction. Open the active Arbitration from Navigation. The mode is more punishing than standard endless missions, so take a durable loadout and test it in regular play first.",
+        "bullets": [
+          "Kill Arbitration Shield Drones so linked enemies lose their protection. Bring a weapon that can track small moving targets.",
+          "Collect Vitus Essence and visit Arbitration Honors at the Arbiters’ Relay room. A Galvanized multishot mod for your main gun is a practical first target.",
+          "The reward pattern is AABB then recurring C. Use the active mode’s interval to calculate the time and stay only while your squad can hold it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Arbitrations",
+        "url": "https://wiki.warframe.com/w/Arbitrations"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "steel-path",
+    "name": "Steel Path · Incursions, Acolytes and Essence",
+    "type": "Endgame",
+    "description": "Unlock harder Star Chart missions and build up Steel Path rewards.",
+    "sections": [
+      {
+        "title": "Finish the required Star Chart nodes",
+        "body": "Clear the connected normal Star Chart nodes accessible before The New War that count toward Steel Path, then speak with Teshin at a Relay. If you are stuck, check remaining nodes via the in-game completion prompts or the Arbitration representative.",
+        "bullets": [
+          "Start with an Incursion in a mission type you know. You can collect Steel Essence while learning how much damage and survivability your build needs.",
+          "When an Acolyte arrives, pay attention to its attacks and collect the Arcane and Steel Essence drops before extraction."
+        ]
+      },
+      {
+        "title": "Tune for one failure at a time",
+        "body": "Kill an ordinary group, handle an Eximus and keep the mission objective intact. Improve the most obvious failure first with a weapon upgrade, better element, crowd control or a repeatable defensive loop.",
+        "bullets": [
+          "Use Steel Essence with Teshin. Check his current wares and planned Arcane Adapter needs before spending it on a rotating purchase."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · The Steel Path",
+        "url": "https://wiki.warframe.com/w/The_Steel_Path"
+      },
+      {
+        "label": "Update 38.5 · Techrot Encore",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Hotfix 38.5.3 · Steel Path node requirements",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-3"
+      }
+    ]
+  },
+  {
+    "id": "duviri-circuit",
+    "name": "Duviri and the Circuit",
+    "type": "Endgame",
+    "description": "Choose a weekly Circuit path or collect Duviri materials for Incarnon Genesis.",
+    "sections": [
+      {
+        "title": "Choose the content for your goal",
+        "body": "The Duviri Paradox unlocks Duviri’s activities. The Circuit takes you through chained Undercroft objectives with rotating loadout choices. Normal Circuit weekly tracks can reward regular Warframe blueprints and components.",
+        "bullets": [
+          "The Duviri Experience includes side objectives. Lone Story focuses on the main sequence. Check the preview if you need Pathos Clamps or a particular Spiral.",
+          "Select your weekly Circuit track before launch and check the points left until your target. Decrees improve your loadout during the run."
+        ]
+      },
+      {
+        "title": "Build around the weekly offering",
+        "body": "Steel Path Circuit adds Incarnon Genesis reward tracks after the relevant Steel Path and Duviri requirements. Read the eligibility prompt, then choose the paths that contain the adapters you want.",
+        "bullets": [
+          "Cavalero installs adapters into an eligible weapon with the listed materials. Pathos Clamps and other Duviri resources can come from activities outside the Circuit itself."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Quest Guide · The Duviri Paradox",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-duviri-paradox"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · The Circuit",
+        "url": "https://wiki.warframe.com/w/The_Circuit"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "archon-hunts",
+    "name": "Sorties, Archon Hunts and Archon Shards",
+    "type": "Endgame",
+    "description": "Pick a daily or weekly challenge and use its reward economy to upgrade a core loadout.",
+    "sections": [
+      {
+        "title": "Daily and weekly objectives",
+        "body": "The War Within opens Sorties. Check all three modifiers or mission rules before setting your loadout. After Veilbreaker, Archon Hunts offer a weekly three-mission sequence and an Archon Shard for completing it.",
+        "bullets": [
+          "For a weekly hunt, plan for limited revives and a long boss encounter. Stay close to allies when someone needs help.",
+          "The Helminth Archon Shard Segment is used to install shards. The Coalescent segment enables additional fusion options.",
+          "Netracells and Archimedea can add other chances at Shards. Check the currently offered reward track and shared Search Pulses."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Quest Guide · The War Within",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-war-within"
+      },
+      {
+        "label": "Update 32 · Veilbreaker",
+        "url": "https://www.warframe.com/en/patch-notes/pc/32-0-0"
+      },
+      {
+        "label": "Update 38.5 · Techrot Encore",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Update 44 · Iceblade of Narin",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "netracells-archimedea",
+    "name": "Netracells, Deep and Temporal Archimedea",
+    "type": "Endgame",
+    "description": "Plan the five shared weekly Search Pulses and select the reward tiers you can clear.",
+    "sections": [
+      {
+        "title": "Use a weekly plan",
+        "body": "After Whispers in the Walls, Netracells provide access to weekly reward caches. Deep Archimedea opens at Cavia Rank 5 after the Netracell prerequisite. Temporal Archimedea opens after The Hex at Hex Rank 5.",
+        "bullets": [
+          "Deep and Temporal each use two Search Pulses to unlock their weekly run. Netracell reward searches draw from the same weekly supply.",
+          "Preview each loadout parameter, personal modifier and reward threshold. Bring a favorite item if the available reward points still reach the target you care about."
+        ]
+      },
+      {
+        "title": "Play for a full clear",
+        "body": "Both Archimedea tracks chain three missions without an intervening loadout change. Choose a build that covers the hardest objective, then use any free slots for reliable squad utility.",
+        "bullets": [
+          "The Iceblade update adjusted the Archimedea modifier pools and reward interface. Review current menus before relying on older build advice."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Deep Archimedea overview",
+        "url": "https://www.warframe.com/en/news/header-devstream-177-overview"
+      },
+      {
+        "label": "Update 38.5 · Techrot Encore",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Update 44 · Iceblade of Narin",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Netracells",
+        "url": "https://wiki.warframe.com/w/Netracells"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "helminth",
+    "name": "Helminth · Subsume and Archon Upgrades",
+    "type": "Endgame",
+    "description": "Open ability infusion from Deimos and plan which frames and resources to keep.",
+    "sections": [
+      {
+        "title": "Unlock with the Entrati",
+        "body": "Reach Entrati Rank 3 and Mastery Rank 8, then buy and craft Son’s Helminth Segment. Eligible non-Prime Warframes can be consumed to learn their designated ability.",
+        "bullets": [
+          "Master the frame first. Use a spare copy if you still want to play that frame or keep its investment.",
+          "Select the configuration that should get the infused ability. Check whether the ability has Helminth-specific restrictions.",
+          "Keep feeds varied and protect resources earmarked for crafting. Separate segments enable Archon Shards and fusion as you progress."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Helminth",
+        "url": "https://wiki.warframe.com/w/Helminth"
+      },
+      {
+        "label": "Update 41 · The Old Peace",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Update 32 · Veilbreaker",
+        "url": "https://www.warframe.com/en/patch-notes/pc/32-0-0"
+      }
+    ]
+  },
+  {
+    "id": "railjack",
+    "name": "Railjack · The First Personal Ship",
+    "type": "Endgame",
+    "description": "Get your Railjack working for story progression and later Proxima missions.",
+    "sections": [
+      {
+        "title": "Build and activate the ship",
+        "body": "Complete Rising Tide and its final activation instructions, then practice in a low-level Earth Proxima node. Navigation on the Railjack launches Empyrean missions.",
+        "bullets": [
+          "Assign or recruit crew when Command Intrinsics unlock those slots. An Engineer is useful for solo repairs.",
+          "Watch ship hazards and resupply needs. Learn the Omni repair tool before taking on a multi-objective mission.",
+          "Scrap unwanted wreckage after comparing it with equipped gear. The scrapped gear returns Endo."
+        ]
+      },
+      {
+        "title": "Railjack and the story",
+        "body": "The New War can supply a loaner Railjack. Rising Tide gives you a permanent personal ship. Later quests such as Jade Shadows: Constellations open more Proxima nodes, with certain missions supplying their own ship."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Quest Guide · The New War",
+        "url": "https://www.warframe.com/en/guides/quest-guide/the-new-war"
+      },
+      {
+        "label": "Official Warframe Quest Guides",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Update 43 · Jade Shadows: Constellations",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Empyrean",
+        "url": "https://wiki.warframe.com/w/Empyrean"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "lich-sisters-coda",
+    "name": "Adversaries · Liches, Sisters and Coda",
+    "type": "Endgame",
+    "description": "Choose an adversary only when you are ready to run its full hunt.",
+    "sections": [
+      {
+        "title": "Match your adversary to your goal",
+        "body": "Kuva Liches and Sisters of Parvos have their own creation conditions and reward pools. Check the offered weapon name before choosing to create the adversary. Technocyte Coda are tied to the 1999 Techrot Encore path.",
+        "bullets": [
+          "Liches and Sisters use Requiem Mods. Gain Murmurs from their minions to reveal the required mods, test the sequence, then complete the final Railjack confrontation.",
+          "Technocyte Coda use the 1999 antivirus system. Follow the current bounty and concert instructions in Höllvania.",
+          "Inspect the Vanquish and Convert outcomes before choosing. For a Lich or Sister weapon, choose Vanquish."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 38.5 · Techrot Encore",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Warframe Wiki · Kuva Lich",
+        "url": "https://wiki.warframe.com/w/Kuva_Lich"
+      },
+      {
+        "label": "Warframe Wiki · Sisters of Parvos",
+        "url": "https://wiki.warframe.com/w/Sisters_of_Parvos"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "zariman-incarnons",
+    "name": "Incarnon Weapons and Cavalero",
+    "type": "Endgame",
+    "description": "Forge an Incarnon progression plan after reaching the Zariman.",
+    "sections": [
+      {
+        "title": "Choose between native weapons and adapters",
+        "body": "Earn Holdfasts standing and check Cavalero’s Incarnon blueprints. Native Incarnon weapons have listed crafting costs and evolution challenges. Circuit Incarnon Genesis adapters are applied to eligible weapon families.",
+        "bullets": [
+          "Pick one weapon variant you plan to keep and level it before committing upgrades. Read the stats of the selected evolutions in the Arsenal or Cavalero menu.",
+          "Follow the currently selected evolution challenge and complete the mission. Then return to allocate the evolution before working on its successor."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      },
+      {
+        "label": "Update 39 · Junction, Arbitration and Railjack changes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      }
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "current-late-game",
+    "name": "The Old Peace and Iceblade of Narin",
+    "type": "Endgame",
+    "description": "Pick a late-game reward goal through Descendia, Perita or the Zariman’s current side path.",
+    "sections": [
+      {
+        "title": "After The Old Peace",
+        "body": "Open Descendia and Perita Rebellion from the newly available destinations. Inspect the mode’s reward preview and vendor inventory. Choose a currency-and-purchase goal alongside any direct drop you want.",
+        "bullets": [
+          "Focus expansion from The Old Peace gives a later progression target once your main school is developed.",
+          "If you’re aiming at the upcoming Tau story, the permanent Prologue to Tau is the quest that matters after completing The Hex and The Old Peace."
+        ]
+      },
+      {
+        "title": "Access the Iceblade loop",
+        "body": "Complete Angels of the Zariman and Whispers in the Walls to reach Yuvan’s Peak on Earth. Speak to Cephalon Melica, farm Entropic Eximus on the Zariman, and exchange Entropic Kuva for Narin and her signature weapon blueprints. Zariman mission rewards can also drop Narin parts.",
+        "bullets": [
+          "For The Icebind, check the Cryobell and squad restrictions at Yuvan’s Peak. The mode launched with six-player premade squads, no duplicate Warframes, and a weekly set of rewarded runs."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Update 41 · The Old Peace",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Update 44 · Iceblade of Narin",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Update 44.1 · The Icebind",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-1-0"
+      },
+      {
+        "label": "Warframe Quest Guide · Prologue to Tau",
+        "url": "https://www.warframe.com/en/guides/quest-guide/prologue-to-tau"
+      }
+    ],
+    "spoiler": true
+  }
+]
