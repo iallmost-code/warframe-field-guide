@@ -18,3 +18,5 @@ Use the Offline database page to store the catalog, guides, drop tables and pric
 ## Sources
 
 Digital Extremes owns the Warframe name and imagery. The overview uses the [official Excalibur artwork](https://www.warframe.com/en/game/warframes/excalibur). Catalog artwork is attributed in entries to the [WFCD Warframe Items archive](https://github.com/WFCD/warframe-items). The app uses [Digital Extremes' published PC drop tables](https://www.warframe.com/droptables), the [WarframeStat.us API](https://docs.warframestat.us/) and the [Warframe.market public API](https://docs.warframe.market/docs/api/overview/).
+
+Theme palettes reference the original in-game Dark Lotus, Vitruvian, and Pom-2 previews. The selector uses the three original [in-game theme icons archived by the Warframe Wiki](https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes).

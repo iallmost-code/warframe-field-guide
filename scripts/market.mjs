@@ -8,6 +8,13 @@ const headers = { 'User-Agent': client, Language: 'en', Platform: 'pc', 'Crosspl
 const api = 'https://api.warframe.market/v2';
 const oldLocal = await readFile(url, 'utf8').then(JSON.parse).catch(() => ({}));
 const oldRemote = previousUrl ? await fetch(previousUrl, { signal: AbortSignal.timeout(8000) }).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {};
+if (process.argv.includes('--keep-published')) {
+  if (Array.isArray(oldRemote.items) && oldRemote.items.length && Date.parse(oldRemote.updatedAt) > Date.parse(oldLocal.updatedAt)) {
+    await writeFile(url, JSON.stringify(oldRemote));
+    console.log(`Preserved the published market snapshot from ${oldRemote.updatedAt}.`);
+  }
+  process.exit(0);
+}
 const previous = new Map([...(oldLocal.items ?? []), ...(oldRemote.items ?? [])].map(item => [item.slug, item]));
 const fetchedAt = new Date().toISOString();
 let lastCall = 0;

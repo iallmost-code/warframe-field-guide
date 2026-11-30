@@ -37,6 +37,11 @@ jobs:
         env:
           PREVIOUS_MARKET_URL: ${{ steps.pages.outputs.base_url }}/data/market.json
         run: npm run market
+      - name: Preserve price history on app updates
+        if: github.event_name == 'push'
+        env:
+          PREVIOUS_MARKET_URL: ${{ steps.pages.outputs.base_url }}/data/market.json
+        run: node scripts/market.mjs --keep-published
       - name: Refresh the bundled world-state snapshot
         continue-on-error: true
         run: node scripts/world.mjs

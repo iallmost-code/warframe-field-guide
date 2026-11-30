@@ -70,7 +70,7 @@ function cover() {
       <a class="home-tile" href="#mastery"><strong>Mastery tracker</strong><span>Mark gear as owned, leveled or mastered.</span></a>
       <a class="home-tile" href="#live"><strong>World state</strong><span>Check active fissures, rotations and alerts.</span></a>
     </div>
-    <p class="footnote">Independent Warframe fan guide. Excalibur image © Digital Extremes. ${link('https://www.warframe.com/en/game/warframes/excalibur', 'Artwork source')}</p>`;
+    <p class="footnote">Independent Warframe fan guide. Artwork © Digital Extremes. ${link('https://www.warframe.com/en/game/warframes/excalibur', 'Excalibur artwork')} · ${link('https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes', 'In-game themes')}</p>`;
 }
 
 function catalogEntries(data) {
@@ -409,9 +409,14 @@ async function route() {
 
 theme.value = localRead('wf-guide-theme', 'lotus');
 if (!theme.value) theme.value = 'lotus';
-document.documentElement.dataset.theme = theme.value;
-theme.addEventListener('change', () => {
+const themeIcons = { lotus: 'DarkLotusTheme.png', vitruvian: 'VitruvianTheme.png', pom: 'POM-2Theme.png' };
+function applyTheme() {
   document.documentElement.dataset.theme = theme.value;
+  document.querySelector('#theme-icon').src = './assets/' + themeIcons[theme.value];
+}
+applyTheme();
+theme.addEventListener('change', () => {
+  applyTheme();
   localWrite('wf-guide-theme', theme.value);
 });
 document.querySelector('#global-form').addEventListener('submit', event => {
