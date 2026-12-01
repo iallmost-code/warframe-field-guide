@@ -2,7 +2,11 @@ import { worldCycles } from './cycles.mjs?v=1';
 import { normalize, timeLeft } from './core.mjs?v=3';
 import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 
+// Warframe's own world state, translated by the Worker in worker/world-state (it adds the CORS header browsers need).
+// Empty until the Worker is deployed; the page then goes straight to WarframeStat.us.
+const workerSource = '';
 const worldSource = 'https://api.warframestat.us/pc';
+const staleAfter = 10 * 60000;
 const marketSource = 'https://warframe.market/items/';
 const date = value => {
   const result = new Date(value);
@@ -31,11 +35,25 @@ function splitActive(rows) {
   return activeWorldEntries(rows);
 }
 
+// Of the responses we have, the one with the newest timestamp wins. On a tie the earlier entry (the preferred source) wins.
+export function freshestWorld(candidates) {
+  return candidates.filter(entry => entry?.data && Number.isFinite(Date.parse(entry.data.timestamp)))
+    .sort((a, b) => Date.parse(b.data.timestamp) - Date.parse(a.data.timestamp))[0];
+}
+
+async function fetchWorld(url) {
+  const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(11500) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const result = await response.json();
+  if (!Number.isFinite(Date.parse(result.timestamp))) throw new Error('Missing response timestamp');
+  return result;
+}
+
 const cycleName = state => state ? state.charAt(0).toUpperCase() + state.slice(1) : '';
 
 function cycleLine(cycle) {
-  if (cycle.pending) return `<strong>${escape(cycle.label)}</strong> · Waiting for WarframeStat.us to update`;
-  return `<strong>${escape(cycle.label)}</strong> · ${escape(cycleName(cycle.state))} · <span data-cycle-expiry="${escape(cycle.expiry)}">${timed(cycle.expiry)}</span>${cycle.projected ? ' <span class="muted" title="WarframeStat.us is behind, so this is worked out from the cycle\'s fixed length.">(estimated)</span>' : ''}`;
+  if (cycle.pending) return `<strong>${escape(cycle.label)}</strong> · Waiting for a world-state update`;
+  return `<strong>${escape(cycle.label)}</strong> · ${escape(cycleName(cycle.state))} · <span data-cycle-expiry="${escape(cycle.expiry)}">${timed(cycle.expiry)}</span>${cycle.projected ? ' <span class="muted" title="The world-state feed is behind, so this is worked out from the cycle\'s fixed length.">(estimated)</span>' : ''}`;
 }
 
 function panel(title, content) {
@@ -49,7 +67,7 @@ function list(rows, empty) {
 export async function renderWorld(root, current) {
   root.innerHTML = pageHeading('World state', 'Find active fissures, invasions, alerts and the current world cycles.') +
     `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
-    <div data-world></div>${sourcesTab([{ url: 'https://docs.warframestat.us/', label: 'WarframeStat.us community API' }])}`;
+    <div data-world></div>${sourcesTab([{ url: 'https://api.warframe.com/cdn/worldState.php', label: 'Warframe official world state feed' }, { url: 'https://github.com/WFCD/warframe-worldstate-data', label: 'WFCD world state data tables' }, { url: 'https://docs.warframestat.us/', label: 'WarframeStat.us community API' }])}`;
   const target = root.querySelector('[data-world]');
   const status = root.querySelector('[data-wire-status]');
   const button = root.querySelector('[data-refresh]');
@@ -85,27 +103,38 @@ export async function renderWorld(root, current) {
 
   const refresh = async () => {
     button.disabled = true;
-    status.textContent = 'Contacting WarframeStat.us…';
+    status.textContent = 'Contacting the world-state service…';
     try {
       const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
-      const response = await fetch(local ? './api/world' : worldSource, { cache: 'no-store', signal: AbortSignal.timeout(11500) });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const result = await response.json();
-      if (!Number.isFinite(Date.parse(result.timestamp))) throw new Error('Missing response timestamp');
+      // Worker first (Warframe's own feed), then WarframeStat.us. A fresh answer ends the search.
+      const sources = [workerSource && ['the live feed', workerSource], ['WarframeStat.us', local ? './api/world' : worldSource]].filter(Boolean);
+      const received = [];
+      for (const [label, url] of sources) {
+        try {
+          const result = await fetchWorld(url);
+          received.push({ label, data: result, network: true });
+          if (Date.now() - Date.parse(result.timestamp) <= staleAfter) break;
+        } catch (error) { console.warn(`${label} request failed`, error.message); }
+      }
       if (!current()) return;
-      data = result;
-      localWrite('wf-guide-world', data);
+      const bundled = received.some(entry => Date.now() - Date.parse(entry.data.timestamp) <= staleAfter) ? null : await readData('world').catch(() => null);
+      if (!current()) return;
+      const best = freshestWorld([...received, bundled && { label: 'the bundled snapshot', data: bundled }, data && { label: 'the saved copy', data }]);
+      if (!best) throw new Error('No world state available');
+      if (best.data !== data) {
+        data = best.data;
+        if (best.network) localWrite('wf-guide-world', data);
+      }
       const age = Date.now() - Date.parse(data.timestamp);
-      status.textContent = age > 600000
-        ? `WarframeStat.us has not updated since ${date(data.timestamp)}. Cycle timers are worked out from their fixed lengths; fissures, invasions and the sortie may be out of date. · Auto-refresh every minute`
-        : 'Connected · PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
+      status.textContent = !best.network
+        ? 'Live refresh unavailable. Showing world-state snapshot from ' + date(data.timestamp)
+        : age > staleAfter
+          ? `The world-state providers have not updated since ${date(data.timestamp)}. Cycle timers are worked out from their fixed lengths; fissures, invasions and the sortie may be out of date. · Auto-refresh every minute`
+          : 'Connected · PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
       paint();
     } catch (error) {
       if (!current()) return;
-      console.warn('WarframeStat.us request failed', error.message);
-      const bundled = await readData('world').catch(() => null);
-      if (!current()) return;
-      if (bundled && (!data || Date.parse(bundled.timestamp) > Date.parse(data.timestamp))) data = bundled;
+      console.warn('World state request failed', error.message);
       status.textContent = data ? 'Live refresh unavailable. Showing world-state snapshot from ' + date(data.timestamp) : 'World state is unavailable. Try again when connected.';
       paint();
     } finally { if (current()) button.disabled = false; }

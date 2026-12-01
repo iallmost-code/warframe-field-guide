@@ -1,5 +1,5 @@
 import { findGuides, matchDrops, normalize, searchEntries } from './core.mjs?v=4';
-import { renderMarket, renderWorld } from './live.mjs?v=6';
+import { renderMarket, renderWorld } from './live.mjs?v=7';
 import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 import { acquisitionIndex, acquisitionPacks, contentPacks, sourceCoverage, subjectGuides, subjects, weaponFamily } from './knowledge.mjs?v=5';
 
