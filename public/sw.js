@@ -1,11 +1,13 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
 const shell = [
-  './', './index.html', './style.css?v=3', './editorial.css?v=5', './app.mjs?v=8',
+  './', './index.html', './style.css?v=3', './editorial.css?v=5', './route-themes.css?v=1', './app.mjs?v=9',
   './sections.css?v=1', './world-chart.css?v=4', './world-chart.mjs?v=4', './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=5', './view.mjs?v=3', './view.mjs?v=4', './live.mjs?v=4',
   './player.mjs?v=2', './vault.mjs?v=4', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
   './assets/POM-2Theme.png', './assets/visuals/sources.json',
   ...['hero', 'progression', 'guides', 'quest', 'farming', 'syndicates', 'vault', 'endgame', 'live'].map(name => `./assets/visuals/${name}.webp`),
+  ...['arsenal', 'mod-station', 'sanctum', 'dry-dock', 'landscapes', 'fortuna', 'workbench', 'incubator', 'isolation-vault'].map(name => `./assets/visuals/${name}.jpg`),
+  './assets/visuals/archwing-flight.webp',
 ];
 const guidePacks = ['adversary', 'zariman', 'system', 'foundation', 'advanced', 'quest', 'frame'];
 const database = [

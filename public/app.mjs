@@ -635,7 +635,7 @@ async function route() {
   const [view, arg, extra] = hashRoute().split('/');
   const value = decode(arg);
   document.body.dataset.page = view === 'codex' ? value : view;
-  document.body.dataset.section = view === 'vault' || view === 'market' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
+  document.body.dataset.section = view === 'vault' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
   document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'Star Chart', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
   for (const nav of document.querySelectorAll('[data-route]')) {
     const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
@@ -694,7 +694,7 @@ async function route() {
     return listPage({
       title: categories[value], intro: catalogError ? 'The catalog snapshot failed to load.' : catalogVisuals[value].text,
       art: value === 'relics' ? 'vault' : value === 'resources' ? 'farming' : value === 'warframes' ? 'hero' : 'endgame',
-      gallery: true, images: catalogArtwork(value),
+      gallery: true, images: value === 'warframes' ? catalogArtwork(value).slice(0, 2) : [],
       before: catalogNavigation(value) + (value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '') + `<p class="footnote catalog-date">${records.length.toLocaleString()} catalog records · Source snapshot ${escape(formatDate(catalog.updatedAt))} · <a href="#offline">Sources &amp; offline access</a></p>`,
       records, labelSet: [['', 'All'], ...weaponFamilies, ...types.map(type => [type, type])], query: decode(extra),
     });
