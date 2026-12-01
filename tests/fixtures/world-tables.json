@@ -1,0 +1,248 @@
+{
+ "solNodes": {
+  "SolNode30": {
+   "value": "Olympus (Mars)",
+   "enemy": "Grineer",
+   "type": "Disruption"
+  },
+  "SolNode23": {
+   "value": "Cytherean (Venus)",
+   "enemy": "Corpus",
+   "type": "Interception"
+  },
+  "SolNode97": {
+   "value": "Amalthea (Jupiter)",
+   "enemy": "Corpus",
+   "type": "Spy"
+  },
+  "SolNode82": {
+   "value": "Calypso (Saturn)",
+   "enemy": "Grineer",
+   "type": "Sabotage"
+  },
+  "SolNode81": {
+   "value": "Palus (Pluto)",
+   "enemy": "Corpus",
+   "type": "Survival"
+  },
+  "CrewBattleNode509": {
+   "value": "Iota Temple (Earth)",
+   "enemy": "Grineer",
+   "type": "Skirmish"
+  },
+  "CrewBattleNode534": {
+   "value": "Lupal Pass (Saturn)",
+   "enemy": "Grineer",
+   "type": "Skirmish"
+  },
+  "SolNode203": {
+   "value": "Abaddon (Europa)",
+   "enemy": "Corpus",
+   "type": "Capture"
+  },
+  "SolNode191": {
+   "value": "Marid (Sedna)",
+   "enemy": "Grineer",
+   "type": "Hijack"
+  },
+  "SolNode127": {
+   "value": "Psamathe (Neptune)",
+   "enemy": "Corpus",
+   "type": "Assassination"
+  },
+  "SolNode53": {
+   "value": "Themisto (Jupiter)",
+   "enemy": "Corpus",
+   "type": "Assassination"
+  },
+  "SolNode64": {
+   "value": "Umbriel (Uranus)",
+   "enemy": "Grineer",
+   "type": "Interception"
+  },
+  "SolNode225": {
+   "value": "Suisei (Mercury)",
+   "enemy": "Grineer",
+   "type": "Spy"
+  },
+  "SolNode196": {
+   "value": "Charybdis (Sedna)",
+   "enemy": "Grineer",
+   "type": "Mobile Defense"
+  },
+  "SolNode45": {
+   "value": "Ara (Mars)",
+   "enemy": "Grineer",
+   "type": "Capture"
+  },
+  "SolNode58": {
+   "value": "Hellas (Mars)",
+   "enemy": "Grineer",
+   "type": "Extermination"
+  },
+  "SolNode99": {
+   "value": "War (Mars)",
+   "enemy": "Grineer",
+   "type": "Assassination"
+  },
+  "MercuryHUB": {
+   "value": "Larunda Relay (Mercury)",
+   "enemy": "Grineer",
+   "type": "Relay"
+  }
+ },
+ "missionTypes": {
+  "MT_ARENA": {
+   "value": "Rathuum"
+  },
+  "MT_ARTIFACT": {
+   "value": "Disruption"
+  },
+  "MT_ASSAULT": {
+   "value": "Assault"
+  },
+  "MT_ASSASSINATION": {
+   "value": "Assassination"
+  },
+  "MT_CAPTURE": {
+   "value": "Capture"
+  },
+  "MT_CORRUPTION": {
+   "value": "Void Flood"
+  },
+  "MT_DEFENSE": {
+   "value": "Defense"
+  },
+  "MT_DISRUPTION": {
+   "value": "Disruption"
+  },
+  "MT_EVACUATION": {
+   "value": "Defection"
+  },
+  "MT_EXCAVATE": {
+   "value": "Excavation"
+  },
+  "MT_EXTERMINATION": {
+   "value": "Extermination"
+  },
+  "MT_HIVE": {
+   "value": "Hive"
+  },
+  "MT_INTEL": {
+   "value": "Spy"
+  },
+  "MT_LANDSCAPE": {
+   "value": "Free Roam"
+  },
+  "MT_MOBILE_DEFENSE": {
+   "value": "Mobile Defense"
+  },
+  "MT_PURIFY": {
+   "value": "Infested Salvage"
+  },
+  "MT_PVP": {
+   "value": "Conclave"
+  },
+  "MT_RESCUE": {
+   "value": "Rescue"
+  },
+  "MT_RETRIEVAL": {
+   "value": "Hijack"
+  },
+  "MT_SABOTAGE": {
+   "value": "Sabotage"
+  },
+  "MT_SECTOR": {
+   "value": "Dark Sector"
+  },
+  "MT_SURVIVAL": {
+   "value": "Survival"
+  },
+  "MT_TERRITORY": {
+   "value": "Interception"
+  },
+  "MT_DEFAULT": {
+   "value": "Unknown"
+  },
+  "MT_VOID_CASCADE": {
+   "value": "Void Cascade"
+  },
+  "MT_ASCENSION": {
+   "value": "Ascension"
+  },
+  "MT_ALCHEMY": {
+   "value": "Alchemy"
+  },
+  "MT_ENDLESS_CAPTURE": {
+   "value": "Legacyte Harvest"
+  }
+ },
+ "fissureModifiers": {
+  "VoidT1": {
+   "value": "Lith",
+   "num": 1
+  },
+  "VoidT2": {
+   "value": "Meso",
+   "num": 2
+  },
+  "VoidT3": {
+   "value": "Neo",
+   "num": 3
+  },
+  "VoidT4": {
+   "value": "Axi",
+   "num": 4
+  },
+  "VoidT5": {
+   "value": "Requiem",
+   "num": 5
+  },
+  "VoidT6": {
+   "value": "Omnia",
+   "num": 6
+  }
+ },
+ "sortieData": {
+  "modifierTypes": {
+   "SORTIE_MODIFIER_HAZARD_RADIATION": "Environmental Hazard: Radiation Pockets",
+   "SORTIE_MODIFIER_SNIPER_ONLY": "Weapon Restriction: Sniper Only",
+   "SORTIE_MODIFIER_SLASH": "Enemy Physical Enhancement: Slash"
+  },
+  "modifierDescriptions": {
+   "SORTIE_MODIFIER_HAZARD_RADIATION": "Any damage received will impart radiation effects, and so will green clouds around the tileset.",
+   "SORTIE_MODIFIER_SNIPER_ONLY": "Only snipers may be used in this mission, any other weapon type is not allowed, and will be removed automatically if equipped.",
+   "SORTIE_MODIFIER_SLASH": "Enemies can deal enhanced slash damage. Finishing damage is not resisted."
+  },
+  "bosses": {
+   "SORTIE_BOSS_TYL": {
+    "name": "Tyl Regor",
+    "faction": "Grineer"
+   },
+   "SORTIE_BOSS_AMAR": {
+    "name": "Archon Amar",
+    "faction": "Narmer"
+   }
+  }
+ },
+ "languages": {
+  "/lotus/language/menu/corpusinvasiongeneric": {
+   "value": "Corpus Siege"
+  },
+  "/lotus/language/menu/grineerinvasiongeneric": {
+   "value": "Grineer Offensive"
+  },
+  "/lotus/language/menu/infestedinvasionboss": {
+   "value": "Phorid Manifestation"
+  },
+  "/lotus/types/items/miscitems/infestedaladcoordinate": {
+   "value": "Mutalist Alad V Nav Coordinate"
+  },
+  "/lotus/types/items/research/chemcomponent": {
+   "value": "Detonite Injector"
+  },
+  "/lotus/types/items/research/energycomponent": {
+   "value": "Fieldron"
+  }
+ }
+}

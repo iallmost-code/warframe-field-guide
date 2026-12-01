@@ -1,8 +1,8 @@
 const scope = self.registration.scope;
-const cacheName = 'warframe-field-guide-v3';
+const cacheName = 'warframe-field-guide-v4';
 const shell = [
-  './', './index.html', './style.css?v=3', './editorial.css?v=5', './route-themes.css?v=1', './app.mjs?v=12',
-  './sections.css?v=1', './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=5', './view.mjs?v=3', './view.mjs?v=5', './live.mjs?v=6', './cycles.mjs?v=1',
+  './', './index.html', './style.css?v=3', './editorial.css?v=5', './route-themes.css?v=1', './app.mjs?v=13',
+  './sections.css?v=1', './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=5', './view.mjs?v=3', './view.mjs?v=5', './live.mjs?v=7', './cycles.mjs?v=1', './world-source.mjs?v=1',
   './player.mjs?v=2', './vault.mjs?v=5', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
   './assets/POM-2Theme.png', './assets/visuals/sources.json',
   ...['hero', 'progression', 'guides', 'quest', 'farming', 'syndicates', 'vault', 'endgame', 'live'].map(name => `./assets/visuals/${name}.webp`),

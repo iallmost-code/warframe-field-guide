@@ -1,4 +1,5 @@
 import { worldCycles } from './cycles.mjs?v=1';
+import { freshest, mergeLive, worldProxy } from './world-source.mjs?v=1';
 import { normalize, timeLeft } from './core.mjs?v=3';
 import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 
@@ -83,29 +84,47 @@ export async function renderWorld(root, current) {
     selector.addEventListener('change', () => { fissureMode = selector.value; paint(); target.querySelector('#fissure-mode')?.focus(); });
   };
 
+  const get = async (url, ms) => {
+    const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(ms) });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const result = await response.json();
+    if (!Number.isFinite(Date.parse(result.timestamp))) throw new Error('Missing response timestamp');
+    return result;
+  };
+
   const refresh = async () => {
     button.disabled = true;
-    status.textContent = 'Contacting WarframeStat.us…';
+    status.textContent = worldProxy ? 'Contacting Warframe and WarframeStat.us…' : 'Contacting WarframeStat.us…';
     try {
       const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
-      const response = await fetch(local ? './api/world' : worldSource, { cache: 'no-store', signal: AbortSignal.timeout(11500) });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const result = await response.json();
-      if (!Number.isFinite(Date.parse(result.timestamp))) throw new Error('Missing response timestamp');
+      const [provider, proxy] = await Promise.allSettled([
+        get(local ? './api/world' : worldSource, 11500),
+        worldProxy ? get(worldProxy, 9000) : Promise.reject(new Error('Live proxy is not set up')),
+      ]);
       if (!current()) return;
-      data = result;
+      if (provider.status === 'rejected') console.warn('WarframeStat.us request failed', provider.reason?.message);
+      if (worldProxy && proxy.status === 'rejected') console.warn('Live world-state proxy failed', proxy.reason?.message);
+      const bundled = provider.status === 'fulfilled' ? null : await readData('world').catch(() => null);
+      if (!current()) return;
+      const base = freshest(provider.value, data, bundled);
+      const live = proxy.status === 'fulfilled' ? proxy.value : null;
+      if (!base && !live) throw new Error('No world state available');
+      data = mergeLive(base, live);
       localWrite('wf-guide-world', data);
       const age = Date.now() - Date.parse(data.timestamp);
-      status.textContent = age > 600000
-        ? `WarframeStat.us has not updated since ${date(data.timestamp)}. Cycle timers are worked out from their fixed lengths; fissures, invasions and the sortie may be out of date. · Auto-refresh every minute`
-        : 'Connected · PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
+      if (live) {
+        status.textContent = (age > 600000 ? 'Warframe’s live feed is ' + Math.round(age / 60000) + ' minutes behind · ' : 'Live from Warframe · ') + 'World state ' + date(data.timestamp) + ' · Auto-refresh every minute';
+      } else if (provider.status === 'fulfilled') {
+        status.textContent = age > 600000
+          ? `WarframeStat.us has not updated since ${date(data.timestamp)}. Cycle timers are worked out from their fixed lengths; fissures, invasions and the sortie may be out of date. · Auto-refresh every minute`
+          : 'Connected · PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
+      } else {
+        status.textContent = 'Live refresh unavailable. Showing world-state snapshot from ' + date(data.timestamp);
+      }
       paint();
     } catch (error) {
       if (!current()) return;
-      console.warn('WarframeStat.us request failed', error.message);
-      const bundled = await readData('world').catch(() => null);
-      if (!current()) return;
-      if (bundled && (!data || Date.parse(bundled.timestamp) > Date.parse(data.timestamp))) data = bundled;
+      console.warn('World state request failed', error.message);
       status.textContent = data ? 'Live refresh unavailable. Showing world-state snapshot from ' + date(data.timestamp) : 'World state is unavailable. Try again when connected.';
       paint();
     } finally { if (current()) button.disabled = false; }
