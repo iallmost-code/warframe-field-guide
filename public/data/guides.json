@@ -626,7 +626,7 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
+        "body": "Clear the Mars Junction on Earth first, since the quest unlocks from it. Then activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
       },
       {
         "title": "On completion",
@@ -679,7 +679,7 @@
       },
       {
         "title": "On completion",
-        "body": "Completing Natah satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
+        "body": "Completing Natah awards an Exilus Warframe Adapter and satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
       }
     ],
     "sources": [
@@ -802,7 +802,7 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish Chains of Harrow, craft and install the Personal Quarters Segment, and follow the interact prompt in the Quarters."
+        "body": "Finish Chains of Harrow, craft and install the Personal Quarters Segment, and follow the interact prompt in the Quarters. Set your matchmaking to Solo first, or you cannot reach the glowing orb."
       },
       {
         "title": "On completion",
@@ -825,11 +825,11 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Start it from the Codex after completing Apostasy Prologue. Read the on-screen puzzle prompts and have your starter Amp equipped if that is the one you own."
+        "body": "Start it from the Codex after completing Apostasy Prologue, then go to your Personal Quarters and interact with the helmet to begin the cinematic. Read the on-screen puzzle prompts and have your starter Amp equipped if that is the one you own."
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens Prelude to War. Check your Arsenal and Inbox after the finale for the gear you earned."
+        "body": "Completing the quest opens Prelude to War. Excalibur Umbra can be crafted during the quest, but it only becomes fully usable once the quest is complete. Check your Arsenal and Inbox after the finale for the gear you earned."
       }
     ],
     "sources": [
