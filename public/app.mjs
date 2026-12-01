@@ -1,6 +1,6 @@
 import { findGuides, matchDrops, normalize, searchEntries } from './core.mjs?v=4';
-import { renderMarket, renderWorld } from './live.mjs?v=4';
-import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=4';
+import { renderMarket, renderWorld } from './live.mjs?v=5';
+import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 import { acquisitionIndex, acquisitionPacks, contentPacks, sourceCoverage, subjectGuides, subjects, weaponFamily } from './knowledge.mjs?v=5';
 
 const main = document.querySelector('main');
@@ -19,6 +19,30 @@ const categories = {
   warframes: 'Warframes', weapons: 'Weapons', mods: 'Mods', relics: 'Relics & Primes',
   resources: 'Resources', arcanes: 'Arcanes', companions: 'Companions', archwing: 'Archwing', railjack: 'Railjack weapons',
 };
+const catalogVisuals = {
+  warframes: { names: ['Excalibur', 'Wisp', 'Gauss'], text: 'Explore abilities, compare stats, and follow the acquisition route from blueprint to finished Warframe.' },
+  weapons: { names: ['Kuva Bramma', 'Nikana Prime', 'Laetum'], text: 'Find your next weapon, understand its firing modes, and follow its blueprint, component or adversary farming route.' },
+  mods: { names: ['Serration', 'Primed Continuity', 'Adaptation'], text: 'Browse mod effects by rank, compatibility and polarity, then find the missions, enemies or vendors that award them.' },
+  relics: { names: ['Ash Prime', 'Nikana Prime', 'Lith A1 Relic'], text: 'Follow Prime components to their relics, compare refinement odds, and check the Vault for changing availability.' },
+  resources: { names: ['Argon Crystal', 'Orokin Cell', 'Tellurium'], text: 'Find gathering locations, mission rewards, fishing and mining methods, vendor sources, and refining recipes.' },
+  arcanes: { names: ['Arcane Energize', 'Molt Augmented', 'Primary Merciless'], text: 'Find Arcane effects, ranks and acquisition methods across bosses, factions and special activities.' },
+  companions: { names: ['Carrier Prime', 'Nautilus Prime', 'Smeeta Kavat'], text: 'Discover Sentinels and animal companions, with breeding, crafting and modular assembly routes.' },
+  archwing: { names: ['Amesha', 'Itzal', 'Odonata Prime'], text: 'Prepare for flight with Archwing abilities, component sources and construction requirements.' },
+  railjack: { names: ['Zetki Apoc Mk Iii', 'Vidar Carcinnox Mk Iii', 'Lavan Pulsar Mk Iii'], text: 'Compare turret houses and tiers, find wreckage sources, and understand research and repair routes.' },
+};
+
+function catalogArtwork(group) {
+  const items = catalog.groups[group] ?? [];
+  const selected = (catalogVisuals[group]?.names ?? []).map(name => items.find(item => item.name === name)).filter(item => item?.image);
+  return selected.length ? selected : items.filter(item => item.image).slice(0, 3);
+}
+
+function catalogNavigation(active) {
+  return `<nav class="catalog-navigation" aria-label="Codex collections">${Object.entries(categories).map(([group, label]) => {
+    const image = catalogArtwork(group)[0]?.image;
+    return `<a href="#codex/${group}"${group === active ? ' aria-current="page"' : ''}>${image ? `<img src="${escape(image)}" alt="" loading="lazy">` : ''}<span>${escape(label)}</span></a>`;
+  }).join('')}</nav>`;
+}
 const pageSize = 50;
 let catalog = { groups: {} };
 let guides = [];
@@ -28,6 +52,7 @@ let catalogError = false;
 let guidesError = false;
 let acquisition = new Map();
 let acquisitionLoadErrors = [];
+let resourceResearch = new Map();
 let renderVersion = 0;
 let questProgress = localRead('wf-guide-quests', {});
 
@@ -59,7 +84,9 @@ function queryLink(value) {
 function formatDate(value) {
   if (!value) return '';
   const date = new Date(value);
-  return Number.isFinite(+date) ? date.toLocaleDateString(undefined, { dateStyle: 'medium', timeZone: 'UTC' }) : String(value);
+  const options = { dateStyle: 'medium' };
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) options.timeZone = 'UTC';
+  return Number.isFinite(+date) ? date.toLocaleDateString(undefined, options) : String(value);
 }
 
 function cover() {
@@ -70,7 +97,7 @@ function cover() {
     ['farming', 'Find a farm', 'Find the mission for a resource or reward you need.', guideCategory('Farming')],
     ['vault', 'Open the Prime Vault', 'See vaulted gear and what Varzia is offering now.', '#vault'],
   ];
-  main.innerHTML = artHeading('hero', 'Warframe Field Guide', 'Find your next quest, get the gear you want, and see exactly how to build it.', {
+  main.innerHTML = artHeading('hero', 'Warframe Relay', 'Find your next quest, get the gear you want, and see exactly how to build it.', {
     large: true, primary: [guideLink('first-hours'), 'Start the guide'], secondary: ['#search', 'Search the Codex'],
   }) + `
     <div class="group-heading"><h2>What do you want to do?</h2><a href="#subjects">Explore every subject</a></div>
@@ -183,9 +210,14 @@ function imageSrc(item) {
 function renderCard(item) {
   const card = document.createElement('details');
   card.className = 'entry-card';
+  card.dataset.group = item.group;
+  if (item.group !== 'guides') card.classList.add('gear-entry');
   const image = imageSrc(item);
   const guide = item.group === 'guides';
-  const status = item.vaulted === true ? '<span class="entry-status">Vaulted</span>' : '';
+  const methods = acquisition.get(normalize(item.name)) ?? [];
+  const availability = methods.length && methods.every(method => method.status === methods[0].status) ? methods[0].status : '';
+  const availabilityLabel = ({ internal: 'Internal record', unverified: 'Source unverified', removed: 'Retired', legacy: 'Archived', unreleased: 'Unreleased' })[availability];
+  const status = item.vaulted === true ? '<span class="entry-status">Vaulted</span>' : availabilityLabel ? `<span class="entry-status">${escape(availabilityLabel)}</span>` : '';
   const complete = item.type === 'Quest' && item.id.startsWith('quest-') && questProgress[item.id] ? '<span class="entry-status complete" data-quest-complete>Complete</span>' : '';
   if (guide) card.classList.add('guide-entry');
   card.innerHTML = `<summary>${image ? `<img class="entry-thumb" src="${image}" alt="" width="60" height="54" loading="lazy">` : ''}<span class="entry-meta"><strong>${escape(item.name)}</strong><small>${escape(item.category === item.type ? item.type : [item.type, item.category].filter(Boolean).join(' · '))}${Number.isFinite(item.masteryReq) ? ` · MR ${item.masteryReq}` : ''}</small>${guide && item.description ? `<span class="guide-preview">${escape(item.description)}</span>` : ''}</span>${status}${complete}</summary>`;
@@ -316,7 +348,9 @@ function renderGear(detail, item) {
 function acquisitionHtml(item) {
   const methods = acquisition.get(normalize(item.name)) ?? [];
   if (!methods.length) return '';
-  return `<section class="acquisition-panel"><h3>How to get ${escape(item.name)}</h3>${methods.map(method => {
+  const unresolved = methods.every(method => method.status === 'unverified');
+  const classified = methods.every(method => ['internal', 'removed', 'legacy', 'unreleased'].includes(method.status));
+  return `<section class="acquisition-panel"><h3>${unresolved ? 'Source verification' : classified ? 'Availability' : 'How to get'} ${escape(item.name)}</h3>${methods.map(method => {
     const guide = guides.find(guide => guide.id === method.guideId);
     return `<div class="acquisition-method"><p class="method-label">${escape(method.method)}</p><p>${escape(method.summary)}</p>
       <ol>${(method.steps ?? []).map(step => `<li>${escape(step)}</li>`).join('')}</ol>
@@ -327,30 +361,40 @@ function acquisitionHtml(item) {
 
 function resourceInfoHtml(item) {
   if (item.group !== 'resources') return '';
+  const research = resourceResearch.get(normalize(item.name));
   const location = /(?:Location:|Source:|Obtained from|Blueprint sold by)[\s\S]+/i.exec(item.description ?? '')?.[0];
-  if (!location && !item.components?.length) return '';
+  const rewardBundle = /\/FusionBundles\//i.test(item.uniqueName ?? '');
   return `<section class="panel"><h3>Resource locations &amp; source notes</h3>
-    ${location ? `<p>${escape(location)}</p>` : ''}
+    ${rewardBundle ? `<p>This is an internal Endo reward-bundle entry in the catalog. ${queryLink('Endo')} has the material’s farming instructions.</p>` : ''}
+    ${location ? `<p>${escape(location)}</p><p class="footnote">Location supplied by the ${link('https://github.com/WFCD/warframe-items', 'game-data catalog')}.</p>` : ''}
+    ${research?.excerpt ? `<blockquote>${escape(research.excerpt)}</blockquote><p class="footnote">${research.status === 'acquisition-excerpt' ? 'Acquisition' : 'Reference'} excerpt from the Warframe Wiki · Checked ${escape(formatDate(research.checkedAt))}</p>${sourcesTab([{ url: research.url, label: 'Warframe Wiki' }])}` : ''}
+    ${!acquisition.has(normalize(item.name)) ? `<p class="availability-note">A full farming walkthrough for this resource is still under review.</p>${sourcesTab([{ url: research?.url ?? itemWiki(item), label: 'Warframe Wiki' }])}` : ''}
     ${item.components?.length ? '<p>This resource has a crafting recipe. Check its ingredients and quantities below before gathering materials.</p>' : ''}
     </section>`;
 }
 
-function listPage({ title, intro, records, labelSet, initial = '', query = '', showSearch = true, autoOpen = false, art, before = '', finder = searchEntries, placeholder = 'Filter these results', onGroup }) {
-  main.innerHTML = (art ? artHeading(art, title, intro) : pageHeading(title, intro)) + before + `
+function listPage({ title, intro, records, labelSet, initial = '', query = '', showSearch = true, autoOpen = false, art, before = '', finder = searchEntries, placeholder = 'Filter these results', onGroup, gallery = false, images = [] }) {
+  main.innerHTML = (art ? artHeading(art, title, intro, { images }) : pageHeading(title, intro)) + before + `
     ${showSearch ? `<div class="toolbar"><input id="within-search" type="search" placeholder="${escape(placeholder)}" aria-label="Filter these results"></div>` : ''}
+    ${gallery ? '<label class="catalog-record-toggle"><input type="checkbox" data-internal-records> Show internal and unreleased catalog records</label>' : ''}
     <div class="filters" aria-label="Category filters"></div><p class="count" role="status"></p>
-    <div class="card-list"></div><div class="catalog-footer"><button class="secondary-button" data-more>Load more</button></div>`;
+    <div class="card-list${gallery ? ' catalog-gallery' : ''}"></div><div class="catalog-footer"><button class="secondary-button" data-more>Load more</button></div>`;
   const box = main.querySelector('#within-search');
   if (box) box.value = query;
   const list = main.querySelector('.card-list');
   const count = main.querySelector('.count');
   const more = main.querySelector('[data-more]');
+  const internalRecords = main.querySelector('[data-internal-records]');
   let shown = pageSize;
   let group = initial;
   let results = [];
   const refresh = () => {
     shown = pageSize;
-    results = finder(records, box?.value ?? query, group);
+    const visibleRecords = internalRecords && !internalRecords.checked ? records.filter(item => {
+      const methods = acquisition.get(normalize(item.name)) ?? [];
+      return !methods.length || !methods.every(method => ['internal', 'unreleased'].includes(method.status));
+    }) : records;
+    results = finder(visibleRecords, box?.value ?? query, group);
     list.replaceChildren(...results.slice(0, shown).map(renderCard));
     count.textContent = results.length ? `Showing ${Math.min(shown, results.length)} of ${results.length.toLocaleString()}` : 'No matching entries.';
     more.hidden = shown >= results.length;
@@ -363,6 +407,7 @@ function listPage({ title, intro, records, labelSet, initial = '', query = '', s
     refresh();
   });
   box?.addEventListener('input', refresh);
+  internalRecords?.addEventListener('change', refresh);
   more.addEventListener('click', () => {
     list.append(...results.slice(shown, shown + pageSize).map(renderCard));
     shown += pageSize;
@@ -436,9 +481,9 @@ function subjectPage(id) {
 function coveragePage() {
   const groups = Object.entries(catalog.groups).map(([group, items]) => ({ group, items, report: sourceCoverage(items, acquisition) }));
   main.innerHTML = artHeading('guides', 'Source coverage', 'See which catalog entries have acquisition walkthroughs, published source rows, or a route still awaiting review.') +
-    `<section class="panel"><h2>What these counts mean</h2><p>A walkthrough has a researched acquisition method attached to the item. Source rows identify drops for the item or its components. A listed source alone does not establish that a full walkthrough is finished.</p>
+    `<section class="panel"><h2>What these counts mean</h2><p>Acquisition routes explain how to obtain an item using its source data. Archived and internal records have availability explanations. Source rows identify drops for an item or its components. Entries under review still require acquisition evidence.</p>
     <p>${guides.length} guides across ${subjects.length} subjects. ${acquisitionLoadErrors.length ? `Some content failed to load: ${acquisitionLoadErrors.map(escape).join(', ')}. Reload to retry.` : 'All bundled guide and acquisition files loaded.'}</p></section>` +
-    table(['Category','Entries','Acquisition route','Source rows only','Needs review'], groups.map(({ group, items, report }) => [escape(categories[group] ?? group), items.length, report.detailed.length, report.sourceOnly.length, report.missing.length])) +
+    table(['Category','Entries','Acquisition route','Archived / internal','Source rows only','Needs review'], groups.map(({ group, items, report }) => [escape(categories[group] ?? group), items.length, report.detailed.length, report.classified.length, report.sourceOnly.length, report.missing.length])) +
     groups.filter(({ report }) => report.missing.length).map(({ group, report }) => `<details class="entry-card"><summary><span class="entry-meta"><strong>${escape(categories[group] ?? group)}</strong><small>${report.missing.length} acquisition routes need review</small></span></summary><div class="entry-body">${report.missing.map(item => queryLink(item.name)).join(' · ')}</div></details>`).join('') +
     `<p class="footnote">Drop snapshot ${escape(catalog.source?.dropUpdatedAt ?? 'date unavailable')}</p>` + sourcesTab([{ url: catalog.source?.url, label: 'Catalog source' }, { url: 'https://www.warframe.com/en/patch-notes', label: 'Official patch notes' }]);
 }
@@ -530,7 +575,7 @@ async function dropsPage(query, current) {
 }
 
 function offlinePage() {
-  main.innerHTML = pageHeading('Offline database', 'Download the reference database into this browser. Search, guides and player tools remain available on this address offline.') +
+  main.innerHTML = artHeading('guides', 'Offline database', 'Take the reference library with you. Download the catalog, farming guides and source snapshots into this browser.') +
     `<section class="panel"><h2>Store a local copy</h2><p>Includes the catalog, official drop snapshot, written guides and the latest bundled price sample. Live feeds need a connection to refresh. Some item art loads from its source when online.</p>
     <button class="primary-button" type="button" data-save>Download offline database</button>
     <p data-offline-status class="count" role="status"></p></section>
@@ -589,6 +634,9 @@ async function route() {
   const current = () => version === renderVersion;
   const [view, arg, extra] = hashRoute().split('/');
   const value = decode(arg);
+  document.body.dataset.page = view === 'codex' ? value : view;
+  document.body.dataset.section = view === 'vault' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
+  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'Star Chart', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
   for (const nav of document.querySelectorAll('[data-route]')) {
     const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
     if (active) nav.setAttribute('aria-current', 'page');
@@ -606,7 +654,7 @@ async function route() {
   if (view === 'vault') {
     main.innerHTML = artHeading('vault', 'Prime Vault', 'Browse vaulted Prime gear and relics.') + '<p class="loading" role="status">Loading Vault records…</p>';
     try {
-      const { renderVault } = await import('./vault.mjs?v=4');
+      const { renderVault } = await import('./vault.mjs?v=5');
       if (current()) await renderVault(main, catalog, current, value);
     } catch (error) {
       if (current()) main.insertAdjacentHTML('beforeend', '<p>The Prime Vault could not load. Reload the page to try again.</p>');
@@ -618,7 +666,7 @@ async function route() {
     const build = view === 'build';
     main.innerHTML = artHeading(build ? 'endgame' : 'syndicates', build ? 'Build calculator' : 'Mastery tracker', build ? 'Choose your gear, then add mods to see how much capacity and Forma the build needs.' : 'Mark the gear you own and record the highest rank you’ve earned on each item.') + '<div data-player></div>';
     try {
-      const tools = await import('./player.mjs');
+      const tools = await import('./player.mjs?v=2');
       if (!current()) return;
       const mount = build ? tools.mountBuild : tools.mountMastery;
       mount(main.querySelector('[data-player]'), catalog, value);
@@ -633,6 +681,7 @@ async function route() {
     return listPage({
       title: value ? `Search results for “${value}”` : 'Search the Codex',
       intro: 'Search uses item names, descriptions and linked components. Use the top search box to change the query.',
+      art: 'guides',
       records: entries, labelSet: [['', 'All'], ...Object.entries(categories), ['primes', 'Prime parts'], ['components', 'Components'], ['guides', 'Guides']],
       query: value, showSearch: false, autoOpen: true,
     });
@@ -643,9 +692,10 @@ async function route() {
     const types = [...new Set(records.map(e => e.type).filter(Boolean))].sort();
     const weaponFamilies = value === 'weapons' ? ['Kuva weapons', 'Tenet weapons', 'Coda weapons', 'Zariman weapons', 'Prime weapons', 'Exalted weapons'].map(family => [family, family]) : [];
     return listPage({
-      title: categories[value], intro: catalogError ? 'The catalog snapshot failed to load.' : `Open an entry for stats and acquisition sources. ${catalog.updatedAt ? `Catalog retrieved ${formatDate(catalog.updatedAt)}.` : ''}`,
+      title: categories[value], intro: catalogError ? 'The catalog snapshot failed to load.' : catalogVisuals[value].text,
       art: value === 'relics' ? 'vault' : value === 'resources' ? 'farming' : value === 'warframes' ? 'hero' : 'endgame',
-      before: value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '',
+      gallery: true, images: value === 'warframes' ? catalogArtwork(value).slice(0, 2) : [],
+      before: catalogNavigation(value) + (value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '') + `<p class="footnote catalog-date">${records.length.toLocaleString()} catalog records · Source snapshot ${escape(formatDate(catalog.updatedAt))} · <a href="#offline">Sources &amp; offline access</a></p>`,
       records, labelSet: [['', 'All'], ...weaponFamilies, ...types.map(type => [type, type])], query: decode(extra),
     });
   }
@@ -700,7 +750,8 @@ window.addEventListener('hashchange', () => {
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
 route();
 const supplementalNames = [...contentPacks.map(pack => pack + '-guides'), ...acquisitionPacks.map(pack => pack + '-acquisition')];
-Promise.allSettled([readData('catalog'), readData('guides'), ...supplementalNames.map(readData)]).then(([catalogResult, guidesResult, ...extra]) => {
+Promise.allSettled([readData('catalog'), readData('guides'), readData('resource-research'), ...supplementalNames.map(readData)]).then(([catalogResult, guidesResult, resourceResult, ...extra]) => {
+  if (resourceResult.status === 'fulfilled') resourceResearch = new Map(resourceResult.value.map(row => [normalize(row.name), row]));
   if (catalogResult.status === 'fulfilled') catalog = catalogResult.value;
   else catalogError = true;
   if (guidesResult.status === 'fulfilled') guides = guidesResult.value;

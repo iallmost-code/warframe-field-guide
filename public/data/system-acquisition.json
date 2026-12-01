@@ -397,11 +397,11 @@
       "Orokin Animus Matrix"
     ],
     "guideId": "farm-necramech-build",
-    "summary": "Isolation Vault guardians drop damaged parts and Matrices; Necraloid Loid sells blueprints and missing damaged parts.",
+    "summary": "Isolation Vault guardians drop damaged parts and Matrices. Father sells damaged Necramech parts for Entrati standing, and Necraloid Loid sells crafting blueprints.",
     "steps": [
       "Unlock Necraloid after Heart of Deimos and The War Within.",
       "Kill Isolation Vault guardians and collect drops. Trade Matrices to Loid and rank up, retaining rank sacrifices.",
-      "Buy missing damaged components, craft the repaired mech components and then build the main mech. Equip its summon in Gear."
+      "Buy missing damaged Necramech components from Father for 2,000 Entrati standing each. Obtain crafting blueprints from the quest or Necraloid, craft the repaired components, then assemble the mech and equip its summon in Gear."
     ],
     "method": "Isolation Vault drops + Necraloid shop",
     "sources": [

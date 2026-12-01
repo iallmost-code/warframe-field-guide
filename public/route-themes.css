@@ -1,0 +1,211 @@
+/* Page art and palettes. Prime pages keep their existing Orokin styling. */
+body[data-section="home"] {
+  --section-accent: #e9bd91; --section-base: #19120f;
+  --section-art: url("./assets/visuals/hero.webp"); --scene-focus: 70% 53%;
+}
+body[data-section="warframes"] {
+  --section-accent: #c2bbff; --section-base: #151227;
+  --section-art: url("./assets/visuals/endgame.webp"); --scene-focus: 70% 48%;
+}
+body[data-section="weapons"] {
+  --section-accent: #ffa48d; --section-base: #211519;
+  --section-art: url("./assets/visuals/arsenal.jpg"); --scene-focus: 55% 45%;
+}
+body[data-section="mods"] {
+  --section-accent: #dfb6fb; --section-base: #21172d;
+  --section-art: url("./assets/visuals/mod-station.jpg"); --scene-focus: 72% 68%;
+}
+body[data-page="relics"] {
+  --section-art: url("./assets/visuals/farming.webp"); --scene-focus: 44% 45%;
+}
+body[data-section="resources"] {
+  --section-accent: #c2db98; --section-base: #191f14;
+  --section-art: url("./assets/visuals/landscapes.jpg"); --scene-focus: 69% 43%;
+}
+body[data-section="arcanes"] {
+  --section-accent: #e0b6ff; --section-base: #201329;
+  --section-art: url("./assets/visuals/sanctum.jpg"); --scene-focus: 66% 46%;
+}
+body[data-section="companions"] {
+  --section-accent: #f5c67e; --section-base: #242019;
+  --section-art: url("./assets/visuals/incubator.jpg"); --scene-focus: 66% 58%;
+}
+body[data-section="archwing"] {
+  --section-accent: #a7ddff; --section-base: #11212d;
+  --section-art: url("./assets/visuals/archwing-flight.webp"); --scene-focus: 44% 40%;
+}
+body[data-section="railjack"] {
+  --section-accent: #ffbd84; --section-base: #201a1a;
+  --section-art: url("./assets/visuals/dry-dock.jpg"); --scene-focus: 62% 55%;
+}
+body[data-section="live"] {
+  --section-accent: #94e4f0; --section-base: #0d202a;
+  --section-art: url("./assets/visuals/guides.webp"); --scene-focus: 62% 50%;
+}
+body[data-section="market"] {
+  --section-accent: #92ebd2; --section-base: #102823;
+  --section-art: url("./assets/visuals/fortuna.jpg"); --scene-focus: 76% 45%;
+}
+body[data-section="drops"] {
+  --section-accent: #f4cf8f; --section-base: #261c16;
+  --section-art: url("./assets/visuals/isolation-vault.jpg"); --scene-focus: 68% 52%;
+}
+body:is([data-section="guides"], [data-section="guide"]) {
+  --section-accent: #b7d8ff; --section-base: #151f30;
+  --section-art: url("./assets/visuals/quest.webp"); --scene-focus: 72% 42%;
+}
+body[data-section="subjects"] {
+  --section-accent: #9ce3d7; --section-base: #112722;
+  --section-art: url("./assets/visuals/syndicates.webp"); --scene-focus: 64% 52%;
+}
+body[data-section="build"] {
+  --section-accent: #ffb98b; --section-base: #261b19;
+  --section-art: url("./assets/visuals/workbench.jpg"); --scene-focus: 69% 45%;
+}
+body[data-section="mastery"] {
+  --section-accent: #d0c1ff; --section-base: #1b1729;
+  --section-art: url("./assets/visuals/live.webp"); --scene-focus: 73% 48%;
+}
+body:is([data-section="offline"], [data-section="search"], [data-section="coverage"]) {
+  --section-accent: #afc8ea; --section-base: #14212a;
+  --section-art: url("./assets/visuals/guides.webp"); --scene-focus: 68% 47%;
+}
+body[data-section="offline"] {
+  --section-accent: #abd998; --section-base: #172719;
+  --section-art: url("./assets/visuals/progression.webp"); --scene-focus: 75% 53%;
+}
+body[data-section="coverage"] {
+  --section-accent: #c5c9ee; --section-base: #1e2030;
+  --section-art: url("./assets/visuals/syndicates.webp");
+}
+body:is([data-section="guides"], [data-section="guide"], [data-section="subjects"]):has(main > .art-farming) {
+  --section-accent: #c7dda0; --section-base: #192416;
+  --section-art: url("./assets/visuals/landscapes.jpg");
+}
+body:is([data-section="guides"], [data-section="guide"], [data-section="subjects"]):has(main > .art-endgame) {
+  --section-accent: #ffb9a3; --section-base: #281b24;
+  --section-art: url("./assets/visuals/endgame.webp");
+}
+body:is([data-section="guides"], [data-section="guide"], [data-section="subjects"]):has(main > .art-syndicates) {
+  --section-accent: #92dcd1; --section-base: #122723;
+  --section-art: url("./assets/visuals/syndicates.webp");
+}
+
+/* Underlying theme selection still contributes its surface colors and typography. */
+body[data-section]:not([data-section="prime"]) {
+  --accent: var(--section-accent, #bfcaf7);
+  --on-accent: #0a1017;
+  --art-highlight: var(--accent);
+  --scene: var(--section-base, #171f2c);
+  --deep: color-mix(in srgb, var(--scene) 47%, #080c12);
+  --panel: color-mix(in srgb, var(--scene) 76%, #080c12);
+  --raised: color-mix(in srgb, var(--scene) 87%, var(--accent));
+  --accent-soft: color-mix(in srgb, var(--scene) 75%, var(--accent));
+  --line: color-mix(in srgb, var(--scene) 70%, var(--accent));
+}
+html[data-theme="vitruvian"] body[data-section]:not([data-section="prime"]) {
+  --deep: color-mix(in srgb, var(--scene) 50%, #17130d);
+  --panel: color-mix(in srgb, var(--scene) 75%, #302618);
+}
+html[data-theme="pom"] body[data-section]:not([data-section="prime"]) {
+  --deep: color-mix(in srgb, var(--scene) 54%, #07190f);
+  --panel: color-mix(in srgb, var(--scene) 74%, #154128);
+}
+body[data-section]::before {
+  background:
+    linear-gradient(104deg, var(--deep) 0%, color-mix(in srgb, var(--deep) 92%, transparent) 22%, color-mix(in srgb, var(--deep) 61%, transparent) 76%),
+    linear-gradient(0deg, var(--deep), transparent 82%),
+    var(--section-art, var(--page-photo, url("./assets/visuals/guides.webp"))) var(--scene-focus, center) / cover no-repeat;
+}
+body[data-section] .top {
+  background: color-mix(in srgb, var(--deep) 88%, transparent);
+  border-bottom-color: var(--line);
+}
+body[data-section] .brand strong { color: var(--ink); }
+body[data-section] .brand span { color: var(--accent); }
+body[data-section] .sidebar {
+  background: linear-gradient(150deg, color-mix(in srgb, var(--deep) 93%, var(--accent)), color-mix(in srgb, var(--deep) 91%, transparent));
+}
+body[data-section] .nav-heading { color: color-mix(in srgb, var(--accent) 70%, var(--muted)); }
+body[data-section] .nav-link[aria-current="page"] { border-left-color: var(--accent); }
+body[data-section] .nav-link[aria-current="page"] span { color: var(--accent); }
+body[data-section] .art-header {
+  --theme-hero-art: var(--section-art, var(--photo));
+  background-image:
+    linear-gradient(90deg, var(--deep) 1%, color-mix(in srgb, var(--deep) 90%, transparent) 29%, color-mix(in srgb, var(--deep) 25%, transparent) 74%),
+    linear-gradient(0deg, color-mix(in srgb, var(--deep) 82%, transparent), transparent 62%),
+    var(--theme-hero-art);
+  background-position: center, center, var(--scene-focus, var(--position, center));
+  border: 1px solid color-mix(in srgb, var(--accent) 58%, var(--deep));
+  box-shadow: 0 20px 55px -28px #000, inset 0 0 35px color-mix(in srgb, var(--accent) 11%, transparent);
+}
+body[data-section]:not([data-section="prime"]) .art-header::after {
+  inset: 9px;
+  border-color: color-mix(in srgb, var(--accent) 34%, transparent);
+  border-radius: 0 11px 0 11px;
+}
+body[data-section="prime"][data-page="vault"] .art-header { --theme-hero-art: var(--photo); }
+body[data-section]:is([data-section="guide"], [data-section="subjects"], [data-section="guides"]) .art-header { --theme-hero-art: var(--photo); }
+body[data-section] .art-copy h1 { text-shadow: 0 3px 18px #000; }
+body[data-section] :is(.panel, .tool-panel, .reading-body) {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--panel) 88%, var(--accent)), var(--panel) 30%);
+  border-color: var(--line);
+  border-top-color: color-mix(in srgb, var(--accent) 64%, var(--deep));
+  box-shadow: 0 12px 28px -22px #000;
+}
+body[data-section] :is(.panel, .tool-panel) > h2 { color: var(--accent); }
+body[data-section] .entry-card > summary { transition: background .16s ease; }
+body[data-section] .entry-card > summary:hover { background: color-mix(in srgb, var(--panel) 86%, var(--accent)); }
+body[data-section] .catalog-gallery .gear-entry {
+  background:
+    radial-gradient(ellipse at 50% 24%, color-mix(in srgb, var(--accent) 19%, transparent), transparent 64%),
+    linear-gradient(155deg, var(--panel), var(--deep));
+  border-top-color: color-mix(in srgb, var(--accent) 55%, var(--deep));
+}
+body[data-section] .catalog-gallery .gear-entry > summary { position: relative; }
+body[data-section] .catalog-gallery .gear-entry > summary::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid color-mix(in srgb, var(--accent) 17%, transparent);
+  border-radius: 0 8px 0 8px;
+  pointer-events: none;
+}
+.catalog-artwork { opacity: .98; }
+.catalog-artwork img { filter: drop-shadow(0 14px 20px #000) drop-shadow(0 0 21px color-mix(in srgb, var(--accent) 26%, transparent)); }
+.catalog-navigation a { border-bottom-color: color-mix(in srgb, var(--accent) 56%, var(--deep)); }
+main:has(.catalog-navigation) > .art-header { min-height: clamp(265px, 29vw, 350px); }
+main:has(.catalog-navigation) > .art-header .art-copy { padding-block: clamp(1.6rem, 3.8vw, 3.8rem); }
+main:has(.catalog-navigation) > .art-header h1 { font-size: clamp(2.5rem, 4.7vw, 5rem); }
+body[data-section="weapons"] .catalog-gallery .gear-entry { border-radius: 2px 13px 2px 2px; }
+body[data-section="companions"] .catalog-gallery .gear-entry { border-radius: 18px 18px 7px 7px; }
+body[data-section="archwing"] .catalog-gallery .gear-entry { border-radius: 16px 2px 16px 2px; }
+body[data-section="mods"] .catalog-gallery .gear-entry { border-radius: 10px 10px 5px 5px; }
+body[data-section="resources"] .catalog-gallery .gear-entry { border-radius: 15px 3px 15px 3px; }
+body[data-section="arcanes"] .catalog-gallery .gear-entry { border-radius: 18px 18px 4px 4px; }
+body[data-section="railjack"] .catalog-gallery .gear-entry { border-radius: 2px; }
+body[data-section="live"] .star-chart {
+  border-color: #5daab9;
+  box-shadow: 0 15px 42px #001019a8, inset 0 1px #89dbeb64;
+}
+body[data-section="live"] .chart-title {
+  border-bottom: 1px solid #6aafbd80;
+  background: linear-gradient(105deg, #13333e, #0b171f);
+}
+body[data-section="live"] .chart-mission { border-top-color: #508190; }
+body[data-section="live"] .page-heading h1 { color: #d7f6ff; }
+body[data-section="home"] .art-large { --photo: var(--section-art); }
+body[data-section="home"] .art-card { border-color: color-mix(in srgb, var(--accent) 48%, var(--deep)); }
+@media (max-width: 690px) {
+  body[data-section] .art-header {
+    background-image:
+      linear-gradient(0deg, var(--deep) 0%, color-mix(in srgb, var(--deep) 78%, transparent) 44%, color-mix(in srgb, var(--deep) 24%, transparent) 88%),
+      var(--theme-hero-art);
+    background-position: center, var(--scene-focus, var(--position, center));
+  }
+  .catalog-artwork { opacity: .63; }
+  body[data-section] .art-header::after { inset: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-section] .entry-card > summary { transition: none; }
+}

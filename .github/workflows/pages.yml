@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "7,37 * * * *"
+    - cron: "23 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,14 +28,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Refresh the item catalog, drop tables and resource routes
+      - name: Refresh the item catalog and drop tables
         id: refresh
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           node scripts/build-data.mjs
-          node scripts/build-resource-routes.mjs
           npm test
       - name: Keep the committed data if the refresh failed validation
         if: steps.refresh.outcome == 'failure'
@@ -46,19 +46,25 @@ jobs:
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Refresh catalog and official drop tables
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 4 * * *'
+        continue-on-error: true
+        run: node scripts/build-data.mjs
       - name: Refresh sampled prices
         if: github.event_name != 'push'
+        continue-on-error: true
         env:
           PREVIOUS_MARKET_URL: ${{ steps.pages.outputs.base_url }}/data/market.json
         run: npm run market
-      - name: Preserve price history on app updates
-        if: github.event_name == 'push'
+      - name: Preserve the newest published price history
         env:
           PREVIOUS_MARKET_URL: ${{ steps.pages.outputs.base_url }}/data/market.json
         run: node scripts/market.mjs --keep-published
       - name: Refresh the bundled world-state snapshot
         continue-on-error: true
         run: node scripts/world.mjs
+      - name: Validate refreshed app and data
+        run: npm test
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

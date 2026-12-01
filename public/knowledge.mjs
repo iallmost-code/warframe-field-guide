@@ -1,7 +1,7 @@
 import { normalize } from './core.mjs?v=4';
 
 export const contentPacks = ['adversary', 'zariman', 'system', 'foundation', 'advanced', 'quest', 'frame'];
-export const acquisitionPacks = [...contentPacks, 'procurement', 'equipment', 'resource'];
+export const acquisitionPacks = [...contentPacks, 'procurement', 'equipment', 'catalog', 'resource'];
 
 export function acquisitionIndex(records) {
   const index = new Map();
@@ -9,7 +9,7 @@ export function acquisitionIndex(records) {
     for (const name of record.names ?? []) {
       const key = normalize(name);
       if (!key) continue;
-      if (!index.has(key)) index.set(key, []);
+      if (!index.has(key) || record.overrides) index.set(key, []);
       index.get(key).push(record);
     }
   }
@@ -17,9 +17,11 @@ export function acquisitionIndex(records) {
 }
 
 export function sourceCoverage(items, index) {
-  const result = { detailed: [], sourceOnly: [], missing: [] };
+  const result = { detailed: [], classified: [], sourceOnly: [], missing: [] };
   for (const item of items) {
-    if (index.has(normalize(item.name))) result.detailed.push(item);
+    const methods = index.get(normalize(item.name)) ?? [];
+    if (methods.some(method => !method.status || ['verified', 'conditional', 'limited', 'event'].includes(method.status))) result.detailed.push(item);
+    else if (methods.some(method => ['internal', 'legacy', 'removed', 'unreleased'].includes(method.status))) result.classified.push(item);
     else if (item.drops?.length || item.components?.some(part => part.drops?.length)) result.sourceOnly.push(item);
     else result.missing.push(item);
   }

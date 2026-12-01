@@ -17,9 +17,10 @@ export function pageHeading(title, text) {
 }
 
 export function artHeading(art, title, text, options = {}) {
-  const { primary, secondary, large = false, label = '' } = options;
+  const { primary, secondary, large = false, label = '', images = [] } = options;
   const action = (item, style) => item ? `<a class="${style}" href="${escape(item[0])}">${escape(item[1])}</a>` : '';
   return `<header class="art-header art-${escape(art)}${large ? ' art-large' : ''}">
+    ${images.length ? `<div class="catalog-artwork" aria-hidden="true">${images.filter(item => /^(https:\/\/|\.\/assets\/)/i.test(item.image ?? '')).slice(0, 3).map(item => `<img src="${escape(item.image)}" alt="" loading="eager">`).join('')}</div>` : ''}
     <div class="art-copy">${label ? `<p class="art-label">${escape(label)}</p>` : ''}
       <h1>${escape(title)}</h1><p class="art-intro">${escape(text)}</p>
       ${primary || secondary ? `<div class="buttons">${action(primary, 'primary-button')}${action(secondary, 'secondary-button')}</div>` : ''}

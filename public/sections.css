@@ -1,0 +1,233 @@
+/* Section identities share the application's navigation and accessible controls. */
+body::before {
+  background:
+    linear-gradient(90deg, var(--bg), color-mix(in srgb, var(--bg) 91%, transparent) 35%, color-mix(in srgb, var(--bg) 76%, transparent)),
+    linear-gradient(0deg, var(--bg), transparent 80%),
+    var(--page-photo, url('./assets/visuals/guides.webp')) center / cover no-repeat;
+}
+body[data-section='weapons'] { --page-photo: url('./assets/visuals/endgame.webp'); }
+body[data-section='resources'] { --page-photo: url('./assets/visuals/farming.webp'); }
+body[data-section='companions'], body[data-section='mastery'] { --page-photo: url('./assets/visuals/syndicates.webp'); }
+body[data-section='prime'] {
+  --bg: #0c0e13;
+  --deep: #0a0c10;
+  --panel: #15171c;
+  --raised: #202126;
+  --line: #635537;
+  --ink: #f9f2e4;
+  --muted: #c3bcac;
+  --accent: #e9c87e;
+  --accent-soft: #3a301e;
+  --on-accent: #181308;
+  --art-highlight: #f0d392;
+  --page-photo: url('./assets/visuals/vault.webp');
+}
+.top { backdrop-filter: blur(18px); }
+.sidebar { background: linear-gradient(150deg, color-mix(in srgb, var(--accent-soft) 26%, var(--deep)), color-mix(in srgb, var(--deep) 96%, transparent)); }
+.nav-link { margin-bottom: 3px; border-radius: 4px; transition: background .16s ease, color .16s ease; }
+.nav-link[aria-current='page'] { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 27%, transparent), 0 5px 22px #0002; }
+main { max-width: 1600px; width: 100%; margin-inline: auto; }
+.art-header { border-radius: 2px 18px 2px 18px; }
+.art-copy { position: relative; z-index: 1; }
+.art-copy h1 { letter-spacing: -.045em; }
+body[data-page='drops'] .art-header,
+body[data-page='offline'] .art-header,
+body[data-page='search'] .art-header,
+body[data-page='build'] .art-header,
+body[data-page='mastery'] .art-header { min-height: 255px; }
+body[data-page='mods'] .art-header,
+body[data-page='weapons'] .art-header,
+body[data-page='resources'] .art-header,
+body[data-page='arcanes'] .art-header,
+body[data-page='companions'] .art-header,
+body[data-page='archwing'] .art-header,
+body[data-page='railjack'] .art-header,
+body[data-page='warframes'] .art-header {
+  background-image: linear-gradient(100deg, #0d1018f5, #0d1018d6 48%, #0d101867), var(--photo);
+}
+.catalog-artwork {
+  position: absolute;
+  inset: 0 0 0 46%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  opacity: .92;
+  mask-image: linear-gradient(90deg, transparent, #000 22%);
+}
+.catalog-artwork img {
+  width: 38%;
+  height: 82%;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 24px #000a);
+  transform: rotate(-8deg) translateY(20px);
+}
+.catalog-artwork img:nth-child(2) { height: 96%; transform: translateY(0); z-index: 1; }
+.catalog-artwork img:nth-child(3) { transform: rotate(8deg) translateY(24px); }
+.art-header:has(.catalog-artwork) .art-copy { max-width: 62%; padding: clamp(1.6rem, 3.8vw, 3.8rem); }
+.art-header:has(.catalog-artwork) h1 { font-size: clamp(2.6rem, 4.7vw, 5rem); }
+.art-header:has(.catalog-artwork) .art-intro { max-width: 35ch; }
+.catalog-navigation {
+  display: flex;
+  gap: .45rem;
+  overflow-x: auto;
+  padding: .4rem 0 .7rem;
+  margin: 0 0 .5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.catalog-navigation a {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex: 0 0 auto;
+  padding: .4rem .8rem .4rem .45rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--panel) 85%, transparent);
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .85rem;
+  border-radius: 4px;
+}
+.catalog-navigation img { width: 32px; height: 32px; object-fit: contain; }
+.catalog-navigation a:hover, .catalog-navigation [aria-current='page'] { color: var(--ink); background: var(--accent-soft); border-color: var(--accent); }
+.catalog-date { margin: .4rem 0 1.2rem; }
+.catalog-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.catalog-gallery .gear-entry {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+  border-radius: 3px 14px 3px 14px;
+  background: radial-gradient(ellipse at 50% 15%, color-mix(in srgb, var(--accent-soft) 55%, transparent), transparent 70%), linear-gradient(150deg, var(--panel), var(--deep));
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.catalog-gallery .gear-entry:hover { border-color: var(--accent); box-shadow: 0 12px 35px #0003; }
+.catalog-gallery .gear-entry > summary { flex-direction: column; align-items: center; text-align: center; gap: .55rem; padding: 1rem 1rem 1.35rem; min-height: 245px; }
+.catalog-gallery .entry-thumb { width: 100%; height: 145px; background: transparent; filter: drop-shadow(0 8px 12px #0006); }
+.catalog-gallery .entry-meta { width: 100%; }
+.catalog-gallery .entry-meta strong { font-size: 1.2rem; text-wrap: balance; }
+.catalog-gallery .entry-meta small { font-size: .78rem; }
+.catalog-gallery .entry-status { position: absolute; top: .65rem; left: .65rem; background: var(--deep); }
+.catalog-gallery .gear-entry > summary::after { position: absolute; right: .8rem; top: .8rem; font-size: 1.1rem; }
+.catalog-gallery .gear-entry[open] { grid-column: 1 / -1; border-color: var(--accent); }
+.catalog-gallery .gear-entry[open] > summary { min-height: 90px; flex-direction: row; text-align: left; padding: .8rem 1.25rem; }
+.catalog-gallery .gear-entry[open] .entry-thumb { width: 90px; height: 80px; flex: 0 0 90px; }
+.catalog-gallery .gear-entry[open] .entry-status { position: static; }
+.catalog-gallery .gear-entry[open] > summary::after { position: static; margin-left: auto; }
+.catalog-gallery .gear-entry[open] .entry-body { padding: clamp(1rem, 2.2vw, 2rem); }
+.catalog-gallery [data-group='mods']:not([open]) .entry-thumb { height: 180px; }
+.catalog-gallery [data-group='mods']:not([open]) > summary { min-height: 280px; }
+.catalog-gallery [data-group='warframes']:not([open]) .entry-thumb { height: 190px; }
+.catalog-gallery [data-group='warframes']:not([open]) > summary { min-height: 290px; }
+body[data-section='prime'] .art-header {
+  border: 1px solid #ae8d50;
+  border-radius: 2px 20px 2px 20px;
+  box-shadow: inset 0 0 0 5px #d2ac5810, 0 22px 65px #0006;
+  background-image: linear-gradient(95deg, #090d13f5, #111015b8 43%, #241d0820), linear-gradient(0deg, #0b0e13b8, transparent 75%), var(--photo);
+}
+body[data-section='prime'] .art-header::after { inset: 9px; border-color: #d4b7774f; border-radius: 0 13px 0 13px; }
+body[data-section='prime'] .art-copy h1 { color: #fff7df; font-weight: 500; letter-spacing: -.025em; }
+body[data-section='prime'] .panel,
+body[data-section='prime'] .entry-card,
+body[data-section='prime'] .tool-panel {
+  border-color: #85704373;
+  background: linear-gradient(130deg, #29261b45, transparent 50%), var(--panel);
+}
+body[data-section='prime'] .entry-card[open] { border-color: var(--accent); }
+body[data-section='prime'] h2 { color: #f0d392; font-weight: 550; }
+body[data-section='prime'] .vault-rotation { border: 1px solid #ae8d50; position: relative; background: linear-gradient(120deg, #3d321c4d, #101319); }
+body[data-section='prime'] .vault-rotation::before { content: ''; display: block; position: absolute; top: -2px; left: 22px; width: 58px; height: 3px; background: #f1d79b; box-shadow: 0 0 12px #e2bb6f80; }
+.vault-collection-stats, .prime-stats { display: flex; flex-wrap: wrap; gap: 1rem; }
+.vault-showcase, .prime-showcase { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
+.vault-showcase img, .prime-showcase img { width: 100%; height: 140px; object-fit: contain; }
+.panel, .tool-panel { border-radius: 3px 12px 3px 12px; }
+.tool-panel > h2, .tool-panel > h3 { color: var(--accent); }
+.tool-panel fieldset { border-radius: 5px; }
+.tool-metric { border-top: 2px solid var(--accent); background: linear-gradient(140deg, var(--accent-soft), var(--deep)); }
+.tool-metric strong { font-variant-numeric: tabular-nums; }
+.tool-slot { background: linear-gradient(150deg, var(--panel), var(--deep)); border-top-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+.data-table tbody tr:nth-child(2n) { background: color-mix(in srgb, var(--raised) 42%, transparent); }
+.data-table th { background: var(--deep); }
+.resource-note blockquote, .entry-body blockquote { margin: .8rem 0; padding: .7rem 1rem; border-left: 2px solid var(--accent); color: var(--muted); background: var(--deep); }
+.chapter-links { padding: .9rem; background: var(--deep); border: 1px solid var(--line); border-radius: 5px; }
+.guide-section { padding: 1.3rem .2rem 0; }
+.guide-section h3 { color: var(--accent); }
+@media (min-width: 1560px) { .catalog-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 1120px) { .catalog-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 690px) {
+  .catalog-gallery { gap: .6rem; }
+  .catalog-gallery .gear-entry > summary { min-height: 210px; padding: 1rem .55rem; }
+  .catalog-gallery .entry-thumb { height: 110px; }
+  .catalog-gallery .entry-meta strong { font-size: 1rem; }
+  .catalog-gallery .entry-meta small { font-size: .7rem; }
+  .catalog-gallery .gear-entry[open] > summary { padding: .6rem; }
+  .catalog-gallery .gear-entry[open] .entry-thumb { width: 62px; height: 62px; flex-basis: 62px; }
+  .catalog-gallery [data-group='mods']:not([open]) .entry-thumb,
+  .catalog-gallery [data-group='warframes']:not([open]) .entry-thumb { height: 145px; }
+  .catalog-gallery [data-group='mods']:not([open]) > summary,
+  .catalog-gallery [data-group='warframes']:not([open]) > summary { min-height: 240px; }
+  .art-header:has(.catalog-artwork) .art-copy { max-width: 100%; padding: 1.5rem; }
+  .art-header:has(.catalog-artwork) { min-height: 325px; align-items: end; }
+  .art-header:has(.catalog-artwork) .art-intro { max-width: 32ch; }
+  .catalog-artwork { inset: 0 -20% 20% 33%; opacity: .36; }
+  .vault-showcase, .prime-showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .catalog-gallery .gear-entry, .nav-link { transition: none; } }
+.vault-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: -1px 0 2.2rem;
+  border: 1px solid #9d814f;
+  background: linear-gradient(120deg, #3d321d40, #11151b);
+}
+.vault-stats > div { display: grid; gap: .15rem; text-align: center; padding: 1.2rem .7rem; }
+.vault-stats > div + div { border-left: 1px solid #a68d5347; }
+.vault-stats strong { font: 500 clamp(1.5rem, 3vw, 2.6rem)/1.15 var(--heading); color: #f2d596; }
+.vault-stats span { font-size: .78rem; color: #c8beaa; }
+.vault-collection { margin-bottom: 1.8rem; }
+.vault-collection .eyebrow { font-size: .7rem; color: #bca676; letter-spacing: .16em; margin: 0 0 .65rem; }
+.vault-collection h2 { font-size: clamp(1.5rem, 2.3vw, 2rem); }
+.vault-showcase { gap: .9rem; }
+.vault-showcase-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: 240px auto;
+  align-items: end;
+  min-width: 0;
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid #9e82485e;
+  border-radius: 2px 14px 2px 14px;
+  padding: 0;
+  background: radial-gradient(ellipse at 50% 0%, #69553666, transparent 75%), #11151c;
+  color: #f8eedb;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.vault-showcase-card::after { content: ''; position: absolute; inset: 7px; border: 1px solid #c8aa642b; pointer-events: none; border-radius: 0 8px 0 8px; }
+.vault-showcase-card:hover { border-color: #e6c57e; box-shadow: 0 8px 24px #a88c2220; }
+.vault-showcase-card img { width: 100%; height: 235px; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 12px 18px #000a); padding: 1rem .5rem 0; }
+.vault-showcase-copy { display: grid; padding: 1rem 1.15rem 1.3rem; gap: .3rem; background: linear-gradient(0deg, #151820, #151820a0); }
+.vault-showcase-copy strong { color: #f8e1ad; font: 500 1.15rem/1.2 var(--heading); }
+.vault-showcase-copy small { font-size: .71rem; color: #c2baa9; }
+.vault-route ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem 1.6rem; padding: .7rem 1rem .1rem 1.4rem; }
+.vault-route li { font-size: .85rem; color: var(--muted); padding-left: .2rem; }
+.vault-route li::marker { color: #f1d18d; }
+.vault-route strong { display: block; color: #f4dfb2; margin-bottom: .35rem; font-size: .95rem; }
+@media (max-width: 1120px) {
+  .vault-showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vault-route ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 690px) {
+  .vault-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vault-stats > div:nth-child(3) { border-left: 0; }
+  .vault-stats > div:nth-child(n+3) { border-top: 1px solid #a68d5347; }
+  .vault-stats > div { padding: .8rem .5rem; }
+  .vault-showcase { gap: .6rem; }
+  .vault-showcase-card { grid-template-rows: 180px auto; }
+  .vault-showcase-card img { height: 180px; }
+  .vault-showcase-copy { padding: .8rem; }
+  .vault-showcase-copy strong { font-size: 1rem; }
+  .vault-route ol { grid-template-columns: 1fr; }
+}
+.catalog-record-toggle { display: flex; align-items: center; gap: .55rem; font-size: .84rem; color: var(--muted); margin: 0 0 1rem; }
+.catalog-record-toggle input { accent-color: var(--accent); }
