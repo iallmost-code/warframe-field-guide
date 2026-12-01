@@ -1,0 +1,768 @@
+[
+  {
+    "id": "zariman-start",
+    "name": "Zariman · Unlock, Chrysalith & First Farming Route",
+    "type": "Endgame",
+    "spoiler": true,
+    "description": "Unlock the region, meet its vendors, and choose the exact node for your farming goal.",
+    "sections": [
+      {
+        "title": "Unlock the region",
+        "body": "Complete The New War, then start Angels of the Zariman from Codex → Quests. This solo introduction opens the Zariman combat nodes, Chrysalith and Holdfasts. Bring a usable Amp: required spectral enemies cannot be finished with ordinary Warframe weapons."
+      },
+      {
+        "title": "Who handles what",
+        "body": "Use the pause menu Fast Travel to reach the named NPC.",
+        "bullets": [
+          "Quinn: bounty selection and Holdfast rank advancement. Read the mission and extra challenge before accepting.",
+          "Archimedean Yonta: Voidplume standing exchanges, rotating resource-for-plume purchases, and a separate Lua Thrax Plasm reward shop.",
+          "Cavalero: original Incarnon weapon blueprints, evolution selection, Zariman arcanes and the Amp Arcane Adapter. Purchases depend on Holdfast rank.",
+          "Hombask: Dormizone furnishings and cosmetics; these compete with progression purchases for standing.",
+          "Cephalon Melica: Accolade caches inside missions, plus the later Classroom Supplies vendor after its quest prerequisites. These are different interactions."
+        ]
+      },
+      {
+        "title": "Exact mission names",
+        "body": "Standard combat nodes begin at level 50–55; bounty and Steel Path levels differ.",
+        "bullets": [
+          "Halako Perimeter — Exterminate. A convenient short exploration and dormant Angel route.",
+          "The Greenway — Mobile Defense. Defend terminals and handle Thrax while collecting regional resources.",
+          "Everview Arc — Void Flood. Vitoplast movement objective; Aeolak Receiver/Stock and Narin Chassis blueprints.",
+          "Tuvul Commons — Void Cascade. Exolizers and repeated Thrax; Aeolak Barrel, Hespar Handle and Narin Neuroptics blueprints.",
+          "Oro Works — Void Armageddon. Defend Exodampers and the Eternal Relic; Hespar Blade and Narin Systems blueprints."
+        ]
+      },
+      {
+        "title": "A useful first session",
+        "body": "Suggested route: learn Halako in Solo, finish its objective, search side rooms for feathers and resources, fight a dormant Angel if equipped, then extract. Reserve the next Holdfast rank sacrifice before exchanging spare feathers at Yonta. Buy Laetum when you meet MR14. Select a Quinn bounty when you want its specific reward pool; launching a normal node does not accept a bounty."
+      },
+      {
+        "title": "Leave with the rewards",
+        "body": "Complete the mission and any bounty condition, follow extraction to the elevator, and use its extraction interaction. Endless extraction opens after the first full reward interval. Coordinate departure with the squad, especially as host. Abort Mission is not extraction. Check the end-of-mission inventory for the item you wanted."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Angels of the Zariman",
+        "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      },
+      {
+        "label": "Warframe Wiki · Zariman Ten Zero",
+        "url": "https://wiki.warframe.com/w/Zariman_Ten_Zero"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "related": [
+      {
+        "label": "Holdfast ranks and plumes",
+        "query": "zariman-standing"
+      },
+      {
+        "label": "Original Incarnons",
+        "query": "zariman-native-incarnons"
+      }
+    ]
+  },
+  {
+    "id": "zariman-standing",
+    "name": "Holdfasts · Standing, Rank Sacrifices & Voidplumes",
+    "type": "Syndicates",
+    "spoiler": true,
+    "description": "All five rank-up requirements, daily limits, and how to preserve rare feathers for crafting.",
+    "sections": [
+      {
+        "title": "Separate feathers from standing",
+        "body": "Collect Voidplumes in missions, then exchange them with Yonta for standing. Standing pays for ranks and vendor items; sacrifices consume separate resources. The daily allowance is 16,000 + 500 × Mastery Rank, resetting at 00:00 UTC. The current rank also has a storage cap. Bank feathers after hitting the daily limit; gathering them remains useful for later days."
+      },
+      {
+        "title": "Feather values and sources",
+        "body": "Down: 500; Vane: 1,000; Crest: 2,000; Quill: 2,500; Pinion: 5,000 standing. Eight exploration pickups contain one guaranteed Crest, two guaranteed Vanes and five Down/Vane rolls. Normal Quinn bounty tiers award 1–5 Quills. Melica Accolade deliveries and Armageddon Ravenous Angels give Quills. Awakened dormant Angels give Pinions. A Crest is an exploration feather, not the dormant Angel reward."
+      },
+      {
+        "title": "Reserve the next sacrifice",
+        "body": "These costs are paid in addition to reaching the listed standing threshold.",
+        "bullets": [
+          "Fallen / rank 1: 5,000 standing; 5 Down; 2,000 Ferrite; 2,000 Alloy Plate; 10,000 Credits.",
+          "Watcher / rank 2: 22,000 standing; 10 Vane; 10 Voidgel Orb; 5,000 Alloy Plate; 25,000 Credits.",
+          "Guardian / rank 3: 44,000 standing; 10 Crest; 10 Entrati Lanthorn; 5,000 Ferrite; 50,000 Credits.",
+          "Seraph / rank 4: 70,000 standing; 15 Quill; 60 Thrax Plasm; 40 Voidgel Orb; 100,000 Credits.",
+          "Angel / rank 5: 99,000 standing; 5 Pinion; 90 Thrax Plasm; 20 Entrati Lanthorn; 200,000 Credits."
+        ]
+      },
+      {
+        "title": "Spend surplus, not the bottleneck",
+        "body": "Suggested priority: next sacrifice first, then the chosen weapon recipe, then surplus feathers for standing. All five original Incarnons use Pinions, so exchanging one for 5,000 standing can create another Angel run later. Fast bounty-only play supplies Quills while leaving the Guardian Crest requirement unfinished."
+      },
+      {
+        "title": "Yonta's separate timers",
+        "body": "Resource-for-plume stock refreshes every eight hours, with one purchase per plume tier. Inspect the offered price before spending scarce Lanthorns or Plasm. Yonta also offers 35,000 Kuva for five Pinions once weekly. That resource trade, her eight-hour stock and the daily standing allowance follow different schedules."
+      },
+      {
+        "title": "Choose the missing item before the mission",
+        "body": "Suggested route: spare Quills from bounties for standing; full map searches for Crest/Vane sacrifices; dormant Angel hunts for Pinions. For vendor arcanes, finish the required faction rank, check existing copies, then buy the remainder. A feather's high exchange value does not make it expendable when it is your next recipe ingredient."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      },
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · Standing",
+        "url": "https://wiki.warframe.com/w/Standing"
+      },
+      {
+        "label": "Warframe Wiki · Archimedean Yonta",
+        "url": "https://wiki.warframe.com/w/Archimedean_Yonta"
+      }
+    ],
+    "related": [
+      {
+        "label": "Explore and collect",
+        "query": "zariman-exploration"
+      }
+    ]
+  },
+  {
+    "id": "zariman-exploration",
+    "name": "Zariman · Feathers, Melica & Resource Routes",
+    "type": "Farming",
+    "spoiler": true,
+    "description": "Practical searches for Accolades, Entrati Lanthorn, Voidgel Orb and the correct Thrax Plasm.",
+    "sections": [
+      {
+        "title": "Make the mission safe first",
+        "body": "For search practice, choose Halako rather than an endless mode that punishes absence. Finish the kill quota, then sweep side rooms. Bring Loot Radar and a container-breaking weapon or ability. Break boxes to reduce minimap clutter; a remaining icon can be above or below you or behind a side passage. Radar is a search aid, not a feather identifier."
+      },
+      {
+        "title": "Follow exploration clues",
+        "body": "White childlike Void manifestations can lead toward hidden plumes. Follow their route and inspect the destination. They do not guide to the dormant Angel or Melica consoles. Waypoint discoveries for teammates and confirm everyone has the pickup before extraction."
+      },
+      {
+        "title": "Zarium Accolade → Melica → Quill",
+        "body": "Search and listen near a Cephalon Melica cache for an Accolade. Pick it up as a carried key, bring it back to the console and interact to deposit it. Take the Quill reward. Missions generally have two caches. If Quinn asks to boost Melica's morale, this delivery is the required action; an Angel kill is not a substitute."
+      },
+      {
+        "title": "Lanthorn and Voidgel search",
+        "body": "Entrati Lanthorn and Voidgel Orb are Zariman regional resources. Break containers and open lockers while searching. Lanthorns are rare and an individual run can yield none. Halako is convenient for repeated sweeps; Greenway works when the squad can defend and search. Resource Boosters affect qualifying resource pickups, not blueprint reward quantities."
+      },
+      {
+        "title": "Other Lanthorn sources",
+        "body": "After unlocking Sanctum Anatomica, Netracell runs provide a guaranteed Lanthorn drop and eligible Rogue Voidrig/Bonewidow encounters can also drop them. Extractors can return Lanthorns from an unlocked Zariman. These alternatives do not supply the Quills or Pinions required alongside Lanthorns in Zariman recipes."
+      },
+      {
+        "title": "Thrax Plasm is an enemy farm",
+        "body": "Kill Zariman Thrax Centurion/Legatus physical forms with your Warframe and spectral forms with Operator Void damage. Cascade produces repeated encounters; Mobile Defense is a simpler alternative. Collect the drops along the route. Ordinary Thrax Plasm is distinct from Lua Thrax Plasm, which comes from Lua Conjunction Survival and cannot replace it in these recipes."
+      },
+      {
+        "title": "Match route to shortage",
+        "body": "Suggested choices: Crest/Vane — full exploration; Pinion — dormant Angel; Quill — bounty or Melica; Plasm — repeated Thrax; Lanthorn/Voidgel — regional loot. Combine goals when convenient, but an endless rotation chest is not a substitute for the correct feather interaction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Angels of the Zariman",
+        "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      },
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · Voidplume Quill",
+        "url": "https://wiki.warframe.com/w/Voidplume_Quill"
+      },
+      {
+        "label": "Warframe Wiki · Entrati Lanthorn",
+        "url": "https://wiki.warframe.com/w/Entrati_Lanthorn"
+      },
+      {
+        "label": "Warframe Wiki · Thrax Plasm",
+        "url": "https://wiki.warframe.com/w/Thrax_Plasm"
+      }
+    ],
+    "related": [
+      {
+        "label": "Angel combat",
+        "query": "zariman-angels"
+      }
+    ]
+  },
+  {
+    "id": "zariman-angels",
+    "name": "Void Angels · Dormant, Ravenous & Pinions",
+    "type": "Mechanics",
+    "spoiler": true,
+    "description": "Physical and Operator phases, orbiting spheres, and which Angel drops which plume.",
+    "sections": [
+      {
+        "title": "Choose the right Angel",
+        "body": "Interact with a stationary dormant Angel in a Zariman mission to awaken it when the squad can handle the fight. It rewards a Voidplume Pinion. Void Armageddon's mandatory Ravenous Angel rewards a Quill. Neither encounter is a guaranteed Crest source. A bounty explicitly asking for a dormant Angel can mark its location."
+      },
+      {
+        "title": "Physical and ethereal phases",
+        "body": "Damage the physical Angel with your Warframe. When a health segment ends, enter the portal bubble above it to reach the ethereal arena in Operator/Drifter form. Shoot with your Amp. Falling off or being defeated ejects you; re-enter. The recovery timer can restore the contested physical segment if you do not finish in time."
+      },
+      {
+        "title": "Break invulnerability",
+        "body": "When the ethereal Angel spawns orbiting spheres, Void Sling through them, then resume Amp fire. A successful break leaves a golden dome that provides cover and enhances shots fired through it. A dormant encounter normally needs two ethereal visits across three physical health segments; a Ravenous one needs one visit across two segments. The final physical segment ends the fight."
+      },
+      {
+        "title": "Repeatable Pinion route",
+        "body": "Suggested loop: run Halako or an appropriate bounty, locate the dormant figure, complete or stabilize the mission, fight all phases, collect the Pinion interaction, then extract. Reserve five for Angel rank plus your weapon recipe requirement. Armageddon's round-ending Ravenous Angels cannot replace this Pinion source."
+      },
+      {
+        "title": "Solve the actual bottleneck",
+        "body": "If the ethereal phase is slow, improve Amp and Focus progression and practice Sling alignment. More gun damage does not solve an Amp-only phase. Learn normal Zariman before Steel Path. Do not leave an active endless objective unattended for an optional Angel, and do not expect loot-frame corpse abilities to duplicate the special Pinion reward."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Void Angel",
+        "url": "https://wiki.warframe.com/w/Void_Angel"
+      },
+      {
+        "label": "Warframe Wiki · Voidplume Pinion",
+        "url": "https://wiki.warframe.com/w/Voidplume_Pinion"
+      },
+      {
+        "label": "Warframe Wiki · Voidplume Quill",
+        "url": "https://wiki.warframe.com/w/Voidplume_Quill"
+      }
+    ],
+    "related": [
+      {
+        "label": "Pinion weapon recipes",
+        "query": "zariman-native-incarnons"
+      }
+    ]
+  },
+  {
+    "id": "zariman-cascade",
+    "name": "Void Cascade · Exolizers, Thrax & Extraction",
+    "type": "Mechanics",
+    "spoiler": true,
+    "description": "Cleanse and retire Exolizers, control pressure, and count the correct reward milestones.",
+    "sections": [
+      {
+        "title": "Cleanse an Exolizer",
+        "body": "At Tuvul Commons, a possessed Exolizer's field forces Operator use. Shoot its Void tears, then its central manifestation with Void damage. Defeat the emerging Thrax physical form with the Warframe and spectral form with the Operator. The purged Exolizer works until it retires."
+      },
+      {
+        "title": "Protect the network",
+        "body": "Handle new possessed Exolizers while stopping Thrax from repossessing purged ones. Enemy kills in a purged Exolizer's radius reduce the Cascade gauge; they do not accelerate its retirement. Gauge control and completed retirement count are different systems."
+      },
+      {
+        "title": "Four retired Exolizers per reward",
+        "body": "The repeating order is AABC: A at 4 and 8 retired Exolizers, B at 12, C at 16. The next C is at 32. Activating four is not the same as waiting for four to finish. Extraction opens after the first reward interval."
+      },
+      {
+        "title": "Failure versus forced retreat",
+        "body": "A full normal gauge before extraction unlocks fails the mission. Once extraction is available, full pressure forces retreat and drains health; leave promptly. Quinn can impose a stricter bounty limit such as remaining below 50%. That condition can fail before the ordinary full-gauge rule."
+      },
+      {
+        "title": "Current component rewards",
+        "body": "Aeolak Barrel, Hespar Handle and Narin Neuroptics blueprints each have 4.23% on A, 4.60% on B and 8.33% on C in current official tables. Update 44 expanded Aeolak/Hespar beyond their old C-only placement. Repeated Thrax supply Plasm and possible arcanes. Node rewards and Quinn's bounty completion roll are independent."
+      },
+      {
+        "title": "Practice before endurance",
+        "body": "Suggested first target: four retirements, then extract. Move to 16 when the squad can finish spectral Thrax consistently. Bring a reliable Amp, strong single-target weapon and survivability while changing forms. Collect loot as the squad moves rooms. Solve slow Amp kills before raising difficulty."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Void Cascade",
+        "url": "https://wiki.warframe.com/w/Void_Cascade"
+      },
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Arcane farm",
+        "query": "zariman-arcanes"
+      },
+      {
+        "label": "Equipment recipes",
+        "query": "zariman-equipment"
+      }
+    ]
+  },
+  {
+    "id": "zariman-flood",
+    "name": "Void Flood · Vitoplast, Ruptures & Rotations",
+    "type": "Mechanics",
+    "spoiler": true,
+    "description": "Collect and deposit Vitoplast, manage contamination, and farm the two Aeolak Flood parts.",
+    "sections": [
+      {
+        "title": "Collect and deposit",
+        "body": "At Everview Arc, move through floating Vitoplast and drops to fill your collection drone, then stand near an active rupture to deposit. Large moving globules help fill it quickly. Vacuum/Fetch do not collect Vitoplast. Route movement through pickups rather than remaining stationary."
+      },
+      {
+        "title": "Finish the Thrax gate",
+        "body": "Seal three ruptures and defeat the spawned Thrax, using Warframe damage for the body and Operator Void damage for the spectral form. This is one full reward interval. AABC gives A at 3 and 6 closures, B at 9, C at 12, then repeats. Extraction opens after the first full set."
+      },
+      {
+        "title": "Contamination limits",
+        "body": "At 40%, 70% and 100% corruption, enemy buffs or player debuffs appear. Closures and Thrax clears reduce the gauge. At 100%, a 2 minute 30 second recovery window starts. If it expires without extraction unlocked, the mission fails; otherwise retreat is required. A bounty can require staying below 70%, imposing a stricter condition."
+      },
+      {
+        "title": "Keep the active room productive",
+        "body": "Skittergirl can steal Vitoplast and energy when players wander away; defeating her recovers it. Prioritize active ruptures over distant exploration. For the original Incarnon evolution challenge, personally contribute Vitoplast toward the requested 12 closures. A teammate closing everything is not a substitute for your contribution."
+      },
+      {
+        "title": "Current component rewards",
+        "body": "Aeolak Receiver and Stock blueprints each roll at A 4.23% / B 4.60% / C 8.33%. Narin Chassis uses the same listed chances. The parts share a table: a Receiver reward does not also grant a Stock. Quinn's bounty reward is a separate pool."
+      },
+      {
+        "title": "A sensible stopping point",
+        "body": "Suggested practice run: three closures, Thrax clear and extract. For a component session aim for 12 only while the gauge stays controlled. A/B now have legitimate Aeolak rolls, so a shorter run is not rewardless. Coordinate a stopping point before entering a long public session."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Void Flood",
+        "url": "https://wiki.warframe.com/w/Void_Flood"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      },
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Aeolak route",
+        "query": "zariman-equipment"
+      }
+    ]
+  },
+  {
+    "id": "zariman-armageddon",
+    "name": "Void Armageddon · Defense, Angels & Hespar Blade",
+    "type": "Mechanics",
+    "spoiler": true,
+    "description": "Protect the Eternal Relic, spend Argozene, and count full Angel rounds correctly.",
+    "sections": [
+      {
+        "title": "Defend the marked site",
+        "body": "At Oro Works, waves target one of two Exodampers. Move when the active site changes. A destroyed Exodamper buffs enemies for the rest of the round and allows them to advance toward the Eternal Relic. Losing the central relic fails the mission; a lost side Exodamper is a serious setback rather than the same immediate failure."
+      },
+      {
+        "title": "Use Argozene support",
+        "body": "Collect Argozene and spend it at construction points on temporary Armaments. Cover the attacked approach, then continue killing priority targets yourself. A turret at an inactive site does not replace responding to the objective marker."
+      },
+      {
+        "title": "One reward means three waves plus an Angel",
+        "body": "After three defense waves, defeat the Ravenous Angel, including its ethereal Amp phase. That full round awards one rotation. AABC means the first two Angel rounds are A, third B, fourth C. The first C therefore needs 12 waves and four Angels, not just three waves."
+      },
+      {
+        "title": "Ravenous gives Quill, not Pinion",
+        "body": "The mandatory Ravenous Angel gives a Voidplume Quill. A separate dormant Angel supplies Pinions for rank sacrifices and Incarnon recipes. Keep the defense safe before awakening any optional target."
+      },
+      {
+        "title": "Current reward tables",
+        "body": "Hespar Blade, Narin Systems and Galeforce Dawn each appear at A 4.23% / B 4.60% / C 8.33%. Update 44 moved the Hespar component and stance into every rotation. C has a higher chance per roll but never guarantees the blueprint."
+      },
+      {
+        "title": "Extract while the run is healthy",
+        "body": "Suggested loadout: area control for the defense, a strong single-target weapon and a functional Amp. Collect loot during safe gaps. Extract after a completed round if defense starts slipping. With A/B component chances, risking the Eternal Relic just to reach C can be a poor trade."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Void Armageddon",
+        "url": "https://wiki.warframe.com/w/Void_Armageddon"
+      },
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "related": [
+      {
+        "label": "Hespar recipe",
+        "query": "zariman-equipment"
+      }
+    ]
+  },
+  {
+    "id": "zariman-bounties",
+    "name": "Zariman Bounties · Gyre, Alternox & Tier Selection",
+    "type": "Farming",
+    "spoiler": true,
+    "description": "Exact bounty tiers and rates, and why bounty completion is different from endless AABC rewards.",
+    "sections": [
+      {
+        "title": "Accept the right job",
+        "body": "Select a Quinn bounty containing your target blueprint, then finish both the underlying mission and extra condition. Starting a normal Zariman node does not accept the bounty. Mission types and challenges rotate, so inspect the live listing rather than choosing solely by a familiar node name."
+      },
+      {
+        "title": "Exact base bounty final rewards",
+        "body": "Rates below match the bundled official PC drop-table snapshot dated 22 October 2026.",
+        "bullets": [
+          "Tier 1 / level 50–55: Gyre Neuroptics Blueprint 13.04%.",
+          "Tier 2 / level 60–65: Gyre Chassis Blueprint 13.56%.",
+          "Tier 3 / level 70–75: Gyre Systems Blueprint 11.90%; Alternox Blueprint 7.94%.",
+          "Tier 4 / level 90–95: Gyre main Blueprint 12.99%; Hespar main Blueprint 12.99%.",
+          "Tier 5 / level 110–115: Gyre main Blueprint 12.99%; Aeolak main Blueprint 12.99%."
+        ]
+      },
+      {
+        "title": "Bounty final reward is not node rotation C",
+        "body": "Some catalog source strings call these bounty rewards Rotation C; the normalized official bounty records here say Final stage. Do not translate that label into 16 Exolizers, 12 Flood closures or four Armageddon rounds. Those milestones control separate endless node rewards. Staying longer does not repeatedly pay the one accepted bounty's completion reward."
+      },
+      {
+        "title": "Build base Gyre",
+        "body": "Collect main blueprint plus Chassis, Neuroptics and Systems blueprints. Craft and claim the three components, then assemble Gyre. Reserve Lanthorns, Plasm and Voidgel for crafting instead of exchanging everything. Gyre Prime relic rewards are a separate route and do not replace base Gyre parts."
+      },
+      {
+        "title": "Alternox is its own farm",
+        "body": "Alternox's blueprint comes from tier 3, not Aeolak's tier 5 pool. At MR8 its recipe needs 600 Thrax Plasm, 16 Entrati Lanthorn, 4,000 Alloy Plate and 2 Argon Crystal, plus blueprint and Foundry Credits. Gather Argon close to crafting time because it decays."
+      },
+      {
+        "title": "Finish the extra condition",
+        "body": "If asked for Melica, carry an Accolade to the cache. If asked for an Angel, prepare for its Amp phase. Respect strict gauge limits before searching distant rooms. Extract successfully, inspect the reward, then accept another eligible bounty for another completion roll. A run without a blueprint is ordinary RNG."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Angels of the Zariman",
+        "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ],
+    "related": [
+      {
+        "label": "Weapon components",
+        "query": "zariman-equipment"
+      }
+    ]
+  },
+  {
+    "id": "zariman-native-incarnons",
+    "name": "Original Incarnons · Five Weapons, Recipes & Evolution",
+    "type": "Endgame",
+    "spoiler": true,
+    "description": "Cavalero ranks, complete direct recipes and a practical original Incarnon progression route.",
+    "sections": [
+      {
+        "title": "Buy native blueprints",
+        "body": "All five require MR14. These are crafted native Incarnon weapons, separate from Steel Path Circuit Genesis adapters.",
+        "bullets": [
+          "Laetum — Secondary; Neutral / rank 0; 3,000 standing.",
+          "Innodem — Dagger; Fallen / rank 1; 5,500 standing.",
+          "Phenmor — Rifle; Watcher / rank 2; 6,000 standing.",
+          "Felarx — Shotgun; Guardian / rank 3; 8,000 standing.",
+          "Praedos — Tonfa; Seraph / rank 4; 9,000 standing."
+        ]
+      },
+      {
+        "title": "Complete direct Foundry costs",
+        "body": "Each recipe also consumes its blueprint and 30,000 Credits. Rank-up sacrifices are additional.",
+        "bullets": [
+          "Laetum: 1 Pinion; 5 Quill; 20 Voidgel Orb; 4,000 Ferrite.",
+          "Innodem: 5 Pinion; 10 Quill; 20 Thrax Plasm; 15 Entrati Lanthorn.",
+          "Phenmor: 15 Pinion; 20 Quill; 15 Entrati Lanthorn; 6,000 Alloy Plate.",
+          "Felarx: 10 Pinion; 15 Quill; 30 Voidgel Orb; 8,000 Alloy Plate.",
+          "Praedos: 15 Pinion; 30 Quill; 100 Thrax Plasm; 8,000 Ferrite."
+        ]
+      },
+      {
+        "title": "An attainable early set",
+        "body": "Suggested route: Laetum at Neutral, Innodem at Fallen, Phenmor at Watcher. This fills secondary, melee and primary for a later evolution challenge without waiting for Seraph. It is a progression option rather than a mandatory power ranking; save for Felarx or Praedos if you prefer them."
+      },
+      {
+        "title": "Challenges unlock perk choices",
+        "body": "Equip the weapon, inspect its active challenge, complete it, then visit Cavalero to select the newly unlocked perk. The original line has five evolution tiers. Later challenges include personally contributing to 12 Void Flood closures and finishing a Solo mission with Incarnon weapons in every weapon slot. Read the current weapon-specific text for earlier kill/transformation requirements."
+      },
+      {
+        "title": "Transformation and final challenge",
+        "body": "Native guns charge through qualifying headshots and use Alternate Fire to transform; melee activation uses the weapon's combo/heavy-attack condition. For the all-slot challenge, fill primary, secondary and melee with eligible Incarnons and complete a Solo mission. Genesis weapons are eligible in the current Incarnon reference. Empty slots do not satisfy every slot."
+      },
+      {
+        "title": "Build around the selected evolution",
+        "body": "Some Phenmor, Laetum and Felarx evolutions reward non-critical hits. Generic critical mods or squad critical buffs can change how often that effect triggers. Read the condition before copying a build. Innodem and Praedos can provide mobility utility through their choices. Evaluate passive perks as well as the transformed form."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Vendor data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Voidplume Pinion",
+        "url": "https://wiki.warframe.com/w/Voidplume_Pinion"
+      }
+    ],
+    "related": [
+      {
+        "label": "Pinion farm",
+        "query": "zariman-angels"
+      },
+      {
+        "label": "Flood evolution objective",
+        "query": "zariman-flood"
+      }
+    ]
+  },
+  {
+    "id": "zariman-equipment",
+    "name": "Aeolak & Hespar · Parts, Blueprints & Crafting",
+    "type": "Farming",
+    "spoiler": true,
+    "description": "Every main blueprint, component source and recipe, updated for the A/B/C expansion.",
+    "sections": [
+      {
+        "title": "Update 44 changed the farm",
+        "body": "Aeolak and Hespar components now appear in every mission rotation: A 4.23%, B 4.60%, C 8.33%. The sequence remains AABC. Old C-only instructions are outdated; bounty Final stage rewards remain a separate pool."
+      },
+      {
+        "title": "Aeolak sources",
+        "body": "MR10. Main blueprint: Quinn tier 5 / level 110–115 bounty, 12.99% final reward. Barrel blueprint: Tuvul Commons, Cascade. Receiver and Stock blueprints: Everview Arc, Flood. Each component uses the A/B/C chances above. Build the parts before final assembly."
+      },
+      {
+        "title": "Aeolak recipes",
+        "body": "Final assembly: main blueprint, built Barrel/Receiver/Stock, 50 Thrax Plasm and 15,000 Credits.",
+        "bullets": [
+          "Barrel: 15,000 Credits; 40 Thrax Plasm; 5 Quill; 5 Voidgel Orb; 2,000 Oxium.",
+          "Receiver: 15,000 Credits; 30 Thrax Plasm; 5 Quill; 1,800 Cryotic; 5 Entrati Lanthorn.",
+          "Stock: 15,000 Credits; 30 Thrax Plasm; 10 Quill; 3,000 Alloy Plate; 5 Orokin Cell."
+        ]
+      },
+      {
+        "title": "Hespar sources",
+        "body": "MR12 Heavy Scythe. Main blueprint: Quinn tier 4 / level 90–95 bounty, 12.99% final reward. Blade blueprint: Oro Works, Armageddon. Handle blueprint: Tuvul Commons, Cascade. Both use the A/B/C chances above. Cascade can supply both Hespar Handle and Aeolak Barrel while producing Plasm."
+      },
+      {
+        "title": "Hespar recipes",
+        "body": "Final assembly: main blueprint, built Blade/Handle, 50 Thrax Plasm and 15,000 Credits.",
+        "bullets": [
+          "Blade: 30,000 Credits; 60 Thrax Plasm; 10 Quill; 5,500 Ferrite; 15 Voidgel Orb.",
+          "Handle: 30,000 Credits; 40 Thrax Plasm; 10 Quill; 4,200 Alloy Plate; 5 Entrati Lanthorn."
+        ]
+      },
+      {
+        "title": "A combined farming plan",
+        "body": "Get the main blueprints from their correct bounty tiers, run Cascade for Barrel/Handle and Plasm, Flood for Receiver/Stock, then Armageddon for Blade. Reserve 20 Quills for each weapon's component builds. Aeolak component blueprints can be traded but its main blueprint cannot; inspect the exact item before buying."
+      },
+      {
+        "title": "Heavy Scythe stance",
+        "body": "Hespar uses the Heavy Scythe stance category. Galeforce Dawn appears in current Oro Works A/B/C tables and in Halako/Greenway completion rewards. Check the Drops view for exact sources; obtaining a weapon blueprint does not automatically include its stance."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Aeolak",
+        "url": "https://wiki.warframe.com/w/Aeolak"
+      },
+      {
+        "label": "Warframe Wiki · Hespar",
+        "url": "https://wiki.warframe.com/w/Hespar"
+      }
+    ],
+    "related": [
+      {
+        "label": "Bounty tiers",
+        "query": "zariman-bounties"
+      }
+    ]
+  },
+  {
+    "id": "zariman-arcanes",
+    "name": "Zariman Arcanes · Vendor Ranks, Drops & Amp Adapter",
+    "type": "Farming",
+    "spoiler": true,
+    "description": "Deterministic standing purchases alongside real Angel/Thrax per-kill probabilities.",
+    "sections": [
+      {
+        "title": "Purchase gate versus drop eligibility",
+        "body": "Cavalero sells single unranked copies for standing. Enemy drops do not require the vendor rank. Rank-5 arcanes require 21 total copies to max; one purchase is not a finished arcane. Check your existing copies before spending or dissolving duplicates."
+      },
+      {
+        "title": "Exact vendor tiers",
+        "body": "Standing cost per unranked copy:",
+        "bullets": [
+          "Fallen / rank 1 — 5,000: Molt Vigor, Eternal Eradicate, Cascadia Accuracy, Fractalized Reset, Emergence Savior.",
+          "Watcher / rank 2 — 5,500: Eternal Onslaught, Cascadia Flare.",
+          "Guardian / rank 3 — 7,500: Molt Efficiency, Cascadia Empowered, Emergence Renewed.",
+          "Seraph / rank 4 — 8,500: Molt Reconstruct, Eternal Logistics.",
+          "Angel / rank 5 — 10,000: Molt Augmented, Cascadia Overcharge, Emergence Dissipate."
+        ]
+      },
+      {
+        "title": "Actual chance per kill",
+        "body": "For a specific arcane in the 15-item pool, 6.67% is the conditional selection chance after the enemy passes its arcane-table roll. Base unconditional results are approximately 1.6675% from Void Angel (25% × 6.67%), 0.667% from Ravenous Angel (10% × 6.67%), and 0.3335% from Thrax Centurion/Legatus (5% × 6.67%). Rounded displays show 1.67%, 0.67% and 0.33%. A Thrax does not have a 6.67% unconditional chance for each arcane."
+      },
+      {
+        "title": "Farm density, buy missing copies",
+        "body": "Suggested hybrid: Cascade for repeated Thrax and Plasm, collect incidental arcanes, then buy the missing copies. Hunt dormant Angels when also needing Pinions. Mod Drop Chance Booster and Steel Path affect eligible enemy arcane drops; a Resource Booster does not double arcanes or bounty rolls. The percentages above are unboosted base values."
+      },
+      {
+        "title": "Choose the Molt trigger",
+        "body": "Molt Vigor strengthens the next Warframe ability after an Operator ability. Molt Efficiency gives duration while maintaining shields. Molt Augmented gains Strength from kills, favoring runs long enough to stack it. Molt Reconstruct heals based on energy spent on initial casts. Choose the trigger your frame and mission actually sustain."
+      },
+      {
+        "title": "Amp Arcane Adapter",
+        "body": "At Angel, Cavalero sells the Amp Arcane Adapter for 20,000 standing. It opens an eligible Amp's second arcane slot; it does not supply an Amp or the arcanes. Eternal arcanes belong on the Amp, Emergence on the Operator. Improve the underlying Amp and Focus progression if Angel damage is weak."
+      },
+      {
+        "title": "A realistic purchase budget",
+        "body": "Buying all 21 Molt Augmented copies from zero costs 210,000 standing, excluding rank advancement. Enemy drops reduce the remainder. Combine the copies into the upgraded arcane and equip it; keeping 21 uncombined icons in inventory does not activate a rank-5 effect."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Vendor data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Molt Augmented",
+        "url": "https://wiki.warframe.com/w/Molt_Augmented"
+      },
+      {
+        "label": "Warframe Wiki · Molt Vigor",
+        "url": "https://wiki.warframe.com/w/Molt_Vigor"
+      },
+      {
+        "label": "Warframe Wiki · Molt Efficiency",
+        "url": "https://wiki.warframe.com/w/Molt_Efficiency"
+      },
+      {
+        "label": "Warframe Wiki · Molt Reconstruct",
+        "url": "https://wiki.warframe.com/w/Molt_Reconstruct"
+      },
+      {
+        "label": "Warframe Wiki · Emergence Savior",
+        "url": "https://wiki.warframe.com/w/Emergence_Savior"
+      }
+    ],
+    "related": [
+      {
+        "label": "Cascade mechanics",
+        "query": "zariman-cascade"
+      },
+      {
+        "label": "Holdfast standing",
+        "query": "zariman-standing"
+      }
+    ]
+  },
+  {
+    "id": "zariman-narin",
+    "name": "Zariman Update 44 · Narin, Entropic Kuva & Melica",
+    "type": "Farming",
+    "spoiler": true,
+    "description": "Current Zariman additions: Entropic Eximus, Melica's shop, Narin and two weapon sets.",
+    "sections": [
+      {
+        "title": "Unlock Classroom Supplies",
+        "body": "Update 44 added Entropic Eximus and Melica's equipment shop. Complete Angels of the Zariman and Whispers in the Walls for the later shop/hub layer. Visit Melica at Yuvan Peak or through Chrysalith Fast Travel. The ordinary in-mission Accolade caches remain a different interaction."
+      },
+      {
+        "title": "Farm Entropic Kuva",
+        "body": "Entropic Eximus in Zariman missions drop the blue currency. Their bubble strongly resists outside attacks: enter it and attack from inside while avoiding the collapsing orbs. This is separate from ordinary Kuva and Thrax Plasm. Combine this farm with other Zariman objectives instead of substituting a regular Kuva mission."
+      },
+      {
+        "title": "Narin mission route",
+        "body": "Current bundled official tables show Narin's main blueprint at 8.89% mission completion on Halako Perimeter or The Greenway. Neuroptics: Tuvul Commons; Chassis: Everview Arc; Systems: Oro Works. Components each use A 4.23% / B 4.60% / C 8.33%. Launch-era 4.65% main-blueprint guides predate the weighting increase."
+      },
+      {
+        "title": "Narin purchase route",
+        "body": "Melica sells the main blueprint for 400 Entropic Kuva and each component blueprint for 130: 790 total. Suggested approach: keep natural mission drops and buy only the missing blueprints. Build all three components before assembling the Warframe. A second Narin for Helminth requires another set."
+      },
+      {
+        "title": "Nunchasa shop set",
+        "body": "Main blueprint costs 200 Entropic Kuva. Upper Limb, Lower Limb, Grip and String blueprints cost 50 each, for a 400 total blueprint budget. Craft the four parts and assemble the MR14 bow. These are shop purchases, not Aeolak-style rotation component drops."
+      },
+      {
+        "title": "Aksondol shop set",
+        "body": "Main blueprint costs 200, Barrel blueprint 30, Receiver blueprint 30 and Link blueprint 60 Entropic Kuva. Assembly uses two Barrels and two Receivers, so budget two purchases/builds of those single-use part blueprints: 380 total. Craft the required parts and assemble the MR14 dual pistols."
+      },
+      {
+        "title": "Budget before cosmetics",
+        "body": "All three equipment blueprint sets bought entirely through Melica cost 790 + 400 + 380 = 1,570 Entropic Kuva before Foundry costs. Natural Narin drops reduce this. Decorations and her ordinary Kuva exchange are additional spending; buy the missing equipment pieces first if progression is the goal."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "related": [
+      {
+        "label": "Cascade Neuroptics route",
+        "query": "zariman-cascade"
+      },
+      {
+        "label": "Flood Chassis route",
+        "query": "zariman-flood"
+      }
+    ]
+  }
+]

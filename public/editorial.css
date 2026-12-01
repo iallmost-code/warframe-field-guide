@@ -107,6 +107,20 @@ main > .group-heading { margin-top: clamp(1.5rem, 3vw, 2.75rem); }
 .reference-link strong { font: 650 1.13rem/1.16 var(--heading); }
 .reference-link span { color: var(--muted); font-size: .89rem; }
 .source-line { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.acquisition-panel { clear: both; padding: 1rem 1.15rem; margin: 1rem 0; border: 1px solid var(--accent); border-radius: 5px; background: linear-gradient(130deg, var(--accent-soft), var(--panel) 70%); }
+.acquisition-method + .acquisition-method { border-top: 1px solid var(--line); padding-top: .9rem; }
+.acquisition-method ol { padding-left: 1.4rem; max-width: 85ch; }
+.acquisition-method li { padding-left: .15rem; margin-bottom: .55rem; }
+.acquisition-method p.method-label { color: var(--accent); font-weight: 650; margin-bottom: .3rem; }
+.component-source, .subject-gear { margin: .7rem 0; padding: .7rem; background: var(--panel); border: 1px solid var(--line); border-radius: 5px; }
+.component-source summary, .subject-gear summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.subject-gear > .card-list { margin-top: .85rem; }
+.subject-gear { padding: 1rem 1.1rem; }
+.ability-row { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: .7rem; margin-top: .8rem; }
+.ability-row img { object-fit: contain; }
+.attack-mode { margin-top: 1rem; }
+.attack-mode h4 { margin-bottom: .5rem; }
+#main > .data-table + .entry-card, #main > .tool-table-scroll + .entry-card { margin-top: 1rem; }
 
 .guide-paths { margin-bottom: 1.4rem; }
 .breadcrumbs { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0 0 .9rem; font-size: .92rem; }

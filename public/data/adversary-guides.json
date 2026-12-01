@@ -1,0 +1,641 @@
+[
+  {
+    "id": "kuva-lich-complete",
+    "name": "Kuva Liches: unlock, choose a weapon and finish the hunt",
+    "type": "Endgame",
+    "description": "The complete farm for every Kuva weapon, including the Kuva Ghoulsaw added in Update 42.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Kuva Lich · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Kuva_Lich"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Adversary System · finales and trading",
+        "url": "https://wiki.warframe.com/w/Adversary_System"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock and prepare",
+        "body": "Complete The War Within, reach MR5 and obtain a Railjack. Clear any active Lich, Sister or Coda: only one adversary can be active. Prepare charged Requiem mods and a build that can handle an escalating hunt.",
+        "bullets": [
+          "Have one Railjack Intrinsic at rank 5 for Saturn Proxima.",
+          "Choose your progenitor Warframe before starting: its element determines the weapon bonus type, not the weapon model.",
+          "A vanquished Lich weapon is ready to claim in the Foundry and bypasses its displayed weapon MR requirement."
+        ]
+      },
+      {
+        "title": "Spawn and preview",
+        "body": "Use a regular level 20+ Grineer mission. Cassini, Saturn (Capture) is a practical repeatable route, not an exclusive drop location. After the lights flash yellow, kill roughly 15 enemies in about 30 seconds and follow the Larvling marker.",
+        "bullets": [
+          "Avoid Sorties, Fissures, Invasions, quests, Dark Sectors and Uranus when generating a Lich.",
+          "Down the Larvling and approach to read its Kuva weapon preview.",
+          "Use Parazon Mercy only when the preview is the weapon you want. Shooting it down alone does not commit the hunt."
+        ]
+      },
+      {
+        "title": "Reject a weapon correctly",
+        "body": "For an unwanted preview, do not Mercy the Larvling. Finish the mission and extract; this excludes that weapon from subsequent generation until the pool cycles. Aborting an ignored Larvling does not remove the weapon from the pool.",
+        "bullets": [
+          "Example: reject Kuva Karak, complete Capture, extract, then repeat for a new preview.",
+          "Aborting AFTER a generating Mercy does not undo the new Lich.",
+          "Accepting a new adversary resets the rejection process."
+        ]
+      },
+      {
+        "title": "Thralls, Murmurs and sequence",
+        "body": "Open occupied nodes and select the dedicated Lich-controlled mission. Down marked Kuva Thralls and Mercy them for Murmurs. These reveal the three required Requiem identities, not their order. Equip them on your Parazon and test positions against your Lich.",
+        "bullets": [
+          "Thralls in your own territory raise its anger and encounter chance. Ordinary missions on the same planet do not replace controlled hunts.",
+          "Use the attempt history to preserve confirmed positions and eliminate failed ones.",
+          "Wrong sequence attempts rank it up, up to rank 5: Earth → Mars → Ceres → Sedna → Kuva Fortress.",
+          "Completing every occupied node on a planet can also force a rank increase."
+        ]
+      },
+      {
+        "title": "Saturn Proxima showdown",
+        "body": "After passing all three Requiem checks the Lich flees to Saturn Proxima. Start Kuva Lich Confrontation in Railjack Navigation, finish the ship/boarding objectives and defeat your Lich again.",
+        "bullets": [
+          "Choose Vanquish for its weapon. Convert keeps a potential ally/tradeable adversary and does not award its weapon.",
+          "Finish and extract, then claim the ready weapon from the Foundry. No normal blueprint crafting recipe is required.",
+          "A present Ephemera and stolen rewards are returned when the adversary is defeated, whichever final decision you make."
+        ]
+      },
+      {
+        "title": "After claiming",
+        "body": "Kuva weapons can reach rank 40 through five Forma and can improve their innate bonus using duplicate copies in Valence Fusion. Kuva Ghoulsaw is in the normal Larvling pool as of Update 42.",
+        "bullets": [
+          "Kuva Ayanga and Kuva Grattler use the same hunt but are Arch-guns. Using them on foot requires separate Archgun Deployer/Gravimag progression.",
+          "Farm another exact copy for Fusion; the normal weapon variant is not a valid donor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sisters-complete",
+    "name": "Sisters of Parvos: Zenith Crown to Tenet weapon",
+    "type": "Endgame",
+    "description": "Create the right Candidate, solve her Requiems, finish Neptune Proxima and claim the Tenet weapon plus Hound.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Sisters of Parvos · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Sisters_of_Parvos"
+      },
+      {
+        "label": "Granum Void · reward thresholds",
+        "url": "https://wiki.warframe.com/w/Granum_Void"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Adversary System · finales and trading",
+        "url": "https://wiki.warframe.com/w/Adversary_System"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock and bring a Zenith Crown",
+        "body": "Complete The War Within and Call of the Tempestarii, reach MR5 and clear any active adversary. The Deadlock Protocol provides Granum Void/Xoris progression. Bring a Zenith Granum Crown and a loadout for timed Specter kills.",
+        "bullets": [
+          "Use a Corpus Ship tileset mission of at least level 10. Hydra, Pluto (Capture) is a practical repeatable route.",
+          "Treasurers in eligible high-level Corpus Ship missions drop Zenith Crowns. Regular and Exemplar Crowns select the wrong difficulty.",
+          "A Xoris heavy-throw explosion is useful for Specters and their particles, but is not a mandatory equipment gate.",
+          "Choose your progenitor Warframe for the wanted bonus element before generating the Sister."
+        ]
+      },
+      {
+        "title": "Meet the actual Granum threshold",
+        "body": "At a Golden Hand Tribute, spend a Zenith Granum Crown to enter Nightmare Granum Void. Reach Rank 1: 25 kills solo, 50 with two players, 75 with three, 100 with four. Rank 3 is unnecessary. Nightmare Granum difficulty is separate from the Star Chart Nightmare mission modifier.",
+        "bullets": [
+          "Watch the timer and collect time extensions.",
+          "Use a Hand away from extraction so there is valid space left for the Candidate to spawn.",
+          "Syndicate and Fissure missions do not generate Candidates."
+        ]
+      },
+      {
+        "title": "Read the Candidate preview",
+        "body": "After returning to the ship, follow the Candidate marker promptly. Down her and inspect the Tenet weapon shown above her before using Mercy. The player who downs her gets the Mercy opportunity.",
+        "bullets": [
+          "Correct weapon: use Parazon Mercy, then finish the mission.",
+          "Wrong weapon: let the downed Candidate expire without Mercy and finish/extract to record the rejection. Abort cycling does not provide the intended exclusion benefit.",
+          "Tenet Agendus, Exec, Ferrox, Grigori and Livia never appear here; buy those from Ergo Glast.",
+          "Tenet Quanta joined the Candidate pool in Update 42."
+        ]
+      },
+      {
+        "title": "Hounds and Requiem order",
+        "body": "Run Sister-controlled nodes. Down and Mercy Hounds for Murmurs and anger, then test the three required Requiems in order on your Parazon. Murmurs reveal identities, not positions.",
+        "bullets": [
+          "Use the panel's attempt history after each encounter.",
+          "Wrong attempts rank her up: Venus → Phobos → Jupiter → Neptune → Pluto.",
+          "Check her listed resistances/immunities and bring damage that can overcome her shield regeneration."
+        ]
+      },
+      {
+        "title": "Neptune Proxima finale and claim",
+        "body": "A fully correct three-check sequence sends her to Neptune Proxima. Have one Railjack Intrinsic at rank 3, select the Sister confrontation and complete the objectives. Remove her Hounds and supporting Specters before finishing the invulnerable Sister.",
+        "bullets": [
+          "Choose Vanquish for the Tenet weapon and assembled Hound. Convert preserves an ally/tradeable Sister without awarding either.",
+          "Extract, then claim the ready weapon and Hound in the Foundry. Squadmates can earn random Hound component blueprints.",
+          "An Ephemera, if present, is awarded with either choice. Sister finales also award Corrupted Holokeys."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "requiem-murmur-sequence",
+    "name": "Requiem mods, Murmurs and order: current toolkit",
+    "type": "Mechanics",
+    "description": "Stock the Parazon and solve Lich/Sister sequences using the current Requiem Eterna system.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Kuva Lich · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Kuva_Lich"
+      },
+      {
+        "label": "Sisters of Parvos · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Sisters_of_Parvos"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Current relic farm: Requiem Eterna",
+        "body": "Update 42 replaced Requiem I–IV in drop tables with Requiem Eterna. It contains only the eight standard Requiem mods at equal odds and cannot be refined with Void Traces. Obtain these relics from Kuva Siphons/Floods and hunt Thralls/Hounds, then open them in Requiem Fissures.",
+        "bullets": [
+          "Equip a relic, collect 10 Reactant and complete the Fissure objective to select a reward.",
+          "The eight symbols are Fass, Jahu, Khra, Lohk, Netra, Ris, Vome and Xata.",
+          "Old I–IV relics remain usable; retired relics moved to Palladino's Iron Wake wares. Advice to target a new I–IV drop is legacy guidance.",
+          "You may trade for missing mods; inspect their remaining charges."
+        ]
+      },
+      {
+        "title": "What Murmurs actually reveal",
+        "body": "Mercy marked Thralls or Hounds on controlled missions. Each filled Murmur bar reveals a required symbol, but does not identify its slot. Equip mods in Arsenal → Parazon → Upgrade.",
+        "bullets": [
+          "A failed first check proves slot 1 wrong; untested later slots remain unknown.",
+          "A successful first check confirms slot 1, then the next health segment tests slot 2 and finally slot 3.",
+          "Example: revealed Fass/Lohk/Vome; Fass/Lohk/Vome fails at slot 1. Fass can still belong in slot 2 or 3. Test Lohk or Vome first next time."
+        ]
+      },
+      {
+        "title": "A deliberate solve",
+        "body": "For a first hunt, wait for a revealed symbol and make each encounter test useful information. Preserve successful positions and rotate remaining possibilities. Blind stabs can increase Murmur progress, but failed checks rank up the adversary.",
+        "bullets": [
+          "Oull is an optional wildcard that passes any one position; it does not reveal the hidden symbol it replaced.",
+          "A Requiem Ultimatum forces an eligible encounter; it does not solve the sequence.",
+          "All three checks passing sends the adversary to Railjack. There is no fourth secret Requiem."
+        ]
+      },
+      {
+        "title": "Charges and reuse",
+        "body": "Standard Requiem mods have three charges. A charge is consumed when a fully correct sequence sends the adversary to its finale, rather than on every failed guess. Depleted mods stop working.",
+        "bullets": [
+          "Transmute four depleted Requiem mods into one charged random Requiem.",
+          "Oull has its own charges and can be earned through adversary progression or trading. It is not required.",
+          "Antivirus/Potency mods belong to Coda, not Lich/Sister sequences."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adversary-progenitor-elements",
+    "name": "Progenitor elements: pick the bonus before the hunt",
+    "type": "Mechanics",
+    "description": "Choose a Kuva/Sister bonus and understand vendor exceptions and Elemental Vice.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Current progenitor element table",
+        "url": "https://wiki.warframe.com/w/Adversary_System/Progenitor"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Valence Fusion · current formula and retained upgrades",
+        "url": "https://wiki.warframe.com/w/Valence_Fusion"
+      }
+    ],
+    "sections": [
+      {
+        "title": "When the element is set",
+        "body": "The Warframe that performs the generating Larvling/Candidate Mercy determines the weapon bonus element. Prime variants share the base Warframe's element. This chooses neither weapon model nor bonus percentage.",
+        "bullets": [
+          "Impact example: Rhino. Heat: Ember. Cold: Frost. Electricity: Volt. Toxin: Saryn. Magnetic: Mag. Radiation: Loki.",
+          "See the linked current progenitor table for every Warframe, including newer releases.",
+          "Progenitor element also affects adversary abilities and the possible Ephemera type."
+        ]
+      },
+      {
+        "title": "Choose for your build",
+        "body": "Toxin can combine with modded Cold into Viral; Heat can remain a separate damaging status; Magnetic can support shield/Overguard-oriented setups. Innate combined types such as Magnetic and Radiation remain their own combined elements. Pick for the finished build you intend to use.",
+        "bullets": [
+          "Bonus percentage is a separate random roll. Update 42 removed the old lower-value weighting from Lich/Sister weapon generation.",
+          "You can later change the bonus type through a matching duplicate's Valence Fusion or rank-40 Elemental Vice."
+        ]
+      },
+      {
+        "title": "Vendor and Coda exceptions",
+        "body": "Ergo Glast's five Tenet weapons and all Eleanor Coda weapons use the displayed rotating shop rolls. Wearing a different Warframe while buying or generating a Coda does not select the shop weapon's element.",
+        "bullets": [
+          "Inspect both type and percentage before spending currency.",
+          "At rank 40, Elemental Vice unlocks Valence Override permanently for that weapon. Changing type does not change its percentage."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ergo-tenet-holokey",
+    "name": "Ergo Glast Tenet weapons: Corrupted Holokey farming",
+    "type": "Endgame",
+    "description": "The separate farm for Tenet Agendus, Exec, Ferrox, Grigori and Livia: none appears on a Candidate.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Corrupted Holokey · farming and prices",
+        "url": "https://wiki.warframe.com/w/Corrupted_Holokey"
+      },
+      {
+        "label": "Sisters of Parvos · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Sisters_of_Parvos"
+      },
+      {
+        "label": "Valence Fusion · current formula and retained upgrades",
+        "url": "https://wiki.warframe.com/w/Valence_Fusion"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Visit the correct vendor",
+        "body": "Find Ergo Glast in the Perrin Sequence room in a Relay and browse his Tenet offerings. Each of these five costs 40 Corrupted Holokeys. You do not need Perrin Sequence allegiance for this special store, but purchase Mastery Rank still applies.",
+        "bullets": [
+          "MR14: Tenet Agendus, Tenet Grigori, Tenet Livia.",
+          "MR16: Tenet Exec, Tenet Ferrox.",
+          "Rejecting Sister Candidates cannot produce these weapons.",
+          "Eleanor sells Coda weapons for Live Heartcells; these currencies are not interchangeable."
+        ]
+      },
+      {
+        "title": "Farm Railjack Void Storms",
+        "body": "Finish active Void Storm missions in Railjack Navigation. Current rewards include one guaranteed Holokey per completed Void Storm, or two in Veil Proxima, separate from possible additional reward-table bundles.",
+        "bullets": [
+          "Additional bundles: Earth/Venus 3, Neptune 4, Saturn 5, Pluto 6, Veil 10. These are random extras, not guaranteed every run.",
+          "Choose missions your ship/squad can finish reliably; the largest bundle is not automatically the fastest keys per minute.",
+          "Sister final confrontations award a key per Sister defeated, up to four in a full ready squad.",
+          "Resource Boosters do not multiply Holokey mission rewards."
+        ]
+      },
+      {
+        "title": "Check the rotation and purchase",
+        "body": "Ergo's rolls refresh every four days at 00:00 UTC. Each weapon can be bought once per rotation. Inspect the current bonus type/percentage and buy the exact listed weapon when it suits your collection.",
+        "bullets": [
+          "Budget 200 keys for all five first copies, before Fusion duplicates.",
+          "The vendor roll is not based on your equipped Warframe.",
+          "A duplicate of the same weapon raises its bonus through Valence Fusion. Rank-40 Elemental Vice can change a good roll's unwanted element."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technocyte-coda-complete",
+    "name": "Technocyte Coda: Mixtape to Heartcells and Eleanor",
+    "type": "Endgame",
+    "description": "The full Infested adversary farm: generate, disinfect, finish the concert and buy your chosen Coda weapon.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Technocyte Coda · current disinfection rules",
+        "url": "https://wiki.warframe.com/w/Technocyte_Coda"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock and understand the reward",
+        "body": "Finish the main quest chain through The Hex and clear any active adversary. Coda do not carry a selectable weapon preview. You farm their currency, then choose a weapon from Eleanor's Höllvania Central Mall store.",
+        "bullets": [
+          "You may hunt before MR17, but every Coda weapon purchase requires MR17.",
+          "Your generating Warframe does not determine the Coda weapon bonus.",
+          "Coda impose a cosmetic neck cyst rather than stealing your mission rewards. Defeating them clears it; the Helminth chair does not remove it."
+        ]
+      },
+      {
+        "title": "Generate your band",
+        "body": "Run Höllvania Exterminate, Hell-Scrub or Legacyte Harvest, including bounty versions. Kill Techrot until a marked Mixtape drops, pick it up, follow the terminal markers and upload it.",
+        "bullets": [
+          "The upload creates a Coda even if the hack fails; a success can also award a Potency mod.",
+          "Finish the mission, then inspect the pause-menu Coda panel or POM-2 Malware Found/Repair panel.",
+          "Read weaknesses, resistances, cosmetics and potential Vanquish rewards.",
+          "Stage Defense, Faceoff and H-09 tank Assassination are not generation/hunt routes."
+        ]
+      },
+      {
+        "title": "Prepare Antivirus and disinfect",
+        "body": "Farm the dedicated Antivirus Techrot bounty and equip three different brands on your Parazon. Fight Duets on green-infected Höllvania nodes to identify the one effective brand. Keep it and add two Potency mods.",
+        "bullets": [
+          "Only one brand must be correct, in any slot; there is no three-symbol order to solve.",
+          "Infected mission completions and correct injections raise Disinfection. Completion alone stops at 95%; the last step must be a correct injection.",
+          "Reach 100% to unlock the Earth Proxima finale. See the separate Antivirus guide for testing and charge rules."
+        ]
+      },
+      {
+        "title": "Finish and Vanquish for currency",
+        "body": "Start Technocyte Coda Concert on Earth Proxima in Railjack Navigation. Complete the outer speakers, stadium entry and four combat phases, then choose your frontman's fate.",
+        "bullets": [
+          "Vanquish awards the displayed 10–15 Live Heartcells plus listed cosmetics; ten buys one weapon.",
+          "Convert preserves an allied/tradeable frontman and cosmetic rewards without the guaranteed Vanquish Heartcells.",
+          "Use the stage Esophage, return to Railjack and extract to Dry Dock. Check the reward inbox.",
+          "Ready squadmates can use Encore to resolve their Coda in the same mission."
+        ]
+      },
+      {
+        "title": "Purchase the weapon",
+        "body": "At MR17, bring 10 Live Heartcells to Eleanor. Inspect the displayed weapon bonus and buy a complete weapon. This is not a blueprint recipe, base Hema research or a Mixtape-selected direct weapon drop.",
+        "bullets": [
+          "Only one purchase of each offered weapon is allowed per four-day rotation.",
+          "The two alternating batches now contain 14 weapons, including Dual Coda Torxica and Coda Bubonico.",
+          "Keep your currency for the next batch if your target is not offered.",
+          "Use five Forma to unlock rank 40 and matching duplicate copies for Valence Fusion."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coda-antivirus-disinfection",
+    "name": "Coda Antivirus and Potency: efficient disinfection",
+    "type": "Mechanics",
+    "description": "Exact Parazon testing, Duet mechanics, charges and the final 95% hurdle.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Technocyte Coda · current disinfection rules",
+        "url": "https://wiki.warframe.com/w/Technocyte_Coda"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Collect Antivirus and Potency",
+        "body": "Repeat the dedicated Antivirus Techrot bounty at the Höllvania board for Antivirus brands. Potency mods drop from Techrot. Both also have optional Platinum Market packs after The Hex. No Requiem relic is required.",
+        "bullets": [
+          "Eight brands: Anti-V, ByteRyte, Computer Cop, Drive-Duster, Keep-Clean, Soft Safe, Trojan Tracker, Worm Away.",
+          "The dedicated bounty is not assigned to a Hex member and awards no Chemistry."
+        ]
+      },
+      {
+        "title": "Find the correct brand",
+        "body": "Equip three distinct untested Antivirus mods. Down BOTH members of your Duet at the same time and interact with either to Run Antivirus before recovery, roughly 30 seconds after both are down.",
+        "bullets": [
+          "Test brands 1–3, then 4–6 if needed, then the last two: at most three informative tests identify the brand.",
+          "Any slot can contain the correct brand. A wrong test does not rank up the Coda.",
+          "The Coda/Parazon panels record successful and failed brands.",
+          "After identifying it, keep it installed and replace the other two brands with Potency mods."
+        ]
+      },
+      {
+        "title": "Follow infection and probability",
+        "body": "New Coda have a 25% Duet chance on eligible infected nodes. Each completed eligible mission without an appearance adds 25 percentage points, guaranteeing the fourth. An appearance resets the chance.",
+        "bullets": [
+          "Follow green infection on POM-2: cleared nodes may no longer spawn Duets.",
+          "Eligible routes are Exterminate, Hell-Scrub and Legacyte Harvest, including their bounty versions.",
+          "Your squadmates' injections do not disinfect your band."
+        ]
+      },
+      {
+        "title": "Read Disinfection correctly",
+        "body": "Successful infected-node completion grants 5%. A correct Antivirus injection grants its own 5% base, replacing that completion gain; Potency adds to the injection. Completion gains stop at 95%, so use a correct injection to reach 100%.",
+        "bullets": [
+          "Immuno Shield: +15% Disinfection and 5,000 Affinity.",
+          "Instant Secure: +15% Disinfection and 10,000 Höllars.",
+          "Quick Correct: +10% Disinfection and 10% chance of a Live Heartcell.",
+          "Threat Blocker: +10% Disinfection and 25% chance of a Potency mod.",
+          "Turbo Protect: +10% Disinfection and 25% chance of an Antivirus mod.",
+          "The correct Antivirus plus two 15% Potency mods can grant 35% per injection."
+        ]
+      },
+      {
+        "title": "Charge consumption",
+        "body": "Each Antivirus/Potency mod has three charges. Antivirus spends a charge only on the final successful injection that reaches 100%. Potency spends a charge whenever the correct Antivirus is injected.",
+        "bullets": [
+          "Wrong-brand testing does not consume the Antivirus's end-of-hunt charge.",
+          "Corrupted mods stop providing their effects; replace them before continuing.",
+          "Four corrupted Antivirus/Potency mods can be transmuted into one fully charged random Antivirus/Potency mod."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coda-concert-showdown",
+    "name": "Coda Concert: Earth Proxima finale and Encore",
+    "type": "Endgame",
+    "description": "A step-by-step route through speaker sabotage, stage hazards, the band and the frontman decision.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Technocyte Coda · current disinfection rules",
+        "url": "https://wiki.warframe.com/w/Technocyte_Coda"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Start ready",
+        "body": "Reach 100% Disinfection using the correct Antivirus injection, then select Technocyte Coda Concert on Earth Proxima in Railjack Navigation. Bring a survivable Warframe and reliable damage matched to the band's listed resistances.",
+        "bullets": [
+          "Multiple squadmates with ready Coda can resolve up to four bands together through Encore.",
+          "Ordinary Höllvania progress alone is not enough to offer a ready finale."
+        ]
+      },
+      {
+        "title": "Destroy both outer speakers",
+        "body": "Approaching each speaker disrupts the Railjack and stops pilot controls. Repel the Techrot boarders and destroy the Hive Infestation inside your ship, regain control and destroy the speaker with Railjack armaments. Repeat for the second.",
+        "bullets": [
+          "If piloting seems locked, look for remaining boarders/Hives.",
+          "After both speakers are destroyed, enter the stadium with Archwing or the Railjack Slingshot."
+        ]
+      },
+      {
+        "title": "Open the arena",
+        "body": "Meet the squad in the lobby, destroy the On-lyne face screens and gather every player at the arena doors. Approach the stage to begin the performance."
+      },
+      {
+        "title": "Four boss stages",
+        "body": "Avoid repeated stage hits: Stage Fright increases the danger of the subsequent combat and repeated hits strengthen the band.",
+        "bullets": [
+          "Stage 1: survive pyrotechnics, lights and speaker waves while handling Techrot. Transference is disabled during this performance hazard phase.",
+          "Stage 2: three members step down. Down each to advance.",
+          "Stage 3: survive another stage-hazard sequence; keep your Warframe moving.",
+          "Stage 4: all five join. Down the four other members before finishing the frontman, who regenerates while others remain.",
+          "Use Purge Technocyte Coda on the frontman and choose Vanquish or Convert."
+        ]
+      },
+      {
+        "title": "Rewards, Encore and extraction",
+        "body": "Choose Vanquish when farming guaranteed Heartcells for weapons. Convert keeps an allied/tradeable frontman and listed cosmetics. After one band's resolution, use Encore at the stage for the next ready player.",
+        "bullets": [
+          "Repeat the stages until all ready squadmates have finished.",
+          "Leave through the stage Esophage, return to Railjack and navigate to Dry Dock. Rewards arrive after extraction.",
+          "The displayed reward panel determines cosmetics/currency; there is no direct selected Coda weapon drop."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eleanor-coda-rotation",
+    "name": "Eleanor Coda rotation: all 14 weapons and Heartcells",
+    "type": "Endgame",
+    "description": "Exact vendor, price, MR gate and batch membership, including Dual Coda Torxica and Coda Bubonico.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Purchase rules",
+        "body": "Spend 10 Live Heartcells per weapon at Eleanor in Höllvania Central Mall. Every Coda weapon requires MR17. Each is a complete weapon with a displayed rolled Valence bonus, not a normal Foundry blueprint.",
+        "bullets": [
+          "Batches alternate every four days at 00:00 UTC; buy each offered weapon once per rotation.",
+          "Every refresh rerolls bonus elements and percentages. Your equipped Warframe does not determine these.",
+          "Check the live shop for today's batch/roll rather than assuming a 60% offer from this static guide.",
+          "Ergo Glast uses Corrupted Holokeys for separate Tenet offerings; he does not sell Coda weapons."
+        ]
+      },
+      {
+        "title": "Batch A",
+        "body": "Seven weapons rotate together in A.",
+        "bullets": [
+          "Coda Catabolyst",
+          "Coda Hema",
+          "Coda Motovore",
+          "Coda Mire",
+          "Coda Pox",
+          "Coda Sporothrix",
+          "Dual Coda Torxica"
+        ]
+      },
+      {
+        "title": "Batch B",
+        "body": "Update 42 added Coda Bubonico to this batch. Lists describing only six weapons here are outdated.",
+        "bullets": [
+          "Coda Bassocyst",
+          "Coda Bubonico",
+          "Coda Caustacyst",
+          "Coda Hirudo",
+          "Coda Pathocyst",
+          "Coda Synapse",
+          "Coda Tysis"
+        ]
+      },
+      {
+        "title": "Plan the collection",
+        "body": "One Vanquish guarantees at least the ten Heartcells needed for one purchase. Save them if your chosen batch is absent. Fourteen first copies cost 140 Heartcells before any Fusion duplicates.",
+        "bullets": [
+          "Coda Hema does not require the base Hema clan-research donations.",
+          "Dual Coda Torxica is bought here as a complete pair despite its name not starting with Coda.",
+          "Coda Bubonico is an Eleanor purchase, not a Clan Bio Lab recipe.",
+          "Duplicates of the exact Coda weapon improve the bonus through Valence Fusion; base variants cannot substitute."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adversary-rank40-valence",
+    "name": "Adversary rank 40, Valence Fusion and Elemental Vice",
+    "type": "Mechanics",
+    "description": "Keep the upgraded copy, consume the correct duplicate and improve or change the bonus.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Valence Fusion · current formula and retained upgrades",
+        "url": "https://wiki.warframe.com/w/Valence_Fusion"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Rank 30 is not the cap",
+        "body": "Kuva, Tenet and Coda weapons overlevel. Each Forma raises the maximum by two ranks: 30 → 32 → 34 → 36 → 38 → 40. Apply up to five Forma and relevel after each to reach the cap.",
+        "bullets": [
+          "Apply Forma when the weapon reaches its then-current maximum rank.",
+          "Rank 40 grants 4,000 weapon Mastery total. More copies do not grant another full set.",
+          "Forma does not improve the Valence bonus percentage: weapon rank and innate bonus are separate.",
+          "You can use the weapon before investing all five Forma; invest according to your build and mastery goals."
+        ]
+      },
+      {
+        "title": "Fusion: open the copy you want to KEEP",
+        "body": "Claim two copies of the exact same adversary weapon. Open Upgrade → Actions → Valence Fusion on your upgraded recipient and choose the disposable donor.",
+        "bullets": [
+          "Kuva Nukor fuses with Kuva Nukor, not normal Nukor or another Kuva weapon.",
+          "The donor is permanently destroyed. Its Catalyst, Forma, Lens, adapters and Elemental Vice do not transfer.",
+          "The recipient keeps its installed upgrades. Check the confirmation preview before typing FUSE.",
+          "If elements differ, select which of the two to retain. A donor need not have a higher percentage to help."
+        ]
+      },
+      {
+        "title": "Bonus calculation",
+        "body": "Fusion uses the higher percentage multiplied by 1.1, capped at 60%. Current rounding promotes a result of at least 58% to 60%.",
+        "bullets": [
+          "40% and 50% produce 55%, regardless of which copy is retained. Percentages are not added together.",
+          "A copy with at least 52.8% can reach 60% on the next Fusion under current rounding.",
+          "Read the in-game preview for the exact rounded result before confirming."
+        ]
+      },
+      {
+        "title": "Elemental Vice → Valence Override",
+        "body": "At rank 40 install Elemental Vice in Upgrade → Actions → Valence Override. It permanently unlocks changing that weapon's innate type among Impact, Heat, Cold, Electricity, Toxin, Magnetic and Radiation.",
+        "bullets": [
+          "Get Elemental Vice from Eleanor for Standing at Hex rank 5 (Pizza Party), or the optional Market purchase after The Hex.",
+          "After installation, change type again through Valence Override without farming another donor.",
+          "It does not change the percentage: 48% Radiation becomes 48% Heat.",
+          "This can turn a good vendor percentage with an unwanted element into your desired type."
+        ]
+      }
+    ]
+  }
+]

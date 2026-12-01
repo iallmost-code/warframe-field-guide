@@ -1,0 +1,2630 @@
+[
+  {
+    "names": [
+      "Akaten"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Akaten is included with Hec.",
+    "steps": [
+      "Acquire and claim Hec through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Akaten through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Akaten acquisition",
+        "url": "https://wiki.warframe.com/w/Akaten"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Akvasto"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Akvasto blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Akvasto at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Akvasto acquisition",
+        "url": "https://wiki.warframe.com/w/Akvasto"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Artax"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Artax is included with Taxon.",
+    "steps": [
+      "Acquire and claim Taxon through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Artax through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Artax acquisition",
+        "url": "https://wiki.warframe.com/w/Artax"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Basmu"
+    ],
+    "method": "Limited-time event blueprint",
+    "guideId": "event-gear",
+    "summary": "Basmu has been offered through event reward shops, including Nights of Naberus.",
+    "steps": [
+      "Check current official event announcements and the relevant vendor’s actual inventory.",
+      "When Basmu is stocked, farm the displayed event currency and purchase its blueprint before the event ends.",
+      "Collect the Foundry ingredients and craft the weapon. Check eligible player trading for its blueprint if no offering is active."
+    ],
+    "sources": [
+      {
+        "label": "Basmu acquisition",
+        "url": "https://wiki.warframe.com/w/Basmu"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Batoten"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Batoten is included with Dorma.",
+    "steps": [
+      "Acquire and claim Dorma through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Batoten through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Batoten acquisition",
+        "url": "https://wiki.warframe.com/w/Batoten"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Burst Laser"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Burst Laser is included with Shade.",
+    "steps": [
+      "Acquire and claim Shade through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Burst Laser through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Burst Laser acquisition",
+        "url": "https://wiki.warframe.com/w/Burst_Laser"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Burst Laser Prime"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Burst Laser Prime is included with Shade Prime.",
+    "steps": [
+      "Acquire and claim Shade Prime through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Burst Laser Prime through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Burst Laser Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Burst_Laser_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cadus"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Cadus blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Cadus at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Cadus acquisition",
+        "url": "https://wiki.warframe.com/w/Cadus"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ceramic Dagger"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Ceramic Dagger blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Ceramic Dagger. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Ceramic Dagger acquisition",
+        "url": "https://wiki.warframe.com/w/Ceramic_Dagger"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ceti Lacera"
+    ],
+    "method": "Limited-time event blueprint",
+    "guideId": "event-gear",
+    "summary": "Ceti Lacera has been offered through event reward shops, including Nights of Naberus.",
+    "steps": [
+      "Check current official event announcements and the relevant vendor’s actual inventory.",
+      "When Ceti Lacera is stocked, farm the displayed event currency and purchase its blueprint before the event ends.",
+      "Collect the Foundry ingredients and craft the weapon. Check eligible player trading for its blueprint if no offering is active."
+    ],
+    "sources": [
+      {
+        "label": "Ceti Lacera acquisition",
+        "url": "https://wiki.warframe.com/w/Ceti_Lacera"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dark Dagger"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Dark Dagger blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Dark Dagger. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Dark Dagger acquisition",
+        "url": "https://wiki.warframe.com/w/Dark_Dagger"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dark Split-Sword"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Dark Split-Sword is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Dark Split-Sword research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Dark Split-Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Dark_Split-Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dark Sword"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Dark Sword blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Dark Sword. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Dark Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Dark_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Deconstructor"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Deconstructor is included with Helios.",
+    "steps": [
+      "Acquire and claim Helios through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Deconstructor through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Deconstructor acquisition",
+        "url": "https://wiki.warframe.com/w/Deconstructor"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dera Vandal"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Dera Vandal blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Dera Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Dera_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Deth Machine Rifle"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Deth Machine Rifle is included with Dethcube.",
+    "steps": [
+      "Acquire and claim Dethcube through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Deth Machine Rifle through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Deth Machine Rifle acquisition",
+        "url": "https://wiki.warframe.com/w/Deth_Machine_Rifle"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Deth Machine Rifle Prime"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Deth Machine Rifle Prime is included with Dethcube Prime.",
+    "steps": [
+      "Acquire and claim Dethcube Prime through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Deth Machine Rifle Prime through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Deth Machine Rifle Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Deth_Machine_Rifle_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Dakra"
+    ],
+    "method": "Anniversary event reward",
+    "guideId": "event-gear",
+    "summary": "Dex Dakra is an anniversary reward offered through designated anniversary Alerts.",
+    "steps": [
+      "Check the official anniversary announcement and World state for the active reward Alert.",
+      "Finish the Alert whose reward explicitly lists Dex Dakra within its event window.",
+      "Claim the reward and review its supplied inventory slot and Catalyst. Outside an offering window, wait for an announced return."
+    ],
+    "sources": [
+      {
+        "label": "Dex Dakra acquisition",
+        "url": "https://wiki.warframe.com/w/Dex_Dakra"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Furis"
+    ],
+    "method": "Anniversary event reward",
+    "guideId": "event-gear",
+    "summary": "Dex Furis is an anniversary reward offered through designated anniversary Alerts.",
+    "steps": [
+      "Check the official anniversary announcement and World state for the active reward Alert.",
+      "Finish the Alert whose reward explicitly lists Dex Furis within its event window.",
+      "Claim the reward and review its supplied inventory slot and Catalyst. Outside an offering window, wait for an announced return."
+    ],
+    "sources": [
+      {
+        "label": "Dex Furis acquisition",
+        "url": "https://wiki.warframe.com/w/Dex_Furis"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Nikana"
+    ],
+    "method": "Anniversary event reward",
+    "guideId": "event-gear",
+    "summary": "Dex Nikana is an anniversary reward offered through designated anniversary Alerts.",
+    "steps": [
+      "Check the official anniversary announcement and World state for the active reward Alert.",
+      "Finish the Alert whose reward explicitly lists Dex Nikana within its event window.",
+      "Claim the reward and review its supplied inventory slot and Catalyst. Outside an offering window, wait for an announced return."
+    ],
+    "sources": [
+      {
+        "label": "Dex Nikana acquisition",
+        "url": "https://wiki.warframe.com/w/Dex_Nikana"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Sybaris"
+    ],
+    "method": "Anniversary event reward",
+    "guideId": "event-gear",
+    "summary": "Dex Sybaris is an anniversary reward offered through designated anniversary Alerts.",
+    "steps": [
+      "Check the official anniversary announcement and World state for the active reward Alert.",
+      "Finish the Alert whose reward explicitly lists Dex Sybaris within its event window.",
+      "Claim the reward and review its supplied inventory slot and Catalyst. Outside an offering window, wait for an announced return."
+    ],
+    "sources": [
+      {
+        "label": "Dex Sybaris acquisition",
+        "url": "https://wiki.warframe.com/w/Dex_Sybaris"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Endura"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Endura is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Endura research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Endura acquisition",
+        "url": "https://wiki.warframe.com/w/Endura"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ether Reaper"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Ether Reaper blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Ether Reaper at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Ether Reaper acquisition",
+        "url": "https://wiki.warframe.com/w/Ether_Reaper"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ether Sword"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Ether Sword blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Ether Sword at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Ether Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Ether_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Excalibur Prime"
+    ],
+    "method": "Founders exclusive",
+    "guideId": "vaulted-prime",
+    "summary": "Excalibur Prime was an original Founders reward. The Founders program has closed.",
+    "steps": [
+      "This item has no current gameplay farming or Prime Resurgence purchase route.",
+      "Select its normal or another available variant if you need an obtainable alternative. Existing Founders keep their reward."
+    ],
+    "sources": [
+      {
+        "label": "Excalibur Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Excalibur_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Galatine"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Galatine blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Galatine at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Galatine acquisition",
+        "url": "https://wiki.warframe.com/w/Galatine"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Galvacord"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Galvacord blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Galvacord at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Galvacord acquisition",
+        "url": "https://wiki.warframe.com/w/Galvacord"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Gazal Machete"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Gazal Machete is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Gazal Machete research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Gazal Machete acquisition",
+        "url": "https://wiki.warframe.com/w/Gazal_Machete"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Glaive"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Glaive blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Glaive. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Glaive acquisition",
+        "url": "https://wiki.warframe.com/w/Glaive"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Glaxion Vandal"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Glaxion Vandal during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Glaxion Vandal is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Glaxion Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Glaxion_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Gotva Prime"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Gotva Prime during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Gotva Prime is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Gotva Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Gotva_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Guandao"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Guandao is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Guandao research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Guandao acquisition",
+        "url": "https://wiki.warframe.com/w/Guandao"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Gunsen"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Gunsen is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Gunsen research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Gunsen acquisition",
+        "url": "https://wiki.warframe.com/w/Gunsen"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Halikar"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Halikar blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Halikar at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Halikar acquisition",
+        "url": "https://wiki.warframe.com/w/Halikar"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Halikar Wraith"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Halikar Wraith during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Halikar Wraith is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Halikar Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Halikar_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Heat Dagger"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Heat Dagger blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Heat Dagger. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Heat Dagger acquisition",
+        "url": "https://wiki.warframe.com/w/Heat_Dagger"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Heat Sword"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Heat Sword blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Heat Sword. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Heat Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Heat_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hirudo"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Hirudo blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Hirudo at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Hirudo acquisition",
+        "url": "https://wiki.warframe.com/w/Hirudo"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Jaw Sword"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Jaw Sword blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Jaw Sword. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Jaw Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Jaw_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kama"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Kama blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Kama at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Kama acquisition",
+        "url": "https://wiki.warframe.com/w/Kama"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Karak Wraith"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Karak Wraith blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Karak Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Karak_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Karyst"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Karyst blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Karyst at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Karyst acquisition",
+        "url": "https://wiki.warframe.com/w/Karyst"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Krohkur"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Krohkur blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Krohkur at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Krohkur acquisition",
+        "url": "https://wiki.warframe.com/w/Krohkur"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kronen"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Kronen blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Kronen at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Kronen acquisition",
+        "url": "https://wiki.warframe.com/w/Kronen"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lacera"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Lacera is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Lacera research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Lacera acquisition",
+        "url": "https://wiki.warframe.com/w/Lacera"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lacerten"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Lacerten is included with Bhaira.",
+    "steps": [
+      "Acquire and claim Bhaira through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Lacerten through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Lacerten acquisition",
+        "url": "https://wiki.warframe.com/w/Lacerten"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Laser Rifle"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Laser Rifle is included with Wyrm.",
+    "steps": [
+      "Acquire and claim Wyrm through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Laser Rifle through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Laser Rifle acquisition",
+        "url": "https://wiki.warframe.com/w/Laser_Rifle"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lato Prime"
+    ],
+    "method": "Founders exclusive",
+    "guideId": "vaulted-prime",
+    "summary": "Lato Prime was an original Founders reward. The Founders program has closed.",
+    "steps": [
+      "This item has no current gameplay farming or Prime Resurgence purchase route.",
+      "Select its normal or another available variant if you need an obtainable alternative. Existing Founders keep their reward."
+    ],
+    "sources": [
+      {
+        "label": "Lato Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Lato_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Latron Wraith"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Latron Wraith blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Latron Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Latron_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lecta"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Lecta blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Lecta at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Lecta acquisition",
+        "url": "https://wiki.warframe.com/w/Lecta"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lesion"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Lesion blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Lesion at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Lesion acquisition",
+        "url": "https://wiki.warframe.com/w/Lesion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Machete Wraith"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Machete Wraith during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Machete Wraith is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Machete Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Machete_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mara Detron"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Mara Detron during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Mara Detron is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Mara Detron acquisition",
+        "url": "https://wiki.warframe.com/w/Mara_Detron"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Masseter"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Masseter is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Masseter research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Masseter acquisition",
+        "url": "https://wiki.warframe.com/w/Masseter"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Multron"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Multron is included with Oxylus.",
+    "steps": [
+      "Acquire and claim Oxylus through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Multron through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Multron acquisition",
+        "url": "https://wiki.warframe.com/w/Multron"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nami Skyla"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Nami Skyla is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Nami Skyla research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Nami Skyla acquisition",
+        "url": "https://wiki.warframe.com/w/Nami_Skyla"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nami Solo"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Nami Solo blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Nami Solo at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Nami Solo acquisition",
+        "url": "https://wiki.warframe.com/w/Nami_Solo"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nikana"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Nikana is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Nikana research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Nikana acquisition",
+        "url": "https://wiki.warframe.com/w/Nikana"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ninkondi"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Ninkondi blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Ninkondi at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Ninkondi acquisition",
+        "url": "https://wiki.warframe.com/w/Ninkondi"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Obex"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Obex blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Obex at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Obex acquisition",
+        "url": "https://wiki.warframe.com/w/Obex"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ohma"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Ohma blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Ohma at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Ohma acquisition",
+        "url": "https://wiki.warframe.com/w/Ohma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Okina"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Okina is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Okina research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Okina acquisition",
+        "url": "https://wiki.warframe.com/w/Okina"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Opticor Vandal"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Opticor Vandal during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Opticor Vandal is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Opticor Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Opticor_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pangolin Sword"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Pangolin Sword blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Pangolin Sword. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Pangolin Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Pangolin_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Plasma Sword"
+    ],
+    "method": "Nightwave Cred Offerings",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy the Plasma Sword blueprint from Nightwave Cred Offerings when it is stocked.",
+    "steps": [
+      "Complete Nightwave Acts and collect current-season Cred from its reward tiers.",
+      "Open Cred Offerings and check the weapon blueprint category for Plasma Sword. Shop stock can rotate.",
+      "Purchase the blueprint, collect the ingredients, and build it in your Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Plasma Sword acquisition",
+        "url": "https://wiki.warframe.com/w/Plasma_Sword"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prime Laser Rifle"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Prime Laser Rifle is included with Wyrm Prime.",
+    "steps": [
+      "Acquire and claim Wyrm Prime through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Prime Laser Rifle through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Prime Laser Rifle acquisition",
+        "url": "https://wiki.warframe.com/w/Prime_Laser_Rifle"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Angstrum"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Angstrum during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Angstrum is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Angstrum acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Angstrum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Burst Laser"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Burst Laser during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Burst Laser is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Burst Laser acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Burst_Laser"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Dual Cleavers"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Dual Cleavers during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Dual Cleavers is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Dual Cleavers acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Dual_Cleavers"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Dual Decurions"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Dual Decurions during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Dual Decurions is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Dual Decurions acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Dual_Decurions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Gorgon"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Gorgon during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Gorgon is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Gorgon acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Gorgon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Grakata"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Grakata during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Grakata is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Grakata acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Grakata"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Grinlok"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Grinlok during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Grinlok is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Grinlok acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Grinlok"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Lenz"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Lenz during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Lenz is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Lenz acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Lenz"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Machete"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Machete during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Machete is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Machete acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Machete"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Obex"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Obex during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Obex is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Obex acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Obex"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Ohma"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Ohma during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Ohma is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Ohma acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Ohma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Shade"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Shade during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Shade is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Shade acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Shade"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Skana"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Skana during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Skana is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Skana acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Skana"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Tetra"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Tetra during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Tetra is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Tetra acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Tetra"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Twin Gremlins"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Twin Gremlins during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Twin Gremlins is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Twin Gremlins acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Twin_Gremlins"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prisma Veritux"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prisma Veritux during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prisma Veritux is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prisma Veritux acquisition",
+        "url": "https://wiki.warframe.com/w/Prisma_Veritux"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Proboscis Cernos"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Proboscis Cernos blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Proboscis Cernos at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Proboscis Cernos acquisition",
+        "url": "https://wiki.warframe.com/w/Proboscis_Cernos"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Prova Vandal"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Prova Vandal during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Prova Vandal is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Prova Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Prova_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pulmonars"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Pulmonars blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Pulmonars at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Pulmonars acquisition",
+        "url": "https://wiki.warframe.com/w/Pulmonars"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Quanta Vandal"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Quanta Vandal during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Quanta Vandal is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Quanta Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Quanta_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Redeemer"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Redeemer blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Redeemer at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Redeemer acquisition",
+        "url": "https://wiki.warframe.com/w/Redeemer"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ripkas"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Ripkas blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Ripkas at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Ripkas acquisition",
+        "url": "https://wiki.warframe.com/w/Ripkas"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sarpa"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Sarpa blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Sarpa at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Sarpa acquisition",
+        "url": "https://wiki.warframe.com/w/Sarpa"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shaku"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Shaku is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Shaku research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Shaku acquisition",
+        "url": "https://wiki.warframe.com/w/Shaku"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sheev"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Sheev blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Sheev acquisition",
+        "url": "https://wiki.warframe.com/w/Sheev"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sibear"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Sibear blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Sibear at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Sibear acquisition",
+        "url": "https://wiki.warframe.com/w/Sibear"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Silva & Aegis"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Silva & Aegis is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Silva & Aegis research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Silva & Aegis acquisition",
+        "url": "https://wiki.warframe.com/w/Silva_%26_Aegis"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Skana Prime"
+    ],
+    "method": "Founders exclusive",
+    "guideId": "vaulted-prime",
+    "summary": "Skana Prime was an original Founders reward. The Founders program has closed.",
+    "steps": [
+      "This item has no current gameplay farming or Prime Resurgence purchase route.",
+      "Select its normal or another available variant if you need an obtainable alternative. Existing Founders keep their reward."
+    ],
+    "sources": [
+      {
+        "label": "Skana Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Skana_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Snipetron Vandal"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Snipetron Vandal blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Snipetron Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Snipetron_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Stinger"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Stinger is included with Djinn.",
+    "steps": [
+      "Acquire and claim Djinn through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Stinger through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Stinger acquisition",
+        "url": "https://wiki.warframe.com/w/Stinger"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Strun Wraith"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Strun Wraith blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Strun Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Strun_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Supra Vandal"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Supra Vandal during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Supra Vandal is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Supra Vandal acquisition",
+        "url": "https://wiki.warframe.com/w/Supra_Vandal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sweeper"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Sweeper is included with Carrier.",
+    "steps": [
+      "Acquire and claim Carrier through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Sweeper through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Sweeper acquisition",
+        "url": "https://wiki.warframe.com/w/Sweeper"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sweeper Prime"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Sweeper Prime is included with Carrier Prime.",
+    "steps": [
+      "Acquire and claim Carrier Prime through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Sweeper Prime through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Sweeper Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Sweeper_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tatsu"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Tatsu blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Tatsu at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Tatsu acquisition",
+        "url": "https://wiki.warframe.com/w/Tatsu"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tekko"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Tekko blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Tekko at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Tekko acquisition",
+        "url": "https://wiki.warframe.com/w/Tekko"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tipedo"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Tipedo blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Tipedo at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Tipedo acquisition",
+        "url": "https://wiki.warframe.com/w/Tipedo"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tonbo"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Tonbo is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Tonbo research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Tonbo acquisition",
+        "url": "https://wiki.warframe.com/w/Tonbo"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Twin Basolk"
+    ],
+    "method": "Market blueprint",
+    "guideId": "market-blueprints",
+    "summary": "Purchase the Twin Basolk blueprint with Credits through the Orbiter Market.",
+    "steps": [
+      "Search Twin Basolk at the Market console and select the blueprint purchase.",
+      "Check the Mastery requirement and full Foundry recipe. Obtain the required ingredients, including any weapon consumed by the recipe.",
+      "Build the blueprint in the Foundry, then claim and equip the finished weapon."
+    ],
+    "sources": [
+      {
+        "label": "Twin Basolk acquisition",
+        "url": "https://wiki.warframe.com/w/Twin_Basolk"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Twin Vipers Wraith"
+    ],
+    "method": "Invasion battle pay",
+    "guideId": "baro-invasions",
+    "summary": "Collect the Twin Vipers Wraith blueprint and parts through eligible Invasion battle pay.",
+    "steps": [
+      "Open Navigation → Invasions and inspect the reward on each side.",
+      "Support the faction offering your missing part for the required number of runs. Wait for that Invasion to resolve and deliver battle pay.",
+      "Repeat for every distinct part, then build the weapon in the Foundry. Components may also be eligible for player trading."
+    ],
+    "sources": [
+      {
+        "label": "Twin Vipers Wraith acquisition",
+        "url": "https://wiki.warframe.com/w/Twin_Vipers_Wraith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vastilok"
+    ],
+    "method": "Rotating Baro inventory",
+    "guideId": "baro-invasions",
+    "summary": "Baro Ki’Teer can sell Vastilok during one of his rotating visits.",
+    "steps": [
+      "Check World state and the actual inventory during an active Baro visit.",
+      "If Vastilok is stocked, visit the listed Relay and purchase it with the displayed Ducats and Credits.",
+      "If it is absent, wait for another rotation or check eligible player trading. Historical event rewards do not establish current availability."
+    ],
+    "sources": [
+      {
+        "label": "Vastilok acquisition",
+        "url": "https://wiki.warframe.com/w/Vastilok"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Venato"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Venato is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Venato research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Venato acquisition",
+        "url": "https://wiki.warframe.com/w/Venato"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Venka"
+    ],
+    "method": "Clan research",
+    "guideId": "clan-research",
+    "summary": "Venka is researched in the Tenno Lab in a Clan Dojo.",
+    "steps": [
+      "Join a clan and visit its Tenno Lab.",
+      "After Venka research is complete, replicate a personal blueprint from the console.",
+      "Collect the personal Foundry recipe and craft the weapon. Contributing to the clan research does not give you a built weapon."
+    ],
+    "sources": [
+      {
+        "label": "Venka acquisition",
+        "url": "https://wiki.warframe.com/w/Venka"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Verglas"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Verglas is included with Nautilus.",
+    "steps": [
+      "Acquire and claim Nautilus through its companion acquisition route.",
+      "Keep enough Companion inventory slots for both the companion and the included weapon.",
+      "Equip Verglas through the compatible Companion Loadout and upgrade its own mods."
+    ],
+    "sources": [
+      {
+        "label": "Verglas acquisition",
+        "url": "https://wiki.warframe.com/w/Verglas"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Braton"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Braton for 25,000 Credits.",
+    "steps": [
+      "Search Braton in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Braton acquisition",
+        "url": "https://wiki.warframe.com/w/Braton"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lato"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Lato for 10,000 Credits.",
+    "steps": [
+      "Search Lato in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Lato acquisition",
+        "url": "https://wiki.warframe.com/w/Lato"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sicarus"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Sicarus for 20,000 Credits.",
+    "steps": [
+      "Search Sicarus in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Sicarus acquisition",
+        "url": "https://wiki.warframe.com/w/Sicarus"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Bo"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Bo for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Bo in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Bo acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Bo"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Braton"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Braton for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Braton in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Braton acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Braton"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Furax"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Furax for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Furax in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Furax acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Furax"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Furis"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Furis for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Furis in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Furis acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Furis"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Kunai"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Kunai for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Kunai in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Kunai acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Kunai"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Paris"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Paris for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Paris in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Paris acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Paris"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mk1-Strun"
+    ],
+    "method": "Built weapon for Credits",
+    "guideId": "market-blueprints",
+    "summary": "The Market sells a fully built Mk1-Strun for 15,000 Credits.",
+    "steps": [
+      "Search Mk1-Strun in the Orbiter Market and inspect the Credit purchase.",
+      "Ensure you have a free weapon slot, then buy the finished weapon. This purchase does not need a Foundry manufacturing job.",
+      "Equip the weapon in your Arsenal and rank it for its own Mastery entry."
+    ],
+    "sources": [
+      {
+        "label": "Mk1-Strun acquisition",
+        "url": "https://wiki.warframe.com/w/Mk1-Strun"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cinta"
+    ],
+    "method": "Duviri Enigma rewards",
+    "guideId": "cinta-enigmas",
+    "summary": "Earn the main and component blueprints from Duviri owl Enigma puzzle rewards.",
+    "steps": [
+      "Enter The Duviri Experience and find eligible owl Enigma puzzles.",
+      "Solve the puzzle mechanisms and collect the reward; repeat for each distinct blueprint piece.",
+      "Build the component pieces, then assemble the bow with its main blueprint. Eligible blueprint trades can fill missing pieces."
+    ],
+    "sources": [
+      {
+        "label": "Cinta acquisition",
+        "url": "https://wiki.warframe.com/w/Cinta"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Deconstructor Prime"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Deconstructor Prime is supplied with Helios Prime.",
+    "steps": [
+      "Acquire and claim Helios Prime.",
+      "Make room for both the companion and its included weapon in Companion inventory.",
+      "Equip and mod Deconstructor Prime through its compatible companion’s weapon screen."
+    ],
+    "sources": [
+      {
+        "label": "Deconstructor Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Deconstructor_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Verglas Prime"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Verglas Prime is supplied with Nautilus Prime.",
+    "steps": [
+      "Acquire and claim Nautilus Prime.",
+      "Make room for both the companion and its included weapon in Companion inventory.",
+      "Equip and mod Verglas Prime through its compatible companion’s weapon screen."
+    ],
+    "sources": [
+      {
+        "label": "Verglas Prime acquisition",
+        "url": "https://wiki.warframe.com/w/Verglas_Prime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vulklok"
+    ],
+    "method": "Included companion weapon",
+    "guideId": "companion-acquisition",
+    "summary": "Vulklok is supplied with Diriga.",
+    "steps": [
+      "Acquire and claim Diriga.",
+      "Make room for both the companion and its included weapon in Companion inventory.",
+      "Equip and mod Vulklok through its compatible companion’s weapon screen."
+    ],
+    "sources": [
+      {
+        "label": "Vulklok acquisition",
+        "url": "https://wiki.warframe.com/w/Vulklok"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sun & Moon"
+    ],
+    "method": "Quest reward",
+    "guideId": "quest-the-duviri-paradox",
+    "summary": "The Duviri Paradox awards the Sun & Moon blueprint.",
+    "steps": [
+      "Finish The Duviri Paradox quest and claim its blueprint reward.",
+      "Collect the Duviri materials in the Foundry recipe, then craft and claim the weapon.",
+      "Additional blueprints can be purchased from Cephalon Simaris after the relevant quest unlock."
+    ],
+    "sources": [
+      {
+        "label": "Sun & Moon acquisition",
+        "url": "https://wiki.warframe.com/w/Sun_%26_Moon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Thornbak"
+    ],
+    "method": "Quest reward",
+    "guideId": "quest-the-teacher",
+    "summary": "The Teacher awards a built Thornbak.",
+    "steps": [
+      "Complete The Teacher and claim its quest reward.",
+      "Equip Thornbak in the Arsenal. Additional copies use Cephalon Simaris’s post-quest offering."
+    ],
+    "sources": [
+      {
+        "label": "Thornbak acquisition",
+        "url": "https://wiki.warframe.com/w/Thornbak"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Paracesis"
+    ],
+    "method": "Quest blueprint",
+    "guideId": "quest-chimera-prologue",
+    "summary": "Chimera Prologue awards the Paracesis blueprint.",
+    "steps": [
+      "Complete The Sacrifice and the Chimera Prologue chapter as directed by the Codex.",
+      "Collect the blueprint’s ingredients, including Galatine, Ducats and Eidolon Shards. The Galatine ingredient is consumed by crafting.",
+      "Build and claim Paracesis in the Foundry. Its rank extension follows its own Forma progression."
+    ],
+    "sources": [
+      {
+        "label": "Paracesis acquisition",
+        "url": "https://wiki.warframe.com/w/Paracesis"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bhaira Hound"
+    ],
+    "method": "Sister reward or modular Hound",
+    "guideId": "sisters-complete",
+    "summary": "Vanquishing a Sister can award its Hound; component construction is a separate Legs route.",
+    "steps": [
+      "Complete a Sister hunt and choose Vanquish to receive its weapon and Hound rewards.",
+      "Check the Foundry reward entries and claim the Hound. A completed Hound has its own included weapon.",
+      "For a customized Hound, collect eligible Hound component blueprints and use Legs in Fortuna to assemble compatible parts."
+    ],
+    "sources": [
+      {
+        "label": "Bhaira Hound acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dorma Hound"
+    ],
+    "method": "Sister reward or modular Hound",
+    "guideId": "sisters-complete",
+    "summary": "Vanquishing a Sister can award its Hound; component construction is a separate Legs route.",
+    "steps": [
+      "Complete a Sister hunt and choose Vanquish to receive its weapon and Hound rewards.",
+      "Check the Foundry reward entries and claim the Hound. A completed Hound has its own included weapon.",
+      "For a customized Hound, collect eligible Hound component blueprints and use Legs in Fortuna to assemble compatible parts."
+    ],
+    "sources": [
+      {
+        "label": "Dorma Hound acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hec Hound"
+    ],
+    "method": "Sister reward or modular Hound",
+    "guideId": "sisters-complete",
+    "summary": "Vanquishing a Sister can award its Hound; component construction is a separate Legs route.",
+    "steps": [
+      "Complete a Sister hunt and choose Vanquish to receive its weapon and Hound rewards.",
+      "Check the Foundry reward entries and claim the Hound. A completed Hound has its own included weapon.",
+      "For a customized Hound, collect eligible Hound component blueprints and use Legs in Fortuna to assemble compatible parts."
+    ],
+    "sources": [
+      {
+        "label": "Hec Hound acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Adlet Core"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Adlet Core acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Garmr Core"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Garmr Core acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Raiju Core"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Raiju Core acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cela Bracket"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Cela Bracket acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Urga Bracket"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Urga Bracket acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Zubb Bracket"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Zubb Bracket acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Frak Stabilizer"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Frak Stabilizer acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hinta Stabilizer"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Hinta Stabilizer acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Wanz Stabilizer"
+    ],
+    "method": "Modular Hound component",
+    "guideId": "sisters-complete",
+    "summary": "Hound component blueprints are associated with Sister showdown rewards and modular Hound construction.",
+    "steps": [
+      "Finish Sister of Parvos confrontations and inspect the rewarded Hound component blueprints.",
+      "Craft the specific blueprint once obtained, then bring compatible Hound parts to Legs in Fortuna for assembly."
+    ],
+    "sources": [
+      {
+        "label": "Wanz Stabilizer acquisition",
+        "url": "https://wiki.warframe.com/w/Hound_(Companion)"
+      }
+    ]
+  }
+]

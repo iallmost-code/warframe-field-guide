@@ -1,0 +1,418 @@
+[
+  {
+    "names": [
+      "Kubrow Egg",
+      "Incubator Power Core",
+      "Balanced Posture"
+    ],
+    "guideId": "quest-howl-of-the-kubrow",
+    "summary": "Howl of the Kubrow teaches incubation; its first playthrough provides the Incubator Segment and companion progression.",
+    "steps": [
+      "Complete the Mercury Junction on Venus and begin Howl of the Kubrow in Codex → Quests. Claim the Incubator Power Core from the Mercury Junction task reward for Vox Solaris if available; this avoids buying a core with Platinum.",
+      "Complete the marked Incubator Segment mission and install it in the Orbiter. On the quest's Earth mission, destroy Kubrow Dens for an egg. Use the egg and a Power Core at the Incubator, then mature the hatched Kubrow through the Incubator menu.",
+      "Complete the final marked defense with your Kubrow. Check the Companion Arsenal for equipment and mods afterward. This quest specifically requires a Kubrow; a Kavat or another pet does not satisfy its incubation steps."
+    ],
+    "sources": [
+      {
+        "label": "Howl of the Kubrow · current requirements and changes",
+        "url": "https://wiki.warframe.com/w/Howl_of_the_Kubrow"
+      },
+      {
+        "label": "Incubator Power Core",
+        "url": "https://wiki.warframe.com/w/Incubator_Power_Core"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Ether Daggers"
+    ],
+    "guideId": "quest-stolen-dreams",
+    "summary": "Stolen Dreams first-completion blueprint; Simaris sells a replacement after the quest.",
+    "steps": [
+      "Complete the Phobos Junction on Mars, then activate Stolen Dreams from the Codex. This side branch follows The Archwing and leads toward The New Strange; it is separate from the main cinematic progression.",
+      "Capture Maroo, then follow the quest's Grineer and Corpus Spy missions to recover Arcane Codices. Enter vaults carefully, avoid lasers and cameras and finish the hack before the destruction timer if an alarm triggers.",
+      "The first completion awards Ether Daggers and Orokin Catalyst blueprints and unlocks the weekly Ayatan Treasure Hunt. Visit Maroo at Maroo's Bazaar on Mars for the weekly hunt. The New Strange additionally needs Europa Junction access."
+    ],
+    "sources": [
+      {
+        "label": "Stolen Dreams",
+        "url": "https://wiki.warframe.com/w/Stolen_Dreams"
+      },
+      {
+        "label": "Ether Daggers",
+        "url": "https://wiki.warframe.com/w/Ether_Daggers"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Exilus Warframe Adapter"
+    ],
+    "guideId": "quest-a-man-of-few-words",
+    "summary": "One first-completion reward from A Man of Few Words; this is one of several adapter sources.",
+    "steps": [
+      "Visit Darvo's shop in a Relay and ask What's the job? Activate A Man of Few Words in the Codex. If Navigation blocks a destination, inspect the specific node/access requirement and return after unlocking it.",
+      "Follow the marked rescue, weapon-recovery and survival objectives. Protect your ally while completing the mission rather than rushing directly to extraction. Keep life support supplied during the final Survival.",
+      "First completion gives an Exilus Adapter and a Clem Clone blueprint, and unlocks Help Clem. Ask Darvo Does Clem need my help? for the repeatable Survival after its cooldown."
+    ],
+    "sources": [
+      {
+        "label": "A Man of Few Words",
+        "url": "https://wiki.warframe.com/w/A_Man_of_Few_Words"
+      },
+      {
+        "label": "Darvo",
+        "url": "https://wiki.warframe.com/w/Darvo"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Limbo"
+    ],
+    "guideId": "quest-the-limbo-theorem",
+    "summary": "Quest gives three components; buy Limbo’s main blueprint from the Market.",
+    "steps": [
+      "Complete the Europa Junction on Jupiter and own an Archwing from The Archwing. Activate The Limbo Theorem in the Codex and read Ordis's message for the first Theorem blueprint.",
+      "Run the marked Syrtis Archwing Interception for a Proof Fragment. Check the Foundry manually: the quest does not always announce that enough fragments are collected. Each Theorem needs one fragment. Craft it, then complete its marked Excavation; repeat for the next Theorem.",
+      "The quest provides Neuroptics, Systems and Chassis blueprints. Buy Limbo's main blueprint from the Market for credits, build the components and assemble the frame. After completion, Simaris provides replacement component blueprints; redoing ordinary Excavations does not recreate the quest reward."
+    ],
+    "sources": [
+      {
+        "label": "The Limbo Theorem",
+        "url": "https://wiki.warframe.com/w/The_Limbo_Theorem"
+      },
+      {
+        "label": "DE Support · Limbo FAQ",
+        "url": "https://support.warframe.com/hc/en-us/articles/360029276132-The-Limbo-Theorem-FAQ"
+      },
+      {
+        "label": "Limbo",
+        "url": "https://wiki.warframe.com/w/Limbo"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Mirage"
+    ],
+    "guideId": "quest-hidden-messages",
+    "summary": "Hidden Messages provides Mirage’s three components; the main blueprint is sold in the Market.",
+    "steps": [
+      "Unlock the quest through the Sedna Junction and activate Hidden Messages in the Codex. Read Ordis's riddles in your Inbox or the TennoGuide. No old Market quest blueprint is needed.",
+      "If you want direct solutions: the three destinations are Olympus on Mars, Calypso on Saturn and Charybdis on Sedna. Choose the marked quest variant after each riddle appears.",
+      "The quest gives Mirage's three component blueprints. Purchase the main blueprint from the Market for credits, build components and assemble Mirage. The quest is not a repeatable component farm."
+    ],
+    "sources": [
+      {
+        "label": "Hidden Messages",
+        "url": "https://wiki.warframe.com/w/Hidden_Messages"
+      },
+      {
+        "label": "Mirage",
+        "url": "https://wiki.warframe.com/w/Mirage"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Chroma"
+    ],
+    "guideId": "quest-the-new-strange",
+    "summary": "The New Strange supplies the main blueprint; components are Junction rewards and recipes also use other Warframe parts.",
+    "steps": [
+      "Complete Stolen Dreams and the Europa Junction on Jupiter. Activate The New Strange and visit Simaris in a Relay. Buy Synthesis Scanners and Kinetic Siphon Traps and put them in your Gear wheel.",
+      "During Paying with Synthesis, find and synthesize three Arid Lancer Synthesis Targets on Mars. Use the Synthesis Scanner trail and scan every highlighted point; killing targets does not count. Continue the marked investigations and craft the quest's beacon/mark when instructed.",
+      "First completion gives Chroma's main blueprint and opens Sanctuary Onslaught and daily Synthesis tasks. Chroma components are Junction rewards: Neuroptics at Uranus Junction, Chassis at Neptune Junction and Systems at Pluto Junction."
+    ],
+    "sources": [
+      {
+        "label": "The New Strange · current target instructions",
+        "url": "https://wiki.warframe.com/w/The_New_Strange"
+      },
+      {
+        "label": "DE Support · Synthesis troubleshooting",
+        "url": "https://support.warframe.com/hc/en-us/articles/360029642191-The-New-Strange-FAQ"
+      },
+      {
+        "label": "Chroma acquisition and recipes",
+        "url": "https://wiki.warframe.com/w/Chroma"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Mesa",
+      "Mutalist Alad V Nav Coordinate"
+    ],
+    "guideId": "quest-patient-zero",
+    "summary": "Patient Zero supplies the assassination key blueprint; repeat Mutalist Alad V afterward for Mesa components.",
+    "steps": [
+      "Complete Once Awake and unlock Eris through its Junction on Pluto. Activate Patient Zero in the Codex. Follow the marked quest missions rather than launching an ordinary Eris node.",
+      "Recover the initial information, complete the successive Infested ship Sabotages and finish the final laboratory objective. Clear the required infestation targets/reactor objective, then defeat the final hostile Warframe encounter and extract.",
+      "The quest awards the reusable Mutalist Alad V Assassinate Key blueprint. Obtain Mutalist Alad V Nav Coordinates, including eligible Infested Invasion rewards, and craft keys. The repeatable assassination supplies Mesa's components; buy her main blueprint from the Market."
+    ],
+    "sources": [
+      {
+        "label": "Patient Zero",
+        "url": "https://wiki.warframe.com/w/Patient_Zero"
+      },
+      {
+        "label": "Mesa acquisition",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      },
+      {
+        "label": "Eris special bosses",
+        "url": "https://wiki.warframe.com/w/Eris"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Atlas"
+    ],
+    "guideId": "quest-the-jordas-precept",
+    "summary": "Jordas Precept supplies Atlas’s main blueprint and opens the repeatable Golem component farm.",
+    "steps": [
+      "Complete the Eris Junction on Pluto and activate Jordas's Inbox/Codex quest. You need usable Archwing equipment for the final encounter, so upgrade its weapon before the quest finale.",
+      "Kill Juggernauts for the Pherliac Pods blueprint and its organic ingredients. Craft Pods, equip them in Gear and deploy one in the marked test mission. Read Jordas's next message, build the Potent Pherliac Pods and claim them.",
+      "Complete the ground fight and Archwing boss phase. The Golem's vulnerable engines are on its rear: maneuver behind it rather than shooting its armored front. The quest gives Atlas's main blueprint and unlocks repeatable Jordas Golem assassination for his components."
+    ],
+    "sources": [
+      {
+        "label": "The Jordas Precept",
+        "url": "https://wiki.warframe.com/w/The_Jordas_Precept"
+      },
+      {
+        "label": "Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      },
+      {
+        "label": "Pherliac Pods",
+        "url": "https://wiki.warframe.com/w/Pherliac_Pods"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Inaros"
+    ],
+    "guideId": "quest-sands-of-inaros",
+    "summary": "Sands of Inaros first completion provides the complete blueprint set; replacement sets use Simaris or eligible normal Circuit.",
+    "steps": [
+      "At Mastery Rank 5 with Phobos access, obtain the Sands of Inaros quest blueprint from Baro Ki'Teer during a Relay visit, or trade for it. Craft the quest key and begin it from the Codex. Equip the Sacred Vessel in Gear when instructed.",
+      "Keep the quest active and kill the enemy type represented by your vessel. Different players receive different targets. Watch the glyph fill and return to the tomb when the objective completes; repeat for the next vessel.",
+      "Complete the final tomb encounter for the remaining blueprint. The first playthrough provides Inaros's main and component blueprints plus the vessel decoration. Bring scanners if you also want one-time tomb enemy scans."
+    ],
+    "sources": [
+      {
+        "label": "Sands of Inaros · targets and progression",
+        "url": "https://wiki.warframe.com/w/Sands_of_Inaros"
+      },
+      {
+        "label": "Inaros acquisition",
+        "url": "https://wiki.warframe.com/w/Inaros"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Titania"
+    ],
+    "guideId": "quest-the-silver-grove",
+    "summary": "The Silver Grove provides Titania’s blueprints through its Apothic quest objectives.",
+    "steps": [
+      "Complete The Second Dream and reach Mastery Rank 7. Speak to Amaryn in New Loka's Relay room about The Silver Grove. You do not need positive New Loka standing or a pledge to her faction.",
+      "Gather the plants listed in the Nightfall recipe, craft it and equip it in Gear. Start the marked quest mission, find the Grove shrine, use the Apothic and defeat its Specter. Repeat with Twilight and Sunrise as their recipes are awarded.",
+      "The first quest gives Titania's component and main blueprints; build all three components before the frame. Simaris provides replacement blueprints after completion."
+    ],
+    "sources": [
+      {
+        "label": "The Silver Grove · current gathering and quest rules",
+        "url": "https://wiki.warframe.com/w/The_Silver_Grove"
+      },
+      {
+        "label": "Titania",
+        "url": "https://wiki.warframe.com/w/Titania"
+      },
+      {
+        "label": "Apothic",
+        "url": "https://wiki.warframe.com/w/Apothic"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Nidus"
+    ],
+    "guideId": "quest-the-glast-gambit",
+    "summary": "The Glast Gambit gives the main blueprint; Oestrus Infested Salvage supplies components.",
+    "steps": [
+      "Complete The War Within, then speak to Ergo Glast in the Perrin Sequence Relay room. Faction alignment is not required. Keep credits available for the quest's wagers and bring reliable weapon damage and survivability.",
+      "Collect points from defeated opponents and bank them to score. Holding many points causes Financial Stress. One quest match requires a winning lead strictly below the stated 20-point victory margin; ordinary maximum-score play can fail this stage.",
+      "First completion awards Nidus's main blueprint. His components come from Infested Salvage at Oestrus, Eris. Current tables include components in A, B and C, with better odds in C; a blanket C-only statement is outdated."
+    ],
+    "sources": [
+      {
+        "label": "The Glast Gambit",
+        "url": "https://wiki.warframe.com/w/The_Glast_Gambit"
+      },
+      {
+        "label": "Nidus · current drop tables",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      },
+      {
+        "label": "Infested Salvage",
+        "url": "https://wiki.warframe.com/w/Infested_Salvage"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Octavia"
+    ],
+    "guideId": "quest-octavias-anthem",
+    "summary": "Quest main blueprint and Mandachord; separate Lua/Deimos puzzle, cache and Survival farms supply components.",
+    "steps": [
+      "Complete The Second Dream and speak to Cephalon Suda in a Relay. No Suda pledge is required. Activate the solo quest, collect the Mandachord parts by following the music/light trail and craft the Mandachord.",
+      "Follow the marked song-fragment objectives and use the Hydraulus consoles. In the final musical arena, step on the correct note platforms and erase red errant notes while avoiding the sweeping beam.",
+      "The quest provides Octavia's main blueprint and the Mandachord. Her Chassis comes from Lua's music puzzle; Neuroptics from Terrorem, Deimos Survival C; Systems from the A resource-cache reward at Plato, Lua."
+    ],
+    "sources": [
+      {
+        "label": "Octavia's Anthem",
+        "url": "https://wiki.warframe.com/w/Octavia%27s_Anthem"
+      },
+      {
+        "label": "Octavia · current acquisition",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      },
+      {
+        "label": "Mandachord",
+        "url": "https://wiki.warframe.com/w/Mandachord"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Revenant"
+    ],
+    "guideId": "quest-mask-of-the-revenant",
+    "summary": "Mask miniquest main blueprint; Plains bounty reward pools supply Revenant components.",
+    "steps": [
+      "Reach rank 2 Observer with the Quills, not Ostron. Ask Nakak in Cetus about the Mask, buy the Mask of the Lost One and equip it on your Operator. Enter the Plains of Eidolon at night.",
+      "Investigate Nakak's marked area, then return to Cetus. Take a Konzu bounty whose displayed reward pool contains a Revenant component. Obtain, build and claim it, then return at night with the mask. Repeat using a different component when instructed.",
+      "Follow the new nighttime markers to complete the encounter and earn Revenant's main blueprint. Obtain any remaining component from its Plains bounty pool and assemble the frame."
+    ],
+    "sources": [
+      {
+        "label": "Mask of the Revenant",
+        "url": "https://wiki.warframe.com/w/Mask_of_the_Revenant"
+      },
+      {
+        "label": "Revenant acquisition",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      },
+      {
+        "label": "DE · original miniquest steps",
+        "url": "https://wiki.warframe.com/w/Update_23"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Protea",
+      "Xoris"
+    ],
+    "guideId": "quest-the-deadlock-protocol",
+    "summary": "The Deadlock Protocol gives Protea’s main blueprint and Xoris; Protea components use three Granum Void tiers.",
+    "steps": [
+      "Complete Vox Solaris and reach Mastery Rank 4; check the Codex's current junction/access requirements if it remains locked. Activate The Deadlock Protocol and follow Eudico's marked Corpus Ship missions.",
+      "Recover the Xoris blueprint/parts during the quest, craft the weapon and equip it. In the Granum encounter, use charged throws/detonations and collect Specter particles to charge Xoris. Release the charged blast at the instructed target/window.",
+      "First completion gives Protea's main blueprint and retains the crafted Xoris. Protea components are C rewards from basic, Extended and Nightmare Granum Void, using Granum, Exemplar and Zenith Crowns respectively."
+    ],
+    "sources": [
+      {
+        "label": "The Deadlock Protocol",
+        "url": "https://wiki.warframe.com/w/The_Deadlock_Protocol"
+      },
+      {
+        "label": "Protea",
+        "url": "https://wiki.warframe.com/w/Protea"
+      },
+      {
+        "label": "Granum Void",
+        "url": "https://wiki.warframe.com/w/Granum_Void"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Yareli"
+    ],
+    "guideId": "quest-the-waverider",
+    "summary": "The Waverider gives the main blueprint; component research is in the Dojo Ventkids’ Bash Lab.",
+    "steps": [
+      "Finish Vox Solaris and reach Mastery Rank 3. Read the Ventkids Inbox message and activate The Waverider. Use the K-Drive Launcher in Gear; a custom board is not required to begin the feats.",
+      "Read the comic at the Orbiter Codex table or Ventkids clubhouse. Complete its current K-Drive tasks in Orb Vallis, then return to read/unlock the next page. The pause menu shows the active challenges.",
+      "First completion provides Yareli's main blueprint and comic-themed rewards. Her component blueprints come from completed research in the Clan Dojo's Ventkids' Bash Lab, not the quest or Fortuna bounty drops."
+    ],
+    "sources": [
+      {
+        "label": "The Waverider · current requirements and tasks",
+        "url": "https://wiki.warframe.com/w/The_Waverider"
+      },
+      {
+        "label": "Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      },
+      {
+        "label": "Ventkids' Bash Lab",
+        "url": "https://wiki.warframe.com/w/Ventkids%27_Bash_Lab"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  },
+  {
+    "names": [
+      "Sevagoth"
+    ],
+    "guideId": "quest-call-of-the-tempestarii",
+    "summary": "Call of the Tempestarii gives the main blueprint; Neptune/Pluto/Veil Void Storms supply components.",
+    "steps": [
+      "Complete The Deadlock Protocol, reach Mastery Rank 4 and own a functional Railjack with its Reliquary step completed. Read Cephalon Cy's message and activate Call of the Tempestarii in the Codex. Check the ship's equipment and repairs before launching.",
+      "Complete the convoy investigation, archive infiltration and the subsequent marked ship encounters. The archive stage requires all three Spy vaults. Follow the quest's prompts when control or ship roles change rather than treating the sequence as an ordinary public Void Storm.",
+      "First completion awards Sevagoth's main blueprint, the Tempestarii Railjack skin and themed cosmetics, and unlocks Sister of Parvos access. Sevagoth components come from Neptune, Pluto and Veil Proxima Void Storm mission rewards."
+    ],
+    "sources": [
+      {
+        "label": "Call of the Tempestarii",
+        "url": "https://wiki.warframe.com/w/Call_of_the_Tempestarii"
+      },
+      {
+        "label": "Sevagoth",
+        "url": "https://wiki.warframe.com/w/Sevagoth"
+      },
+      {
+        "label": "DE · Call of the Tempestarii",
+        "url": "https://www.warframe.com/de/patch-notes/pc/30-0-0"
+      }
+    ],
+    "method": "Quest reward + separate component or replacement route"
+  }
+]

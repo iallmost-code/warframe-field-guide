@@ -4,7 +4,7 @@ export function searchEntries(entries, query, type = '') {
   query = normalize(query);
   const tokens = query.split(' ').filter(Boolean);
   return entries.flatMap(entry => {
-    if (type && entry.type !== type && entry.group !== type) return [];
+    if (type && entry.type !== type && entry.group !== type && entry.family !== type) return [];
     if (!query) return [{ entry, score: 0 }];
     const name = normalize(entry.name);
     const haystack = entry.searchText ?? normalize([entry.name, entry.type, entry.category, entry.description, ...entry.keywords ?? []].join(' '));

@@ -1,0 +1,985 @@
+[
+  {
+    "id": "advanced-riven-workshop",
+    "name": "Rivens: unveil, reroll, lock, splice and transmute",
+    "type": "Mechanics",
+    "description": "Current Riven progression, including 2026 Trait Locking and Icebind Splicing, with practical cost control.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Riven Mods · current mechanics",
+        "url": "https://wiki.warframe.com/w/Riven_Mods"
+      },
+      {
+        "label": "Riven Splicer · current mechanics",
+        "url": "https://wiki.warframe.com/w/Riven_Splicer"
+      },
+      {
+        "label": "DE · Narin and Riven Trait Locking",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "DE · Icebind and Riven Splicing",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-1-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Acquire the right class",
+        "body": "The War Within awards a first Riven. Repeatable general sources include Sorties, Archon Hunts and Palladino in Iron Wake after Chains of Harrow: ten Riven Slivers per random veiled Riven, twice weekly. A veiled class does not guarantee the weapon revealed.",
+        "bullets": [
+          "Archgun Rivens: Arbitration Honors for 35 Vitus Essence.",
+          "Companion Weapon Rivens: Cephalon Simaris for 100,000 Standing; Acrithis also offers them for 20 Pathos Clamps.",
+          "Other sources include Steel Path Circuit, rotating Teshin/Acrithis offerings, Calendar rewards and current Icebind chests. Inspect the offered class.",
+          "Unrevealed generic Rivens do not occupy a Riven slot until you reveal/equip them and expose the challenge."
+        ]
+      },
+      {
+        "title": "Complete the veiled challenge literally",
+        "body": "Equip the veiled mod on a compatible weapon in your actual loadout. Read every qualifier: solo, undetected, no damage, Dragon Key and failure/reset conditions are part of the challenge. The weapon holding it need not make every kill unless the text says so.",
+        "bullets": [
+          "Check the challenge popup after entering the mission to confirm the mod is active.",
+          "A Riven Cipher bypasses an unwanted challenge; it does not select the unveiled weapon.",
+          "Upon unveiling, inspect its weapon family, required MR, polarity, positives and negative before investing Endo/Kuva.",
+          "The same family Riven may work on several variants, but variant dispositions can produce different numerical values."
+        ]
+      },
+      {
+        "title": "Reroll without changing the weapon",
+        "body": "Mods → Cycle Riven spends Kuva to generate another stat roll. You choose the old or new result; rerolling does not change weapon identity, mod rank, polarity or required MR. The first cycle costs 900 Kuva, rising to 3,500 at cycle 10 and later.",
+        "bullets": [
+          "Set a Kuva budget before rolling. A usable roll can be more valuable to your build than repeatedly chasing perfect numbers.",
+          "Disposition scales stat strength and can change with balance updates. Compare the Riven on the actual variant you use.",
+          "A negative can increase positive-stat strength, but a harmful negative can still ruin the build."
+        ]
+      },
+      {
+        "title": "Trait Locking and Splicing",
+        "body": "Current Trait Locking can freeze one existing trait in the cycling menu for no item cost, but doubles that cycle's Kuva cost. It also fixes the positive/negative trait layout. The manual lock must be reapplied when reopening the menu.",
+        "bullets": [
+          "Icebind Riven Splicers merge an eligible pair of traits into a special spliced trait through Mods → Riven → Riven Splicing. Inspect the preview and recipe.",
+          "Consumed traits are replaced as required to retain the trait count; only one spliced trait can exist on a Riven.",
+          "A spliced trait stays locked during cycling without doubling Kuva cost. You may still manually lock a different trait, which does double the cycle cost.",
+          "One Splicer is guaranteed per successfully completed Icebind mission. This is distinct from a Riven Transmuter."
+        ]
+      },
+      {
+        "title": "Transmutation consumes four Rivens",
+        "body": "Use a Riven Transmuter plus four unwanted Rivens to create one new veiled Riven. The four mods and Transmuter are consumed. Four of the same class guarantee that class, not a chosen weapon.",
+        "bullets": [
+          "Capture an Eidolon Hydrolyst for two Riven Transmuters.",
+          "Other current sources: Loid for 180 Vessel Capillaries, or Palladino for ten Riven Slivers, subject to his shop limits.",
+          "Check valuable rolls and equipped builds before sacrificing mods."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-arcanes-workshop",
+    "name": "Arcanes: acquisition routes, adapters, ranks and Dissolution",
+    "type": "Mechanics",
+    "description": "Choose the correct Arcane family, unlock its slot, collect duplicates and use Vosfor deliberately.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Arcane Enhancement · current mechanics",
+        "url": "https://wiki.warframe.com/w/Arcane_Enhancement"
+      },
+      {
+        "label": "Primary Arcane Adapter · current mechanics",
+        "url": "https://wiki.warframe.com/w/Primary_Arcane_Adapter"
+      },
+      {
+        "label": "Melee Arcane Adapter · current mechanics",
+        "url": "https://wiki.warframe.com/w/Melee_Arcane_Adapter"
+      },
+      {
+        "label": "Amp Arcane Adapter · current mechanics",
+        "url": "https://wiki.warframe.com/w/Amp_Arcane_Adapter"
+      },
+      {
+        "label": "DE · Vallis Undermind and Archgun Arcanes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Match the item and trigger",
+        "body": "Warframe, Operator, Amp, Primary, Secondary, Melee, Zaw and Kitgun Arcanes are distinct families. Install through the matching Upgrade screen. Read the trigger, probability, duration and stack rules; owning an Arcane does not make its effect permanently active.",
+        "bullets": [
+          "Warframes and Operators have two slots; duplicate copies of the same Arcane cannot occupy both.",
+          "An Amp can gain its second slot through an Amp Arcane Adapter.",
+          "Zaw/Kitgun special Arcanes use their own slot in addition to the applicable weapon Arcane slot.",
+          "Archguns now have two unlockable slots: one Primary Arcane and one Secondary Arcane. Use an Archgun Arcane Adapter for each."
+        ]
+      },
+      {
+        "title": "Farm by family",
+        "body": "Use the individual Arcane's source list instead of treating every Arcane as an Eidolon reward. These routes are major families, not a claim that every Arcane appears in every listed activity.",
+        "bullets": [
+          "Classic Warframe Arcanes: Eidolon kill/capture tables, Orphix rotation C, eligible Descendia rewards and Eidolon Dissolution collection. Capture tables differ from kills.",
+          "Primary/Secondary Merciless, Deadhead and Dexterity: Steel Path Acolytes.",
+          "Molt, Eternal and Cascadia families: Holdfast/Cavalero progression; Emergence Operator Arcanes come from Zariman-related sources.",
+          "Magus/Virtuos: Quills and Vox Solaris shops; Pax: Rude Zuud; Exodia: Hok, with named exceptions such as Exodia Contagion.",
+          "Cavia Melee families: Laboratories/Netracells/Archimedea and their shops; Melee Duplicate/Crescendo are not generic normal enemy drops.",
+          "Conjunction, Mirror Defense, Duviri, Höllvania, Deepmines and Tektolyst systems have their own Arcane pools. Inspect the exact name before farming."
+        ]
+      },
+      {
+        "title": "Unlock the slot, then equip",
+        "body": "An Arcane Adapter opens a slot on one equipment item; it does not contain an Arcane. Adapters and the enhancement itself are separate acquisitions.",
+        "bullets": [
+          "Primary/Secondary adapters: Teshin for 15 Steel Essence each; other current reward sources can substitute.",
+          "Melee: complete Whispers in the Walls and install its Melee Upgrade Segment; Bird 3 sells adapters for 50,000 Standing at Cavia rank 3, with Netracell/other reward alternatives.",
+          "Amp: Cavalero at Holdfast rank 5 sells an adapter for 20,000 Standing; some Descendia rewards also supply them.",
+          "Archgun: Deepmines bounty rewards or Nightcap's Fergolyte offerings. Top slot uses Primary, bottom uses Secondary."
+        ]
+      },
+      {
+        "title": "Rank by merging identical duplicates",
+        "body": "Use Equipment → Arcanes or the Arcane segment. Most modern families reach rank 5 using 21 total unranked copies: cumulative totals 1, 3, 6, 10, 15, 21 for ranks 0–5. Older rank-3 families such as Exodia, Virtuos, Pax and Residual use ten total.",
+        "bullets": [
+          "Read the displayed maximum rank rather than applying 21 to every family.",
+          "Endo is not the upgrade currency for Arcanes; duplicate copies are.",
+          "One ranked Arcane can be equipped across multiple compatible equipment configurations."
+        ]
+      },
+      {
+        "title": "Dissolve excess into Vosfor",
+        "body": "After Whispers in the Walls, talk to Loid in Sanctum Anatomica for Arcane Dissolution. Sacrifice unwanted eligible Arcanes for Vosfor, then choose a collection. A pack costs 200 Vosfor plus 50,000 Credits and awards three random Arcanes.",
+        "bullets": [
+          "Choose the collection that actually contains your target. A pack is a random alternative, not a guaranteed named Arcane purchase.",
+          "Check duplicate counts before dissolving the copies needed to finish a rank.",
+          "Seasonal operation shops are only available while their events run; old Scarlet Spear/Belly of the Beast advice is not a permanent farm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-eidolon-tridolon",
+    "name": "Eidolon hunts: Teralyst, Gantulyst and Hydrolyst captures",
+    "type": "Endgame",
+    "description": "Night access, Amp shields, charged Lures, shard offerings and capture-specific rewards.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Eidolon Teralyst · current mechanics",
+        "url": "https://wiki.warframe.com/w/Eidolon_Teralyst"
+      },
+      {
+        "label": "Eidolon Gantulyst · current mechanics",
+        "url": "https://wiki.warframe.com/w/Eidolon_Gantulyst"
+      },
+      {
+        "label": "Eidolon Hydrolyst · current mechanics",
+        "url": "https://wiki.warframe.com/w/Eidolon_Hydrolyst"
+      },
+      {
+        "label": "Eidolon Lure · current mechanics",
+        "url": "https://wiki.warframe.com/w/Eidolon_Lure"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Prepare for night on the Plains",
+        "body": "Complete The War Within for combat Transference and bring an Amp, a durable Warframe and precise high-damage weapon for Synovia joints. Enter Plains of Eidolon at night; the Cetus bounty can help match a squad, but the bosses are world encounters.",
+        "bullets": [
+          "Learn a single Teralyst capture before committing to a full three-boss run.",
+          "Radiation/Cold and critical direct hits are useful against Eidolon health. Status-heavy general weapons are not a substitute for breaking the joints.",
+          "Bring energy sustain and a way to protect/heal Lures. Positioning matters more than rushing an unprepared first hunt."
+        ]
+      },
+      {
+        "title": "Charge Lures before the final blow",
+        "body": "Find Grineer Eidolon Lures at camps, damage and hack them, then charge each with three Vomvalyst energies. Strip a Vomvalyst's physical shell near a Lure so it absorbs the spectral form, or carry its blue energy to the Lure. Charged Lures are blue.",
+        "bullets": [
+          "One charged nearby Lure prevents teleporting after a joint breaks. It is not enough for the final capture.",
+          "Teralyst capture requires two charged tethering Lures; Gantulyst and Hydrolyst require three each.",
+          "A full trio consumes eight charged Lures across the three captures. Keep enough alive and within tether range.",
+          "Tell spare Lures to hold when appropriate to keep charge distribution manageable."
+        ]
+      },
+      {
+        "title": "Repeat shields → joint → recovery",
+        "body": "Use Operator/Amp Void damage to remove the Eidolon's shields, then switch to the Warframe/weapon to break an exposed Synovia. Survive the energy spike, then repeat. Teralyst has four joints; Gantulyst/Hydrolyst have six.",
+        "bullets": [
+          "Use Operator Void Mode to avoid dangerous spike damage when possible; watch Magnetic energy loss.",
+          "After the last joint, stop healing Vomvalysts reaching the boss.",
+          "Before the final body kill, check charged Lure count, tether position and health. Without enough, you kill rather than capture."
+        ]
+      },
+      {
+        "title": "Summon in order at Gara Toht Lake",
+        "body": "Capture Teralyst to earn the Brilliant Eidolon Shard needed to summon Gantulyst. Every squad member offers their Brilliant Shard at the lake shrine. Capture Gantulyst, then each offers a Radiant Shard to summon Hydrolyst.",
+        "bullets": [
+          "Do not consume your only summoning shard for Focus before completing the sequence.",
+          "The trio must be finished before sunrise; daytime retreat ends the opportunity.",
+          "Hydrolyst hazards add lightning/toxic ground pressure. Keep mobile and protect Lures rather than standing in a fixed firing position."
+        ]
+      },
+      {
+        "title": "Rewards and extraction",
+        "body": "Pick up Lure/boss loot, then return through the Cetus gate to save rewards. Sentient Cores fund Quills Standing; Brilliant/Radiant shards can be converted into Focus outside the normal daily Focus cap.",
+        "bullets": [
+          "Capture tables contain rewards absent from simple kills. Hydrolyst capture can award Arcane Energize, Grace or Barrier, but none is guaranteed.",
+          "Hydrolyst captures award two Riven Transmuters.",
+          "Check the exact boss/capture table for a target Arcane instead of assuming any Eidolon drops it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-profit-taker",
+    "name": "Profit-Taker: unlock, shield cycle, Archgun and Crisma Toroids",
+    "type": "Endgame",
+    "description": "Practical Heist setup, each damage phase and the difference between Orb rewards and ordinary Toroid farms.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Profit-Taker Orb · current mechanics",
+        "url": "https://wiki.warframe.com/w/Profit-Taker_Orb"
+      },
+      {
+        "label": "Toroid · current mechanics",
+        "url": "https://wiki.warframe.com/w/Toroid"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock the Heist and heavy weapon",
+        "body": "Reach Solaris United rank 5 (Old Mate). Use Eudico's backroom briefing table and complete Profit-Taker Heist phases 1–3. Phase 3 provides the Archgun Deployer progression; equip it in the Gear wheel and install a Gravimag/Catalyst on a suitable Archgun.",
+        "bullets": [
+          "Do not confuse Solaris United Old Mate with Vox Solaris rank 5.",
+          "Phase 4 is the repeatable actual Orb kill. Phase 2 is a separate Heist-material farm for things such as Gyromag/Atmo/Repeller Systems.",
+          "A Necramech with an Archgun can cover the Archgun damage role, but learn the fight's deployment and ammo requirements."
+        ]
+      },
+      {
+        "title": "Spread damage types across the loadout",
+        "body": "The symbol on the Orb's forehead shows the ONLY type currently accepted by its shield. Bring several damage types across Primary, Secondary and Melee; coordinate coverage in squads.",
+        "bullets": [
+          "Use an Operator Void hit to cycle an inconvenient shield weakness. A short lockout prevents instantly cycling it repeatedly.",
+          "Do not expect one general Viral/Slash build to match every shield phase.",
+          "Manage Corpus reinforcements and alert beacons so survival and Archgun phases remain controllable."
+        ]
+      },
+      {
+        "title": "Four phase sequence",
+        "body": "Strip the adaptive shield, then use the Archgun to destroy all four legs and damage the body. Repeat as required rather than firing ordinary weapons into an invulnerable hull.",
+        "bullets": [
+          "First: shield → legs/body to 75% health.",
+          "Second: destroy four invulnerability pylons, then legs/body to 50%. Enter the pylon bubble to shoot the protected pylon.",
+          "Third: shield → legs/body to 25%, then destroy six pylons.",
+          "Final: another shield and Archgun stage must finish within the five-minute fail timer."
+        ]
+      },
+      {
+        "title": "Ammo, loot and repeat",
+        "body": "Terra Mankers drop heavy ammo that restores Archgun ammo and resets deployment cooldown. Avoid wasting the heavy magazine while waiting for the adaptive shield to change.",
+        "bullets": [
+          "Collect the Crisma Toroid, Credits and other loot immediately after the kill; leave the 300m self-destruct area.",
+          "Return to Fortuna to bank rewards and restart Phase 4.",
+          "Crisma Toroids come from Profit-Taker. Vega/Calda/Sola are different Vallis location/Raknoid farms, not interchangeable boss names."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-exploiter-toroids",
+    "name": "Exploiter Orb: Thermia, vents, heat and Lazulite Toroids",
+    "type": "Endgame",
+    "description": "Deck 12 entry, repeatable overheating stages, Hildryn components and the three ordinary Toroid locations.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Exploiter Orb · current mechanics",
+        "url": "https://wiki.warframe.com/w/Exploiter_Orb"
+      },
+      {
+        "label": "Toroid · current mechanics",
+        "url": "https://wiki.warframe.com/w/Toroid"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Bring Diluted Thermia to Deck 12",
+        "body": "Obtain Diluted Thermia during the recurring Thermia Fractures event by sealing fractures with coolant canisters. Keep some for later: the Exploiter fight can run even when the event is inactive. Enter Deck 12 northeast of Harindi Crater and spend one at its condenser.",
+        "bullets": [
+          "Only the player activating the condenser spends that run's Thermia.",
+          "Old Mate unlocks the backroom Heist selection, but direct Deck 12 activation is an alternative route.",
+          "This fight does not use Profit-Taker's adaptive shield/mandatory Archgun damage phases."
+        ]
+      },
+      {
+        "title": "Inside: break four vents",
+        "body": "Shoot the rocks holding Exploiter up, then break an exposed vent. She freezes the remaining vents. Take Condensed Thermia from the dispensing machines, throw it at the icy vents with Alternate Fire and shoot the canister near them to melt protection.",
+        "bullets": [
+          "A direct vent hit melts ice efficiently; close explosions may require more canisters.",
+          "Shoot exposed vents with normal weapons.",
+          "Kill summoned Coolant Raknoids when she climbs overhead, then finish melting/breaking the last vent and follow her outside."
+        ]
+      },
+      {
+        "title": "Outside: build heat, expose weak point, repeat",
+        "body": "Stop Coolant Raknoids reaching her, collect their dropped coolant and place it in the new fractures to make Condensed Thermia. Throw/shoot it at the Orb to accelerate overheating.",
+        "bullets": [
+          "Shooting a thrown Thermia canister near her improves heating efficiency.",
+          "At full heat, approach for the hull-tearing interaction and shoot the exposed burning weak point.",
+          "Repeat this overheat-and-damage process three times to defeat her.",
+          "The heat gauge is an objective mechanic; ordinary hull damage cannot replace it."
+        ]
+      },
+      {
+        "title": "Collect and bank",
+        "body": "Exploiter awards a Lazulite Toroid, a Hildryn component blueprint and large Vallis resource drops. Collect loot and move outside the 300m self-destruct zone, then return to Fortuna.",
+        "bullets": [
+          "Hildryn's main blueprint is a separate acquisition; component drops alone do not build the frame.",
+          "Crisma is Profit-Taker's Toroid; Lazulite is Exploiter's.",
+          "Vega: Spaceport enemies/Mite Raknoids. Calda: Enrichment Labs enemies/Scyto Raknoids. Sola: Temple of Profit enemies/Kyta Raknoids.",
+          "For ordinary Toroids, maintain local enemy spawns/alert pressure, collect drops and extract. Resource boosters affect appropriate pickups, not every bounty currency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-railjack-systems",
+    "name": "Railjack after Rising Tide: Plexus, components, crew and rotations",
+    "type": "Mechanics",
+    "description": "Build a usable ship, spend Intrinsics purposefully and recognize space objectives versus endless rewards.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Railjack/Intrinsics · current mechanics",
+        "url": "https://wiki.warframe.com/w/Railjack/Intrinsics"
+      },
+      {
+        "label": "Railjack/Plexus · current mechanics",
+        "url": "https://wiki.warframe.com/w/Railjack/Plexus"
+      },
+      {
+        "label": "Railjack/Crew · current mechanics",
+        "url": "https://wiki.warframe.com/w/Railjack/Crew"
+      },
+      {
+        "label": "DE · Jade Shadows Constellations",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Separate personal and ship upgrades",
+        "body": "The Plexus is your personal Railjack mod loadout and comes after The Archwing, with a Reactor installed. Rank it through Railjack missions and configure it in the Orbiter or Dry Dock. Ship Components/Armaments are installed on the host's Railjack and are a separate upgrade track.",
+        "bullets": [
+          "Integrated slots consume Plexus capacity: eight normal plus one aura.",
+          "Battle and Tactical mods use their category slots without consuming that capacity. NPC crew copy Integrated/aura effects but do not cast your Battle/Tactical abilities.",
+          "Use researched Sigma equipment as a reliable stepping stone, then inspect, repair and equip recovered wreckage. Compare tier, house bonus and actual stats rather than automatically keeping every drop.",
+          "Valence Fusion for matching ship parts is separate from weapon Fusion; do it at the Dry Dock and inspect resource costs."
+        ]
+      },
+      {
+        "title": "Early Intrinsic milestones",
+        "body": "Earn Railjack Affinity through successful missions and useful actions, then spend Intrinsics in Tactical, Piloting, Gunnery, Engineering or Command. These are personal progression and cannot be freely refunded.",
+        "bullets": [
+          "Tactical 1 opens the tactical map; Tactical 4 lets Omni recall you from outside to the ship.",
+          "Gunnery 3 unlocks the Archwing Slingshot for fast boarding.",
+          "Command 1/3/5 opens one/two/three crew slots; higher ranks add training, On Call and elite hiring.",
+          "One rank-5 Intrinsic is required for Saturn Proxima/Lich access; one rank-3 for Neptune/Sister access.",
+          "Each rank grants 1,500 Mastery; all five trees at rank 10 cost 5,115 points and grant 75,000 Mastery."
+        ]
+      },
+      {
+        "title": "Crew for reliable solo play",
+        "body": "Hire from Ticker in Fortuna and assign roles in the Dry Dock crew interface. A strong Engineer is an early priority so the ship survives while you board objectives; add Gunners for space defense. Give on-foot crew appropriate modded weapons.",
+        "bullets": [
+          "Roles are Engineer, Gunner, Pilot and Defender. Change them through the tactical menu when needed; assignments revert after a mission.",
+          "Choose Repair/Endurance for an Engineer, Gunnery for turrets and Combat/Endurance for boarder defense.",
+          "NPC crew fill empty squad positions rather than adding three extra bots to four human players.",
+          "Converted Liches/Sisters/Coda need Command 8 and are Defender-only; they cannot repair, pilot or operate turrets.",
+          "Command 9 unlocks On Call; Command 10 unlocks Ticker elite crew. Constellations also adds named crew through Hunhow."
+        ]
+      },
+      {
+        "title": "Handle mission failures by objective type",
+        "body": "Use Omni to repair hazards and prioritize a catastrophic hull rupture's countdown. Clear boarders, manage Forge supplies and complete both Railjack-space and away-team objectives. Crewship hull damage alone may not finish the ship: use Forward Artillery or board and destroy its reactor.",
+        "bullets": [
+          "Keep one player responsible for the ship when the squad splits.",
+          "In Corpus missions, all players may need to gather to enter the main ship objective.",
+          "Do not confuse a locked objective/remaining crewship with an ordinary survival kill count."
+        ]
+      },
+      {
+        "title": "Rotations and extracting",
+        "body": "Railjack space objectives often lead into a normal mission type. Defense/Survival reward rotations follow that node's endless rules; Orphix has its own completion cadence. A/B/C means reward checkpoints, not three unrelated planets.",
+        "bullets": [
+          "Read the selected node's drop table and stay through the checkpoint containing the target.",
+          "Void Storm Reactant/relic rewards are additional to the underlying mission objective; finish it and choose the relic reward.",
+          "Pilot Navigation can chain another mission or return to Dry Dock after completion. Wait for saved rewards before leaving.",
+          "Current Constellations Railjack nodes and Steel Path variants add progression beyond older Veil-only guides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-hex-chemistry",
+    "name": "Höllvania: Hex Standing, Chemistry, calendar and Cyte-09",
+    "type": "Mechanics",
+    "description": "Keep four progression tracks distinct and progress the Finale, vendors and Cyte-09 efficiently.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "The Hex (Syndicate) · current mechanics",
+        "url": "https://wiki.warframe.com/w/The_Hex_(Syndicate)"
+      },
+      {
+        "label": "Chemistry · current mechanics",
+        "url": "https://wiki.warframe.com/w/Chemistry"
+      },
+      {
+        "label": "1999 Calendar · current mechanics",
+        "url": "https://wiki.warframe.com/w/1999_Calendar"
+      },
+      {
+        "label": "Cyte-09 · current mechanics",
+        "url": "https://wiki.warframe.com/w/Cyte-09"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Standing and Chemistry are separate",
+        "body": "Complete The Hex for Höllvania access. Bounties and Hex Treasure turn-ins advance daily-capped syndicate Standing; spend it on rank sacrifices and vendor unlocks. Chemistry is a separate relationship track for each person.",
+        "bullets": [
+          "Run the bounty assigned to the person whose Chemistry you want, after their introductory chat.",
+          "Exchange found treasures through Lettie's syndicate services; keep any required for a rank-up before spending all of them.",
+          "A rank-up can need both Standing/materials and a story/relationship gate. More Standing alone does not bypass the Finale."
+        ]
+      },
+      {
+        "title": "A useful daily relationship loop",
+        "body": "Open KIM and complete each available conversation, choose a fitting gift through DIRECTG if wanted and run that member's bounty. For the original six, chat, a liked gift and their bounty provide separate daily Chemistry opportunities.",
+        "bullets": [
+          "Golden dialogue text indicates a Chemistry gain. Profile notes help identify useful gifts.",
+          "Wrong dialogue/gifts do not subtract Chemistry, though some choices can close conversations or affect romance outcomes.",
+          "Liked with all six original members unlocks The Hex Finale; complete it to pass the rank-4 story gate.",
+          "Later Roundtable and Devil's Triad contacts primarily progress through conversation rather than original-Hex gifting/bounty rules."
+        ]
+      },
+      {
+        "title": "Use the 1999 Calendar",
+        "body": "Each real week advances one in-game season at Monday 00:00 UTC. Complete sequential To Do tasks to advance the displayed in-game dates, claim prizes and choose Hex Overrides. Future dates are previews until unlocked.",
+        "bullets": [
+          "Winter/Spring/Summer/Autumn span the four weeks of an in-game year and change Höllvania conditions.",
+          "Tasks require Höllvania activity; inspect exact kill/container/weapon requirements.",
+          "Claim the current season's opportunities before the weekly change; unfinished tasks do not carry forward.",
+          "Birthdays offer optional Chemistry dialogue. Overrides are temporary seasonal bonuses, not permanent mods.",
+          "Do not reset relationships merely to advance the weekly calendar; reset choices are a separate action."
+        ]
+      },
+      {
+        "title": "Cyte-09: direct drops plus Standing fallback",
+        "body": "The Hex quest awards Cyte-09's main blueprint. Farm Chassis from Höllvania level 65–70 bounties, Neuroptics at 75–80 and Systems at 85–90. Check the board's displayed reward list before starting.",
+        "bullets": [
+          "At Hex rank 2 (Fresh Slice), Amir sells each component blueprint for 20,000 Standing.",
+          "A replacement main blueprint is 50,000 Standing at rank 4 (Hot & Fresh).",
+          "Combine bounty drops with purchased missing parts rather than assuming random rewards are guaranteed.",
+          "Build the three components in the Foundry, claim them, then build the main blueprint with its Höllvania materials."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-temple-stage",
+    "name": "Temple and Stage Defense: Flare, Heartstrings and extraction",
+    "type": "Endgame",
+    "description": "Unlock Solstice Square and use its guaranteed currency path to complete Temple.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Temple · current mechanics",
+        "url": "https://wiki.warframe.com/w/Temple"
+      },
+      {
+        "label": "Stage Defense · current mechanics",
+        "url": "https://wiki.warframe.com/w/Stage_Defense"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock Stage Defense",
+        "body": "Finish The Hex and reach Hex rank 4 (Hot & Fresh). Start Stage Defense at Solstice Square in Höllvania. This is Temple's farm; the regular tank Assassination and Coda Duets do not substitute.",
+        "bullets": [
+          "Bring crowd control, area damage and enough durability to keep the stage defense objective safe.",
+          "The evolving stage performance and audience are part of the mission's defense loop. Watch its objective indicators while killing, not only your personal survival."
+        ]
+      },
+      {
+        "title": "Earn drops and Beating Heartstrings",
+        "body": "Stay through the offered reward rounds while defending the performance. Temple's main and component blueprints can drop through the mission's A/B/C reward tables; higher tables improve the frame-part odds. Beating Heartstrings earned here provide a deterministic fallback.",
+        "bullets": [
+          "A listed percentage is a chance per matching checkpoint, not a guarantee every wave.",
+          "Extract at a safe reward choice rather than abandoning a mission and losing the run.",
+          "Check the currently accumulated currency and which blueprints remain before buying."
+        ]
+      },
+      {
+        "title": "Buy only missing blueprints from Flare",
+        "body": "At rank 4, Flare sells Temple component blueprints for 65 Beating Heartstrings each and the main blueprint for 195. A full set with no drops costs 390.",
+        "bullets": [
+          "Currency pays for blueprints, not a ready-built frame.",
+          "Craft Neuroptics, Chassis and Systems, then claim them for the final main-blueprint build.",
+          "Lizzie is Temple's exalted guitar/ability weapon, not a separate normal weapon blueprint drop to chase."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-helminth-subsume",
+    "name": "Helminth: unlock, subsume, infuse and avoid wasted resources",
+    "type": "Mechanics",
+    "description": "Permanent ability library versus consumed Warframes, configuration rules and separate expansion segments.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Helminth · current mechanics",
+        "url": "https://wiki.warframe.com/w/Helminth"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Install the correct segment",
+        "body": "Reach MR8 and Entrati rank 3 (Associate). Buy the Helminth Segment blueprint from Son for 15,000 Standing, build it and install it in the Orbiter's Helminth room. The ordinary cyst chair alone does not unlock ability replacement.",
+        "bullets": [
+          "Feed resources into the requested secretion categories. Green appetite arrows give better returns; repeated use of one resource lowers efficiency until appetite recovers.",
+          "Do not sacrifice rare resources blindly when another item fills the same secretion category."
+        ]
+      },
+      {
+        "title": "Subsume a spare base Warframe",
+        "body": "At Helminth Metamorphosis rank 1, equip the non-Prime/non-Umbra Warframe to consume and choose Subsume. It is permanently removed, freeing its slot. After about 23 hours, one predetermined ability becomes permanently available in the library.",
+        "bullets": [
+          "Level the donor to 30 first if you still need its Mastery. Subsuming does not grant its missing mastery.",
+          "You cannot choose any of its four abilities or learn its passive.",
+          "Prime/Umbra frames cannot be donors but can receive an infused ability.",
+          "Remove Archon Shards before subsuming or selling a frame; installed shards can be lost with it."
+        ]
+      },
+      {
+        "title": "Infuse per configuration",
+        "body": "Sit with the recipient, choose the learned ability, select the original ability slot to replace and choose affected mod configurations. A configuration may have one Helminth replacement. Different configurations can use different replacements.",
+        "bullets": [
+          "Removing the replacement restores the original ability, but spent secretions are not refunded.",
+          "The same infused ability must occupy the same slot across the recipient's configurations; changing that assignment requires removal/reinfusion.",
+          "Some damage-buff replacements have restrictions and some donor abilities use reduced Helminth values. Read the preview.",
+          "Applicable ability Augments can work, but donor-kit interactions may not carry over."
+        ]
+      },
+      {
+        "title": "Segments are separate unlocks",
+        "body": "The Invigoration Segment, Archon Shard Segment and Coalescent Segment add different services. Owning one does not automatically unlock the others.",
+        "bullets": [
+          "Invigorations are temporary buffs for the displayed eligible Warframes, not permanent subsumed abilities.",
+          "Veilbreaker supplies the Archon Shard Segment blueprint; Bird 3 sells Coalescent at Cavia rank 2.",
+          "Helminth experience grows through use/feeding and increases library capacity and its own abilities."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-archon-shard-fusion",
+    "name": "Archon Shards: sources, Tauforged pity and both Fusion types",
+    "type": "Endgame",
+    "description": "Socket five bonuses, upgrade colors or quality, and understand current removal costs.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Archon Shard · current mechanics",
+        "url": "https://wiki.warframe.com/w/Archon_Shard"
+      },
+      {
+        "label": "Helminth · current mechanics",
+        "url": "https://wiki.warframe.com/w/Helminth"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock and acquire",
+        "body": "Complete Veilbreaker, build its Helminth Archon Shard Segment and install it. Archon Hunts award Crimson from Amar, Amber from Nira and Azure from Boreal. The first Tauforged chance is 20%, increasing by 20 percentage points after a normal reward and resetting on a Tauforged; tracking is separate by color.",
+        "bullets": [
+          "Bird 3 sells one rotating normal shard weekly for 30,000 Standing at Cavia rank 5.",
+          "Netracells, Deep/Temporal Archimedea, Calendar, eligible Steel Path Descendia and Icebind rewards provide additional routes with their own limits/tables.",
+          "Old Kahl-store advice is outdated for the current weekly Bird 3 purchase.",
+          "Tauforged bonuses are 1.5 times their normal equivalent; a Tauforged drop is not guaranteed on every weekly hunt."
+        ]
+      },
+      {
+        "title": "Socket and recover",
+        "body": "Each Warframe has five shard slots. Pick one of that color's bonuses per installed shard; compatible repeated bonuses can stack. Socketing a shard on one frame does not share it with every frame.",
+        "bullets": [
+          "Current removal costs secretions: 15% for normal, 30% for Tauforged.",
+          "Crimson uses Oxides; Amber Bile; Azure Synthetics; Emerald Biotics; Topaz Pheromones; Violet Calx.",
+          "Unsocket before selling or subsuming the Warframe.",
+          "Inspect the specific bonus wording and thresholds rather than assuming all colors grant generic ability strength."
+        ]
+      },
+      {
+        "title": "Coalescent: combine two primary colors",
+        "body": "At Cavia rank 2 (Researcher), buy the Helminth Coalescent Segment blueprint from Bird 3 for 30,000 Standing, build/install it. Coalescent uses two unslotted matching-quality shards plus 50 Stela to produce one secondary-color shard.",
+        "bullets": [
+          "Crimson + Azure = Violet. Crimson + Amber = Topaz. Amber + Azure = Emerald.",
+          "Two normal shards create normal; two Tauforged create Tauforged. You cannot mix qualities.",
+          "Fusion consumes both inputs permanently. You cannot split the result back into two.",
+          "The Coalescent Segment is also required to equip secondary-color shards acquired from other rewards."
+        ]
+      },
+      {
+        "title": "Ascent: three normal into one Tauforged",
+        "body": "With the same Coalescent Segment installed, use Ascent Fusion to consume three unslotted normal shards of one color plus 100 Stela for one Tauforged of that color.",
+        "bullets": [
+          "This upgrades quality, not color. Three normal Crimson become one Tauforged Crimson.",
+          "It also works for the fused secondary colors.",
+          "Check your near-term builds before consuming three useful normal bonuses for one stronger bonus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-old-peace-loops",
+    "name": "Old Peace: Descendia, Perita, Uriel and Tauron resources",
+    "type": "Endgame",
+    "description": "Two connected game modes with different rewards: weekly tower checkpoints versus repeatable twelve-minute war memories.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "DE · The Old Peace gameplay",
+        "url": "https://www.warframe.com/en/the-old-peace/gameplay"
+      },
+      {
+        "label": "Descendia · current mechanics",
+        "url": "https://wiki.warframe.com/w/Descendia"
+      },
+      {
+        "label": "The Perita Rebellion · current mechanics",
+        "url": "https://wiki.warframe.com/w/The_Perita_Rebellion"
+      },
+      {
+        "label": "Uriel · current mechanics",
+        "url": "https://wiki.warframe.com/w/Uriel"
+      },
+      {
+        "label": "Vinquibus · acquisition",
+        "url": "https://wiki.warframe.com/w/Vinquibus"
+      },
+      {
+        "label": "Sagek Prime · acquisition",
+        "url": "https://wiki.warframe.com/w/Sagek_Prime"
+      },
+      {
+        "label": "Galariak Prime · acquisition",
+        "url": "https://wiki.warframe.com/w/Galariak_Prime"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Enter through the Dark Refractory",
+        "body": "Complete The Old Peace for the normal story unlock. Mission Preview can expose the two activities before finishing the quest through the update interface, but does not replace quest completion or all connected story/vendor gates. Access Descendia and Perita through the Dark Refractory.",
+        "bullets": [
+          "Descendia is the escalating tower associated with Roathe and Drifter memories.",
+          "Perita is a repeatable twelve-minute battlefield followed by the selected boss, associated with Operator memories.",
+          "Do not treat every new Prime-named weapon as a Void Relic drop: Sagek Prime and Galariak Prime use Perita rewards/vendor alternatives."
+        ]
+      },
+      {
+        "title": "Descendia: survive to checkpoints",
+        "body": "Complete each Infernum's challenge and read its Penance modifier. The tower has 21 floors; floors 7, 14 and 21 are safe exit/checkpoint milestones that allow later continuation. Adapt to the current week's lineup instead of copying a static floor-by-floor list.",
+        "bullets": [
+          "Self-revive is disabled. Revive squadmates before they die; a dead player returns on the next floor and inactivity can affect reward eligibility.",
+          "Collect useful Blessings and avoid modifiers your build cannot handle.",
+          "Listed weekly floor reward opportunities are once per week, separate from repeatable resource/container farming.",
+          "Break containers for Ignia, Maphica and Harrowing Spire; do not assume replaying a reward floor duplicates its weekly special payout."
+        ]
+      },
+      {
+        "title": "Uriel and Vinquibus: boss drops plus Maphica fallback",
+        "body": "The Old Peace awards Uriel's main blueprint. Component blueprints come from Roathe's Oblivion at Infernum 21; Vinquibus main/component blueprints also come from that boss. Spend Maphica with Roathe in La Cathédrale for missing pieces.",
+        "bullets": [
+          "Uriel: 25 Maphica per component, 75 for a replacement main blueprint; full bought set 150, or 75 for components if keeping the quest main.",
+          "Vinquibus: 25 per component and 35 main; full set 135.",
+          "Blueprint purchases still need Foundry crafting, and these recipes require Perita materials.",
+          "Use drops first and buy only missing pieces to avoid wasting Maphica."
+        ]
+      },
+      {
+        "title": "Perita: maximize Orders within twelve minutes",
+        "body": "Choose Recall: Hunhullus, Dactolyst or Prime Vanguard. Complete marked Orders before the timer ends, using Anchors to move and gain their short damage buff. Every three Orders spawns a Commandeered Prime to defeat before advancing.",
+        "bullets": [
+          "Read objective verbs: some nodes must be hacked/exposed before damage counts, and some require carried codes/batteries.",
+          "Completed Orders and Initiative Fragments grant school-related buffs. Your chosen Focus school matters for the run.",
+          "At twelve minutes you transition to the chosen boss; defeat it and extract through the Lotus prompt.",
+          "Leaving early is not equivalent to completing the boss reward."
+        ]
+      },
+      {
+        "title": "Target the right resource and reward checkpoint",
+        "body": "Hunhullus supplies Lyroic Bridge, Dactolyst Ren Hypercore and Prime Vanguard Ascaris Prime. Choose the matching Recall rather than expecting every resource equally from every final boss. Trade these with Marie for Tektolyst Artifact/Tauron progression.",
+        "bullets": [
+          "Agnovidisc, Laudavi and Servoris come from Perita enemies/containers and supply frame/weapon recipes.",
+          "Every three Orders awards the Rotation A equipment pool; Sagek Prime and Galariak Prime main/component blueprints are in it.",
+          "Roathe offers each of those two weapon sets for 85 Maphica total: 35 main plus 25 per component.",
+          "Steel Path Commandeered Primes add Tektolyst Arcane/resource opportunities. An incidental extra resource does not change which final Recall targets which boss currency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-follie-hunt",
+    "name": "Follie: Vesper Relay canvases, Atramentum and Zorba",
+    "type": "Endgame",
+    "description": "Complete the paint-delivery objective rather than trying to kill the roaming Warframe.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Follie · current mechanics",
+        "url": "https://wiki.warframe.com/w/Follie"
+      },
+      {
+        "label": "Follie's Hunt · current mechanics",
+        "url": "https://wiki.warframe.com/w/Follie%27s_Hunt"
+      },
+      {
+        "label": "DE · Shadowgrapher full update",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock the ruined Vesper Relay",
+        "body": "Complete Chains of Harrow, then start Follie's Hunt at Vesper Relay, Venus. This is a dedicated mission in relay ruins, not a normal social Relay vendor visit.",
+        "bullets": [
+          "Bring a reliable Operator/Drifter survival setup: paint delivery forces you out of your Warframe.",
+          "Follie's four blueprints drop from Rotation A of the mission, with Atramentum as the purchase fallback."
+        ]
+      },
+      {
+        "title": "Find three canvases and paint pools",
+        "body": "Explore the upper concourse, syndicate wings and lower rooms for the three Shadowgraphs. Paint comes from filled golden vessels, marked only at close range. Canvases and paint pools do not occupy the same room.",
+        "bullets": [
+          "Picking up paint forces Operator/Drifter; Void Sling and Transference are disabled while carrying it.",
+          "Use movement and Void Mode to reach a canvas; losing health can lose the paint.",
+          "Stay at the canvas long enough to deliver it, then return in the Warframe for the next search.",
+          "Paint required per canvas scales from two solo to six in a full squad."
+        ]
+      },
+      {
+        "title": "Handle the hunter and changing route",
+        "body": "Delivering paint brings Follie into the hunt. Damage can drive her away temporarily, but the mission goal is completing all canvases, not permanently killing her roaming form.",
+        "bullets": [
+          "Watch for aura-draining effigies, ink balloons and blocked doors; clear what obstructs your route.",
+          "At partial progress, ink walls can change the layout without updating the minimap.",
+          "Use squad cover for paint carriers while others clear hazards and locate pools."
+        ]
+      },
+      {
+        "title": "Buy missing parts",
+        "body": "Complete all three canvases to finish and bank Atramentum. Aspirant Zorba in Relays sells each Follie component blueprint for 400 and the main for 1,200: 2,400 for a full no-drop set.",
+        "bullets": [
+          "Craft three components before the final main-blueprint build.",
+          "Chromatic Atramentum is a separately named resource; do not assume it is the same spendable currency as Atramentum.",
+          "Steel Path and normal reward tables differ. Choose the mode your squad completes consistently."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-oraxia-isleweaver",
+    "name": "Oraxia, Spinnerex and Scyotid: Isleweaver farming",
+    "type": "Endgame",
+    "description": "The permanent Duviri mode, its boss sequence, Scuttler Husks and Acrithis fallback.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Oraxia · current mechanics",
+        "url": "https://wiki.warframe.com/w/Oraxia"
+      },
+      {
+        "label": "Isleweaver · current mechanics",
+        "url": "https://wiki.warframe.com/w/Isleweaver"
+      },
+      {
+        "label": "Spinnerex · acquisition",
+        "url": "https://wiki.warframe.com/w/Spinnerex"
+      },
+      {
+        "label": "Scyotid · acquisition",
+        "url": "https://wiki.warframe.com/w/Scyotid"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Unlock the specific mode",
+        "body": "Complete The Hex and choose Isleweaver in Duviri. It is not the normal Circuit or a conventional Orowyrm farm. Start in the Cave, inspect the offered Warframe/weapons and choose a workable build.",
+        "bullets": [
+          "Warframes can operate on the Duviri surface in this mode; ordinary Drifter-only surface assumptions do not apply.",
+          "The launch Operation: Eight Claw was time limited. The permanent acquisition route is Isleweaver and Acrithis."
+        ]
+      },
+      {
+        "title": "Finish the mission chain",
+        "body": "Follow the Lone Story-like sequence of surface and Undercroft objectives, including Oraxia's Lair, then the final Fragmented confrontation. The final boss adds a second Fragmented on its final health bar.",
+        "bullets": [
+          "Collect helpful Decrees/mission buffs and keep a loadout that handles both objectives and bosses.",
+          "Do not stop after Oraxia's intermediate fight if you want the full completion rewards.",
+          "Loot Temporal Dust, Stela and other relevant drops/containers along the route, then finish/extract."
+        ]
+      },
+      {
+        "title": "Use Husks for deterministic completion",
+        "body": "Oraxia's main/component blueprints can drop from Isleweaver. Acrithis in the Dormizone sells them for Scuttler Husks: 60 main and 20 per component, 120 total.",
+        "bullets": [
+          "Spinnerex: 48 for main and 16 per component, 96 total.",
+          "Scyotid: 48 main and 12 per required component copy, 96 total; check the final recipe's repeated components.",
+          "Purchase only missing blueprints and craft the required components before final assembly."
+        ]
+      },
+      {
+        "title": "Separate rewards from currencies",
+        "body": "Scuttler Husks buy this gear. Pathos Clamps from mode completion serve other Duviri purchases and recipes; Temporal Dust is a crafting resource. A similarly themed currency is not automatically accepted for every item.",
+        "bullets": [
+          "Complete runs also grant 10 Pathos Clamps, or 15 on Steel Path.",
+          "Check current reward tables before targeting a specific blueprint. A complete set is not guaranteed per run."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-nokko-deepmines",
+    "name": "Nokko and Arbucep: Deepmines, Nightcap and Fergolyte",
+    "type": "Endgame",
+    "description": "Match each Deepmines bounty to its component and use Nightcap's rank-gated fallback.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Nokko · current mechanics",
+        "url": "https://wiki.warframe.com/w/Nokko"
+      },
+      {
+        "label": "Arbucep · acquisition",
+        "url": "https://wiki.warframe.com/w/Arbucep"
+      },
+      {
+        "label": "Deepmines · current mechanics",
+        "url": "https://wiki.warframe.com/w/Deepmines"
+      },
+      {
+        "label": "Nightcap · current mechanics",
+        "url": "https://wiki.warframe.com/w/Nightcap"
+      },
+      {
+        "label": "DE · Vallis Undermind and Archgun Arcanes",
+        "url": "https://www.warframe.com/en/patch-notes/pc/40-0-0"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Enter through Nightcap",
+        "body": "Complete The New War and speak with Nightcap in Fortuna for Deepmines bounties. This is a dedicated underground progression, not the ordinary surface Orb Vallis bounty list.",
+        "bullets": [
+          "Check each bounty's rewards and complete its stages/bonus objectives.",
+          "Collect Fergolyte and the required fungal materials while progressing Nightcap's track.",
+          "Use the dedicated Mushroom Harvest route when you need its mushroom resources rather than assuming every bounty produces all harvest items."
+        ]
+      },
+      {
+        "title": "Target Nokko's missing component",
+        "body": "Weed The Gardens rewards Nokko Neuroptics, Critter Liberation rewards Chassis and Corporate Restructuring rewards Systems. The main blueprint appears in their later reward pool. Inspect rotation/checkpoint requirements before extracting.",
+        "bullets": [
+          "The B/C tables differ; repeated early exits may never roll the desired later reward.",
+          "The New War unlocks the farm, while Nightcap rank gates the purchase alternative."
+        ]
+      },
+      {
+        "title": "Buy the missing blueprints",
+        "body": "At Nightcap rank 4 (Gardener), Nokko component blueprints cost 160 Fergolyte each and the main 240: 720 for a complete no-drop set. Arbucep requires Nightcap rank 3 (Seeker), with components 150 each and main 220: 670 total.",
+        "bullets": [
+          "Use the exact weapon/frame source table for each component instead of buying duplicates.",
+          "Build and claim components first, then final assembly. Fergolyte buys blueprints rather than a fully built item.",
+          "Arbucep Stock appears in Weed The Gardens, Receiver in Critter Liberation and Barrel in Corporate Restructuring."
+        ]
+      },
+      {
+        "title": "Archgun Adapter exception",
+        "body": "Deepmines bounty rewards and Nightcap's Fergolyte store also supply Archgun Arcane Adapters. Each adapter opens one of an Archgun's two Arcane slots.",
+        "bullets": [
+          "The top slot takes Primary Arcanes and the lower takes Secondary Arcanes.",
+          "The adapter does not provide the Arcane itself or unlock the Archgun Deployer. Those are separate systems."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-sirius-constellations",
+    "name": "Sirius & Orion, Pride and Wrath: Uranus Proxima and Hunhow",
+    "type": "Endgame",
+    "description": "Quest award versus component farms, two Talent currencies and cross-weapon blade requirements.",
+    "spoiler": true,
+    "sources": [
+      {
+        "label": "Sirius & Orion · current mechanics",
+        "url": "https://wiki.warframe.com/w/Sirius_%26_Orion"
+      },
+      {
+        "label": "Pride · acquisition",
+        "url": "https://wiki.warframe.com/w/Pride"
+      },
+      {
+        "label": "Wrath · acquisition",
+        "url": "https://wiki.warframe.com/w/Wrath"
+      },
+      {
+        "label": "DE · Jade Shadows Constellations",
+        "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      },
+      {
+        "label": "Railjack/Crew · current mechanics",
+        "url": "https://wiki.warframe.com/w/Railjack/Crew"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Finish Jade Shadows: Constellations",
+        "body": "The quest awards Sirius & Orion's main blueprint and opens the relevant Uranus Proxima activities. Farm component blueprints from Scoria's Angel or The Kuva Wytch; these are Railjack activities, not generic Uranus Star Chart missions.",
+        "bullets": [
+          "Use Railjack Navigation or the Pontis Tower access points.",
+          "Check both ship and ground loadouts before entering.",
+          "The quest main blueprint does not remove the need for three built components and their materials."
+        ]
+      },
+      {
+        "title": "Farm the matching Talent",
+        "body": "The Kuva Wytch awards Emerald Talent; Scoria's Angel awards Crimson Talent. Successful mission completion pays the base currency, while shooting transition-phase targets can add rewards. Steel Path offers a higher base payout.",
+        "bullets": [
+          "Normal completion pays 12–16, Steel Path 18–22; do not treat optional target bonuses as guaranteed.",
+          "Bank rewards through proper extraction and track both currency names.",
+          "Spend the currency at Hunhow in Pontis Tower, not a normal Relay syndicate shop."
+        ]
+      },
+      {
+        "title": "Sirius & Orion fallback",
+        "body": "Hunhow sells component blueprints for 90 Talents each and a replacement main blueprint for 275. A full purchased set costs 545; if retaining the quest main, budget 270 for the three missing components.",
+        "bullets": [
+          "The store accepts its displayed Emerald/Crimson Talent options; inspect the individual offering.",
+          "Take mission blueprint drops first, then buy only the gaps.",
+          "Build components before using the final blueprint."
+        ]
+      },
+      {
+        "title": "Pride and Wrath need both routes",
+        "body": "Pride's main/own components are associated with The Kuva Wytch, but its recipe also needs a Wrath Blade from Scoria's Angel. Wrath reverses that relationship, requiring a Pride Blade from The Kuva Wytch.",
+        "bullets": [
+          "Pride purchase budget: 180 Emerald Talent plus 45 Crimson Talent for the full required set.",
+          "Wrath purchase budget: 180 Crimson plus 45 Emerald.",
+          "Each main costs 90; components/blades cost 45. Inspect whether you already have a needed blade before spending.",
+          "Hunhow also offers named elite crew after the quest. These are separate purchases, not automatic Sirius component rewards."
+        ]
+      }
+    ]
+  }
+]

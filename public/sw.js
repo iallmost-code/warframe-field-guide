@@ -1,13 +1,18 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
 const shell = [
-  './', './index.html', './style.css?v=3', './editorial.css?v=3', './app.mjs?v=3',
-  './core.mjs?v=3', './view.mjs?v=3', './live.mjs?v=3',
+  './', './index.html', './style.css?v=3', './editorial.css?v=4', './app.mjs?v=4',
+  './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=4', './view.mjs?v=3', './live.mjs?v=3',
   './player.mjs', './vault.mjs?v=3', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
   './assets/POM-2Theme.png', './assets/visuals/sources.json',
   ...['hero', 'progression', 'guides', 'quest', 'farming', 'syndicates', 'vault', 'endgame', 'live'].map(name => `./assets/visuals/${name}.webp`),
 ];
-const database = ['catalog', 'guides', 'drops', 'market', 'world'].map(name => `./data/${name}.json`);
+const guidePacks = ['adversary', 'zariman', 'system', 'foundation', 'advanced', 'quest', 'frame'];
+const database = [
+  'catalog', 'guides', 'drops', 'market', 'world',
+  ...guidePacks.map(name => name + '-guides'),
+  ...[...guidePacks, 'procurement', 'equipment'].map(name => name + '-acquisition'),
+].map(name => `./data/${name}.json`);
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(shell)).then(() => self.skipWaiting()));

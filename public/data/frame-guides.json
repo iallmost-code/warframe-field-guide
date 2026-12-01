@@ -1,0 +1,622 @@
+[
+  {
+    "id": "frame-khora-farm",
+    "name": "Khora · Sanctuary Onslaught & Current Blueprint Route",
+    "type": "Farming",
+    "description": "Normal Onslaught components, Market main blueprint, Kavat Code preparation and the Circuit alternative.",
+    "sections": [
+      {
+        "title": "Unlock and choose normal Sanctuary",
+        "body": "Finish The New Strange, then choose normal Sanctuary Onslaught from the activity menu or speak to Cephalon Simaris in a Relay. Elite Sanctuary Onslaught has a different reward pool and does not provide these base Khora components. A stronger squad is useful only if you entered the correct variant."
+      },
+      {
+        "title": "Current rewards changed older guides",
+        "body": "Buy the main blueprint from the Market for 35,000 Credits. In the bundled official tables dated 22 October 2026, all three component blueprints appear on A and B at 7.14% each and C at 9.09% each. Old instructions splitting specific Khora parts across exclusive rotations, or farming the main blueprint in C, do not describe this snapshot."
+      },
+      {
+        "title": "Count zones correctly",
+        "body": "One reward arrives every two completed zones, following AABC. Zone 2 gives A, zone 4 A, zone 6 B, zone 8 C, then repeats. Maintain efficiency by killing continuously and taking the conduit to the next zone. Agree on a stopping point; quitting through Abort is not an extraction plan."
+      },
+      {
+        "title": "Prepare crafting while farming",
+        "body": "Khora components require nine Kavat Genetic Codes total. Scan living Feral Kavats in Deimos missions with a Codex or Synthesis Scanner; killing before scanning loses the opportunity. Bring control and a scanner, then collect the other Plains and regional materials. Craft all three components before using the main blueprint."
+      },
+      {
+        "title": "Circuit option",
+        "body": "When Khora is offered on the normal Circuit weekly selection, choosing her opens a deterministic reward track with her blueprints. Complete the displayed track; Steel Path Circuit Incarnon rewards are a separate mode. This can avoid repeated Onslaught RNG but still requires Foundry materials."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      },
+      {
+        "label": "Warframe Wiki · Sanctuary Onslaught",
+        "url": "https://wiki.warframe.com/w/Sanctuary_Onslaught"
+      },
+      {
+        "label": "Warframe Wiki · Kavat Genetic Code",
+        "url": "https://wiki.warframe.com/w/Kavat_Genetic_Code"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-nidus-farm",
+    "name": "Nidus · Infested Salvage Without Outdated C-only Advice",
+    "type": "Farming",
+    "description": "Quest main blueprint, current all-rotation components and practical vaporizer management.",
+    "sections": [
+      {
+        "title": "Main blueprint and repeat purchase",
+        "body": "The Glast Gambit first completion awards the main Nidus blueprint. After qualifying quest completion, Simaris offers a standing repurchase; the quest reward is not a reusable blueprint farm by repeatedly replaying the quest. The three component blueprints come from Oestrus on Eris."
+      },
+      {
+        "title": "Current component odds",
+        "body": "Run Oestrus, Infested Salvage. Each Nidus component is 7.69% on A, 7.14% on B and 14.29% on C in the bundled official snapshot. Rewards repeat AABC, so round 1 and 2 are A, round 3 B, round 4 C. Every rotation can produce a part; the older C-only description is outdated."
+      },
+      {
+        "title": "Keep the vaporizers working",
+        "body": "Kill Infested for Antiserum Charges and feed vaporizers to maintain their protective bubbles over the consoles. Standing exposed lets infestation damage your armor integrity. Refill rather than letting bubbles collapse; use the medical station when needed. The decoding objective, not a fixed number of enemy kills, advances the round."
+      },
+      {
+        "title": "A practical session",
+        "body": "Suggested target: four rounds while keeping all consoles productive, then extract if the squad is running out of control or damage. Solo can be convenient for learning the charge loop; do not assume a full squad automatically gives a shorter clear. Keep duplicate components only if planning a second frame; three of one component cannot replace the missing part."
+      },
+      {
+        "title": "Construction and alternate route",
+        "body": "Build Chassis, Neuroptics and Systems, claim them, then assemble Nidus with the main recipe. Normal Circuit offers Nidus during his eligible weeks; select him and complete the displayed blueprint track if you prefer a fixed progression path. Nidus Prime uses separate relic parts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      },
+      {
+        "label": "Warframe Wiki · Infested Salvage",
+        "url": "https://wiki.warframe.com/w/Infested_Salvage"
+      },
+      {
+        "label": "Warframe Wiki · The Glast Gambit",
+        "url": "https://wiki.warframe.com/w/The_Glast_Gambit"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-harrow-farm",
+    "name": "Harrow · Fissure Chassis, Spy Neuroptics & Systems Options",
+    "type": "Farming",
+    "description": "A split-source checklist that includes the current Pago A reward and the shared Taveuni alternative.",
+    "sections": [
+      {
+        "title": "Start with the quest blueprint",
+        "body": "Complete Chains of Harrow for the main blueprint. Simaris sells a replacement after its quest requirement; replaying the story is not the repeat source. The three components do not all drop from one boss."
+      },
+      {
+        "title": "Chassis: actual fissure enemies",
+        "body": "Kill Void-corrupted enemies during active Void Fissure missions. Harrow Chassis has a base 3% per eligible corrupted-enemy drop in the official enemy table. This is not a relic reward, a Void planet mission reward or a guarantee from opening a relic. Pick up enemy loot before extraction."
+      },
+      {
+        "title": "Neuroptics: current Spy or Survival",
+        "body": "The bundled official tables place Harrow Neuroptics at Pago, Kuva Fortress Spy rotation A, 16.67%. Spy A means the first successfully recovered data reward, not the physical room labelled A. Recover the mission-required data and extract. Older all-three-vault instructions may predate this placement. Alternatively Taveuni, Kuva Fortress Survival C, gives an 11.11% Neuroptics roll."
+      },
+      {
+        "title": "Systems: Defection or Survival",
+        "body": "Systems appear at Taveuni Survival C, 11.11%. Defection offers B/C chances: Memphis (Phobos) 6% / 15%; Caracol (Saturn) 5.45% / 15%; Yursa (Neptune) 6% / 13.64% in this snapshot. Escort squads to safety; reward intervals occur every two rescued squads, AABC, giving the first C after eight squads. Avoid confusing a rescued group with a reward rotation."
+      },
+      {
+        "title": "Choose one repeatable loop",
+        "body": "Suggested route: take Chassis incidentally while opening relics; learn Pago for Neuroptics; use Taveuni if you want both Neuroptics and Systems plus Kuva-related mission loot. Survival C is at 20 minutes in its AABC cycle. Heal and protect Defection escorts if choosing that route. Craft and claim all three before final assembly."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      },
+      {
+        "label": "Warframe Wiki · Pago",
+        "url": "https://wiki.warframe.com/w/Pago"
+      },
+      {
+        "label": "Warframe Wiki · Defection",
+        "url": "https://wiki.warframe.com/w/Defection"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-octavia-farm",
+    "name": "Octavia · Lua Music Puzzle, First Cache & Survival",
+    "type": "Farming",
+    "description": "Three distinct component sources plus the Mandachord and quest main blueprint.",
+    "sections": [
+      {
+        "title": "Quest reward is the starting set",
+        "body": "Finish Octavia’s Anthem for the main blueprint and Mandachord progression. The final frame recipe requires a Mandachord as well as three built components. For replacements after completion, Simaris offers the main blueprint for 50,000 standing and a Mandachord for 25,000."
+      },
+      {
+        "title": "Neuroptics: Deimos Survival",
+        "body": "Terrorem, Deimos, Survival rotation C gives Octavia Neuroptics at 22.56%. AABC Survival rewards every five minutes put the first C at 20 minutes, next at 40. Keep life support and enough kill rate to survive to the actual milestone; extracting at 15 minutes gives B."
+      },
+      {
+        "title": "Systems: Lua Plato first cache",
+        "body": "Current official tables place Systems in Lua/Plato resource cache A at 22.56%. Find at least one special humming resource cache, finish the Exterminate objective and extract. Cache rewards follow first cache A, second B, third C. Opening all three does not produce three Systems rolls. Old Jupiter Crossfire references do not match this current source."
+      },
+      {
+        "title": "Chassis: music room, not every container",
+        "body": "Find the Lua musical memory puzzle room, activate its central console and repeat the lit platform sequence. Completing the puzzle reveals its special reward container; opening that container supplies Chassis. The official 100% container reward is conditional on finding and solving this room, not a claim that every Lua box drops Chassis. Room generation itself is not guaranteed every mission."
+      },
+      {
+        "title": "Combine searches intelligently",
+        "body": "Suggested route: run Plato for its first cache while checking for the music room, then finish Terrorem for Neuroptics. Keep the Mandachord for final assembly. Normal Circuit offers Octavia in eligible weeks and can replace component RNG with its selected blueprint track; crafting costs remain."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      },
+      {
+        "label": "Warframe Wiki · Plato",
+        "url": "https://wiki.warframe.com/w/Plato"
+      },
+      {
+        "label": "Warframe Wiki · Lua",
+        "url": "https://wiki.warframe.com/w/Lua"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-gauss-farm",
+    "name": "Gauss · Kappa Disruption & Consecutive C Rewards",
+    "type": "Farming",
+    "description": "How to earn repeated C rotations, stop Demolishers and plan the gem requirements.",
+    "sections": [
+      {
+        "title": "Main blueprint and node",
+        "body": "Buy Gauss’s main blueprint from the Market for 30,000 Credits. Components come from Kappa, Sedna Disruption rotation C. The bundled official snapshot lists each Chassis, Neuroptics and Systems blueprint at 7.12% per C reward. If another page shows a different percentage, use the dated official source shown in the Drops view rather than silently mixing versions."
+      },
+      {
+        "title": "Disruption does not cycle AABC",
+        "body": "Reward selection depends on round number and conduits defended. Round 1 cannot give C. In round 3, defend all four conduits for C; from round 4 onward, defend at least three for C. Staying after the first C can therefore give consecutive C rolls instead of resetting through early-round lower tables."
+      },
+      {
+        "title": "Protect conduits deliberately",
+        "body": "Kill key carriers, insert each matching key, listen for the Demolisher beeping, locate it and kill it before it reaches the active conduit. Activate fewer simultaneous conduits while learning. A general crowd-clearing weapon does not guarantee enough single-target damage to stop the Demolisher."
+      },
+      {
+        "title": "Crafting can be the second gate",
+        "body": "Gauss components require refined open-world gems, including materials associated with Cetus and Fortuna. Read each Foundry recipe, obtain the relevant gem blueprints/standing or use eligible tradable refined resources, then build the three components. Having all three drops does not bypass their material costs."
+      },
+      {
+        "title": "Separate signature weapons",
+        "body": "Acceltra and Akarius are not awarded with the Gauss parts. Their normal blueprints come from specific Demolisher enemies on Ur, Uranus, rather than Kappa’s Gauss reward table. Prime versions are separate relic equipment. Complete and extract from the chosen mission before counting a reward as secured."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      },
+      {
+        "label": "Warframe Wiki · Disruption",
+        "url": "https://wiki.warframe.com/w/Disruption"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-caliban-farm",
+    "name": "Caliban · Narmer Rotations, Isoplasts & Anomaly Shards",
+    "type": "Farming",
+    "description": "A post-New War bounty route with separate blueprint, material and Railjack requirements.",
+    "sections": [
+      {
+        "title": "Unlock and buy the main",
+        "body": "Finish The New War to access Narmer bounties. Buy Caliban’s main blueprint from the Market for 50,000 Credits. Do not confuse an occasional promotional fully built giveaway with the permanent farm route."
+      },
+      {
+        "title": "Select the right Narmer pool",
+        "body": "Narmer bounties are offered through Cetus during Plains day and Fortuna during Plains night. The component pool rotates: A contains Systems, B Chassis, C Neuroptics. These are rotating bounty reward pools, not endless mission AABC rounds. Check the active listing for the exact part before accepting."
+      },
+      {
+        "title": "Stage odds are not a whole-run chance",
+        "body": "Current level 50–70 Narmer tables list the eligible component at 8.11% on the middle-stage group, 5.45% on stage 4 of 5 and 7.50% on the final stage. Those are separate reward slots; do not add them and call the result a guaranteed or flat per-bounty chance. Complete bonus objectives when feasible for the displayed bonus reward rules."
+      },
+      {
+        "title": "Farm the build materials too",
+        "body": "Narmer Isoplasts come from the same bounty activity, but Anomaly Shards require completing the Sentient Anomaly objective in Veil Proxima Railjack missions. Join or equip a capable Railjack crew and finish the marked anomaly and mission extraction. A normal Plains bounty does not produce Anomaly Shards."
+      },
+      {
+        "title": "An efficient checklist",
+        "body": "Track the currently missing component, Isoplast total and shard total separately. Take the eligible bounty while its pool is active; use other time for Railjack and refined resource requirements. Craft and claim the three Caliban components, then use the main blueprint. The final recipe also needs its additional resources."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      },
+      {
+        "label": "Warframe Wiki · Narmer Bounty",
+        "url": "https://wiki.warframe.com/w/Narmer_Bounty"
+      },
+      {
+        "label": "Warframe Wiki · Anomaly Shard",
+        "url": "https://wiki.warframe.com/w/Anomaly_Shard"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-father-equipment",
+    "name": "Father’s Equipment · Lavos, Cedo, Trumna & Sepulcrum",
+    "type": "Farming",
+    "description": "Entrati rank gates, standing prices and the difference between a bought weapon part and a component blueprint.",
+    "sections": [
+      {
+        "title": "Unlock the right faction",
+        "body": "Complete Heart of Deimos and use Father’s wares in the Necralisk. Rank Entrati by earning tokens and redeeming them with Grandmother; Necraloid is a different syndicate. Reserve rank sacrifices before spending the same materials on crafting or token exchanges. Historical Operation: Orphix Venom drops are not the permanent current route."
+      },
+      {
+        "title": "Lavos: all four blueprints",
+        "body": "Main blueprint: Entrati rank 2 Acquaintance, 5,000 standing. Neuroptics, Chassis and Systems blueprints: rank 3 Associate, 5,000 each. Full set costs 20,000 standing. Craft all three components, then assemble Lavos. Refined Deimos gems, Nitain and other resources remain part of the Foundry costs."
+      },
+      {
+        "title": "Cedo: buy parts and assemble",
+        "body": "MR8. Main blueprint at rank 4 Friend, 5,000 standing. Barrel, Receiver and Stock at rank 5 Family, 5,000 each: 20,000 standing for the set. These vendor parts are ready components for the main recipe, not another set of component-blueprint crafting jobs. The final build also consumes a Forma."
+      },
+      {
+        "title": "Trumna: rank 3 component blueprints",
+        "body": "MR13. At Associate buy main blueprint for 5,000 and Barrel, Receiver and Stock blueprints for 2,500 each: 12,500 standing total. Craft the parts, then assemble with a Seriglass Shard. Required refined Cetus materials can need additional Ostron progression or eligible trading."
+      },
+      {
+        "title": "Sepulcrum: rank 2 component blueprints",
+        "body": "MR14. At Acquaintance buy main blueprint for 4,000 and Barrel/Receiver blueprints for 2,000 each: 8,000 standing total. Craft both parts and assemble with a Seriglass Shard. This is two weapon component blueprints, not three."
+      },
+      {
+        "title": "Do not forget Seriglass",
+        "body": "Grandmother sells Seriglass Shards for 20 Grandmother Tokens each. One is needed per Trumna or Sepulcrum assembly. Plan this alongside Entrati standing, refined minerals and fish parts. A free main blueprint chosen as a rank reward reduces purchases but does not supply components or crafting materials."
+      }
+    ],
+    "sources": [
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      },
+      {
+        "label": "Warframe Wiki · Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      },
+      {
+        "label": "Warframe Wiki · Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      },
+      {
+        "label": "Warframe Wiki · Sepulcrum",
+        "url": "https://wiki.warframe.com/w/Sepulcrum"
+      },
+      {
+        "label": "Warframe Wiki · Seriglass Shard",
+        "url": "https://wiki.warframe.com/w/Seriglass_Shard"
+      },
+      {
+        "label": "Warframe Wiki · Father",
+        "url": "https://wiki.warframe.com/w/Father"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-xaku-farm",
+    "name": "Xaku · Heart of Deimos & Three Bounty Tiers",
+    "type": "Farming",
+    "description": "Mother’s exact component tiers and the cross-region crafting checklist.",
+    "sections": [
+      {
+        "title": "Main blueprint first",
+        "body": "Complete Heart of Deimos for Xaku’s main blueprint. Simaris offers a replacement after the quest requirement; quest replay is not a repeatable blueprint source. Mother’s ordinary Cambion Drift bounties supply the three component blueprints."
+      },
+      {
+        "title": "Select the tier, not just any bounty",
+        "body": "Neuroptics: level 15–25. Systems: level 30–40. Chassis: level 40–60. Check Mother’s current reward preview, especially its rotating pool, before accepting. Isolation Vault rewards are a separate activity and are not a substitute for these ordinary bounty pools."
+      },
+      {
+        "title": "Published final-stage examples",
+        "body": "Current official final-stage chances include Neuroptics 12.00%, Systems 11.32% in its eligible listed A/B pools, and Chassis 13.04% in its listed A pool. Earlier stages have their own rates. These are per-stage slots rather than a single universal chance for the whole run; the Drops view retains exact pool and stage labels."
+      },
+      {
+        "title": "Gather the materials across regions",
+        "body": "Read all three component recipes before spending resources. Xaku’s requirements include Gyromag Systems and refined Cambion/Plains materials as well as ordinary resources. Check the relevant Fortuna reward/vendor unlocks for Gyromag Systems; merely obtaining Xaku’s bounty blueprints does not grant those materials."
+      },
+      {
+        "title": "Finish safely",
+        "body": "Complete stage objectives and return through the Necralisk transition to retain rewards. Build and claim each component, then use the main blueprint. If a single part is missing, repeat only its eligible tier instead of a high-level bounty that cannot award it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      },
+      {
+        "label": "Warframe Wiki · Heart of Deimos",
+        "url": "https://wiki.warframe.com/w/Heart_of_Deimos"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-gara-garuda-farm",
+    "name": "Gara & Garuda · Quest Blueprints, Bounty Components",
+    "type": "Farming",
+    "description": "Two early open-world frames whose quests provide the main blueprint while bounties provide the parts.",
+    "sections": [
+      {
+        "title": "Gara: Cetus route",
+        "body": "Finish Saya’s Vigil for the main Gara blueprint. Select Konzu’s Cetus bounties for components: Chassis level 5–15, Systems level 10–30, Neuroptics level 20–40. Verify the target in the current preview and complete the bounty stages. Repeating the quest is not the component farm."
+      },
+      {
+        "title": "Gara stage-rate examples",
+        "body": "In the current official tables, Chassis final-stage rates are 30.56% across the listed pools, Systems final is 25%, and Neuroptics final varies with pool: 24.62% A, 23.53% B, 26.09% C. Earlier stages differ. Keep rotation and stage labels when comparing chances; a stage rate is not a flat whole-run probability."
+      },
+      {
+        "title": "Garuda: Fortuna route",
+        "body": "Complete Vox Solaris for the main Garuda blueprint. Eudico’s Orb Vallis bounties supply Chassis at level 5–15, Systems at 10–30 and Neuroptics at 20–40. Current final-stage rates are Chassis 27.60%, Systems 22.50%, Neuroptics 22.50%. Other stage slots have different odds."
+      },
+      {
+        "title": "Crafting is separate from drops",
+        "body": "Gara uses Plains-specific materials and Garuda uses Fortuna-specific refined materials plus other resources. Obtain fishing/mining tools and relevant refinement blueprints as needed, or trade eligible refined materials. Craft the three components before final assembly. Garuda’s final build includes Kuva; that is not supplied automatically by Vox Solaris."
+      },
+      {
+        "title": "Replacements and alternatives",
+        "body": "After the relevant first quest completion, Simaris offers replacement main blueprints for standing. When a frame is available in normal Circuit, its selected weekly track can provide the blueprints; inspect the actual offering. Prime variants use separate relic rewards. Keep your first set if planning to build the frame before sacrificing another copy to Helminth."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      },
+      {
+        "label": "Warframe Wiki · Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      },
+      {
+        "label": "Warframe Wiki · Saya's Vigil",
+        "url": "https://wiki.warframe.com/w/Saya's_Vigil"
+      },
+      {
+        "label": "Warframe Wiki · Vox Solaris (Quest)",
+        "url": "https://wiki.warframe.com/w/Vox_Solaris_(Quest)"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-revenant-farm",
+    "name": "Revenant · Mask Quest & Cetus Component Bounties",
+    "type": "Farming",
+    "description": "The Quills gate, crafting steps inside the quest, and which bounty holds each part.",
+    "sections": [
+      {
+        "title": "Start the mask progression",
+        "body": "Reach Quills rank 2 Observer, then speak to Nakak in Cetus about the mask. Follow Mask of the Revenant’s nighttime Plains instructions, wearing the required mask in Operator form when instructed. This quest supplies the main blueprint, while Konzu’s bounty parts are needed to progress its crafting steps."
+      },
+      {
+        "title": "Exact component tiers",
+        "body": "Systems: Cetus level 20–40. Chassis: level 30–50. Neuroptics: level 40–60. Check the current bounty preview. These are ordinary Cetus bounty tiers, not the Narmer or Eidolon boss reward pools."
+      },
+      {
+        "title": "Read the current stage odds",
+        "body": "Official snapshot final-stage Systems chances vary by pool: A 24.62%, B 26.47%, C 23.19%. Chassis final is 21.62% A/B or 22.22% C. Neuroptics final is 10.20%; its stage 4 of 5 chance is 6.76%. These are separate stage rolls. Do not advertise a component as a guaranteed quest completion reward."
+      },
+      {
+        "title": "Build as the quest directs",
+        "body": "When Nakak or the quest asks you to build a component, craft and claim it, then return for the next step. Read the quest journal instead of assuming a missing nighttime marker means the bounty failed. Preserve Sentient Cores and Plains materials needed for the recipes and Quills progression."
+      },
+      {
+        "title": "Repeat ownership",
+        "body": "After the quest, missing components remain farmable through eligible bounties and the main blueprint has a Simaris replacement source after completion. Normal Circuit can offer Revenant on his listed week. Revenant Prime is a distinct relic acquisition route."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      },
+      {
+        "label": "Warframe Wiki · Mask of the Revenant",
+        "url": "https://wiki.warframe.com/w/Mask_of_the_Revenant"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-yareli-farm",
+    "name": "Yareli · Waverider Main Blueprint & Dojo Components",
+    "type": "Farming",
+    "description": "Separate the K-Drive quest from the Ventkids’ Bash Lab research route.",
+    "sections": [
+      {
+        "title": "What the quest actually gives",
+        "body": "Complete The Waverider for Yareli’s main blueprint. Work through the comic’s displayed K-Drive tasks, claim each completed page and return to the quest UI as instructed. It does not supply the three component blueprints."
+      },
+      {
+        "title": "Use the clan room, not the Fortuna standing vendor",
+        "body": "Enter a clan Dojo with a built Ventkids’ Bash Lab and completed Yareli component research. Interact with its research console and replicate Neuroptics, Chassis and Systems blueprints using Credits. Access and completed research are the gate; Ventkids standing alone does not create the parts in your inventory."
+      },
+      {
+        "title": "If research is missing",
+        "body": "Ask clan members which research is complete or contribute to the room/research if you have permission. Clan research resources and times are separate from your personal blueprint replication and Foundry costs. A decorated lab without finished research is not a completed acquisition route."
+      },
+      {
+        "title": "Personal crafting",
+        "body": "Build and claim each component in the Foundry, then assemble with the main blueprint and remaining resources. Gather Argon close to crafting time if the recipe needs it. If replacing the quest main blueprint after completion, use Simaris rather than replaying the whole quest expecting another first reward."
+      },
+      {
+        "title": "Avoid the common mix-up",
+        "body": "Ventkids’ Bash Lab is a Dojo room; the Ventkids NPC shop is in Fortuna. Roky’s comic progression, clan research and personal crafting are three distinct steps. Confirm the component names in the Foundry before returning to K-Drive races for an item that does not drop there."
+      }
+    ],
+    "sources": [
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      },
+      {
+        "label": "Warframe Wiki · The Waverider",
+        "url": "https://wiki.warframe.com/w/The_Waverider"
+      },
+      {
+        "label": "Warframe Support · quest tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      }
+    ],
+    "spoiler": false
+  },
+  {
+    "id": "frame-boss-access-farms",
+    "name": "Mesa, Saryn, Atlas & Trinity · Boss Access Checklist",
+    "type": "Farming",
+    "description": "Keys, Rathuum points, Archwing and Animo Beacons before repeating the correct boss.",
+    "sections": [
+      {
+        "title": "Mesa: reusable blueprint, consumed key",
+        "body": "Patient Zero awards the Mutalist Alad V Assassinate Key blueprint, not Mesa components. Craft a key with 1 Mutalist Alad V Nav Coordinate, 6 ordinary Nav Coordinates, 2,500 Nano Spores, 750 Ferrite and 20,000 Credits. It takes one hour. The blueprint is reusable; only the host’s key is consumed on successful mission completion. Coordinate key-sharing honestly. Buy Mesa’s main blueprint from the Market for 30,000 Credits."
+      },
+      {
+        "title": "Mesa coordinate and boss loop",
+        "body": "Mutalist coordinates can come from qualifying Infested Invasion battle pay, Deimos mission rewards or Hive caches. Confirm the exact reward before farming. Run Mutalist Alad V Assassinate on Eris with a key, defeat the boss during vulnerable collar windows and extract. Component rates: Neuroptics 38.72%, Chassis 38.72%, Systems 22.56%."
+      },
+      {
+        "title": "Saryn: earn and spend Judgement Points",
+        "body": "Farm Sedna Rathuum Arena missions for Judgement Points. Each player needs 25 to challenge Kela De Thaym at Merrow. Follow the arena plate/target mechanics and avoid the orbital strike phase; shoot the rotating target panels to advance. Current component chances: Neuroptics/Chassis 38.72% each, Systems 22.56%. Buy the main blueprint from the Market. Keep enough points for another attempt rather than assuming one unlock makes repeats free."
+      },
+      {
+        "title": "Atlas: prepare an Archgun",
+        "body": "Complete The Jordas Precept for Atlas’s main blueprint and the permanent Jordas Golem Assassinate access. Upgrade an Archwing and Archgun before repeating the fight: your ordinary rifle does not solve the space phase. Attack the Golem’s vulnerable rear engines while avoiding attacks, then extract. Neuroptics/Chassis 38.72% each, Systems 22.56%. A Simaris main-blueprint replacement requires quest completion."
+      },
+      {
+        "title": "Trinity: Hades and hacked Ambulas",
+        "body": "Collect Animo Nav Beacons by disabling and hacking Ambulas units deployed in qualifying Pluto Corpus Outpost missions. Enter Hades, Pluto, with the required five Beacons per player. In the boss fight disable and hack Ambulas and protect them from repair until pickup. Ordinary Ambulas elsewhere supply Beacons, not Trinity parts. Hades component chances: Neuroptics/Chassis 38.72% each, Systems 22.56%. Buy the main blueprint from the Market."
+      },
+      {
+        "title": "One drop is one component blueprint",
+        "body": "For each frame, repeat the proper boss until one of every component blueprint is owned, then craft all three and assemble with its main blueprint. A boss catalog source labelled Rotation C is not a request to stay for four boss rounds. The listed chances are per completed assassination reward, not per damage phase or per hacked proxy. Normal Circuit can provide an alternate selected-frame track when offered."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Mutalist Alad V",
+        "url": "https://wiki.warframe.com/w/Mutalist_Alad_V"
+      },
+      {
+        "label": "Warframe Wiki · Kela De Thaym",
+        "url": "https://wiki.warframe.com/w/Kela_De_Thaym"
+      },
+      {
+        "label": "Warframe Wiki · Jordas Golem",
+        "url": "https://wiki.warframe.com/w/Jordas_Golem"
+      },
+      {
+        "label": "Digital Extremes · How to get Trinity",
+        "url": "https://www.warframe.com/en/news/trinity-warframe"
+      }
+    ],
+    "spoiler": false
+  }
+]

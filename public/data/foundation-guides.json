@@ -1,0 +1,634 @@
+[
+  {
+    "id": "clan-research",
+    "name": "Clan Research · Labs, Replication and Personal Crafting",
+    "type": "Mechanics",
+    "description": "Get Dojo gear by finding the right laboratory, checking research, and buying your own blueprint.",
+    "sections": [
+      {
+        "title": "Find the right laboratory",
+        "body": "A researched weapon is built through your own Foundry after you replicate a blueprint from a clan console.",
+        "bullets": [
+          "Energy Lab covers Corpus technology such as Amprex and Lanka. Check each exact item’s acquisition card for its laboratory.",
+          "Chem Lab researches Grineer weapons, Bio Lab researches Infested weapons, and Tenno Lab includes Banshee, Nezha, Volt, Wukong, Zephyr, Amesha, Itzal and Elytron.",
+          "Dagath’s Hollow and the Ventkids’ Bash Lab are separate rooms for their own projects. Having one laboratory does not unlock all Dojo gear."
+        ]
+      },
+      {
+        "title": "Step-by-step replication",
+        "body": "Clan membership and finished research are the practical gates.",
+        "ordered": true,
+        "bullets": [
+          "Join a clan, craft its Clan Key, and travel to its Dojo. Use the room transporters or ask a member where the laboratory is located.",
+          "Open the research console, select the exact weapon or component, and inspect its research state. An unfinished project needs clan contributions and research time.",
+          "When research is complete, choose Replicate to spend your own Credits and receive a personal blueprint. Replicate each component blueprint separately where necessary.",
+          "Return to your Orbiter Foundry, collect the personal recipe’s resources, build each subassembly, then build the finished gear."
+        ]
+      },
+      {
+        "title": "Research costs and crafting costs",
+        "body": "The clan research project and your personal blueprint are two different purchases. Funding research does not give every member a built weapon.",
+        "bullets": [
+          "Large research costs can include Fieldron Samples, Detonite Ampules or Mutagen Samples. Your personal recipe may require the crafted Fieldron, Detonite Injector or Mutagen Mass instead.",
+          "Check Mastery requirements before replicating an entire weapon collection. Some recipes consume another weapon, so preserve a spare before selling equipment.",
+          "Research recipes vary by clan tier. The numbers shown at the actual console govern that clan’s project."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Clan Dojo",
+        "url": "https://wiki.warframe.com/w/Clan_Dojo"
+      },
+      {
+        "label": "Tenno Lab",
+        "url": "https://wiki.warframe.com/w/Tenno_Lab"
+      },
+      {
+        "label": "Energy Lab",
+        "url": "https://wiki.warframe.com/w/Energy_Lab"
+      },
+      {
+        "label": "Chem Lab",
+        "url": "https://wiki.warframe.com/w/Chem_Lab"
+      },
+      {
+        "label": "Bio Lab",
+        "url": "https://wiki.warframe.com/w/Bio_Lab"
+      }
+    ]
+  },
+  {
+    "id": "market-blueprints",
+    "name": "Market Blueprints · Credits, Requirements and Weapon Ingredients",
+    "type": "Mechanics",
+    "description": "Find the Credit blueprint route for gear and distinguish the main blueprint from the resources needed to craft it.",
+    "sections": [
+      {
+        "title": "Find the blueprint purchase",
+        "body": "Use the Market console in the Orbiter. Search the exact base or variant name and open its item page.",
+        "ordered": true,
+        "bullets": [
+          "Inspect the blueprint option and its Credit cost. The item page can also offer an immediately built item for Platinum, so read which purchase is selected.",
+          "Check the Mastery gate, build requirements, crafting time and output quantity. A blueprint might also be sold by a specific clan lab or vendor.",
+          "Buy the blueprint, then open the Foundry and search the same item name. Collect its ingredients and begin the build.",
+          "After the timer finishes, claim the item and equip it in the Arsenal. You need an available inventory slot for the finished item."
+        ]
+      },
+      {
+        "title": "Components are separate jobs",
+        "body": "Warframe main blueprints usually consume built Neuroptics, Chassis and Systems. A weapon may consume another weapon or multiple separately acquired parts.",
+        "bullets": [
+          "Expand each component link in the Codex to see its own source. A boss can drop a component blueprint while the main blueprint comes from the Market.",
+          "A blueprint’s manufacturing Credit cost is paid again when starting the build. Keep enough Credits for both purchase and crafting.",
+          "Check whether a weapon recipe consumes a particular ingredient weapon before selling your original. Master it first if you want its Mastery."
+        ]
+      },
+      {
+        "title": "Why a blueprint may not be available here",
+        "body": "Quest rewards, Syndicate offerings, Clan research, adversaries, Baro Ki’Teer and rotating events are separate acquisition routes. Use the item’s How to get it section before assuming a Market purchase exists."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Market purchases",
+        "url": "https://wiki.warframe.com/w/Market"
+      },
+      {
+        "label": "Blueprint acquisition index",
+        "url": "https://wiki.warframe.com/w/Blueprints"
+      }
+    ]
+  },
+  {
+    "id": "companion-acquisition",
+    "name": "Companions · Sentinels, Kubrows, Kavats, MOAs and Hounds",
+    "type": "Mechanics",
+    "description": "Choose a companion family and follow the correct purchase, breeding or modular crafting route.",
+    "sections": [
+      {
+        "title": "Start with a Sentinel",
+        "body": "The Earth-to-Venus Junction grants the Taxon blueprint. Other Sentinels have their own Market, Clan, Syndicate, Railjack or Relic sources.",
+        "bullets": [
+          "Craft the Sentinel in your Foundry, then equip it in Arsenal → Companion Loadout. Its included weapon also needs an inventory slot.",
+          "Use its Precept mods to activate its signature behavior, then add survivability and utility mods. The companion and weapon use separate mod screens.",
+          "For a Prime Sentinel, collect the exact Prime blueprint and parts from relics. Open its component sources rather than farming the ordinary Sentinel recipe."
+        ]
+      },
+      {
+        "title": "Breed a Kubrow or Kavat",
+        "body": "Complete Howl of the Kubrow for the Incubator introduction. A Kubrow needs an egg and an Incubator Power Core; Kavats also require the Kavat Incubator Upgrade Segment and Genetic Codes.",
+        "ordered": true,
+        "bullets": [
+          "For an egg, break wild Kubrow dens on Earth forest missions. For Kavat Genetic Codes, scan living Feral Kavats in Deimos Orokin Derelict missions.",
+          "Build or buy the required segment and power core. Use the Incubator to start the selected incubation route and inspect its exact material requirement.",
+          "Choose random incubation or compatible Genetic Code Templates where supported. The resulting breed determines its signature Precepts.",
+          "After incubation, name and mature the companion for combat, then equip it in Companion Loadout. A fresh incubated pet is not automatically mission ready."
+        ]
+      },
+      {
+        "title": "Other companion families",
+        "body": "Each modular family has its own specialist vendor.",
+        "bullets": [
+          "MOAs use parts bought from Legs in Fortuna with Solaris United Standing. Assemble a compatible Model, Core, Gyro and Bracket, then follow the vendor’s gilding progression.",
+          "Hounds come from vanquishing Sisters of Parvos or modular construction through Legs. See the Sisters walkthrough for the difference between a finished Hound reward and component blueprints.",
+          "Predasites and Vulpaphylas are revivified by Son in the Necralisk. Capture a weakened animal in the Cambion Drift and bring the selected Mutagen and Antigen.",
+          "For a Vasca Kavat, the official support route uses an infected Kavat’s imprints. For a Helminth Charger, inspect the cyst-drain option during Kubrow incubation."
+        ]
+      },
+      {
+        "title": "Track the correct Mastery item",
+        "body": "Keep companion ownership and Mastery separate. Modular pets may need gilding before they award their final Mastery. The companion and its included robotic weapon can each be separate Mastery sources. Check its vendor and the Arsenal rank display before disposing of anything."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes companion support",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      },
+      {
+        "label": "Companion families and crafting",
+        "url": "https://wiki.warframe.com/w/Companions"
+      }
+    ]
+  },
+  {
+    "id": "archwing-acquisition",
+    "name": "Archwing · Unlock, Build, Equip and Upgrade",
+    "type": "Progression",
+    "description": "Build your first Odonata, acquire other Archwings, and distinguish Archwing missions from land-based Archguns.",
+    "sections": [
+      {
+        "title": "Your first Archwing",
+        "body": "Complete The Archwing quest and its Foundry objectives to obtain Odonata and the initial space equipment. The current quest also supplies the Archwing Launcher for open landscapes.",
+        "ordered": true,
+        "bullets": [
+          "Open Codex → Quests and select The Archwing when its prerequisites are met. Follow the objectives that award the component blueprints.",
+          "Craft the required components and Odonata in the Foundry. Wait for the quest objective to acknowledge each required build.",
+          "Open Arsenal and select the Archwing equipment mode. Mod the Archwing and its space weapons separately.",
+          "For Plains, Vallis and Drift travel, equip the Archwing Launcher in the Gear Wheel and use it while outdoors."
+        ]
+      },
+      {
+        "title": "Amesha, Itzal and Elytron",
+        "body": "Their blueprints are researched in the Clan Dojo’s Tenno Lab. Replicate the required main and component blueprints, build the parts, then assemble the Archwing in the Foundry. Odonata Prime instead uses Prime relic components."
+      },
+      {
+        "title": "Archweapons and Gravimag",
+        "body": "Archguns and Archmelee weapons have separate acquisition methods and mod families. Check the exact weapon entry for Clan research, Syndicate parts, Baro stock or Kuva Lich rewards.",
+        "bullets": [
+          "An Archgun equipped for space does not automatically give the Heavy Weapon Gear Wheel deployment option on the ground.",
+          "The Profit-Taker progression introduces the Archgun Deployer and Gravimag path. Follow Little Duck’s heist objectives and inspect the eligible weapon’s upgrade screen.",
+          "Rank and mod the Archgun itself. Warframe weapon mods cannot be transferred directly into the Archgun mod slots."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes Archwing FAQ",
+        "url": "https://support.warframe.com/hc/en-us/articles/203729740-Archwing-FAQ"
+      },
+      {
+        "label": "Current Archwing Launcher acquisition change",
+        "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Tenno Lab",
+        "url": "https://wiki.warframe.com/w/Tenno_Lab"
+      }
+    ]
+  },
+  {
+    "id": "nightwave-offerings",
+    "name": "Nightwave · Acts, Cred, Nitain, Auras and Vauban",
+    "type": "Farming",
+    "description": "Use Nightwave rewards to acquire recurring essentials and check the current Cred store before farming rare alternatives.",
+    "sections": [
+      {
+        "title": "Start and earn Cred",
+        "body": "After the required early quest progression, open Nightwave through Navigation or the Orbiter radio. Review Daily, Weekly, Elite Weekly and permanent Acts.",
+        "ordered": true,
+        "bullets": [
+          "Read the Act objective and its How To panel. Choose challenges in areas you have already unlocked.",
+          "Complete Acts to earn Nightwave Standing and advance through reward tiers. Claim or inspect the tier rewards in the Nightwave screen.",
+          "When a tier awards the current season’s Cred, open Cred Offerings. Standing advances the track; Cred is the currency spent at the shop."
+        ]
+      },
+      {
+        "title": "Choose useful purchases",
+        "body": "Inspect Recovered Artifacts for the permanent resources and blueprints, then the rotating shop tabs for the rest.",
+        "bullets": [
+          "Nitain Extract is a practical first stop when a Foundry recipe needs it. Compare the required number of Extract with the shop’s purchase quantity.",
+          "Vauban’s component blueprints are purchased through Nightwave; its main blueprint has a separate Market route.",
+          "Aura mods can help a Warframe build and affect capacity. Check polarity and the actual mod effect before buying.",
+          "Orokin Catalysts and Reactors double equipment capacity. Reserve them for gear you want to invest in."
+        ]
+      },
+      {
+        "title": "Rotation and season changes",
+        "body": "The current shop shows its reset timer. Several rewards rotate while others are permanent, and unspent seasonal Cred becomes unusable for shop purchases when that season ends. See the live Nightwave page for current Acts and the in-game store for actual stock."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official current Nightwave guide",
+        "url": "https://www.warframe.com/en/nightwave"
+      },
+      {
+        "label": "Nightwave shop inventory",
+        "url": "https://wiki.warframe.com/w/Nightwave/Offerings"
+      }
+    ]
+  },
+  {
+    "id": "baro-invasions",
+    "name": "Baro and Invasions · Rotating Weapons and Battle Pay",
+    "type": "Farming",
+    "description": "Track time-limited stock and invasion rewards instead of repeatedly running unrelated mission drop tables.",
+    "sections": [
+      {
+        "title": "Baro Ki’Teer",
+        "body": "Check World state for the active visit, Relay and inventory. Bring both Ducats and Credits.",
+        "ordered": true,
+        "bullets": [
+          "Open a Ducat kiosk in a Relay and review eligible spare Prime parts. Keep anything you still need for a build or trade.",
+          "Exchange selected parts for Ducats, then visit Baro’s listed Relay before departure.",
+          "Search the inventory for the exact Prisma, Vandal, Wraith or special weapon you need. Stock rotates, so a weapon sold on a past visit may be absent today.",
+          "Buy and claim the item if you meet its purchase requirements. A past source in a wiki does not confirm current stock."
+        ]
+      },
+      {
+        "title": "Invasion battle pay",
+        "body": "Open Navigation → Invasions and inspect the reward on each side. Weapon parts and built research resources can be battle pay.",
+        "bullets": [
+          "Choose the side offering your desired reward and complete the required number of missions for that side. The invasion panel tracks your contribution.",
+          "Battle pay is delivered after the invasion resolves. Completing one ordinary mission on the same node does not substitute for joining the Invasion.",
+          "Different weapon parts can require different invasions. Collect the complete recipe before building a Vandal or Wraith set."
+        ]
+      },
+      {
+        "title": "Useful research resources",
+        "body": "Fieldron, Detonite Injectors and Mutagen Masses can be available as completed battle-pay resources. Compare that route with crafting their reusable blueprints when a Clan weapon recipe needs several. Availability and quantities depend on the current Invasion."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baro Ki’Teer",
+        "url": "https://wiki.warframe.com/w/Baro_Ki%27Teer"
+      },
+      {
+        "label": "Invasion battle pay",
+        "url": "https://wiki.warframe.com/w/Invasion"
+      }
+    ]
+  },
+  {
+    "id": "focus-lenses-schools",
+    "name": "Focus · Lenses, Schools and Operator Progression",
+    "type": "Mechanics",
+    "description": "Use a Focus Lens on ranked gear, earn Focus for the chosen school, and review later upgrades after their story unlock.",
+    "sections": [
+      {
+        "title": "Unlock the system and install a Lens",
+        "body": "The Second Dream opens the initial Focus progression. Continue the story for the later Operator and school abilities.",
+        "ordered": true,
+        "bullets": [
+          "Open the Focus menu from the Operator interface and inspect the active school and locked abilities.",
+          "Obtain a Lens for the school you want. Inspect its item entry for bounty, blueprint or crafting sources.",
+          "Install the Lens on eligible maximum-rank equipment through its Upgrade → Actions screen. Lenses convert part of eligible Affinity into the chosen school’s Focus.",
+          "Use that equipment in missions and complete Focus opportunities. Check the Focus screen’s daily cap and progression before planning a long farm."
+        ]
+      },
+      {
+        "title": "Make the farm work for your loadout",
+        "body": "Affinity distribution and the gear carrying your Lens determine which kills and shared Affinity feed the school. Choose a mission your equipment can complete reliably.",
+        "bullets": [
+          "A Lens on your Warframe and a Lens on a weapon use the Affinity earned by those items. Verify the end-of-mission Focus result after a short test.",
+          "Schools have different combat and support functions. Spend Focus on the abilities you actually use, then develop the supporting pool and Way-Bound progression shown in the current menu.",
+          "Eidolon shard conversion and Zariman Focus enemies are separate sources. Their systems have their own unlocks and are covered in the associated activity guides."
+        ]
+      },
+      {
+        "title": "Later Focus additions",
+        "body": "The Old Peace adds later progression beyond a beginner school plan. Inspect the current Focus menu after its quest unlock, and use the current update guide rather than an older screenshot when choosing new upgrades. Resource requirements and school behavior should be checked against that menu."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Focus system",
+        "url": "https://wiki.warframe.com/w/Focus"
+      },
+      {
+        "label": "The Second Dream official guide",
+        "url": "https://www.warframe.com/en/guides/quests/the-second-dream"
+      },
+      {
+        "label": "The Old Peace update",
+        "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      }
+    ]
+  },
+  {
+    "id": "damage-status-survival",
+    "name": "Combat · Damage, Status, Armor and Staying Alive",
+    "type": "Mechanics",
+    "description": "Diagnose why a loadout struggles, then improve the damage or defensive layer that is actually missing.",
+    "sections": [
+      {
+        "title": "Read the enemy and mission",
+        "body": "Use the faction information shown in Navigation and inspect actual enemy defenses. Weapon damage, status effects and critical hits solve different problems.",
+        "bullets": [
+          "Check the base weapon’s critical chance, critical multiplier, status chance, fire rate and damage types before choosing a build.",
+          "Physical and elemental damage can have their own status effects. Combining elemental mods changes the final damage types according to their slot order.",
+          "Armor, shields, Overguard and special boss mechanics can change the result. A build that clears normal enemies may need weak-point hits, defense stripping or a mission-specific mechanic for the target."
+        ]
+      },
+      {
+        "title": "Improve damage with a short test",
+        "body": "Use the build calculator for capacity planning, then test your actual weapon and ability combination in the Arsenal and a representative mission.",
+        "ordered": true,
+        "bullets": [
+          "Upgrade a few suitable mods instead of filling every slot with unranked mods.",
+          "Add complementary effects such as base damage, multishot, critical scaling or status application according to the weapon’s strengths.",
+          "Choose elements for the actual faction and defensive layer. Verify the final combined elements on the Upgrade screen.",
+          "Test the same target or mission again. If it is a boss phase or invulnerability mechanic, identify that objective before spending more Forma."
+        ]
+      },
+      {
+        "title": "Pick a defensive plan",
+        "body": "Build around how your Warframe stays alive: health with armor or damage reduction, renewable shields, avoidance, crowd control, or a protective ability.",
+        "bullets": [
+          "Armor protects health, while shields follow their own mitigation and gating rules. An armor mod does not directly increase shield damage reduction.",
+          "Energy recovery and ability uptime matter if your defense depends on a cast. Include a reliable energy plan and learn the recast timing.",
+          "Use movement, cover and objective awareness. Eximus Overguard resists many control effects until it is removed.",
+          "For Steel Path, upgrade your defense and weapon output together. Surviving an endless mission is a separate goal from killing its first few enemies."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Damage system",
+        "url": "https://wiki.warframe.com/w/Damage"
+      },
+      {
+        "label": "Armor",
+        "url": "https://wiki.warframe.com/w/Armor"
+      },
+      {
+        "label": "Shield behavior",
+        "url": "https://wiki.warframe.com/w/Shield"
+      }
+    ]
+  },
+  {
+    "id": "grendel-locators",
+    "name": "Grendel · Vitus Essence Locators and Restricted Missions",
+    "description": "Purchase three Grendel Locators for 25 Vitus Essence each, then complete their Europa missions for guaranteed component blueprints.",
+    "type": "Farming",
+    "sections": [
+      {
+        "title": "Buy the correct Locators",
+        "body": "Unlock Arbitrations and farm Vitus Essence. Visit the Arbitration Honors vendor at the Arbiters of Hexis enclave in a Relay.",
+        "bullets": [
+          "Buy the Neuroptics, Chassis and Systems Locators. Each costs 25 Vitus Essence.",
+          "Buy Grendel’s main blueprint separately from the Market. The Locators unlock the component missions.",
+          "Only the host needs the relevant Locator. Form a premade squad because these missions do not have public matchmaking."
+        ]
+      },
+      {
+        "title": "Complete all three missions",
+        "body": "The mission-specific restrictions remove ordinary build advantages. Augment mods can still work, so inspect the restrictions and choose a loadout for that mode.",
+        "bullets": [
+          "Archaeo-freighter awards Neuroptics after its 20-minute Survival.",
+          "Icefields of Riddah awards Chassis after a 6-wave Defense.",
+          "Mines of Karishh awards Systems after collecting 800 Cryotic in Excavation.",
+          "No Gear or Operator, disabled ordinary mods and Arcanes, disabled Shards, and disabled Incarnon transformation/evolutions all change the experience. A normal high-investment build does not transfer its usual power."
+        ]
+      },
+      {
+        "title": "Claim and build",
+        "body": "Successful completion guarantees the associated blueprint for the squad. The host’s Locator is consumed on success. Build each component in the Foundry, then use Grendel’s main blueprint to assemble the frame."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grendel acquisition and current restrictions",
+        "url": "https://wiki.warframe.com/w/Grendel"
+      }
+    ]
+  },
+  {
+    "id": "ivara-spy-farm",
+    "name": "Ivara · Spy Tiers and Three Successful Vaults",
+    "description": "Buy Ivara’s main blueprint from the Market and farm her component blueprints from the appropriate Spy reward tiers.",
+    "type": "Farming",
+    "sections": [
+      {
+        "title": "Pick the component first",
+        "body": "Each component belongs to its own tier. Open Ivara’s component source rows and choose a specific eligible mission; the node’s enemy level alone is not a substitute for its reward table.",
+        "bullets": [
+          "Systems uses the lower-tier Spy table, Chassis the middle tier, and Neuroptics the higher tier.",
+          "The current published ordinary Spy chance for each component is 22.56% on its eligible C reward.",
+          "Published Railjack Spy alternatives use 36% on the appropriate C reward: Venus for Systems and Neptune for Chassis. Check the remaining component’s source rows before choosing its node."
+        ]
+      },
+      {
+        "title": "Earn Rotation C correctly",
+        "body": "Spy rewards depend on the number of successful extractions. You need all three vaults for the third reward.",
+        "ordered": true,
+        "bullets": [
+          "Choose an eligible normal Spy mission and plan a loadout for its alarms and routes.",
+          "Extract data successfully from all three vaults. The room labeled C does not by itself award Rotation C.",
+          "Extract from the mission and check the third identified reward. Repeat for the same component if the roll gives something else.",
+          "Move to the next component’s tier after obtaining the desired blueprint."
+        ]
+      },
+      {
+        "title": "Avoid wasted runs",
+        "body": "Sortie and Alert variants are not interchangeable with an ordinary Spy farm. Confirm the mission variant and the exact component in published drops. A failed data vault removes eligibility for the three-vault reward."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ivara acquisition",
+        "url": "https://wiki.warframe.com/w/Ivara"
+      },
+      {
+        "label": "Official reward probabilities",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "equinox-aspects",
+    "name": "Equinox · Day and Night Aspects at Tyl Regor",
+    "description": "Farm Tyl Regor at Titania on Uranus, build both Equinox Aspects, then combine them with the main blueprint.",
+    "type": "Farming",
+    "sections": [
+      {
+        "title": "The two-stage recipe",
+        "body": "Equinox needs a built Day Aspect and a built Night Aspect. Each Aspect consumes its own Neuroptics, Chassis and Systems, so the recipe has more stages than a normal three-part frame."
+      },
+      {
+        "title": "Farm and craft in order",
+        "body": "The current Tyl Regor reward structure lists separate Day and Night pools. Use the component source rows to track which Aspect and subassembly you still need.",
+        "ordered": true,
+        "bullets": [
+          "Unlock Titania on Uranus and complete the Tyl Regor Assassination.",
+          "Keep the distinct Day and Night blueprint rewards and check the exact subcomponents in the Foundry.",
+          "Build the Day Neuroptics, Chassis and Systems and use them with the Day Aspect blueprint. Do the same for Night.",
+          "Buy the main Equinox blueprint from the Market. Combine both built Aspects and the remaining listed material in the Foundry."
+        ]
+      },
+      {
+        "title": "Track parts rather than total runs",
+        "body": "A duplicate reward is still a duplicate even if the mission awards more than one pool. Check your Foundry inventory after each session and target the missing side. The main blueprint is a separate purchase."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Equinox and Aspect acquisition",
+        "url": "https://wiki.warframe.com/w/Equinox"
+      },
+      {
+        "label": "Official Tyl Regor reward pools",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "id": "boss-warframe-farming",
+    "name": "Boss Warframes · Main Blueprints, Component Rolls and Foundry Order",
+    "description": "Use a boss frame’s component source table to find the exact node, then craft the parts before assembling the frame.",
+    "type": "Farming",
+    "sections": [
+      {
+        "title": "Choose the exact frame and variant",
+        "body": "The base frame’s boss farm and its Prime variant use different acquisition systems. Start from the exact name in the Codex.",
+        "bullets": [
+          "Examples include Rhino at Fossa on Venus, Mag at Iliad on Phobos, Ember at Tethys on Saturn, Valkyr at Themisto on Jupiter and Trinity at Hades on Pluto.",
+          "Wisp uses The Ropalolyst, which has its own story access requirement and fight mechanics. Mesa uses Mutalist Alad V and its key route.",
+          "Nyx uses the Phorid Assassination available through the Infested Invasion system. It is not always available as a permanent normal node."
+        ]
+      },
+      {
+        "title": "Farm the missing component",
+        "body": "Published source rows list the chance for each component. Repeated runs are independent rolls unless the game explicitly provides another reward rule.",
+        "ordered": true,
+        "bullets": [
+          "Buy or acquire the main blueprint according to the item’s own acquisition route.",
+          "Open each component’s source rows, select an eligible mission and defeat the required target.",
+          "Extract and check the reward. Repeat until you have every distinct required component blueprint.",
+          "Craft the components, collect the final main-recipe resources, then build and claim the frame."
+        ]
+      },
+      {
+        "title": "Check alternatives before a long grind",
+        "body": "The Circuit has a rotating selection of base frame reward paths, while some modes have currency vendors that sell the exact parts. A Prime version uses its relics. Review the target frame’s dedicated guide before choosing an alternative."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official mission reward tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe acquisition reference",
+        "url": "https://wiki.warframe.com/w/Warframes_Comparison/Acquisition"
+      }
+    ]
+  },
+  {
+    "id": "event-gear",
+    "name": "Event and Legacy Gear · Availability, Anniversaries and Returns",
+    "type": "Farming",
+    "description": "Check whether a reward is available now, rotating through another vendor, or waiting for an announced return.",
+    "sections": [
+      {
+        "title": "Identify the current acquisition route",
+        "body": "A weapon’s original event can be historical. Its current route may instead be Baro stock, Invasion parts, Nightwave, a seasonal vendor, or another announced event.",
+        "bullets": [
+          "Open the exact variant’s acquisition card. A Prisma, Vandal, Wraith or Dex variant can come from a different system than its ordinary weapon.",
+          "Check the live inventory or active announcement before collecting an event currency.",
+          "If the only verified source is an ended event, treat that as a historical source until a new return is announced."
+        ]
+      },
+      {
+        "title": "Earn and claim an active reward",
+        "body": "Follow the actual event’s objective and purchase window.",
+        "ordered": true,
+        "bullets": [
+          "Read the official announcement and check which platform, dates and reward conditions apply.",
+          "Play the specified Alert or farm the event currency while the activity is available.",
+          "Visit its vendor or complete the claiming condition before the window closes. Inspect inbox and inventory where the reward is delivered.",
+          "Build blueprints in the Foundry where required. A reward granted as a complete weapon follows its own slot and Catalyst conditions."
+        ]
+      },
+      {
+        "title": "Anniversary and Founders items",
+        "body": "Dex anniversary weapons can return through anniversary Alerts. Original Founders exclusives are a separate historical category.",
+        "bullets": [
+          "Excalibur Prime, Lato Prime and Skana Prime do not return through Prime Resurgence.",
+          "Seasonal weapon blueprints may be tradable where their item page explicitly allows it. Do not assume all event rewards are tradable.",
+          "Use a confirmed available variant for Mastery or a build while waiting for an announcement."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Warframe news and event announcements",
+        "url": "https://www.warframe.com/en/news"
+      },
+      {
+        "label": "Event rewards",
+        "url": "https://wiki.warframe.com/w/Event"
+      },
+      {
+        "label": "Founders program",
+        "url": "https://wiki.warframe.com/w/Founders"
+      }
+    ]
+  },
+  {
+    "id": "cinta-enigmas",
+    "name": "Cinta · Duviri Enigma Puzzles and Blueprint Parts",
+    "type": "Farming",
+    "description": "Collect Cinta blueprints from Duviri owl Enigma puzzle rewards, then craft and assemble the bow.",
+    "sections": [
+      {
+        "title": "Unlock and choose a puzzle run",
+        "body": "Complete The Duviri Paradox and enter The Duviri Experience. Search for the owl Enigma structures while exploring the landscape.",
+        "bullets": [
+          "Cinta is a puzzle reward. Normal Orowyrm completion or buying the Drifter melee collection does not automatically award its parts.",
+          "Some Enigmas need several players or a particular location. The Archarbor and small solo puzzle reward tables can differ.",
+          "All five Cinta blueprint pieces are separate rewards. Track the main blueprint and each distinct component."
+        ]
+      },
+      {
+        "title": "Solve the Enigma",
+        "body": "Read the owl’s symbol clues and interact with the surrounding mechanisms to match the required symbols. Puzzle layouts differ, so use the visible clues for that structure.",
+        "ordered": true,
+        "bullets": [
+          "Find the puzzle’s control objects, target discs and access requirements. Bring the squad together for any cooperative mechanism.",
+          "Align the displayed symbols with the owl’s clues and complete the reward unlock.",
+          "Open the completed puzzle’s reward and check for a Cinta blueprint piece. Repeat other available puzzles for missing pieces.",
+          "Finish the run through a normal completion and extraction route and confirm your rewards before starting another session."
+        ]
+      },
+      {
+        "title": "Craft the bow",
+        "body": "Build the component blueprints, then use the main Cinta blueprint to assemble the bow. These blueprint pieces are eligible for player trading, so compare a trade for the final missing piece with further puzzle runs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cinta acquisition and puzzle reward variants",
+        "url": "https://wiki.warframe.com/w/Cinta"
+      },
+      {
+        "label": "Enigma mechanics",
+        "url": "https://wiki.warframe.com/w/Enigma"
+      }
+    ]
+  }
+]

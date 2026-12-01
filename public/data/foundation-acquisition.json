@@ -1,0 +1,938 @@
+[
+  {
+    "names": [
+      "Chesa Kubrow",
+      "Huras Kubrow",
+      "Raksa Kubrow",
+      "Sahasa Kubrow",
+      "Sunika Kubrow"
+    ],
+    "method": "Incubation",
+    "guideId": "companion-acquisition",
+    "summary": "Kubrow breeds come from Incubator breeding using a Kubrow Egg and Incubator Power Core.",
+    "steps": [
+      "Complete Howl of the Kubrow and install the Incubator.",
+      "Obtain an egg by breaking wild Kubrow dens on Earth. Build an Incubator Power Core.",
+      "Use random incubation for a random breed, or compatible Genetic Code Templates for the breeding route. Mature the result for combat and equip it in Companion Loadout."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Adarza Kavat",
+      "Smeeta Kavat"
+    ],
+    "method": "Incubation",
+    "guideId": "companion-acquisition",
+    "summary": "Kavat incubation requires the Kavat Incubator Upgrade Segment, an Incubator Power Core, and Kavat Genetic Codes.",
+    "steps": [
+      "Research or purchase the Kavat Incubator Upgrade Segment and install it.",
+      "Scan living Feral Kavats in Deimos Derelict missions to collect Genetic Codes.",
+      "Use the Incubator’s Kavat breeding option. Select random incubation or compatible imprints, then mature the resulting Kavat for combat."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vasca Kavat"
+    ],
+    "method": "Incubation",
+    "guideId": "companion-acquisition",
+    "summary": "Create a Vasca Kavat using imprints from Kavats infected by a wild Vasca Kavat.",
+    "steps": [
+      "Take a normal Kavat to the Plains of Eidolon at night and allow a wild Vasca Kavat to infect it.",
+      "Create an imprint of the infected Kavat. Imprinting removes the infection, so acquire another infected imprint for the second template.",
+      "Use two Vasca-infected imprints in Kavat incubation, then mature the pet for combat."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Helminth Charger"
+    ],
+    "method": "Incubation",
+    "guideId": "companion-acquisition",
+    "summary": "Drain a mature Helminth cyst during a Kubrow incubation setup to breed a Helminth Charger.",
+    "steps": [
+      "Use a Warframe with a mature Helminth cyst and prepare the Kubrow incubation materials.",
+      "At the Incubator, select the cyst-draining option for that incubation.",
+      "Finish incubation, name and mature the Charger, then equip it in Companion Loadout."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Helminth_Charger"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lambeo Moa",
+      "Nychus Moa",
+      "Oloro Moa",
+      "Para Moa"
+    ],
+    "method": "Modular companion",
+    "guideId": "companion-acquisition",
+    "summary": "Assemble a MOA from parts sold by Legs in Fortuna using Solaris United Standing.",
+    "steps": [
+      "Unlock Fortuna through Vox Solaris and earn Solaris United Standing.",
+      "Buy a compatible Model, Core, Gyro and Bracket from Legs and craft each component.",
+      "Assemble the MOA at Legs. Rank it and follow the vendor’s gilding requirements before tracking its final Mastery."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Crescent Vulpaphyla",
+      "Panzer Vulpaphyla",
+      "Sly Vulpaphyla",
+      "Medjay Predasite",
+      "Pharaoh Predasite",
+      "Vizier Predasite"
+    ],
+    "method": "Revivification",
+    "guideId": "companion-acquisition",
+    "summary": "Son in the Necralisk revivifies weakened Cambion Drift animals into companions using a Mutagen and Antigen.",
+    "steps": [
+      "Unlock the Necralisk and Son’s conservation services.",
+      "Find a Predasite or Vulpaphyla in the Cambion Drift. Allow Infested to weaken it, then tranquilize and capture it.",
+      "Bring the weakened animal plus compatible crafted Mutagen and Antigen to Son. Select revivification, then rank and gild the resulting companion."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Conservation"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vauban"
+    ],
+    "method": "Nightwave and Market",
+    "guideId": "nightwave-offerings",
+    "summary": "Buy Vauban’s component blueprints from Nightwave Cred Offerings and its main blueprint from the Market.",
+    "steps": [
+      "Complete Nightwave Acts and obtain the current season’s Cred from reward tiers.",
+      "Open Cred Offerings and purchase the Vauban Neuroptics, Chassis and Systems blueprints.",
+      "Build all three components, buy the main blueprint for Credits, then assemble Vauban in the Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Vauban"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Taxon"
+    ],
+    "method": "Junction reward",
+    "guideId": "companion-acquisition",
+    "summary": "The Earth-to-Venus Junction supplies Taxon’s blueprint.",
+    "steps": [
+      "Complete the Earth-to-Venus Junction objectives and defeat its Specter.",
+      "Claim the blueprint and craft Taxon in the Foundry.",
+      "Claim the Sentinel and equip it with its Artax weapon in Companion Loadout. Make room for both equipment slots."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://support.warframe.com/hc/en-us/articles/38823929417741-Companions"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Excalibur Umbra",
+      "Skiajati"
+    ],
+    "method": "Quest reward",
+    "guideId": "quest-the-sacrifice",
+    "summary": "Complete The Sacrifice to acquire this quest reward.",
+    "steps": [
+      "Complete the main story prerequisites shown in the Codex, including Apostasy Prologue.",
+      "Follow The Sacrifice objectives and finish its story sequence.",
+      "Check the quest completion rewards and equip the gear in your Arsenal."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://www.warframe.com/en/guides/quest-guide"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shadow Clones"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Ash and its associated ability.",
+    "steps": [
+      "Acquire Ash through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Ash"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shadow Clones Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Ash Prime and its associated ability.",
+    "steps": [
+      "Acquire Ash Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Ash%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Landslide Fists"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Atlas and its associated ability.",
+    "steps": [
+      "Acquire Atlas through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Landslide Fists Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Atlas Prime and its associated ability.",
+    "steps": [
+      "Acquire Atlas Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Atlas%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Desert Wind"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Baruuk and its associated ability.",
+    "steps": [
+      "Acquire Baruuk through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Baruuk"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Desert Wind Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Baruuk Prime and its associated ability.",
+    "steps": [
+      "Acquire Baruuk Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Baruuk%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ironbride",
+      "Mausolon"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Bonewidow and its associated ability.",
+    "steps": [
+      "Acquire Bonewidow through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Bonewidow"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Neutralizer"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Cyte-09 and its associated ability.",
+    "steps": [
+      "Acquire Cyte-09 through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Cyte-09"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Noctua"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Dante and its associated ability.",
+    "steps": [
+      "Acquire Dante through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Dante"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Exalted Blade"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Excalibur and its associated ability.",
+    "steps": [
+      "Acquire Excalibur through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Excalibur"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Exalted Prime Blade"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Excalibur Prime and its associated ability.",
+    "steps": [
+      "Acquire Excalibur Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Excalibur%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Exalted Umbra Blade"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Excalibur Umbra and its associated ability.",
+    "steps": [
+      "Acquire Excalibur Umbra through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Excalibur_Umbra"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shattered Lash"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Gara and its associated ability.",
+    "steps": [
+      "Acquire Gara through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shattered Lash Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Gara Prime and its associated ability.",
+    "steps": [
+      "Acquire Gara Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Gara%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Garuda Talons"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Garuda and its associated ability.",
+    "steps": [
+      "Acquire Garuda through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Garuda Prime Talons"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Garuda Prime and its associated ability.",
+    "steps": [
+      "Acquire Garuda Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Garuda%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Balefire Charger"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Hildryn and its associated ability.",
+    "steps": [
+      "Acquire Hildryn through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Hildryn"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Balefire Charger Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Hildryn Prime and its associated ability.",
+    "steps": [
+      "Acquire Hildryn Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Hildryn%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Artemis Bow"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Ivara and its associated ability.",
+    "steps": [
+      "Acquire Ivara through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Ivara"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Artemis Bow Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Ivara Prime and its associated ability.",
+    "steps": [
+      "Acquire Ivara Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Ivara%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Glory"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Jade and its associated ability.",
+    "steps": [
+      "Acquire Jade through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Jade"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Whipclaw"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Khora and its associated ability.",
+    "steps": [
+      "Acquire Khora through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Whipclaw Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Khora Prime and its associated ability.",
+    "steps": [
+      "Acquire Khora Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Khora%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Regulators"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Mesa and its associated ability.",
+    "steps": [
+      "Acquire Mesa through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Regulators Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Mesa Prime and its associated ability.",
+    "steps": [
+      "Acquire Mesa Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Mesa%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shadow Claws"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Sevagoth and its associated ability.",
+    "steps": [
+      "Acquire Sevagoth through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Sevagoth"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shadow Claws Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Sevagoth Prime and its associated ability.",
+    "steps": [
+      "Acquire Sevagoth Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Sevagoth%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Pixia",
+      "Diwata"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Titania and its associated ability.",
+    "steps": [
+      "Acquire Titania through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Titania"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dex Pixia Prime",
+      "Diwata Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Titania Prime and its associated ability.",
+    "steps": [
+      "Acquire Titania Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Titania%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Valkyr Talons"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Valkyr and its associated ability.",
+    "steps": [
+      "Acquire Valkyr through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Valkyr"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Valkyr Prime Talons"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Valkyr Prime and its associated ability.",
+    "steps": [
+      "Acquire Valkyr Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Valkyr%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Arquebex",
+      "Mausolon"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Voidrig and its associated ability.",
+    "steps": [
+      "Acquire Voidrig through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Voidrig"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Iron Staff"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Wukong and its associated ability.",
+    "steps": [
+      "Acquire Wukong through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Wukong"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Iron Staff Prime"
+    ],
+    "method": "Warframe ability weapon",
+    "guideId": "damage-status-survival",
+    "summary": "This weapon is supplied by Wukong Prime and its associated ability.",
+    "steps": [
+      "Acquire Wukong Prime through its own Codex acquisition route.",
+      "Rank the Warframe or Necramech until the associated ability is unlocked.",
+      "Open the Arsenal’s associated ability weapon upgrade screen when available. Mod it separately and activate its owning ability in missions."
+    ],
+    "sources": [
+      {
+        "label": "Acquisition reference",
+        "url": "https://wiki.warframe.com/w/Wukong%2FPrime"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Grendel"
+    ],
+    "guideId": "grendel-locators",
+    "method": "Arbitration Locator missions",
+    "summary": "Purchase three Grendel Locators for 25 Vitus Essence each, then complete their Europa missions for guaranteed component blueprints.",
+    "steps": [
+      "Earn Vitus Essence in Arbitrations and buy the three 25-Essence Locators from Arbitration Honors.",
+      "Complete the three restricted Europa missions with a premade squad or solo.",
+      "Craft the guaranteed component blueprints and assemble Grendel using the separate Market main blueprint."
+    ],
+    "sources": [
+      {
+        "label": "Grendel acquisition and current restrictions",
+        "url": "https://wiki.warframe.com/w/Grendel"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ivara"
+    ],
+    "guideId": "ivara-spy-farm",
+    "method": "Spy mission rewards",
+    "summary": "Buy Ivara’s main blueprint from the Market and farm her component blueprints from the appropriate Spy reward tiers.",
+    "steps": [
+      "Buy Ivara’s main blueprint from the Market for Credits.",
+      "Farm the correct low, middle and high Spy tiers for Systems, Chassis and Neuroptics; successfully extract all three data vaults in each run.",
+      "Build the three components, then assemble Ivara in the Foundry."
+    ],
+    "sources": [
+      {
+        "label": "Ivara acquisition",
+        "url": "https://wiki.warframe.com/w/Ivara"
+      },
+      {
+        "label": "Official reward probabilities",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Equinox"
+    ],
+    "guideId": "equinox-aspects",
+    "method": "Boss and Aspect crafting",
+    "summary": "Farm Tyl Regor at Titania on Uranus, build both Equinox Aspects, then combine them with the main blueprint.",
+    "steps": [
+      "Defeat Tyl Regor at Titania on Uranus and collect both Day and Night recipes.",
+      "Craft the six distinct subcomponents, then craft the Day and Night Aspects.",
+      "Buy the main Equinox blueprint from the Market and combine both built Aspects."
+    ],
+    "sources": [
+      {
+        "label": "Equinox and Aspect acquisition",
+        "url": "https://wiki.warframe.com/w/Equinox"
+      },
+      {
+        "label": "Official Tyl Regor reward pools",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ember",
+      "Excalibur",
+      "Frost",
+      "Hydroid",
+      "Loki",
+      "Mag",
+      "Nekros",
+      "Nova",
+      "Nyx",
+      "Rhino",
+      "Saryn",
+      "Trinity",
+      "Valkyr",
+      "Wisp"
+    ],
+    "guideId": "boss-warframe-farming",
+    "method": "Boss component farming",
+    "summary": "Use a boss frame’s component source table to find the exact node, then craft the parts before assembling the frame.",
+    "steps": [
+      "Open the component source rows below and select the exact Assassination node or active Phorid Invasion.",
+      "Defeat the boss, extract, and repeat until you have each distinct component blueprint.",
+      "Craft all components and obtain the separate main blueprint before assembling the frame."
+    ],
+    "sources": [
+      {
+        "label": "Official mission reward tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe acquisition reference",
+        "url": "https://wiki.warframe.com/w/Warframes_Comparison/Acquisition"
+      }
+    ]
+  }
+]

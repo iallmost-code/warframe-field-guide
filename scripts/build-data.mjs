@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
 const { values: options } = parseArgs({ options: { ref: { type: 'string' }, cache: { type: 'string' } } });
-const categories = ['Warframes', 'Primary', 'Secondary', 'Melee', 'Arch-Gun', 'Arch-Melee', 'Mods', 'Relics', 'Resources', 'Arcanes', 'Archwing', 'Pets', 'Sentinels', 'SentinelWeapons', 'Components', 'Misc', 'Fish', 'Gear'];
+const categories = ['Warframes', 'Primary', 'Secondary', 'Melee', 'Arch-Gun', 'Arch-Melee', 'Mods', 'Relics', 'Resources', 'Arcanes', 'Archwing', 'Pets', 'Sentinels', 'SentinelWeapons', 'Components', 'Misc', 'Fish', 'Gear', 'Railjack'];
 const githubApi = 'https://api.github.com/repos/WFCD/warframe-items';
 const repository = 'https://github.com/WFCD/warframe-items';
 const officialUrl = 'https://www.warframe.com/droptables';
@@ -263,6 +263,7 @@ function buildCatalog(items, official, metadata, imageManifest) {
     arcanes: named('Arcanes', 'arcane'),
     archwing: named('Archwing', 'archwing'),
     companions: [...named('Sentinels', 'companion'), ...named('Pets', 'companion')],
+    railjack: items.Railjack.map(item => entry(item, 'railjack', { category: 'Railjack weapons', masterable: false })),
   };
   for (const group of Object.values(groups)) group.sort(compareName);
   return { source, updatedAt: metadata.commit.committer.date, groups };

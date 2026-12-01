@@ -1,0 +1,2725 @@
+[
+  {
+    "names": [
+      "Khora"
+    ],
+    "guideId": "frame-khora-farm",
+    "summary": "Khora: Market: 35,000 Credits.",
+    "steps": [
+      "Market: 35,000 Credits.",
+      "Complete The New Strange; choose normal Sanctuary Onslaught, not Elite.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Khora Blueprint"
+    ],
+    "guideId": "frame-khora-farm",
+    "summary": "Market: 35,000 Credits.",
+    "steps": [
+      "Market: 35,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Khora Chassis",
+      "Khora Chassis Blueprint"
+    ],
+    "guideId": "frame-khora-farm",
+    "summary": "Khora Chassis acquisition: Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+    "steps": [
+      "Complete The New Strange; choose normal Sanctuary Onslaught, not Elite.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation B: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation C: 9.09%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Khora Neuroptics",
+      "Khora Neuroptics Blueprint"
+    ],
+    "guideId": "frame-khora-farm",
+    "summary": "Khora Neuroptics acquisition: Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+    "steps": [
+      "Complete The New Strange; choose normal Sanctuary Onslaught, not Elite.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation B: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation C: 9.09%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Khora Systems",
+      "Khora Systems Blueprint"
+    ],
+    "guideId": "frame-khora-farm",
+    "summary": "Khora Systems acquisition: Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+    "steps": [
+      "Complete The New Strange; choose normal Sanctuary Onslaught, not Elite.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation A: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation B: 7.14%.",
+      "Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught) - pool/rotation C: 9.09%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Khora",
+        "url": "https://wiki.warframe.com/w/Khora"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Nidus"
+    ],
+    "guideId": "frame-nidus-farm",
+    "summary": "Nidus: First completion of The Glast Gambit; Simaris replacement after completion.",
+    "steps": [
+      "First completion of The Glast Gambit; Simaris replacement after completion.",
+      "Run Oestrus, Eris Infested Salvage; manage Antiserum vaporizers and complete full AABC rounds.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Nidus Blueprint"
+    ],
+    "guideId": "frame-nidus-farm",
+    "summary": "First completion of The Glast Gambit; Simaris replacement after completion.",
+    "steps": [
+      "First completion of The Glast Gambit; Simaris replacement after completion.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Nidus Chassis",
+      "Nidus Chassis Blueprint"
+    ],
+    "guideId": "frame-nidus-farm",
+    "summary": "Nidus Chassis acquisition: Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+    "steps": [
+      "Run Oestrus, Eris Infested Salvage; manage Antiserum vaporizers and complete full AABC rounds.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation B: 7.14%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation C: 14.29%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Nidus Neuroptics",
+      "Nidus Neuroptics Blueprint"
+    ],
+    "guideId": "frame-nidus-farm",
+    "summary": "Nidus Neuroptics acquisition: Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+    "steps": [
+      "Run Oestrus, Eris Infested Salvage; manage Antiserum vaporizers and complete full AABC rounds.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation B: 7.14%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation C: 14.29%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Nidus Systems",
+      "Nidus Systems Blueprint"
+    ],
+    "guideId": "frame-nidus-farm",
+    "summary": "Nidus Systems acquisition: Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+    "steps": [
+      "Run Oestrus, Eris Infested Salvage; manage Antiserum vaporizers and complete full AABC rounds.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation A: 7.69%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation B: 7.14%.",
+      "Eris/Oestrus (Infested Salvage) - pool/rotation C: 14.29%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nidus",
+        "url": "https://wiki.warframe.com/w/Nidus"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Harrow"
+    ],
+    "guideId": "frame-harrow-farm",
+    "summary": "Harrow: First completion of Chains of Harrow; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Chains of Harrow; Simaris replacement after completion.",
+      "Chassis: fissure enemies. Neuroptics: Pago Spy A or Taveuni Survival C. Systems: Defection B/C or Taveuni C.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Harrow Blueprint"
+    ],
+    "guideId": "frame-harrow-farm",
+    "summary": "First completion of Chains of Harrow; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Chains of Harrow; Simaris replacement after completion.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Harrow Chassis",
+      "Harrow Chassis Blueprint"
+    ],
+    "guideId": "frame-harrow-farm",
+    "summary": "Harrow Chassis acquisition: Void Fissure Corrupted Enemy: 3%.",
+    "steps": [
+      "Chassis: fissure enemies. Neuroptics: Pago Spy A or Taveuni Survival C. Systems: Defection B/C or Taveuni C.",
+      "Void Fissure Corrupted Enemy: 3%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Harrow Neuroptics",
+      "Harrow Neuroptics Blueprint"
+    ],
+    "guideId": "frame-harrow-farm",
+    "summary": "Harrow Neuroptics acquisition: Kuva Fortress/Taveuni (Survival) - pool/rotation C: 11.11%.",
+    "steps": [
+      "Chassis: fissure enemies. Neuroptics: Pago Spy A or Taveuni Survival C. Systems: Defection B/C or Taveuni C.",
+      "Kuva Fortress/Taveuni (Survival) - pool/rotation C: 11.11%.",
+      "Kuva Fortress/Pago (Spy) - pool/rotation A: 16.67%.",
+      "Pago A means the first successfully recovered Spy data reward.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Harrow Systems",
+      "Harrow Systems Blueprint"
+    ],
+    "guideId": "frame-harrow-farm",
+    "summary": "Harrow Systems acquisition: Saturn/Caracol (Defection) - pool/rotation B: 5.45%.",
+    "steps": [
+      "Chassis: fissure enemies. Neuroptics: Pago Spy A or Taveuni Survival C. Systems: Defection B/C or Taveuni C.",
+      "Saturn/Caracol (Defection) - pool/rotation B: 5.45%.",
+      "Saturn/Caracol (Defection) - pool/rotation C: 15%.",
+      "Neptune/Yursa (Defection) - pool/rotation B: 6%.",
+      "Neptune/Yursa (Defection) - pool/rotation C: 13.64%.",
+      "Phobos/Memphis (Defection) - pool/rotation B: 6%.",
+      "Phobos/Memphis (Defection) - pool/rotation C: 15%.",
+      "Kuva Fortress/Taveuni (Survival) - pool/rotation C: 11.11%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Harrow",
+        "url": "https://wiki.warframe.com/w/Harrow"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Octavia"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "Octavia: First completion of Octavia's Anthem; Simaris replacement 50,000 standing.",
+    "steps": [
+      "First completion of Octavia's Anthem; Simaris replacement 50,000 standing.",
+      "Keep a Mandachord for final assembly. Chassis: Lua music puzzle; Neuroptics: Terrorem C; Systems: Lua/Plato first cache.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Octavia Blueprint"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "First completion of Octavia's Anthem; Simaris replacement 50,000 standing.",
+    "steps": [
+      "First completion of Octavia's Anthem; Simaris replacement 50,000 standing.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Octavia Chassis",
+      "Octavia Chassis Blueprint"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "Octavia Chassis acquisition: Find and solve the Lua music memory puzzle. Open its special reward container for the guaranteed Chassis blueprint. Ordinary Lua containers are not the source.",
+    "steps": [
+      "Keep a Mandachord for final assembly. Chassis: Lua music puzzle; Neuroptics: Terrorem C; Systems: Lua/Plato first cache.",
+      "Find and solve the Lua music memory puzzle. Open its special reward container for the guaranteed Chassis blueprint. Ordinary Lua containers are not the source.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Octavia Neuroptics",
+      "Octavia Neuroptics Blueprint"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "Octavia Neuroptics acquisition: Deimos/Terrorem (Survival) - pool/rotation C: 22.56%.",
+    "steps": [
+      "Keep a Mandachord for final assembly. Chassis: Lua music puzzle; Neuroptics: Terrorem C; Systems: Lua/Plato first cache.",
+      "Deimos/Terrorem (Survival) - pool/rotation C: 22.56%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Octavia Systems",
+      "Octavia Systems Blueprint"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "Octavia Systems acquisition: Lua/Plato (Caches) - pool/rotation A: 22.56%.",
+    "steps": [
+      "Keep a Mandachord for final assembly. Chassis: Lua music puzzle; Neuroptics: Terrorem C; Systems: Lua/Plato first cache.",
+      "Lua/Plato (Caches) - pool/rotation A: 22.56%.",
+      "Cache A is the first resource cache, not an endless rotation.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gauss"
+    ],
+    "guideId": "frame-gauss-farm",
+    "summary": "Gauss: Market: 30,000 Credits.",
+    "steps": [
+      "Market: 30,000 Credits.",
+      "Kappa, Sedna Disruption C. Round 3 requires four conduits defended; round 4 onward at least three.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Gauss Blueprint"
+    ],
+    "guideId": "frame-gauss-farm",
+    "summary": "Market: 30,000 Credits.",
+    "steps": [
+      "Market: 30,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Gauss Chassis",
+      "Gauss Chassis Blueprint"
+    ],
+    "guideId": "frame-gauss-farm",
+    "summary": "Gauss Chassis acquisition: Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+    "steps": [
+      "Kappa, Sedna Disruption C. Round 3 requires four conduits defended; round 4 onward at least three.",
+      "Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+      "Disruption C depends on round and defended conduits.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gauss Neuroptics",
+      "Gauss Neuroptics Blueprint"
+    ],
+    "guideId": "frame-gauss-farm",
+    "summary": "Gauss Neuroptics acquisition: Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+    "steps": [
+      "Kappa, Sedna Disruption C. Round 3 requires four conduits defended; round 4 onward at least three.",
+      "Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+      "Disruption C depends on round and defended conduits.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gauss Systems",
+      "Gauss Systems Blueprint"
+    ],
+    "guideId": "frame-gauss-farm",
+    "summary": "Gauss Systems acquisition: Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+    "steps": [
+      "Kappa, Sedna Disruption C. Round 3 requires four conduits defended; round 4 onward at least three.",
+      "Sedna/Kappa (Disruption) - pool/rotation C: 7.12%.",
+      "Disruption C depends on round and defended conduits.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gauss",
+        "url": "https://wiki.warframe.com/w/Gauss"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Caliban"
+    ],
+    "guideId": "frame-caliban-farm",
+    "summary": "Caliban: Market: 50,000 Credits.",
+    "steps": [
+      "Market: 50,000 Credits.",
+      "After The New War, select Narmer bounty pool A for Systems, B Chassis, C Neuroptics. Cetus by Plains day, Fortuna by Plains night.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Caliban Blueprint"
+    ],
+    "guideId": "frame-caliban-farm",
+    "summary": "Market: 50,000 Credits.",
+    "steps": [
+      "Market: 50,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Caliban Chassis",
+      "Caliban Chassis Blueprint"
+    ],
+    "guideId": "frame-caliban-farm",
+    "summary": "Caliban Chassis acquisition: Level 50 - 70 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+    "steps": [
+      "After The New War, select Narmer bounty pool A for Systems, B Chassis, C Neuroptics. Cetus by Plains day, Fortuna by Plains night.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation B - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation B - Final Stage: 7.5%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation B - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation B - Final Stage: 7.5%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Caliban Neuroptics",
+      "Caliban Neuroptics Blueprint"
+    ],
+    "guideId": "frame-caliban-farm",
+    "summary": "Caliban Neuroptics acquisition: Level 50 - 70 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+    "steps": [
+      "After The New War, select Narmer bounty pool A for Systems, B Chassis, C Neuroptics. Cetus by Plains day, Fortuna by Plains night.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation C - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation C - Final Stage: 7.5%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation C - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation C - Final Stage: 7.5%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Caliban Systems",
+      "Caliban Systems Blueprint"
+    ],
+    "guideId": "frame-caliban-farm",
+    "summary": "Caliban Systems acquisition: Level 50 - 70 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+    "steps": [
+      "After The New War, select Narmer bounty pool A for Systems, B Chassis, C Neuroptics. Cetus by Plains day, Fortuna by Plains night.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation A - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Cetus Bounty - pool/rotation A - Final Stage: 7.5%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.11%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation A - Stage 4 of 5: 5.45%.",
+      "Level 50 - 70 Orb Vallis Bounty - pool/rotation A - Final Stage: 7.5%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Caliban",
+        "url": "https://wiki.warframe.com/w/Caliban"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Lavos"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Lavos: Father: Entrati rank 2 Acquaintance, 5,000 standing.",
+    "steps": [
+      "Father: Entrati rank 2 Acquaintance, 5,000 standing.",
+      "Components: Father at Entrati rank 3 Associate, 5,000 standing per blueprint. Historical Orphix Venom is not the current permanent farm.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Lavos Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father: Entrati rank 2 Acquaintance, 5,000 standing.",
+    "steps": [
+      "Father: Entrati rank 2 Acquaintance, 5,000 standing.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Lavos Chassis",
+      "Lavos Chassis Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Lavos Chassis acquisition: Buy Chassis Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+    "steps": [
+      "Components: Father at Entrati rank 3 Associate, 5,000 standing per blueprint. Historical Orphix Venom is not the current permanent farm.",
+      "Buy Chassis Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Lavos Neuroptics",
+      "Lavos Neuroptics Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Lavos Neuroptics acquisition: Buy Neuroptics Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+    "steps": [
+      "Components: Father at Entrati rank 3 Associate, 5,000 standing per blueprint. Historical Orphix Venom is not the current permanent farm.",
+      "Buy Neuroptics Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Lavos Systems",
+      "Lavos Systems Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Lavos Systems acquisition: Buy Systems Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+    "steps": [
+      "Components: Father at Entrati rank 3 Associate, 5,000 standing per blueprint. Historical Orphix Venom is not the current permanent farm.",
+      "Buy Systems Blueprint from Father at Entrati rank 3 Associate for 5,000 standing.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lavos",
+        "url": "https://wiki.warframe.com/w/Lavos"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Xaku"
+    ],
+    "guideId": "frame-xaku-farm",
+    "summary": "Xaku: First completion of Heart of Deimos; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Heart of Deimos; Simaris replacement after completion.",
+      "Mother bounties: Neuroptics level 15-25, Systems 30-40, Chassis 40-60. Check active pool.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Xaku Blueprint"
+    ],
+    "guideId": "frame-xaku-farm",
+    "summary": "First completion of Heart of Deimos; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Heart of Deimos; Simaris replacement after completion.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Xaku Chassis",
+      "Xaku Chassis Blueprint"
+    ],
+    "guideId": "frame-xaku-farm",
+    "summary": "Xaku Chassis acquisition: Level 40 - 60 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.57%.",
+    "steps": [
+      "Mother bounties: Neuroptics level 15-25, Systems 30-40, Chassis 40-60. Check active pool.",
+      "Level 40 - 60 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.57%.",
+      "Level 40 - 60 Cambion Drift Bounty - pool/rotation A - Stage 4 of 5: 6.67%.",
+      "Level 40 - 60 Cambion Drift Bounty - pool/rotation A - Final Stage: 13.04%.",
+      "Level 100 - 100 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.57%.",
+      "Level 100 - 100 Cambion Drift Bounty - pool/rotation A - Stage 4 of 5: 6.67%.",
+      "Level 100 - 100 Cambion Drift Bounty - pool/rotation A - Final Stage: 13.04%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Xaku Neuroptics",
+      "Xaku Neuroptics Blueprint"
+    ],
+    "guideId": "frame-xaku-farm",
+    "summary": "Xaku Neuroptics acquisition: Level 15 - 25 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.82%.",
+    "steps": [
+      "Mother bounties: Neuroptics level 15-25, Systems 30-40, Chassis 40-60. Check active pool.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation A - Stage 4 of 5: 6.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation A - Final Stage: 12%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation B - Stage 4 of 5: 6.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation B - Final Stage: 12%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation C - Stage 4 of 5: 6.82%.",
+      "Level 15 - 25 Cambion Drift Bounty - pool/rotation C - Final Stage: 12%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Xaku Systems",
+      "Xaku Systems Blueprint"
+    ],
+    "guideId": "frame-xaku-farm",
+    "summary": "Xaku Systems acquisition: Level 30 - 40 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.22%.",
+    "steps": [
+      "Mother bounties: Neuroptics level 15-25, Systems 30-40, Chassis 40-60. Check active pool.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.22%.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation A - Stage 4 of 5: 6.45%.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation A - Final Stage: 11.32%.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.22%.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation B - Stage 4 of 5: 6.45%.",
+      "Level 30 - 40 Cambion Drift Bounty - pool/rotation B - Final Stage: 11.32%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Xaku",
+        "url": "https://wiki.warframe.com/w/Xaku"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gara"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Gara: First completion of Saya's Vigil; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Saya's Vigil; Simaris replacement after completion.",
+      "Konzu bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Gara Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "First completion of Saya's Vigil; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Saya's Vigil; Simaris replacement after completion.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Gara Chassis",
+      "Gara Chassis Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Gara Chassis acquisition: Level 5 - 15 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 7.52%.",
+    "steps": [
+      "Konzu bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 7.52%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation A - Stage 4 of 5: 7.37%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation A - Final Stage: 30.56%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 7.52%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation B - Stage 4 of 5: 7.37%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation B - Final Stage: 30.56%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 7.52%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation C - Stage 4 of 5: 7.37%.",
+      "Level 5 - 15 Cetus Bounty - pool/rotation C - Final Stage: 30.56%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gara Neuroptics",
+      "Gara Neuroptics Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Gara Neuroptics acquisition: Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.04%.",
+    "steps": [
+      "Konzu bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.04%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 4 of 5: 8.84%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Final Stage: 24.62%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.3%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Stage 4 of 5: 9.09%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Final Stage: 23.53%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.4%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Stage 4 of 5: 10.17%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Final Stage: 26.09%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Gara Systems",
+      "Gara Systems Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Gara Systems acquisition: Level 10 - 30 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.08%.",
+    "steps": [
+      "Konzu bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.08%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation A - Stage 4 of 5: 9.68%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation A - Final Stage: 25%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.08%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation B - Stage 4 of 5: 9.68%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation B - Final Stage: 25%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.08%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation C - Stage 4 of 5: 9.68%.",
+      "Level 10 - 30 Cetus Bounty - pool/rotation C - Final Stage: 25%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Gara",
+        "url": "https://wiki.warframe.com/w/Gara"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Garuda"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Garuda: First completion of Vox Solaris; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Vox Solaris; Simaris replacement after completion.",
+      "Eudico bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Garuda Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "First completion of Vox Solaris; Simaris replacement after completion.",
+    "steps": [
+      "First completion of Vox Solaris; Simaris replacement after completion.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Garuda Chassis",
+      "Garuda Chassis Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Garuda Chassis acquisition: Level 5 - 15 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+    "steps": [
+      "Eudico bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation A - Stage 4 of 5: 11.6%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation A - Final Stage: 27.6%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation B - Stage 4 of 5: 11.6%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation B - Final Stage: 27.6%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation C - Stage 4 of 5: 11.6%.",
+      "Level 5 - 15 Orb Vallis Bounty - pool/rotation C - Final Stage: 27.6%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Garuda Neuroptics",
+      "Garuda Neuroptics Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Garuda Neuroptics acquisition: Level 20 - 40 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+    "steps": [
+      "Eudico bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation A - Stage 4 of 5: 10.59%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation A - Final Stage: 22.5%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation B - Stage 4 of 5: 10.59%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation B - Final Stage: 22.5%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation C - Stage 4 of 5: 10.59%.",
+      "Level 20 - 40 Orb Vallis Bounty - pool/rotation C - Final Stage: 22.5%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Garuda Systems",
+      "Garuda Systems Blueprint"
+    ],
+    "guideId": "frame-gara-garuda-farm",
+    "summary": "Garuda Systems acquisition: Level 10 - 30 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+    "steps": [
+      "Eudico bounties: Chassis level 5-15, Systems 10-30, Neuroptics 20-40.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation A - Stage 4 of 5: 10.59%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation A - Final Stage: 22.5%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation B - Stage 4 of 5: 10.59%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation B - Final Stage: 22.5%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 12%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation C - Stage 4 of 5: 10.59%.",
+      "Level 10 - 30 Orb Vallis Bounty - pool/rotation C - Final Stage: 22.5%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Garuda",
+        "url": "https://wiki.warframe.com/w/Garuda"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Revenant"
+    ],
+    "guideId": "frame-revenant-farm",
+    "summary": "Revenant: Mask of the Revenant completion; Simaris replacement afterward.",
+    "steps": [
+      "Mask of the Revenant completion; Simaris replacement afterward.",
+      "Quills rank 2 Observer opens the mask quest. Konzu bounties: Systems 20-40, Chassis 30-50, Neuroptics 40-60.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Revenant Blueprint"
+    ],
+    "guideId": "frame-revenant-farm",
+    "summary": "Mask of the Revenant completion; Simaris replacement afterward.",
+    "steps": [
+      "Mask of the Revenant completion; Simaris replacement afterward.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Revenant Chassis",
+      "Revenant Chassis Blueprint"
+    ],
+    "guideId": "frame-revenant-farm",
+    "summary": "Revenant Chassis acquisition: Level 30 - 50 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.99%.",
+    "steps": [
+      "Quills rank 2 Observer opens the mask quest. Konzu bounties: Systems 20-40, Chassis 30-50, Neuroptics 40-60.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.99%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation A - Stage 4 of 5: 8.79%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation A - Final Stage: 21.62%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.99%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation B - Stage 4 of 5: 8.79%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation B - Final Stage: 21.62%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 8.7%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation C - Stage 4 of 5: 8.51%.",
+      "Level 30 - 50 Cetus Bounty - pool/rotation C - Final Stage: 22.22%.",
+      "Level 15 - 25 Plague Star - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 14.04%.",
+      "Level 15 - 25 Plague Star - pool/rotation A - Stage 4 of 5: 10.13%.",
+      "Level 15 - 25 Plague Star - pool/rotation A - Final Stage: 16.11%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Revenant Neuroptics",
+      "Revenant Neuroptics Blueprint"
+    ],
+    "guideId": "frame-revenant-farm",
+    "summary": "Revenant Neuroptics acquisition: Level 40 - 60 Cetus Bounty - pool/rotation A - Stage 4 of 5: 6.76%.",
+    "steps": [
+      "Quills rank 2 Observer opens the mask quest. Konzu bounties: Systems 20-40, Chassis 30-50, Neuroptics 40-60.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation A - Stage 4 of 5: 6.76%.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation A - Final Stage: 10.2%.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation B - Stage 4 of 5: 6.76%.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation B - Final Stage: 10.2%.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation C - Stage 4 of 5: 6.76%.",
+      "Level 40 - 60 Cetus Bounty - pool/rotation C - Final Stage: 10.2%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation A - Stage 4 of 5: 6.76%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation A - Final Stage: 10.2%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation B - Stage 4 of 5: 6.76%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation B - Final Stage: 10.2%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation C - Stage 4 of 5: 6.76%.",
+      "Level 100 - 100 Cetus Bounty - pool/rotation C - Final Stage: 10.2%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Revenant Systems",
+      "Revenant Systems Blueprint"
+    ],
+    "guideId": "frame-revenant-farm",
+    "summary": "Revenant Systems acquisition: Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.04%.",
+    "steps": [
+      "Quills rank 2 Observer opens the mask quest. Konzu bounties: Systems 20-40, Chassis 30-50, Neuroptics 40-60.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.04%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Stage 4 of 5: 8.84%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation A - Final Stage: 24.62%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Stage 2, Stage 3 of 4, and Stage 3 of 5: 10.47%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Stage 4 of 5: 10.23%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation B - Final Stage: 26.47%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Stage 2, Stage 3 of 4, and Stage 3 of 5: 9.25%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Stage 4 of 5: 9.04%.",
+      "Level 20 - 40 Cetus Bounty - pool/rotation C - Final Stage: 23.19%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Revenant",
+        "url": "https://wiki.warframe.com/w/Revenant"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Yareli"
+    ],
+    "guideId": "frame-yareli-farm",
+    "summary": "Yareli: The Waverider completion; Simaris replacement afterward.",
+    "steps": [
+      "The Waverider completion; Simaris replacement afterward.",
+      "Replicate completed Yareli research in a clan Dojo Ventkids Bash Lab. It is not the Fortuna standing vendor.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Yareli Blueprint"
+    ],
+    "guideId": "frame-yareli-farm",
+    "summary": "The Waverider completion; Simaris replacement afterward.",
+    "steps": [
+      "The Waverider completion; Simaris replacement afterward.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Yareli Chassis",
+      "Yareli Chassis Blueprint"
+    ],
+    "guideId": "frame-yareli-farm",
+    "summary": "Yareli Chassis acquisition: Replicate Chassis Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+    "steps": [
+      "Replicate completed Yareli research in a clan Dojo Ventkids Bash Lab. It is not the Fortuna standing vendor.",
+      "Replicate Chassis Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Yareli Neuroptics",
+      "Yareli Neuroptics Blueprint"
+    ],
+    "guideId": "frame-yareli-farm",
+    "summary": "Yareli Neuroptics acquisition: Replicate Neuroptics Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+    "steps": [
+      "Replicate completed Yareli research in a clan Dojo Ventkids Bash Lab. It is not the Fortuna standing vendor.",
+      "Replicate Neuroptics Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Yareli Systems",
+      "Yareli Systems Blueprint"
+    ],
+    "guideId": "frame-yareli-farm",
+    "summary": "Yareli Systems acquisition: Replicate Systems Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+    "steps": [
+      "Replicate completed Yareli research in a clan Dojo Ventkids Bash Lab. It is not the Fortuna standing vendor.",
+      "Replicate Systems Blueprint from completed Ventkids Bash Lab research in a clan Dojo using Credits.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Yareli",
+        "url": "https://wiki.warframe.com/w/Yareli"
+      }
+    ],
+    "method": "Vendor or research blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Mesa"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Mesa: Market: 30,000 Credits.",
+    "steps": [
+      "Market: 30,000 Credits.",
+      "Complete Patient Zero for the reusable key blueprint, craft a key and run Mutalist Alad V Assassinate.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mesa",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Mesa Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Market: 30,000 Credits.",
+    "steps": [
+      "Market: 30,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mesa",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Mesa Chassis",
+      "Mesa Chassis Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Mesa Chassis acquisition: Mutalist Alad V Assassinate: 38.72% per mission completion.",
+    "steps": [
+      "Complete Patient Zero for the reusable key blueprint, craft a key and run Mutalist Alad V Assassinate.",
+      "Mutalist Alad V Assassinate: 38.72% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mesa",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Mesa Neuroptics",
+      "Mesa Neuroptics Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Mesa Neuroptics acquisition: Mutalist Alad V Assassinate: 38.72% per mission completion.",
+    "steps": [
+      "Complete Patient Zero for the reusable key blueprint, craft a key and run Mutalist Alad V Assassinate.",
+      "Mutalist Alad V Assassinate: 38.72% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mesa",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Mesa Systems",
+      "Mesa Systems Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Mesa Systems acquisition: Mutalist Alad V Assassinate: 22.56% per mission completion.",
+    "steps": [
+      "Complete Patient Zero for the reusable key blueprint, craft a key and run Mutalist Alad V Assassinate.",
+      "Mutalist Alad V Assassinate: 22.56% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mesa",
+        "url": "https://wiki.warframe.com/w/Mesa"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Saryn"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Saryn: Market: main blueprint for 35,000 Credits.",
+    "steps": [
+      "Market: main blueprint for 35,000 Credits.",
+      "Earn Rathuum Judgement Points; each player needs 25 to challenge Kela De Thaym at Merrow, Sedna.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saryn",
+        "url": "https://wiki.warframe.com/w/Saryn"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Saryn Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Market: main blueprint for 35,000 Credits.",
+    "steps": [
+      "Market: main blueprint for 35,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saryn",
+        "url": "https://wiki.warframe.com/w/Saryn"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Saryn Chassis",
+      "Saryn Chassis Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Saryn Chassis acquisition: Sedna/Merrow (Assassination): 38.72%.",
+    "steps": [
+      "Earn Rathuum Judgement Points; each player needs 25 to challenge Kela De Thaym at Merrow, Sedna.",
+      "Sedna/Merrow (Assassination): 38.72%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saryn",
+        "url": "https://wiki.warframe.com/w/Saryn"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Saryn Neuroptics",
+      "Saryn Neuroptics Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Saryn Neuroptics acquisition: Sedna/Merrow (Assassination): 38.72%.",
+    "steps": [
+      "Earn Rathuum Judgement Points; each player needs 25 to challenge Kela De Thaym at Merrow, Sedna.",
+      "Sedna/Merrow (Assassination): 38.72%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saryn",
+        "url": "https://wiki.warframe.com/w/Saryn"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Saryn Systems",
+      "Saryn Systems Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Saryn Systems acquisition: Sedna/Merrow (Assassination): 22.56%.",
+    "steps": [
+      "Earn Rathuum Judgement Points; each player needs 25 to challenge Kela De Thaym at Merrow, Sedna.",
+      "Sedna/Merrow (Assassination): 22.56%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saryn",
+        "url": "https://wiki.warframe.com/w/Saryn"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Atlas"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Atlas: The Jordas Precept completion; Simaris replacement afterward.",
+    "steps": [
+      "The Jordas Precept completion; Simaris replacement afterward.",
+      "Upgrade Archwing and Archgun, then repeat Jordas Golem Assassinate.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Atlas Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "The Jordas Precept completion; Simaris replacement afterward.",
+    "steps": [
+      "The Jordas Precept completion; Simaris replacement afterward.",
+      "Quest first-completion rewards are separate from repeat purchases; use the stated vendor for another main blueprint.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ],
+    "method": "First quest reward; standing repurchase"
+  },
+  {
+    "names": [
+      "Atlas Chassis",
+      "Atlas Chassis Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Atlas Chassis acquisition: Jordas Golem Assassinate: 38.72% per mission completion.",
+    "steps": [
+      "Upgrade Archwing and Archgun, then repeat Jordas Golem Assassinate.",
+      "Jordas Golem Assassinate: 38.72% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Atlas Neuroptics",
+      "Atlas Neuroptics Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Atlas Neuroptics acquisition: Jordas Golem Assassinate: 38.72% per mission completion.",
+    "steps": [
+      "Upgrade Archwing and Archgun, then repeat Jordas Golem Assassinate.",
+      "Jordas Golem Assassinate: 38.72% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Atlas Systems",
+      "Atlas Systems Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Atlas Systems acquisition: Jordas Golem Assassinate: 22.56% per mission completion.",
+    "steps": [
+      "Upgrade Archwing and Archgun, then repeat Jordas Golem Assassinate.",
+      "Jordas Golem Assassinate: 22.56% per mission completion.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Atlas",
+        "url": "https://wiki.warframe.com/w/Atlas"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Trinity"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Trinity: Market: main blueprint for 25,000 Credits.",
+    "steps": [
+      "Market: main blueprint for 25,000 Credits.",
+      "Hades, Pluto Ambulas. Each player needs five Animo Nav Beacons from hacking disabled Ambulas in qualifying Pluto Outpost missions.",
+      "Farm all three component blueprints, craft and claim the components, then assemble the base frame. Prime components use a separate recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trinity",
+        "url": "https://wiki.warframe.com/w/Trinity"
+      }
+    ],
+    "method": "Base Warframe blueprint and components - Foundry"
+  },
+  {
+    "names": [
+      "Trinity Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Market: main blueprint for 25,000 Credits.",
+    "steps": [
+      "Market: main blueprint for 25,000 Credits.",
+      "Assemble with all three built components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trinity",
+        "url": "https://wiki.warframe.com/w/Trinity"
+      }
+    ],
+    "method": "Blueprint vendor"
+  },
+  {
+    "names": [
+      "Trinity Chassis",
+      "Trinity Chassis Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Trinity Chassis acquisition: Pluto/Hades (Assassination): 38.72%.",
+    "steps": [
+      "Hades, Pluto Ambulas. Each player needs five Animo Nav Beacons from hacking disabled Ambulas in qualifying Pluto Outpost missions.",
+      "Pluto/Hades (Assassination): 38.72%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trinity",
+        "url": "https://wiki.warframe.com/w/Trinity"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Trinity Neuroptics",
+      "Trinity Neuroptics Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Trinity Neuroptics acquisition: Pluto/Hades (Assassination): 38.72%.",
+    "steps": [
+      "Hades, Pluto Ambulas. Each player needs five Animo Nav Beacons from hacking disabled Ambulas in qualifying Pluto Outpost missions.",
+      "Pluto/Hades (Assassination): 38.72%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trinity",
+        "url": "https://wiki.warframe.com/w/Trinity"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Trinity Systems",
+      "Trinity Systems Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Trinity Systems acquisition: Pluto/Hades (Assassination): 22.56%.",
+    "steps": [
+      "Hades, Pluto Ambulas. Each player needs five Animo Nav Beacons from hacking disabled Ambulas in qualifying Pluto Outpost missions.",
+      "Pluto/Hades (Assassination): 22.56%.",
+      "Each listed chance is for its stated reward slot, not the full mission as a whole.",
+      "Craft and claim this component before final frame assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trinity",
+        "url": "https://wiki.warframe.com/w/Trinity"
+      }
+    ],
+    "method": "Mission/enemy blueprint - Foundry"
+  },
+  {
+    "names": [
+      "Cedo"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 4 Friend: main blueprint 5000 standing. The three ready parts require rank 5 Family; final assembly also consumes a Forma.",
+    "steps": [
+      "Complete Heart of Deimos and rank Entrati.",
+      "Father at Entrati rank 4 Friend: main blueprint 5000 standing. The three ready parts require rank 5 Family; final assembly also consumes a Forma.",
+      "Acquire Barrel at 5000 standing, Receiver at 5000 standing, Stock at 5000 standing.",
+      "At MR8, assemble with the required components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      }
+    ],
+    "method": "Father standing vendor - parts - assembly"
+  },
+  {
+    "names": [
+      "Cedo Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 4 Friend: main blueprint 5000 standing. The three ready parts require rank 5 Family; final assembly also consumes a Forma.",
+    "steps": [
+      "Father at Entrati rank 4 Friend: main blueprint 5000 standing. The three ready parts require rank 5 Family; final assembly also consumes a Forma.",
+      "Acquire and prepare the required components, then use the main blueprint for assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      }
+    ],
+    "method": "Entrati standing vendor"
+  },
+  {
+    "names": [
+      "Cedo Barrel"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Cedo Barrel: Father rank 5 Family, 5000 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the ready component from Father for 5000 standing.",
+      "Use it with the other Cedo parts and Forma in final assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      }
+    ],
+    "method": "Standing vendor component"
+  },
+  {
+    "names": [
+      "Cedo Receiver"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Cedo Receiver: Father rank 5 Family, 5000 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the ready component from Father for 5000 standing.",
+      "Use it with the other Cedo parts and Forma in final assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      }
+    ],
+    "method": "Standing vendor component"
+  },
+  {
+    "names": [
+      "Cedo Stock"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Cedo Stock: Father rank 5 Family, 5000 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the ready component from Father for 5000 standing.",
+      "Use it with the other Cedo parts and Forma in final assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cedo",
+        "url": "https://wiki.warframe.com/w/Cedo"
+      }
+    ],
+    "method": "Standing vendor component"
+  },
+  {
+    "names": [
+      "Trumna"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 3 Associate: main blueprint 5000 standing. Craft three component blueprints; final assembly requires one Seriglass Shard.",
+    "steps": [
+      "Complete Heart of Deimos and rank Entrati.",
+      "Father at Entrati rank 3 Associate: main blueprint 5000 standing. Craft three component blueprints; final assembly requires one Seriglass Shard.",
+      "Acquire Barrel at 2500 standing, Receiver at 2500 standing, Stock at 2500 standing.",
+      "At MR13, assemble with the required components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      }
+    ],
+    "method": "Father standing vendor - parts - assembly"
+  },
+  {
+    "names": [
+      "Trumna Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 3 Associate: main blueprint 5000 standing. Craft three component blueprints; final assembly requires one Seriglass Shard.",
+    "steps": [
+      "Father at Entrati rank 3 Associate: main blueprint 5000 standing. Craft three component blueprints; final assembly requires one Seriglass Shard.",
+      "Acquire and prepare the required components, then use the main blueprint for assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      }
+    ],
+    "method": "Entrati standing vendor"
+  },
+  {
+    "names": [
+      "Trumna Barrel",
+      "Trumna Barrel Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Trumna Barrel: Father rank 3 Associate, 2500 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the component blueprint from Father for 2500 standing.",
+      "Craft and claim the part, then use it in the main weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      }
+    ],
+    "method": "Standing vendor blueprint - component crafting"
+  },
+  {
+    "names": [
+      "Trumna Receiver",
+      "Trumna Receiver Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Trumna Receiver: Father rank 3 Associate, 2500 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the component blueprint from Father for 2500 standing.",
+      "Craft and claim the part, then use it in the main weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      }
+    ],
+    "method": "Standing vendor blueprint - component crafting"
+  },
+  {
+    "names": [
+      "Trumna Stock",
+      "Trumna Stock Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Trumna Stock: Father rank 3 Associate, 2500 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the component blueprint from Father for 2500 standing.",
+      "Craft and claim the part, then use it in the main weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trumna",
+        "url": "https://wiki.warframe.com/w/Trumna"
+      }
+    ],
+    "method": "Standing vendor blueprint - component crafting"
+  },
+  {
+    "names": [
+      "Sepulcrum"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 2 Acquaintance: main blueprint 4000 standing. Craft both component blueprints; final assembly requires one Seriglass Shard.",
+    "steps": [
+      "Complete Heart of Deimos and rank Entrati.",
+      "Father at Entrati rank 2 Acquaintance: main blueprint 4000 standing. Craft both component blueprints; final assembly requires one Seriglass Shard.",
+      "Acquire Barrel at 2000 standing, Receiver at 2000 standing.",
+      "At MR14, assemble with the required components and remaining Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sepulcrum",
+        "url": "https://wiki.warframe.com/w/Sepulcrum"
+      }
+    ],
+    "method": "Father standing vendor - parts - assembly"
+  },
+  {
+    "names": [
+      "Sepulcrum Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Father at Entrati rank 2 Acquaintance: main blueprint 4000 standing. Craft both component blueprints; final assembly requires one Seriglass Shard.",
+    "steps": [
+      "Father at Entrati rank 2 Acquaintance: main blueprint 4000 standing. Craft both component blueprints; final assembly requires one Seriglass Shard.",
+      "Acquire and prepare the required components, then use the main blueprint for assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sepulcrum",
+        "url": "https://wiki.warframe.com/w/Sepulcrum"
+      }
+    ],
+    "method": "Entrati standing vendor"
+  },
+  {
+    "names": [
+      "Sepulcrum Barrel",
+      "Sepulcrum Barrel Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Sepulcrum Barrel: Father rank 2 Acquaintance, 2000 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the component blueprint from Father for 2000 standing.",
+      "Craft and claim the part, then use it in the main weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sepulcrum",
+        "url": "https://wiki.warframe.com/w/Sepulcrum"
+      }
+    ],
+    "method": "Standing vendor blueprint - component crafting"
+  },
+  {
+    "names": [
+      "Sepulcrum Receiver",
+      "Sepulcrum Receiver Blueprint"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Sepulcrum Receiver: Father rank 2 Acquaintance, 2000 standing.",
+    "steps": [
+      "Complete Heart of Deimos and reach the required Entrati rank.",
+      "Buy the component blueprint from Father for 2000 standing.",
+      "Craft and claim the part, then use it in the main weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sepulcrum",
+        "url": "https://wiki.warframe.com/w/Sepulcrum"
+      }
+    ],
+    "method": "Standing vendor blueprint - component crafting"
+  },
+  {
+    "names": [
+      "Mandachord"
+    ],
+    "guideId": "frame-octavia-farm",
+    "summary": "Octavia's Anthem progression; replacement from Simaris for 25,000 standing after completion.",
+    "steps": [
+      "Complete Octavia's Anthem and its Mandachord steps.",
+      "Keep one Mandachord for the final Octavia recipe.",
+      "After quest completion, purchase a replacement from Simaris for 25,000 standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki - Octavia",
+        "url": "https://wiki.warframe.com/w/Octavia"
+      }
+    ],
+    "method": "Quest item; standing repurchase"
+  },
+  {
+    "names": [
+      "Mutalist Alad V Assassinate Key",
+      "Mutalist Alad V Assassinate Key Blueprint"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Patient Zero supplies a reusable key blueprint; crafted keys provide access to Mesa component farming.",
+    "steps": [
+      "Complete Patient Zero for the reusable blueprint.",
+      "Craft with 1 Mutalist Alad V Nav Coordinate, 6 ordinary Nav Coordinates, 2,500 Nano Spores, 750 Ferrite and 20,000 Credits; one-hour build.",
+      "Run Mutalist Alad V Assassinate on Eris. Only the host key is consumed on successful completion."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki - Mutalist Alad V",
+        "url": "https://wiki.warframe.com/w/Mutalist_Alad_V"
+      }
+    ],
+    "method": "Quest blueprint - consumable key - boss access"
+  },
+  {
+    "names": [
+      "Animo Nav Beacon"
+    ],
+    "guideId": "frame-boss-access-farms",
+    "summary": "Disable and hack deployed Ambulas in qualifying Pluto Corpus Outpost missions; required for Hades.",
+    "steps": [
+      "Find a dropship-deployed Ambulas in a qualifying Pluto Outpost mission.",
+      "Disable and hack it, collect Beacons, finish the mission and extract.",
+      "Each player needs five for Hades. Ordinary Ambulas proxies supply Beacons, not Trinity blueprints."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki - Ambulas",
+        "url": "https://wiki.warframe.com/w/Ambulas"
+      },
+      {
+        "label": "Digital Extremes - Trinity guide",
+        "url": "https://www.warframe.com/en/news/trinity-warframe"
+      }
+    ],
+    "method": "Ambulas hack resource - boss access"
+  },
+  {
+    "names": [
+      "Seriglass Shard"
+    ],
+    "guideId": "frame-father-equipment",
+    "summary": "Grandmother sells one for 20 Grandmother Tokens; reserve one per Trumna or Sepulcrum assembly.",
+    "steps": [
+      "Unlock Necralisk vendors through Heart of Deimos.",
+      "Use Grandmother token exchanges to obtain 20 Grandmother Tokens.",
+      "Buy one Seriglass Shard; this is separate from Father blueprint standing costs."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki - Seriglass Shard",
+        "url": "https://wiki.warframe.com/w/Seriglass_Shard"
+      }
+    ],
+    "method": "Grandmother Token vendor"
+  }
+]

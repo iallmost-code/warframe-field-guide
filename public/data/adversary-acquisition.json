@@ -1,0 +1,252 @@
+[
+  {
+    "names": [
+      "Kuva Brakk",
+      "Kuva Bramma",
+      "Kuva Chakkhurr",
+      "Kuva Drakgoon",
+      "Kuva Ghoulsaw",
+      "Kuva Hek",
+      "Kuva Hind",
+      "Kuva Karak",
+      "Kuva Kohm",
+      "Kuva Kraken",
+      "Kuva Nukor",
+      "Kuva Ogris",
+      "Kuva Quartakk",
+      "Kuva Seer",
+      "Kuva Shildeg",
+      "Kuva Sobek",
+      "Kuva Tonkor",
+      "Kuva Twin Stubbas",
+      "Kuva Zarr"
+    ],
+    "guideId": "kuva-lich-complete",
+    "summary": "Preview this weapon on a Kuva Larvling, generate its Lich, solve the Requiems and Vanquish in Saturn Proxima; then claim the ready weapon in the Foundry.",
+    "steps": [
+      "Complete The War Within, reach MR5, obtain a Railjack and have no active Lich, Sister or Coda. Choose the progenitor Warframe for the wanted bonus element.",
+      "Run a regular level 20+ Grineer mission such as Cassini, Saturn. After the yellow flicker, kill roughly 15 enemies within about 30 seconds to spawn a marked Kuva Larvling.",
+      "Down the Larvling and read the weapon preview. Mercy only if it is the exact weapon wanted. For a rejected weapon, do not Mercy: finish and extract to remove it from the temporary pool. Aborting does not record the rejection.",
+      "Run Lich-controlled nodes and Mercy Thralls for Murmurs. Obtain charged Requiem mods from Requiem Eterna Fissures and equip them on the Parazon. Test the revealed identities to determine the correct order.",
+      "Pass all three Requiem checks to send the Lich to Saturn Proxima. Access requires one rank-5 Railjack Intrinsic; complete Kuva Lich Confrontation.",
+      "Choose Vanquish for the weapon, finish/extract and claim it ready in the Foundry. Convert does not give its weapon.",
+      "Overlevel to rank 40 with five Forma if desired; use another claimed copy of the exact same weapon in Valence Fusion to raise its bonus."
+    ],
+    "sources": [
+      {
+        "label": "Kuva Lich · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Kuva_Lich"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Adversary System · finales and trading",
+        "url": "https://wiki.warframe.com/w/Adversary_System"
+      }
+    ],
+    "method": "Kuva Lich · preview, hunt and Vanquish"
+  },
+  {
+    "names": [
+      "Kuva Ayanga",
+      "Kuva Grattler"
+    ],
+    "guideId": "kuva-lich-complete",
+    "summary": "These Arch-guns use the Kuva Larvling/Lich hunt, not a normal Archwing blueprint farm. Vanquish and claim in the Foundry.",
+    "steps": [
+      "Complete The War Within, reach MR5, obtain a Railjack and have no active Lich, Sister or Coda. Choose the progenitor Warframe for the wanted bonus element.",
+      "Run a regular level 20+ Grineer mission such as Cassini, Saturn. After the yellow flicker, kill roughly 15 enemies within about 30 seconds to spawn a marked Kuva Larvling.",
+      "Down the Larvling and read the weapon preview. Mercy only if it is the exact weapon wanted. For a rejected weapon, do not Mercy: finish and extract to remove it from the temporary pool. Aborting does not record the rejection.",
+      "Run Lich-controlled nodes and Mercy Thralls for Murmurs. Obtain charged Requiem mods from Requiem Eterna Fissures and equip them on the Parazon. Test the revealed identities to determine the correct order.",
+      "Pass all three Requiem checks to send the Lich to Saturn Proxima. Access requires one rank-5 Railjack Intrinsic; complete Kuva Lich Confrontation.",
+      "Choose Vanquish for the weapon, finish/extract and claim it ready in the Foundry. Convert does not give its weapon.",
+      "Overlevel to rank 40 with five Forma if desired; use another claimed copy of the exact same weapon in Valence Fusion to raise its bonus.",
+      "These are Arch-guns. Deploying them as heavy weapons on foot requires the separate Archgun Deployer/Gravimag progression; owning the weapon alone does not unlock that deployment mode."
+    ],
+    "sources": [
+      {
+        "label": "Kuva Lich · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Kuva_Lich"
+      },
+      {
+        "label": "Adversary System · finales and trading",
+        "url": "https://wiki.warframe.com/w/Adversary_System"
+      }
+    ],
+    "method": "Kuva Lich · Arch-gun reward"
+  },
+  {
+    "names": [
+      "Tenet Arca Plasmor",
+      "Tenet Cycron",
+      "Tenet Detron",
+      "Tenet Diplos",
+      "Tenet Envoy",
+      "Tenet Flux Rifle",
+      "Tenet Glaxion",
+      "Tenet Plinx",
+      "Tenet Quanta",
+      "Tenet Spirex",
+      "Tenet Tetra"
+    ],
+    "guideId": "sisters-complete",
+    "summary": "Preview the weapon on a Sister Candidate after Rank 1 Nightmare Granum Void, then Vanquish the resulting Sister in Neptune Proxima and claim the ready weapon.",
+    "steps": [
+      "Complete The War Within and Call of the Tempestarii, reach MR5 and clear any active adversary. Choose the progenitor Warframe for the desired elemental bonus.",
+      "Bring a Zenith Granum Crown to a Golden Hand on a level-10+ Corpus Ship mission, such as Hydra, Pluto. Regular/Exemplar Crowns do not select the required Nightmare Granum difficulty.",
+      "Reach Granum Rank 1: 25 kills solo, 50/75/100 with 2/3/4 players. Return to the ship and follow the Candidate marker.",
+      "Down her and read the preview. Mercy only for the wanted weapon; otherwise allow her to expire and finish/extract to record the rejected weapon. Aborting does not provide that exclusion benefit.",
+      "Run Sister-controlled nodes, Mercy Hounds for Murmurs and solve the three-mod Requiem order using the recorded attempts.",
+      "After all three checks pass, finish her Neptune Proxima confrontation (one rank-3 Railjack Intrinsic). Remove her support and choose Vanquish.",
+      "Extract and claim the ready Tenet weapon and assembled Hound in the Foundry. Convert does not award the weapon. Use matching duplicates for Valence Fusion."
+    ],
+    "sources": [
+      {
+        "label": "Sisters of Parvos · current creation and mechanics",
+        "url": "https://wiki.warframe.com/w/Sisters_of_Parvos"
+      },
+      {
+        "label": "Granum Void · reward thresholds",
+        "url": "https://wiki.warframe.com/w/Granum_Void"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Adversary System · finales and trading",
+        "url": "https://wiki.warframe.com/w/Adversary_System"
+      }
+    ],
+    "method": "Sister of Parvos · Candidate and Vanquish"
+  },
+  {
+    "names": [
+      "Tenet Agendus",
+      "Tenet Grigori",
+      "Tenet Livia"
+    ],
+    "guideId": "ergo-tenet-holokey",
+    "summary": "Buy from Ergo Glast in a Relay for 40 Corrupted Holokeys at MR14. These weapons never appear on Sister Candidates.",
+    "steps": [
+      "Finish Railjack Void Storm missions for guaranteed Holokeys: one per mission, or two in Veil Proxima, alongside possible random additional bundles.",
+      "Additional Void Storm bundles vary by region: Earth/Venus 3, Neptune 4, Saturn 5, Pluto 6, Veil 10. Sister final confrontations also award keys for each Sister defeated.",
+      "At MR14, visit Ergo Glast in the Perrin Sequence room of a Relay. Perrin allegiance is not needed for this special shop.",
+      "Inspect the listed bonus element and percentage, then buy the chosen weapon for 40 Corrupted Holokeys. One copy per weapon per rotation; rolls refresh every four days at 00:00 UTC.",
+      "Keep your upgraded copy when using Valence Fusion with a later duplicate. Wearing a different Warframe does not change the shop roll."
+    ],
+    "sources": [
+      {
+        "label": "Corrupted Holokey · farming and prices",
+        "url": "https://wiki.warframe.com/w/Corrupted_Holokey"
+      },
+      {
+        "label": "Valence Fusion · current formula and retained upgrades",
+        "url": "https://wiki.warframe.com/w/Valence_Fusion"
+      }
+    ],
+    "method": "Ergo Glast · 40 Corrupted Holokeys"
+  },
+  {
+    "names": [
+      "Tenet Exec",
+      "Tenet Ferrox"
+    ],
+    "guideId": "ergo-tenet-holokey",
+    "summary": "Buy from Ergo Glast in a Relay for 40 Corrupted Holokeys at MR16. These weapons never appear on Sister Candidates.",
+    "steps": [
+      "Finish Railjack Void Storm missions for guaranteed Holokeys: one per mission, or two in Veil Proxima, alongside possible random additional bundles.",
+      "Additional Void Storm bundles vary by region: Earth/Venus 3, Neptune 4, Saturn 5, Pluto 6, Veil 10. Sister final confrontations also award keys for each Sister defeated.",
+      "At MR16, visit Ergo Glast in the Perrin Sequence room of a Relay. Perrin allegiance is not needed for this special shop.",
+      "Inspect the listed bonus element and percentage, then buy the chosen weapon for 40 Corrupted Holokeys. One copy per weapon per rotation; rolls refresh every four days at 00:00 UTC.",
+      "Keep your upgraded copy when using Valence Fusion with a later duplicate. Wearing a different Warframe does not change the shop roll."
+    ],
+    "sources": [
+      {
+        "label": "Corrupted Holokey · farming and prices",
+        "url": "https://wiki.warframe.com/w/Corrupted_Holokey"
+      },
+      {
+        "label": "Valence Fusion · current formula and retained upgrades",
+        "url": "https://wiki.warframe.com/w/Valence_Fusion"
+      }
+    ],
+    "method": "Ergo Glast · 40 Corrupted Holokeys"
+  },
+  {
+    "names": [
+      "Coda Catabolyst",
+      "Coda Hema",
+      "Coda Motovore",
+      "Coda Mire",
+      "Coda Pox",
+      "Coda Sporothrix",
+      "Dual Coda Torxica"
+    ],
+    "guideId": "technocyte-coda-complete",
+    "summary": "Buy the complete weapon from Eleanor in Höllvania Central Mall for 10 Live Heartcells at MR17. This weapon is in rotating Batch A; Coda do not directly drop selected weapons.",
+    "steps": [
+      "Finish The Hex and clear any active Lich, Sister or Coda. Run Höllvania Exterminate, Hell-Scrub or Legacyte Harvest, including bounty versions.",
+      "Kill Techrot for a marked Mixtape, pick it up and upload it at a marked terminal to generate a Coda. The generating Warframe does not select the shop weapon or bonus.",
+      "Farm Antivirus mods from the dedicated Höllvania Antivirus bounty. Test three different brands per Duet to find the single effective one; any slot works. Add two Potency mods after identifying it.",
+      "Down both Duet members together and Run Antivirus. Progress Disinfection on infected nodes, then use the correct Antivirus injection to finish from 95% to 100%.",
+      "Complete Technocyte Coda Concert in Earth Proxima and choose Vanquish for 10–15 Live Heartcells. Convert does not provide the guaranteed Vanquish currency. Extract and receive rewards.",
+      "At MR17, visit Eleanor when Batch A is offered and spend 10 Live Heartcells for the chosen complete weapon. Batches alternate every four days at 00:00 UTC; inspect its displayed element/percentage.",
+      "Buy at most one of each offered weapon per rotation. Save Heartcells for the right batch; matching duplicates improve the bonus with Valence Fusion."
+    ],
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Technocyte Coda · current disinfection rules",
+        "url": "https://wiki.warframe.com/w/Technocyte_Coda"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "method": "Eleanor · 10 Live Heartcells · Batch A"
+  },
+  {
+    "names": [
+      "Coda Bassocyst",
+      "Coda Bubonico",
+      "Coda Caustacyst",
+      "Coda Hirudo",
+      "Coda Pathocyst",
+      "Coda Synapse",
+      "Coda Tysis"
+    ],
+    "guideId": "technocyte-coda-complete",
+    "summary": "Buy the complete weapon from Eleanor in Höllvania Central Mall for 10 Live Heartcells at MR17. This weapon is in rotating Batch B; Coda do not directly drop selected weapons.",
+    "steps": [
+      "Finish The Hex and clear any active Lich, Sister or Coda. Run Höllvania Exterminate, Hell-Scrub or Legacyte Harvest, including bounty versions.",
+      "Kill Techrot for a marked Mixtape, pick it up and upload it at a marked terminal to generate a Coda. The generating Warframe does not select the shop weapon or bonus.",
+      "Farm Antivirus mods from the dedicated Höllvania Antivirus bounty. Test three different brands per Duet to find the single effective one; any slot works. Add two Potency mods after identifying it.",
+      "Down both Duet members together and Run Antivirus. Progress Disinfection on infected nodes, then use the correct Antivirus injection to finish from 95% to 100%.",
+      "Complete Technocyte Coda Concert in Earth Proxima and choose Vanquish for 10–15 Live Heartcells. Convert does not provide the guaranteed Vanquish currency. Extract and receive rewards.",
+      "At MR17, visit Eleanor when Batch B is offered and spend 10 Live Heartcells for the chosen complete weapon. Batches alternate every four days at 00:00 UTC; inspect its displayed element/percentage.",
+      "Buy at most one of each offered weapon per rotation. Save Heartcells for the right batch; matching duplicates improve the bonus with Valence Fusion."
+    ],
+    "sources": [
+      {
+        "label": "DE · Techrot Encore Coda system",
+        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0"
+      },
+      {
+        "label": "Technocyte Coda · current disinfection rules",
+        "url": "https://wiki.warframe.com/w/Technocyte_Coda"
+      },
+      {
+        "label": "DE · Shadowgrapher new weapons and Requiem Eterna",
+        "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      }
+    ],
+    "method": "Eleanor · 10 Live Heartcells · Batch B"
+  }
+]

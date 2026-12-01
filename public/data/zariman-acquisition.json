@@ -1,0 +1,1574 @@
+[
+  {
+    "names": [
+      "Laetum",
+      "Laetum Blueprint"
+    ],
+    "guideId": "zariman-native-incarnons",
+    "summary": "Laetum: Cavalero rank 0 Neutral, 3000 standing blueprint, MR14 to craft.",
+    "steps": [
+      "Complete Angels of the Zariman and reach the specified Holdfast rank.",
+      "Buy the blueprint from Cavalero for 3000 standing.",
+      "Craft with blueprint, 30,000 Credits and 1 Pinion, 5 Quill, 20 Voidgel Orb, 4,000 Ferrite.",
+      "Equip it, complete the current evolution challenge, then return to Cavalero to select the unlocked perk."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ],
+    "method": "Standing vendor → Foundry → Incarnon evolution"
+  },
+  {
+    "names": [
+      "Innodem",
+      "Innodem Blueprint"
+    ],
+    "guideId": "zariman-native-incarnons",
+    "summary": "Innodem: Cavalero rank 1 Fallen, 5500 standing blueprint, MR14 to craft.",
+    "steps": [
+      "Complete Angels of the Zariman and reach the specified Holdfast rank.",
+      "Buy the blueprint from Cavalero for 5500 standing.",
+      "Craft with blueprint, 30,000 Credits and 5 Pinion, 10 Quill, 20 Thrax Plasm, 15 Entrati Lanthorn.",
+      "Equip it, complete the current evolution challenge, then return to Cavalero to select the unlocked perk."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ],
+    "method": "Standing vendor → Foundry → Incarnon evolution"
+  },
+  {
+    "names": [
+      "Phenmor",
+      "Phenmor Blueprint"
+    ],
+    "guideId": "zariman-native-incarnons",
+    "summary": "Phenmor: Cavalero rank 2 Watcher, 6000 standing blueprint, MR14 to craft.",
+    "steps": [
+      "Complete Angels of the Zariman and reach the specified Holdfast rank.",
+      "Buy the blueprint from Cavalero for 6000 standing.",
+      "Craft with blueprint, 30,000 Credits and 15 Pinion, 20 Quill, 15 Entrati Lanthorn, 6,000 Alloy Plate.",
+      "Equip it, complete the current evolution challenge, then return to Cavalero to select the unlocked perk."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ],
+    "method": "Standing vendor → Foundry → Incarnon evolution"
+  },
+  {
+    "names": [
+      "Felarx",
+      "Felarx Blueprint"
+    ],
+    "guideId": "zariman-native-incarnons",
+    "summary": "Felarx: Cavalero rank 3 Guardian, 8000 standing blueprint, MR14 to craft.",
+    "steps": [
+      "Complete Angels of the Zariman and reach the specified Holdfast rank.",
+      "Buy the blueprint from Cavalero for 8000 standing.",
+      "Craft with blueprint, 30,000 Credits and 10 Pinion, 15 Quill, 30 Voidgel Orb, 8,000 Alloy Plate.",
+      "Equip it, complete the current evolution challenge, then return to Cavalero to select the unlocked perk."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ],
+    "method": "Standing vendor → Foundry → Incarnon evolution"
+  },
+  {
+    "names": [
+      "Praedos",
+      "Praedos Blueprint"
+    ],
+    "guideId": "zariman-native-incarnons",
+    "summary": "Praedos: Cavalero rank 4 Seraph, 9000 standing blueprint, MR14 to craft.",
+    "steps": [
+      "Complete Angels of the Zariman and reach the specified Holdfast rank.",
+      "Buy the blueprint from Cavalero for 9000 standing.",
+      "Craft with blueprint, 30,000 Credits and 15 Pinion, 30 Quill, 100 Thrax Plasm, 8,000 Ferrite.",
+      "Equip it, complete the current evolution challenge, then return to Cavalero to select the unlocked perk."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ],
+    "method": "Standing vendor → Foundry → Incarnon evolution"
+  },
+  {
+    "names": [
+      "Gyre"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Base Gyre requires main and component blueprints from separate Quinn bounty tiers.",
+    "steps": [
+      "Unlock Chrysalith by completing Angels of the Zariman.",
+      "Neuroptics: tier 1 / level 50–55 final reward 13.04%. Chassis: tier 2 / level 60–65, 13.56%.",
+      "Systems: tier 3 / level 70–75, 11.90%. Main blueprint: tier 4 / level 90–95 or tier 5 / level 110–115, 12.99% each.",
+      "Complete mission AND extra condition, extract, and repeat the correct bounty for missing parts.",
+      "Craft and claim Chassis, Neuroptics and Systems, then assemble base Gyre. Gyre Prime relics are separate."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ],
+    "method": "Quinn bounty final rewards → component crafting → Warframe assembly"
+  },
+  {
+    "names": [
+      "Gyre Neuroptics",
+      "Gyre Neuroptics Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Gyre Neuroptics Blueprint: Quinn tier 1 / level 50–55, 13.04% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept Quinn tier 1 / level 50–55; verify the target in its reward list.",
+      "Complete the mission and extra condition, then extract for the 13.04% blueprint roll.",
+      "Craft components before final Warframe assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty completion"
+  },
+  {
+    "names": [
+      "Gyre Chassis",
+      "Gyre Chassis Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Gyre Chassis Blueprint: Quinn tier 2 / level 60–65, 13.56% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept Quinn tier 2 / level 60–65; verify the target in its reward list.",
+      "Complete the mission and extra condition, then extract for the 13.56% blueprint roll.",
+      "Craft components before final Warframe assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty completion"
+  },
+  {
+    "names": [
+      "Gyre Systems",
+      "Gyre Systems Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Gyre Systems Blueprint: Quinn tier 3 / level 70–75, 11.9% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept Quinn tier 3 / level 70–75; verify the target in its reward list.",
+      "Complete the mission and extra condition, then extract for the 11.9% blueprint roll.",
+      "Craft components before final Warframe assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty completion"
+  },
+  {
+    "names": [
+      "Gyre Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Gyre Blueprint: Quinn tier 4 / level 90–95 or tier 5 / level 110–115, 12.99% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept Quinn tier 4 / level 90–95 or tier 5 / level 110–115; verify the target in its reward list.",
+      "Complete the mission and extra condition, then extract for the 12.99% blueprint roll.",
+      "Craft components before final Warframe assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty completion"
+  },
+  {
+    "names": [
+      "Alternox",
+      "Alternox Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Tier 3 / level 70–75 Quinn bounty final reward, 7.94%; MR8.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept the tier 3 bounty, finish its mission and extra condition, and extract for the 7.94% blueprint roll.",
+      "Craft with 600 Thrax Plasm, 16 Entrati Lanthorn, 4,000 Alloy Plate, 2 Argon Crystal, blueprint and Foundry Credits."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ],
+    "method": "Quinn tier 3 bounty → Foundry"
+  },
+  {
+    "names": [
+      "Aeolak"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Tier 5 bounty main blueprint; Barrel from Cascade; Receiver and Stock from Flood. Components roll on A/B/C.",
+    "steps": [
+      "Main blueprint: tier 5 / level 110–115 Quinn bounty final reward, 12.99%.",
+      "Barrel blueprint: Tuvul Commons (Cascade). Receiver and Stock blueprints: Everview Arc (Flood). Each is A 4.23% / B 4.60% / C 8.33%.",
+      "Craft all three components; reserve 20 Quills plus the resources detailed in the guide.",
+      "At MR10 assemble built Barrel/Receiver/Stock with 50 Thrax Plasm, 15,000 Credits and the main blueprint."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Aeolak",
+        "url": "https://wiki.warframe.com/w/Aeolak"
+      }
+    ],
+    "method": "Bounty main blueprint + mission components → Foundry"
+  },
+  {
+    "names": [
+      "Hespar"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Tier 4 bounty main blueprint; Blade from Armageddon; Handle from Cascade. Components roll on A/B/C.",
+    "steps": [
+      "Main blueprint: tier 4 / level 90–95 Quinn bounty final reward, 12.99%.",
+      "Blade blueprint: Oro Works (Armageddon). Handle blueprint: Tuvul Commons (Cascade). Each is A 4.23% / B 4.60% / C 8.33%.",
+      "Craft Blade and Handle; reserve 20 Quills plus the resources detailed in the guide.",
+      "At MR12 assemble built Blade/Handle with 50 Thrax Plasm, 15,000 Credits and the main blueprint."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Hespar",
+        "url": "https://wiki.warframe.com/w/Hespar"
+      }
+    ],
+    "method": "Bounty main blueprint + mission components → Foundry"
+  },
+  {
+    "names": [
+      "Aeolak Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Aeolak main blueprint: Quinn tier 5 / level 110–115, 12.99% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept tier 5 / level 110–115, complete both objectives and extract.",
+      "Farm and craft the weapon components separately before using this main blueprint."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty final reward"
+  },
+  {
+    "names": [
+      "Hespar Blueprint"
+    ],
+    "guideId": "zariman-bounties",
+    "summary": "Hespar main blueprint: Quinn tier 4 / level 90–95, 12.99% final bounty reward.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Accept tier 4 / level 90–95, complete both objectives and extract.",
+      "Farm and craft the weapon components separately before using this main blueprint."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ],
+    "method": "Quinn bounty final reward"
+  },
+  {
+    "names": [
+      "Aeolak Barrel",
+      "Aeolak Barrel Blueprint"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Aeolak Barrel Blueprint: Tuvul Commons, Zariman (Void Cascade), A 4.23% / B 4.60% / C 8.33%.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete reward intervals at Tuvul Commons (Void Cascade); order repeats AABC.",
+      "Update 44 added this component to A/B; old C-only instructions are outdated.",
+      "Craft Aeolak Barrel using its component blueprint and the guide recipe, then save it for final weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Aeolak",
+        "url": "https://wiki.warframe.com/w/Aeolak"
+      }
+    ],
+    "method": "Endless mission reward → component crafting"
+  },
+  {
+    "names": [
+      "Aeolak Receiver",
+      "Aeolak Receiver Blueprint"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Aeolak Receiver Blueprint: Everview Arc, Zariman (Void Flood), A 4.23% / B 4.60% / C 8.33%.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete reward intervals at Everview Arc (Void Flood); order repeats AABC.",
+      "Update 44 added this component to A/B; old C-only instructions are outdated.",
+      "Craft Aeolak Receiver using its component blueprint and the guide recipe, then save it for final weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Aeolak",
+        "url": "https://wiki.warframe.com/w/Aeolak"
+      }
+    ],
+    "method": "Endless mission reward → component crafting"
+  },
+  {
+    "names": [
+      "Aeolak Stock",
+      "Aeolak Stock Blueprint"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Aeolak Stock Blueprint: Everview Arc, Zariman (Void Flood), A 4.23% / B 4.60% / C 8.33%.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete reward intervals at Everview Arc (Void Flood); order repeats AABC.",
+      "Update 44 added this component to A/B; old C-only instructions are outdated.",
+      "Craft Aeolak Stock using its component blueprint and the guide recipe, then save it for final weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Aeolak",
+        "url": "https://wiki.warframe.com/w/Aeolak"
+      }
+    ],
+    "method": "Endless mission reward → component crafting"
+  },
+  {
+    "names": [
+      "Hespar Handle",
+      "Hespar Handle Blueprint"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Hespar Handle Blueprint: Tuvul Commons, Zariman (Void Cascade), A 4.23% / B 4.60% / C 8.33%.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete reward intervals at Tuvul Commons (Void Cascade); order repeats AABC.",
+      "Update 44 added this component to A/B; old C-only instructions are outdated.",
+      "Craft Hespar Handle using its component blueprint and the guide recipe, then save it for final weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Hespar",
+        "url": "https://wiki.warframe.com/w/Hespar"
+      }
+    ],
+    "method": "Endless mission reward → component crafting"
+  },
+  {
+    "names": [
+      "Hespar Blade",
+      "Hespar Blade Blueprint"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Hespar Blade Blueprint: Oro Works, Zariman (Void Armageddon), A 4.23% / B 4.60% / C 8.33%.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete reward intervals at Oro Works (Void Armageddon); order repeats AABC.",
+      "Update 44 added this component to A/B; old C-only instructions are outdated.",
+      "Craft Hespar Blade using its component blueprint and the guide recipe, then save it for final weapon assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Hespar",
+        "url": "https://wiki.warframe.com/w/Hespar"
+      }
+    ],
+    "method": "Endless mission reward → component crafting"
+  },
+  {
+    "names": [
+      "Voidplume Down"
+    ],
+    "guideId": "zariman-standing",
+    "summary": "Voidplume Down: 500 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Search Zariman exploration pickups. Five mixed slots can be Down or Vane. Reserve five Down for Fallen rank.",
+      "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
+      "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "method": "Zariman plume acquisition → Yonta standing exchange"
+  },
+  {
+    "names": [
+      "Voidplume Vane"
+    ],
+    "guideId": "zariman-standing",
+    "summary": "Voidplume Vane: 1000 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Search the eight exploration pickups; two Vanes are guaranteed, with more possible in the five mixed slots. Reserve ten for Watcher.",
+      "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
+      "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "method": "Zariman plume acquisition → Yonta standing exchange"
+  },
+  {
+    "names": [
+      "Voidplume Crest"
+    ],
+    "guideId": "zariman-standing",
+    "summary": "Voidplume Crest: 2000 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Search the eight exploration pickups; one Crest is guaranteed. Reserve ten for Guardian. A dormant Angel gives a Pinion instead.",
+      "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
+      "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "method": "Zariman plume acquisition → Yonta standing exchange"
+  },
+  {
+    "names": [
+      "Voidplume Quill"
+    ],
+    "guideId": "zariman-standing",
+    "summary": "Voidplume Quill: 2500 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete Quinn bounties (normal tiers award 1–5 Quills), deliver an Accolade to Melica, or kill Ravenous Angels in Armageddon.",
+      "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
+      "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "method": "Zariman plume acquisition → Yonta standing exchange"
+  },
+  {
+    "names": [
+      "Voidplume Pinion"
+    ],
+    "guideId": "zariman-standing",
+    "summary": "Voidplume Pinion: 5000 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Awaken and defeat a dormant Void Angel and collect its Pinion. Armageddon Ravenous Angels give Quills. Reserve five Pinions for Angel rank plus weapon recipe costs.",
+      "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
+      "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplumes",
+        "url": "https://wiki.warframe.com/w/Voidplumes"
+      },
+      {
+        "label": "Warframe Wiki · The Holdfasts",
+        "url": "https://wiki.warframe.com/w/The_Holdfasts"
+      }
+    ],
+    "method": "Zariman plume acquisition → Yonta standing exchange"
+  },
+  {
+    "names": [
+      "Zarium Accolade"
+    ],
+    "guideId": "zariman-exploration",
+    "summary": "Carry this mission key to a Cephalon Melica cache for a Voidplume Quill.",
+    "steps": [
+      "Search and listen near a Melica cache in a Zariman mission.",
+      "Pick up the Accolade, carry it to the console and interact to deposit.",
+      "Take the Quill, finish the mission and extract. This also completes the matching Melica bounty condition."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Voidplume Quill",
+        "url": "https://wiki.warframe.com/w/Voidplume_Quill"
+      }
+    ],
+    "method": "Exploration key → Melica cache"
+  },
+  {
+    "names": [
+      "Entrati Lanthorn"
+    ],
+    "guideId": "zariman-exploration",
+    "summary": "Rare Zariman regional resource; alternate later sources include Netracells and eligible Rogue Necramechs.",
+    "steps": [
+      "Run Halako Perimeter, finish the kill objective, break containers and open lockers using Loot Radar, then extract.",
+      "A run can yield none; reserve Lanthorns for rank sacrifices and recipes.",
+      "After Sanctum Anatomica unlock, consider Netracell guaranteed Lanthorn drops and eligible Rogue Voidrig/Bonewidow encounters."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Entrati Lanthorn",
+        "url": "https://wiki.warframe.com/w/Entrati_Lanthorn"
+      },
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ],
+    "method": "Regional resource search; alternate laboratory activity/enemy sources"
+  },
+  {
+    "names": [
+      "Voidgel Orb"
+    ],
+    "guideId": "zariman-exploration",
+    "summary": "Zariman regional resource; gather it while searching containers and regional loot.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Break containers and collect drops in Halako or another Zariman mission; finish the objective and extract.",
+      "Reserve Voidgel for Holdfast sacrifices and recipes before optional Yonta exchanges."
+    ],
+    "sources": [
+      {
+        "label": "WFCD · Warframe Items recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki · Voidgel Orb",
+        "url": "https://wiki.warframe.com/w/Voidgel_Orb"
+      }
+    ],
+    "method": "Zariman regional resource"
+  },
+  {
+    "names": [
+      "Thrax Plasm"
+    ],
+    "guideId": "zariman-exploration",
+    "summary": "Kill Zariman Thrax, including spectral forms; Cascade offers repeated encounters.",
+    "steps": [
+      "Bring a usable Amp after unlocking Zariman.",
+      "Run Tuvul Commons (Cascade) or The Greenway (Mobile Defense). Kill the physical form with Warframe weapons and spectral form with Operator Void damage.",
+      "Collect resource drops and extract. Resource Boosters affect qualifying pickups.",
+      "Lua Thrax Plasm is different and cannot substitute for ordinary Thrax Plasm."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Thrax Plasm",
+        "url": "https://wiki.warframe.com/w/Thrax_Plasm"
+      }
+    ],
+    "method": "Zariman Thrax enemy resource"
+  },
+  {
+    "names": [
+      "Molt Vigor"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Molt Vigor: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Molt Vigor",
+        "url": "https://wiki.warframe.com/w/Molt_Vigor"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Eternal Eradicate"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Eternal Eradicate: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Eternal Eradicate",
+        "url": "https://wiki.warframe.com/w/Eternal_Eradicate"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Cascadia Accuracy"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Cascadia Accuracy: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Cascadia Accuracy",
+        "url": "https://wiki.warframe.com/w/Cascadia_Accuracy"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Fractalized Reset"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Fractalized Reset: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Fractalized Reset",
+        "url": "https://wiki.warframe.com/w/Fractalized_Reset"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Emergence Savior"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Emergence Savior: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Emergence Savior",
+        "url": "https://wiki.warframe.com/w/Emergence_Savior"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Eternal Onslaught"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Eternal Onslaught: Cavalero rank 2 Watcher, 5500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 2 (Watcher); buy exact missing copies from Cavalero at 5500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Eternal Onslaught",
+        "url": "https://wiki.warframe.com/w/Eternal_Onslaught"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Cascadia Flare"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Cascadia Flare: Cavalero rank 2 Watcher, 5500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 2 (Watcher); buy exact missing copies from Cavalero at 5500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Cascadia Flare",
+        "url": "https://wiki.warframe.com/w/Cascadia_Flare"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Molt Efficiency"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Molt Efficiency: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Molt Efficiency",
+        "url": "https://wiki.warframe.com/w/Molt_Efficiency"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Cascadia Empowered"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Cascadia Empowered: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Cascadia Empowered",
+        "url": "https://wiki.warframe.com/w/Cascadia_Empowered"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Emergence Renewed"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Emergence Renewed: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Emergence Renewed",
+        "url": "https://wiki.warframe.com/w/Emergence_Renewed"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Molt Reconstruct"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Molt Reconstruct: Cavalero rank 4 Seraph, 8500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 4 (Seraph); buy exact missing copies from Cavalero at 8500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Molt Reconstruct",
+        "url": "https://wiki.warframe.com/w/Molt_Reconstruct"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Eternal Logistics"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Eternal Logistics: Cavalero rank 4 Seraph, 8500 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 4 (Seraph); buy exact missing copies from Cavalero at 8500 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Eternal Logistics",
+        "url": "https://wiki.warframe.com/w/Eternal_Logistics"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Molt Augmented"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Molt Augmented: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Molt Augmented",
+        "url": "https://wiki.warframe.com/w/Molt_Augmented"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Cascadia Overcharge"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Cascadia Overcharge: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Cascadia Overcharge",
+        "url": "https://wiki.warframe.com/w/Cascadia_Overcharge"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Emergence Dissipate"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Emergence Dissipate: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
+    "steps": [
+      "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
+      "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Emergence Dissipate",
+        "url": "https://wiki.warframe.com/w/Emergence_Dissipate"
+      }
+    ],
+    "method": "Standing vendor or Zariman enemy arcane drop"
+  },
+  {
+    "names": [
+      "Amp Arcane Adapter"
+    ],
+    "guideId": "zariman-arcanes",
+    "summary": "Cavalero at Angel / rank 5, 20,000 standing; opens an eligible Amp’s second arcane slot.",
+    "steps": [
+      "Complete Angels of the Zariman and reach Angel with the Holdfasts.",
+      "Buy the adapter from Cavalero for 20,000 standing.",
+      "Apply it in the Amp arcane interface, then equip a compatible second arcane. The adapter does not provide the arcane."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · Module:Vendors/data",
+        "url": "https://wiki.warframe.com/w/Module:Vendors/data"
+      },
+      {
+        "label": "Warframe Wiki · Amp Arcane Adapter",
+        "url": "https://wiki.warframe.com/w/Amp_Arcane_Adapter"
+      }
+    ],
+    "method": "Standing vendor → Amp upgrade"
+  },
+  {
+    "names": [
+      "Narin"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Zariman mission blueprints, or 790 Entropic Kuva for a full blueprint set from Melica.",
+    "steps": [
+      "Main blueprint: Halako Perimeter or The Greenway completion, 8.89% in current bundled official tables.",
+      "Neuroptics: Tuvul Commons; Chassis: Everview Arc; Systems: Oro Works. Components each use A 4.23% / B 4.60% / C 8.33%.",
+      "After Angels of the Zariman and Whispers in the Walls, buy missing blueprints from Melica: main 400 Entropic Kuva; each component 130.",
+      "Farm Entropic Eximus in Zariman for the currency. Build components, then assemble Narin."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      }
+    ],
+    "method": "Zariman mission rewards or Entropic Kuva vendor → Foundry"
+  },
+  {
+    "names": [
+      "Narin Neuroptics",
+      "Narin Neuroptics Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Narin Neuroptics Blueprint: Tuvul Commons, A 4.23% / B 4.60% / C 8.33%, or Melica for 130 Entropic Kuva.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Finish reward intervals at Tuvul Commons; the sequence repeats AABC.",
+      "Alternatively unlock Classroom Supplies after Angels of the Zariman and Whispers in the Walls, then buy for 130 Entropic Kuva.",
+      "Craft the component before final Narin assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      }
+    ],
+    "method": "Endless mission reward or Melica purchase → component crafting"
+  },
+  {
+    "names": [
+      "Narin Chassis",
+      "Narin Chassis Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Narin Chassis Blueprint: Everview Arc, A 4.23% / B 4.60% / C 8.33%, or Melica for 130 Entropic Kuva.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Finish reward intervals at Everview Arc; the sequence repeats AABC.",
+      "Alternatively unlock Classroom Supplies after Angels of the Zariman and Whispers in the Walls, then buy for 130 Entropic Kuva.",
+      "Craft the component before final Narin assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      }
+    ],
+    "method": "Endless mission reward or Melica purchase → component crafting"
+  },
+  {
+    "names": [
+      "Narin Systems",
+      "Narin Systems Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Narin Systems Blueprint: Oro Works, A 4.23% / B 4.60% / C 8.33%, or Melica for 130 Entropic Kuva.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Finish reward intervals at Oro Works; the sequence repeats AABC.",
+      "Alternatively unlock Classroom Supplies after Angels of the Zariman and Whispers in the Walls, then buy for 130 Entropic Kuva.",
+      "Craft the component before final Narin assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      }
+    ],
+    "method": "Endless mission reward or Melica purchase → component crafting"
+  },
+  {
+    "names": [
+      "Narin Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Halako/Greenway completion at 8.89%, or Melica for 400 Entropic Kuva.",
+    "steps": [
+      "Complete Angels of the Zariman.",
+      "Complete Halako Perimeter or The Greenway and extract for the 8.89% blueprint roll. Launch-era 4.65% guides predate the weighting change.",
+      "Alternatively unlock Classroom Supplies after Angels and Whispers in the Walls, then buy for 400 Entropic Kuva.",
+      "Use all three built components for the main Warframe assembly."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Narin",
+        "url": "https://wiki.warframe.com/w/Narin"
+      }
+    ],
+    "method": "Mission completion or Entropic Kuva vendor"
+  },
+  {
+    "names": [
+      "Entropic Kuva"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Entropic Eximus in Zariman missions drop this blue currency for Melica Classroom Supplies.",
+    "steps": [
+      "Run Zariman missions and target Entropic Eximus.",
+      "Enter their protective bubble to deal damage effectively while avoiding collapsing orbs.",
+      "Collect Entropic Kuva, extract and exchange with Melica at Yuvan Peak or Chrysalith after the shop prerequisites.",
+      "Regular Kuva and Thrax Plasm cannot replace this currency."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Eximus resource → Melica currency"
+  },
+  {
+    "names": [
+      "Nunchasa",
+      "Nunchasa Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Melica: 200 Entropic Kuva main blueprint plus four 50-cost component blueprints; 400 total.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Entropic Eximus in Zariman missions.",
+      "Buy main blueprint (200), Upper Limb (50), Lower Limb (50), Grip (50) and String (50) blueprints.",
+      "Craft all four parts, then assemble the MR14 bow with its Foundry recipe."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting → assembly"
+  },
+  {
+    "names": [
+      "Aksondol",
+      "Aksondol Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Melica: 380 Entropic Kuva for required blueprints, including two Barrels and two Receivers.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls, then farm Entropic Eximus.",
+      "Buy main blueprint (200), two Barrel blueprints (30 each), two Receiver blueprints (30 each) and Link blueprint (60).",
+      "Craft two Barrels, two Receivers and one Link.",
+      "Assemble the MR14 dual pistols with the main blueprint and displayed Foundry resources."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting → assembly"
+  },
+  {
+    "names": [
+      "Nunchasa Upper Limb",
+      "Nunchasa Upper Limb Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Nunchasa Upper Limb Blueprint costs 50 Entropic Kuva at Melica Classroom Supplies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy Nunchasa Upper Limb Blueprint for 50 from Melica in Chrysalith or Yuvan Peak, then craft the part."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Nunchasa Lower Limb",
+      "Nunchasa Lower Limb Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Nunchasa Lower Limb Blueprint costs 50 Entropic Kuva at Melica Classroom Supplies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy Nunchasa Lower Limb Blueprint for 50 from Melica in Chrysalith or Yuvan Peak, then craft the part."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Nunchasa Grip",
+      "Nunchasa Grip Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Nunchasa Grip Blueprint costs 50 Entropic Kuva at Melica Classroom Supplies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy Nunchasa Grip Blueprint for 50 from Melica in Chrysalith or Yuvan Peak, then craft the part."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Nunchasa String",
+      "Nunchasa String Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Nunchasa String Blueprint costs 50 Entropic Kuva at Melica Classroom Supplies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy Nunchasa String Blueprint for 50 from Melica in Chrysalith or Yuvan Peak, then craft the part."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Aksondol Barrel",
+      "Aksondol Barrel Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Aksondol Barrel Blueprint costs 30 Entropic Kuva; final Aksondol needs 2 built copies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy 2 required Aksondol Barrel blueprints at 30 each, then craft the required parts."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Aksondol Receiver",
+      "Aksondol Receiver Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Aksondol Receiver Blueprint costs 30 Entropic Kuva; final Aksondol needs 2 built copies.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy 2 required Aksondol Receiver blueprints at 30 each, then craft the required parts."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Aksondol Link",
+      "Aksondol Link Blueprint"
+    ],
+    "guideId": "zariman-narin",
+    "summary": "Aksondol Link Blueprint costs 60 Entropic Kuva; final Aksondol needs 1 built copy.",
+    "steps": [
+      "Complete Angels of the Zariman and Whispers in the Walls.",
+      "Farm Entropic Kuva from Zariman Entropic Eximus.",
+      "Buy 1 required Aksondol Link blueprint at 60 each, then craft the required part."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Entropic Kuva (Resource)",
+        "url": "https://wiki.warframe.com/w/Entropic_Kuva_(Resource)"
+      }
+    ],
+    "method": "Entropic Kuva vendor → component crafting"
+  },
+  {
+    "names": [
+      "Galeforce Dawn"
+    ],
+    "guideId": "zariman-equipment",
+    "summary": "Heavy Scythe stance: current Zariman rewards include Oro Works A/B/C and Halako/Greenway completion.",
+    "steps": [
+      "Oro Works: A 4.23% / B 4.60% / C 8.33%.",
+      "Halako Perimeter or The Greenway: 4.44% mission-completion chance in bundled official tables.",
+      "Equip on a compatible Heavy Scythe such as Hespar; obtaining the weapon blueprint does not provide the stance."
+    ],
+    "sources": [
+      {
+        "label": "Digital Extremes · official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Digital Extremes · Update 44",
+        "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      }
+    ],
+    "method": "Zariman mission reward"
+  }
+]
