@@ -1,5 +1,6 @@
+import { activeWorldEntries, renderStarChart } from './world-chart.mjs?v=4';
 import { normalize, timeLeft } from './core.mjs?v=3';
-import { artHeading, escape, link, localRead, localWrite, readData, table } from './view.mjs?v=3';
+import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs?v=3';
 
 const worldSource = 'https://api.warframestat.us/pc';
 const marketSource = 'https://warframe.market/items/';
@@ -22,7 +23,7 @@ function timed(timestamp) {
 }
 
 function splitActive(rows) {
-  return (Array.isArray(rows) ? rows : []).filter(item => !item.completed && (!item.expiry || Date.parse(item.expiry) > Date.now()));
+  return activeWorldEntries(rows);
 }
 
 function panel(title, content) {
@@ -34,7 +35,7 @@ function list(rows, empty) {
 }
 
 export async function renderWorld(root, current) {
-  root.innerHTML = artHeading('live', 'World state', 'See what’s active in Warframe now, from Void Fissures and alerts to the next world cycle.') +
+  root.innerHTML = pageHeading('World & Star Chart', 'Navigate the Origin System. Find active fissures, invasions, alerts and the next world cycle.') +
     `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
     <div data-world></div><p class="footnote">${link('https://docs.warframestat.us/', 'WarframeStat.us community API')}</p>`;
   const target = root.querySelector('[data-world]');
@@ -42,6 +43,7 @@ export async function renderWorld(root, current) {
   const button = root.querySelector('[data-refresh]');
   let data = localRead('wf-guide-world', null);
   let fissureMode = 'all';
+  const chartState = { region: 'all', kind: 'all' };
 
   const paint = () => {
     if (!data) return;
@@ -53,18 +55,19 @@ export async function renderWorld(root, current) {
     const traderText = trader?.active && Date.parse(trader.expiry) > Date.now()
       ? `<p>${escape(trader.location)} · Leaves in ${timed(trader.expiry)}</p>${list((trader.inventory ?? []).map(i => escape(`${i.item} · ${i.ducats} Ducats · ${i.credits.toLocaleString()} Credits`)), 'No inventory in this response.')}`
       : trader?.activation && Date.parse(trader.activation) > Date.now() ? `<p>Arrives at ${escape(trader.location)} in ${timed(trader.activation)}.</p>` : '<p class="muted">Next visit is unavailable in this response.</p>';
-    const sortie = data.sortie;
-    const archon = data.archonHunt;
-    target.innerHTML = `<div class="live-grid">${panel('World cycles', list(cycles.filter(([,v]) => v).map(([label, v]) => `<strong>${label}</strong> · ${escape(v.state ?? (v.isCorpus ? 'Corpus' : 'Grineer'))} · ${timed(v.expiry)}`), 'No cycles available.'))}
+    const sortie = splitActive([data.sortie].filter(Boolean))[0];
+    const archon = splitActive([data.archonHunt].filter(Boolean))[0];
+    target.innerHTML = `<div data-star-chart></div><h2 class="world-feed-heading">System overview</h2><div class="live-grid">${panel('World cycles', list(cycles.filter(([,v]) => v).map(([label, v]) => `<strong>${label}</strong> · ${escape(Date.parse(v.expiry) <= Date.now() ? 'Refresh pending' : v.state ?? (v.isCorpus ? 'Corpus' : 'Grineer'))} · ${timed(v.expiry)}`), 'No cycles available.'))}
       ${panel('Alerts', list(alerts.map(a => `<strong>${escape(a.mission?.description || a.mission?.node || 'Alert')}</strong> · ${escape(a.mission?.node)} · ${escape(reward(a.mission?.reward))} · ${timed(a.expiry)}`), 'No active alerts in this response.'))}
       ${panel('Void Trader', traderText)}
-      ${panel('The Steel Path', data.steelPath?.currentReward ? `<p>${escape(data.steelPath.currentReward.name)} · ${escape(data.steelPath.currentReward.cost)} Steel Essence · ${timed(data.steelPath.expiry)}</p>` : '<p class="muted">Rotation unavailable.</p>')}
+      ${panel('The Steel Path', data.steelPath?.currentReward && Date.parse(data.steelPath.expiry) > Date.now() ? `<p>${escape(data.steelPath.currentReward.name)} · ${escape(data.steelPath.currentReward.cost)} Steel Essence · ${timed(data.steelPath.expiry)}</p>` : '<p class="muted">Rotation unavailable.</p>')}
       ${panel('Sortie', sortie ? `<p>Reset in ${timed(sortie.expiry)}</p>${list((sortie.variants ?? []).map(m => `<strong>${escape(m.node)}</strong> · ${escape(m.missionType)} · ${escape(m.modifier)}`), 'No missions listed.')}` : '<p class="muted">Sortie unavailable.</p>')}
       ${panel('Archon Hunt', archon ? `<p>Reset in ${timed(archon.expiry)}</p>${list((archon.missions ?? []).map(m => `<strong>${escape(m.node)}</strong> · ${escape(m.type)}`), 'No missions listed.')}` : '<p class="muted">Archon Hunt unavailable.</p>')}
     </div>
     ${panel('Void fissures', `<div class="toolbar"><label for="fissure-mode">Show</label><select id="fissure-mode"><option value="all">All fissures</option><option value="normal">Normal</option><option value="hard">Steel Path</option><option value="storm">Void Storm</option></select></div>${fissures.length ? table(['Tier', 'Mission', 'Mode', 'Time left'], fissures.map(f => [escape(f.tier), escape(`${f.node} · ${f.missionType}`), f.isHard ? 'Steel Path' : f.isStorm ? 'Void Storm' : 'Normal', timed(f.expiry)])) : '<p class="muted">No active fissures match.</p>'}`)}
     ${panel('Invasions', list(invasions.map(i => `<strong>${escape(i.node)}</strong> · ${escape(i.desc)} · ${escape([reward(i.attacker?.reward), reward(i.defender?.reward)].filter(Boolean).join(' / '))}`), 'No active invasions.'))}
     ${panel('Nightwave', list(splitActive(data.nightwave?.activeChallenges).map(a => `<strong>${escape(a.title)}</strong> · ${escape(a.desc)} · ${escape(a.reputation)} Standing`), 'No active challenges in this response.'))}`;
+    renderStarChart(target.querySelector('[data-star-chart]'), data, chartState);
     const selector = target.querySelector('#fissure-mode');
     selector.value = fissureMode;
     selector.addEventListener('change', () => { fissureMode = selector.value; paint(); target.querySelector('#fissure-mode')?.focus(); });
@@ -75,14 +78,15 @@ export async function renderWorld(root, current) {
     status.textContent = 'Contacting WarframeStat.us…';
     try {
       const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
-      const response = await fetch(local ? './api/world' : worldSource, { signal: AbortSignal.timeout(11500) });
+      const response = await fetch(local ? './api/world' : worldSource, { cache: 'no-store', signal: AbortSignal.timeout(11500) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const result = await response.json();
-      if (!result.timestamp) throw new Error('Missing response timestamp');
+      if (!Number.isFinite(Date.parse(result.timestamp))) throw new Error('Missing response timestamp');
       if (!current()) return;
       data = result;
       localWrite('wf-guide-world', data);
-      status.textContent = 'World-state timestamp ' + date(data.timestamp);
+      const age = Date.now() - Date.parse(data.timestamp);
+      status.textContent = (age > 600000 ? 'Provider is delayed · ' : 'Connected · ') + 'PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
       paint();
     } catch (error) {
       if (!current()) return;
@@ -95,6 +99,7 @@ export async function renderWorld(root, current) {
     } finally { if (current()) button.disabled = false; }
   };
   button.addEventListener('click', refresh);
+  if (data) status.textContent = 'Saved world state ' + date(data.timestamp) + ' · Checking for updates…';
   paint();
   await refresh();
   if (!current()) return;
@@ -105,7 +110,15 @@ export async function renderWorld(root, current) {
   const refreshClock = setInterval(() => {
     if (!current()) { clearInterval(refreshClock); return; }
     if (!document.hidden && !button.disabled) refresh();
-  }, 120000);
+  }, 60000);
+}
+
+export function marketSampleFreshness(timestamp, now = Date.now()) {
+  const sampledAt = Date.parse(timestamp);
+  if (!Number.isFinite(sampledAt)) return { stale: true, label: 'Sample time unknown' };
+  const hours = Math.max(0, (now - sampledAt) / 3600000);
+  const age = hours < 1 ? 'less than an hour old' : hours < 48 ? Math.floor(hours) + ' hours old' : Math.floor(hours / 24) + ' days old';
+  return { stale: hours > 1, label: (hours > 1 ? 'Stale sample · ' : 'Sample · ') + age };
 }
 
 function price(value) {
@@ -117,13 +130,13 @@ function observations(item) {
   const valid = (item.history ?? []).filter(point => Number.isFinite(point.ask)).slice(-24);
   const top = Math.max(...valid.map(point => point.ask), 1);
   const bars = valid.map(point => `<span style="--bar-height:${Math.max(2, Math.round(point.ask / top * 110))}px" title="${escape(date(point.at) + ' · ' + price(point.ask))}"></span>`).join('');
-  return `<p>Sampled ${escape(date(item.sampledAt))}. ${source}</p>
+  return `<p><strong>${escape(marketSampleFreshness(item.sampledAt).label)}</strong> · ${escape(date(item.sampledAt))}. ${source}</p>
     ${valid.length > 1 ? `<h4>Lowest observed asks over time</h4><div class="market-bars" aria-hidden="true">${bars}</div>` : ''}
     ${table(['Observed', 'Lowest asking', 'Highest bid'], (item.history ?? []).slice(-7).reverse().map(point => [escape(date(point.at)), price(point.ask), price(point.bid)]))}`;
 }
 
 export async function renderMarket(root, query, current) {
-  const heading = artHeading('vault', 'Platinum prices', 'Look up a Prime set to compare sampled PC crossplay asks and bids.');
+  const heading = artHeading('vault', 'Platinum prices', 'Compare sampled PC crossplay asks and bids, then open current listings before trading.');
   root.innerHTML = heading + '<p class="loading" role="status">Loading price snapshots…</p>';
   let data;
   try { data = await readData('market'); } catch {
@@ -133,17 +146,37 @@ export async function renderMarket(root, query, current) {
   if (!current()) return;
   let watch = localRead('wf-guide-price-watch', {});
   root.innerHTML = heading + `
-    <p class="muted">Prices are asking and bidding samples, not completed trades. Snapshot updated ${escape(date(data.updatedAt))}.</p>
-    <div class="toolbar"><input type="search" id="market-search" aria-label="Filter Platinum prices" placeholder="Find a Prime set">
+    <p class="muted">Prices are scheduled asking and bidding samples, not a live quote or completed trades. Each item shows its own sample time.</p>
+    <div class="toolbar"><button type="button" class="secondary-button" data-refresh-market>Check for newer snapshot</button><input type="search" id="market-search" aria-label="Filter Platinum prices" placeholder="Find a Prime set">
     <label class="quest-check"><input type="checkbox" data-watch-only> Watchlist only</label>
     <select aria-label="Sort prices" id="market-sort"><option value="name">Name</option><option value="lowest">Lowest ask</option><option value="highest">Highest ask</option></select></div>
-    <p class="count" role="status"></p><div class="card-list"></div>
+    <p role="status" data-market-freshness></p><p class="count" role="status"></p><div class="card-list"></div>
     <p class="footnote">Provider ${link('https://warframe.market/', 'Warframe.market')}. This guide adds farm and acquisition context. Most recent listings may differ from the sampled prices.</p>`;
   const search = root.querySelector('#market-search');
   const sort = root.querySelector('#market-sort');
   const watchOnly = root.querySelector('[data-watch-only]');
   const rows = root.querySelector('.card-list');
   const count = root.querySelector('.count');
+  const freshness = root.querySelector('[data-market-freshness]');
+  const snapshotAge = () => {
+    const stale = data.items.filter(item => marketSampleFreshness(item.sampledAt).stale).length;
+    freshness.textContent = 'Published snapshot: ' + date(data.updatedAt) + '. ' + (stale ? stale + ' of ' + data.items.length + ' samples are stale or have unknown age. ' : '') + 'Published samples are checked on a 30-minute schedule; provider outages can delay updates. Live listings open on Warframe.market.';
+  };
+  snapshotAge();
+  const refreshButton = root.querySelector('[data-refresh-market]');
+  refreshButton.addEventListener('click', async () => {
+    refreshButton.disabled = true;
+    freshness.textContent = 'Checking the published snapshot…';
+    try {
+      const response = await fetch('./data/market.json', { cache: 'no-store', signal: AbortSignal.timeout(12000) });
+      if (!response.ok) throw new Error('Snapshot request failed');
+      const fresh = await response.json();
+      if (!Array.isArray(fresh.items) || !fresh.updatedAt) throw new Error('Invalid snapshot');
+      if (!current()) return;
+      data = fresh; snapshotAge(); paint();
+    } catch { if (current()) freshness.textContent = 'Could not refresh. Showing the previously loaded snapshot from ' + date(data.updatedAt) + '.'; }
+    finally { if (current()) refreshButton.disabled = false; }
+  });
   search.value = query;
   function paint() {
     const terms = normalize(search.value).split(' ').filter(Boolean);
@@ -156,7 +189,7 @@ export async function renderMarket(root, query, current) {
     rows.replaceChildren(...items.map(item => {
       const detail = document.createElement('details');
       detail.className = 'entry-card';
-      detail.innerHTML = `<summary><span class="entry-meta"><strong>${escape(item.name)}</strong><small>Ask ${price(item.ask)} · Bid ${price(item.bid)}</small></span></summary>
+      detail.innerHTML = `<summary><span class="entry-meta"><strong>${escape(item.name)}</strong><small>Ask ${price(item.ask)} · Bid ${price(item.bid)} · ${escape(marketSampleFreshness(item.sampledAt).label)} · ${escape(date(item.sampledAt))}</small></span></summary>
         <div class="entry-body"><div class="buttons"><button class="secondary-button" type="button" aria-pressed="${Boolean(watch[item.slug])}">${watch[item.slug] ? 'Remove from watchlist' : 'Add to watchlist'}</button>
         <a class="secondary-button" href="#search/${encodeURIComponent(item.name.replace(/ set$/i, ''))}">Find this gear and its farms</a></div>
         ${observations(item)}</div>`;
@@ -179,4 +212,8 @@ export async function renderMarket(root, query, current) {
   sort.addEventListener('change', paint);
   watchOnly.addEventListener('change', paint);
   paint();
+  const marketClock = setInterval(() => {
+    if (!current()) { clearInterval(marketClock); return; }
+    if (!document.hidden && !refreshButton.disabled) refreshButton.click();
+  }, 300000);
 }

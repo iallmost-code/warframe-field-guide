@@ -106,10 +106,24 @@ export function canEquipMod(item, mod, slot = 'regular') {
   return !!modClass && (families[category] || [itemType]).includes(modClass);
 }
 
+// Variants of these mods occupy the same in-game mod family.
+const exclusiveFamilies = new Map([
+  ['galvanized chamber','split chamber'], ['galvanized hell',"hell's chamber"],
+  ['galvanized diffusion','barrel diffusion'], ['galvanized scope','argon scope'],
+  ['galvanized crosshairs','hydraulic crosshairs'], ['galvanized aptitude','rifle aptitude'],
+  ['galvanized savvy','shotgun savvy'], ['galvanized shot','sure shot'],
+  ['sacrificial pressure','pressure point'], ['sacrificial steel','true steel'],
+  ['umbral fiber','steel fiber'], ['precision intensify','intensify'],
+]);
+function modFamily(mod) {
+  const name = normalized(mod?.name);
+  return exclusiveFamilies.get(name) || name.replace(/^(primed|amalgam|archon|umbral) /, '');
+}
+
 function slotKinds(item) {
   const specials = isFrame(item) ? (Array.isArray(item.aura) || item.name === 'Jade' ? ['aura','aura'] : ['aura']) :
     normalized(item.category) === 'melee' ? ['stance'] : [];
-  return [...Array(8).fill('regular'), ...specials];
+  return [...Array(normalized(item.type) === 'necramech' ? 12 : 8).fill('regular'), ...specials];
 }
 
 function defaultPolarity(item, kind, index) {
@@ -128,8 +142,8 @@ function cleanBuild(raw, item, mods) {
   const slots = kinds.map((kind, index) => {
     const stored = raw.slots?.[index] || {};
     const candidate = mods.get(stored.modId);
-    const mod = candidate && !used.has(candidate.name) && canEquipMod(item, candidate, kind) ? candidate : null;
-    if (mod) used.add(mod.name);
+    const mod = candidate && !used.has(modFamily(candidate)) && canEquipMod(item, candidate, kind) ? candidate : null;
+    if (mod) used.add(modFamily(mod));
     return {
       modId: mod?.id || '',
       rank: mod ? integer(stored.rank, maxModRank(mod)) : 0,
@@ -374,7 +388,7 @@ export function mountBuild(container, catalog, preferredItem) {
   const setup = section('Equipment',
     node('div',{class:'tool-controls'},field('Find equipment',search),field('Equipment',equipmentSelect)),
     node('div',{class:'tool-controls'},field('Item rank',rank),field('Mastery Rank',mastery),field('Forma used',forma),doubled,exilus),
-    note('Plan Warframe, Necramech and standard weapon loadouts. Enter 31 for Legendary 1, 32 for Legendary 2, and so on. Slot polarities can be adjusted directly.'));
+    note('Plan Warframe, Necramech and standard weapon loadouts. Enter 31 for Legendary 1, 32 for Legendary 2, and so on. Slot polarities can be adjusted directly. Common variant conflicts are blocked; verify special weapon restrictions and interactions in the in-game Arsenal.'));
   const slotGrid = node('div',{class:'tool-slots'});
   const slotNote = note();
   const capacity = node('div',{class:'tool-summary','aria-live':'polite'});
@@ -383,7 +397,7 @@ export function mountBuild(container, catalog, preferredItem) {
   const statPanel = section('Stat preview', statResults, note(
     'Weapon stats use the catalog’s base attack profile and unconditional effects for damage, element totals, critical stats, status, multishot and speed. ',
     'Conditional buffs, alternate fire, enemy defenses, status damage, set bonuses and stance combos are outside this preview. ',
-    'Warframe estimates cover common ability, armor and sprint modifiers.'));
+    'Warframe estimates cover common ability, armor and sprint modifiers. Necramechs provide capacity planning only. Unsupported effect text is shown on each mod but does not change this estimate. This is not a DPS simulation.'));
   const modPanel = section('Mod slots',capacity,field('Filter mod choices',modSearch),slotGrid,slotNote);
 
   const selectedSave = node('select');
@@ -483,7 +497,7 @@ export function mountBuild(container, catalog, preferredItem) {
     const kinds = slotKinds(item);
     const seen = new Set();
     const query = normalized(modSearch.value);
-    const selected = new Set(state.slots.map(slot => modsById.get(slot.modId)?.name));
+    const selected = new Set(state.slots.map(slot => modFamily(modsById.get(slot.modId))));
     const candidatesByKind = new Map();
     if (state.exilus) kinds.push('exilus');
     for (const kind of new Set(kinds)) {
@@ -497,7 +511,7 @@ export function mountBuild(container, catalog, preferredItem) {
       const {candidates,counts} = candidatesByKind.get(kind);
       const selectedMod = modsById.get(slot.modId);
       const select = choice([['','Empty slot'],...candidates
-        .filter(mod => mod === selectedMod || !selected.has(mod.name) && normalized(mod.name).includes(query))
+        .filter(mod => mod === selectedMod || !selected.has(modFamily(mod)) && normalized(mod.name).includes(query))
         .map(mod => {
           const duplicate = counts.get(mod.name) > 1;
           return [mod.id,duplicate ? `${mod.name} · ${mod.variant || 'max rank ' + maxModRank(mod)}` : mod.name];

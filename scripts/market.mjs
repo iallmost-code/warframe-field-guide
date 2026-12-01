@@ -8,15 +8,17 @@ const headers = { 'User-Agent': client, Language: 'en', Platform: 'pc', 'Crosspl
 const api = 'https://api.warframe.market/v2';
 const oldLocal = await readFile(url, 'utf8').then(JSON.parse).catch(() => ({}));
 const oldRemote = previousUrl ? await fetch(previousUrl, { signal: AbortSignal.timeout(8000) }).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {};
-if (process.argv.includes('--keep-published')) {
-  if (Array.isArray(oldRemote.items) && oldRemote.items.length && Date.parse(oldRemote.updatedAt) > Date.parse(oldLocal.updatedAt)) {
-    await writeFile(url, JSON.stringify(oldRemote));
-    console.log(`Preserved the published market snapshot from ${oldRemote.updatedAt}.`);
-  }
-  process.exit(0);
+// Persist a newer published snapshot before any fallible provider request.
+if (Array.isArray(oldRemote.items) && oldRemote.items.length && Number.isFinite(Date.parse(oldRemote.updatedAt)) && (!Number.isFinite(Date.parse(oldLocal.updatedAt)) || Date.parse(oldRemote.updatedAt) > Date.parse(oldLocal.updatedAt))) {
+  await writeFile(url, JSON.stringify(oldRemote));
+  console.log(`Preserved the published market snapshot from ${oldRemote.updatedAt}.`);
 }
-const previous = new Map([...(oldLocal.items ?? []), ...(oldRemote.items ?? [])].map(item => [item.slug, item]));
-const fetchedAt = new Date().toISOString();
+if (process.argv.includes('--keep-published')) process.exit(0);
+const previous = new Map();
+for (const item of [...(oldLocal.items ?? []), ...(oldRemote.items ?? [])]) {
+  const old = previous.get(item.slug);
+  if (!old || Date.parse(item.sampledAt) > Date.parse(old.sampledAt)) previous.set(item.slug, item);
+}
 let lastCall = 0;
 
 async function request(path) {
@@ -24,32 +26,46 @@ async function request(path) {
   lastCall = Date.now();
   const response = await fetch(api + path, { headers, signal: AbortSignal.timeout(9000) });
   if (!response.ok) throw new Error(`Market returned ${response.status}`);
-  return (await response.json()).data;
+  const result = await response.json();
+  if (result.error || result.data == null) throw new Error('Invalid market response');
+  return result.data;
 }
 
 const items = await request('/items');
+if (!Array.isArray(items)) throw new Error('Market item manifest is not an array.');
 const sets = items.filter(item => /_prime_set$/.test(item.slug)).map(item => ({
   slug: item.slug,
   name: item.i18n?.en?.name ?? item.slug.split('_').map(word => word[0].toUpperCase() + word.slice(1)).join(' '),
 }));
-const output = [];
+const output = new Map(previous);
 let failures = 0;
+let consecutiveFailures = 0;
+let refreshed = 0;
 for (const item of sets) {
   try {
-    const { sell = [], buy = [] } = await request(`/orders/item/${item.slug}/top`);
+    const { sell, buy } = await request(`/orders/item/${item.slug}/top`);
+    if (!Array.isArray(sell) || !Array.isArray(buy)) throw new Error('Market top orders are invalid');
+    const sampledAt = new Date().toISOString();
     const prices = list => list.filter(order => order.visible && Number.isFinite(order.platinum)).map(order => order.platinum);
     const asking = prices(sell);
     const bidding = prices(buy);
     const ask = asking.length ? Math.min(...asking) : null;
     const bid = bidding.length ? Math.max(...bidding) : null;
-    const history = [...previous.get(item.slug)?.history ?? [], { at: fetchedAt, ask, bid }].slice(-90);
-    output.push({ ...item, ask, bid, sampleSize: asking.length, sampledAt: fetchedAt, history });
+    const history = [...previous.get(item.slug)?.history ?? [], { at: sampledAt, ask, bid }].slice(-90);
+    output.set(item.slug, { ...item, ask, bid, sampleSize: asking.length, sampledAt, history });
+    refreshed++;
+    consecutiveFailures = 0;
   } catch (error) {
     failures++;
-    if (previous.has(item.slug)) output.push(previous.get(item.slug));
-    if (failures > 12) throw new Error('Market feed unavailable or rate-limited; preserve the previous snapshot.', { cause: error });
+    consecutiveFailures++;
+    console.warn(`${item.slug}: ${error.message}`);
+    if (consecutiveFailures >= 3) {
+      console.warn('Market provider is unavailable; stopped requests and retained prior samples.');
+      break;
+    }
   }
 }
-if (!output.length || output.every(item => item.sampledAt !== fetchedAt)) throw new Error('No valid market samples returned.');
-await writeFile(url, JSON.stringify({ source: 'Warframe.market', updatedAt: fetchedAt, platform: 'PC crossplay', items: output.sort((a, b) => a.name.localeCompare(b.name)) }));
-console.log(`Saved ${output.length} Prime set market samples (${failures} request failures).`);
+if (!refreshed) throw new Error('No valid market samples returned.');
+const results = [...output.values()].sort((a, b) => a.name.localeCompare(b.name));
+await writeFile(url, JSON.stringify({ source: 'Warframe.market', updatedAt: new Date().toISOString(), platform: 'PC crossplay', refreshed, refreshComplete: refreshed === sets.length, items: results }));
+console.log(`Saved ${refreshed} fresh Prime set samples; ${results.length - refreshed} prior samples retained (${failures} request failures).`);

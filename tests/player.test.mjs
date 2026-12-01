@@ -85,3 +85,28 @@ test('mastery backup preserves explicit unowned historical ranks and clamps over
   assert.deepEqual({...result.records}, {volt:{owned:false,rank:30}, 'kuva-karak':{owned:true,rank:38}});
   assert.throws(() => player.parseBackup(JSON.stringify({version:1,kind:'mastery',records:[]}), 'mastery', catalog), /format/i);
 });
+
+test('Necramech build backups preserve all twelve regular mod slots', () => {
+  const mech = {id:'voidrig',name:'Voidrig',category:'Warframes',type:'Necramech',masterable:true};
+  const mechMod = {id:'mech-mod',name:'Necramech Intensify',type:'Necramech Mod',compatName:'Necramech',baseDrain:4,fusionLimit:5};
+  const source = {version:1,kind:'builds',builds:[{name:'Mech',itemId:mech.id,slots:Array.from({length:12},(_,i)=>i===11 ? {modId:mechMod.id,rank:5} : {})}]};
+  const result = player.parseBackup(JSON.stringify(source),'builds',{groups:{warframes:[mech],mods:[mechMod]}});
+  assert.equal(result.builds[0].slots.length,12);
+  assert.equal(result.builds[0].slots[11].modId,mechMod.id);
+});
+
+test('build imports reject mutually exclusive mod variants while retaining independent bonuses', () => {
+  const amalgam = {...serration,id:'amalgam',name:'Amalgam Serration'};
+  const split = {...serration,id:'split',name:'Split Chamber'};
+  const galvanized = {...serration,id:'galvanized',name:'Galvanized Chamber'};
+  const vigilante = {...serration,id:'vigilante',name:'Vigilante Armaments'};
+  const source = {version:1,kind:'builds',builds:[{name:'Rifle',itemId:weapon.id,slots:[serration,amalgam,split,galvanized,vigilante].map(mod=>({modId:mod.id,rank:1}))}]};
+  const result = player.parseBackup(JSON.stringify(source),'builds',{groups:{weapons:[weapon],mods:[serration,amalgam,split,galvanized,vigilante]}});
+  assert.deepEqual(result.builds[0].slots.slice(0,5).map(s=>s.modId),['serration','','split','','vigilante']);
+});
+
+test('catalog elemental color tags are parsed and conditional bonuses remain excluded', () => {
+  const result = player.estimateWeapon({totalDamage:100,criticalChance:0,criticalMultiplier:2},['+90% <DT_ELECTRICITY_COLOR>Electricity','On Kill:\\n+600% Damage','+30% Multishot for 20s.']);
+  assert.equal(result.damage,190);
+  assert.equal(result.multishot,1);
+});
