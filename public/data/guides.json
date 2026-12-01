@@ -365,7 +365,7 @@
     "sections": [
       {
         "title": "Before you commit",
-        "body": "Complete The Sacrifice and all three Prelude to War chapters. The quest supplies a loaner Railjack and a loaner Voidrig if you do not own them.",
+        "body": "Complete The Sacrifice and all three Prelude to War chapters. The quest supplies a loaner Railjack and a loaner Voidrig if you do not own them, but you need your own Operator Amp: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”.",
         "bullets": [
           "If you have access to Earth Proxima, one mission can help you practice repairs, ship movement and the Forward Artillery.",
           "Upgrade one comfortably survivable Warframe and your most dependable weapons. You can take breaks at checkpoints, with regular activities locked until you finish."
@@ -775,7 +775,7 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The War Within, check that you have claimed the Mote Amp from the Quills and met the other Codex requirements. Bring Kinetic Siphon Traps from Simaris for the later marked objectives."
+        "body": "After The War Within, visit Onkko, the Quills representative, in Cetus and get the Mote Amp. He is behind a door in a rocky alley behind Konzu, the bounty giver, and the door only opens while you are in Operator form. Once both are done, the quest appears in the Codex. Bring Kinetic Siphon Traps from Simaris for the later marked objectives."
       },
       {
         "title": "On completion",
@@ -944,7 +944,7 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete Prelude to War and start the quest only when you have time for a longer story. The current official guide confirms loaner Railjack and Necramech equipment if either is missing."
+        "body": "Complete Prelude to War and start the quest only when you have time for a longer story. The current official guide confirms loaner Railjack and Necramech equipment if either is missing. You do need an Operator Amp of your own: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”."
       },
       {
         "title": "On completion",

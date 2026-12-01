@@ -341,7 +341,7 @@
     "guideId": "quest-the-deadlock-protocol",
     "summary": "The Deadlock Protocol gives Protea’s main blueprint and Xoris; Protea components use three Granum Void tiers.",
     "steps": [
-      "Complete Vox Solaris and reach Mastery Rank 4; check the Codex's current junction/access requirements if it remains locked. Activate The Deadlock Protocol and follow Eudico's marked Corpus Ship missions.",
+      "Reach Mastery Rank 4 and clear the Saturn Junction on Jupiter (its junction tasks include finishing The Archwing). Completing that junction unlocks The Deadlock Protocol in the Codex; it used to come from Vox Solaris. Activate The Deadlock Protocol and follow Eudico's marked Corpus Ship missions.",
       "Recover the Xoris blueprint/parts during the quest, craft the weapon and equip it. In the Granum encounter, use charged throws/detonations and collect Specter particles to charge Xoris. Release the charged blast at the instructed target/window.",
       "First completion gives Protea's main blueprint and retains the crafted Xoris. Protea components are C rewards from basic, Extended and Nightmare Granum Void, using Granum, Exemplar and Zenith Crowns respectively."
     ],
