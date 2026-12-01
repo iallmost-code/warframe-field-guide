@@ -60,3 +60,9 @@ test('guides and routes never tell the reader to leave for a link',()=>{
   assert.doesNotMatch(text,/under review|still being researched/i,`${entry.id??entry.names[0]} admits to being unfinished`);
  }
 });
+
+test('purchases from syndicates and vendors are never described as mission drops',()=>{
+ const vendors=/^Target (Steel Meridian|Red Veil|New Loka|Arbiters of Hexis|The Perrin Sequence|Cephalon Suda|Cephalon Simaris)\b/;
+ for(const route of routes)for(const step of route.steps??[])
+  assert.doesNotMatch(step,vendors,`${route.names[0]} describes a syndicate purchase as a mission target`);
+});
