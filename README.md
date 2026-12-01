@@ -1,4 +1,4 @@
-# Warframe Field Guide
+# Origin Atlas
 
 An unofficial, free Warframe fan guide with a searchable Codex, official PC drop tables, progression and farming guides, a Prime Vault browser, the live PC world state, Prime set price observations, a build calculator, and local Mastery tracking.
 
