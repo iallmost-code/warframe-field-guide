@@ -70,7 +70,9 @@ test('the pasteable Worker file is exactly what the source files produce',async(
  assert.equal(await readFile(new URL('../worker/world-state/worker.mjs',import.meta.url),'utf8'),await bundleWorker(),'run node scripts/build-worker.mjs');
 });
 
-test('the Worker serves translated data with permission for the site, and refuses to guess for other sites',async()=>{
+test('the Worker serves translated data with permission for the site, and refuses to guess for other sites',async t=>{
+ // The captured fissures expire, so hold the clock at the moment the feed was captured.
+ t.mock.method(Date,'now',()=>now);
  const {default:worker}=await import('../worker/world-state/worker.mjs');
  const realFetch=globalThis.fetch;
  globalThis.fetch=async url=>String(url).includes('api.warframe.com')?Response.json(raw):Response.json(tables[String(url).split('/').pop().replace('.json','')]);
