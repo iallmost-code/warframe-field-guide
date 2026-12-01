@@ -254,7 +254,7 @@
           "Open a Ducat kiosk in a Relay and review eligible spare Prime parts. Keep anything you still need for a build or trade.",
           "Exchange selected parts for Ducats, then visit Baro’s listed Relay before departure.",
           "Search the inventory for the exact Prisma, Vandal, Wraith or special weapon you need. Stock rotates, so a weapon sold on a past visit may be absent today.",
-          "Buy and claim the item if you meet its purchase requirements. A past source in a wiki does not confirm current stock."
+          "Buy and claim the item if you meet its purchase requirements. Past stock does not confirm current stock."
         ]
       },
       {
@@ -558,7 +558,7 @@
         "body": "Follow the actual event’s objective and purchase window.",
         "ordered": true,
         "bullets": [
-          "Read the official announcement and check which platform, dates and reward conditions apply.",
+          "Check the in-game event entry for its platform, dates and reward conditions.",
           "Play the specified Alert or farm the event currency while the activity is available.",
           "Visit its vendor or complete the claiming condition before the window closes. Inspect inbox and inventory where the reward is delivered.",
           "Build blueprints in the Foundry where required. A reward granted as a complete weapon follows its own slot and Catalyst conditions."

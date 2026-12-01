@@ -30,6 +30,13 @@ async function sourceFile(filename, download) {
   }
 }
 
+// The public export leaves |PLACEHOLDER| codes in Warframe passives. These are the finished sentences from the wiki.
+const { passives } = JSON.parse(await readFile(new URL('./passives.json', import.meta.url), 'utf8'));
+const withPassive = (item) => /\|[A-Z_]+\|/.test(item.passiveDescription ?? '') && passives[item.uniqueName]
+  ? { ...item, passiveDescription: passives[item.uniqueName].text } : item;
+// The community catalog repeats some Requiem rows under a relic it could not name.
+const namedDrops = (drops) => drops?.filter(({ location }) => !/undefined Relic/.test(location ?? ''));
+
 const dropText = (html) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const dropKey = (name) => name.normalize('NFKC').toLowerCase().trim();
 const statsKeys = ['health', 'shield', 'armor', 'power', 'sprintSpeed', 'strength', 'range', 'totalDamage', 'criticalChance', 'criticalMultiplier', 'procChance', 'statusChance', 'fireRate', 'accuracy', 'reloadTime', 'magazineSize', 'multishot', 'followThrough', 'comboDuration', 'blockingAngle', 'slamAttack', 'heavyAttackDamage', 'baseDrain', 'fusionLimit', 'disposition'];
@@ -146,11 +153,12 @@ function buildCatalog(items, official, metadata, imageManifest) {
       part: found.name,
       itemCount: reference.itemCount,
       ...image(found),
-      drops: found.category === 'Components' ? found.drops : undefined,
+      drops: found.category === 'Components' ? namedDrops(found.drops) : undefined,
     };
   }
 
-  function entry(item, group, extra = {}) {
+  function entry(source, group, extra = {}) {
+    const item = withPassive(source);
     const description = item.description ?? item.levelStats?.at(-1)?.stats?.join('\n') ?? '';
     const statusChance = item.procChance;
     const damageByType = item.damage && Object.fromEntries(Object.entries(item.damage).filter(([key, value]) => key !== 'total' && value > 0));
@@ -170,7 +178,7 @@ function buildCatalog(items, official, metadata, imageManifest) {
       damageByType,
       abilities: item.abilities?.map(({ uniqueName, name, description, imageName }) => ({ uniqueName, name, description, ...image({ imageName }) })),
       components: item.components?.map((part) => component(part, item)),
-      drops: item.drops,
+      drops: namedDrops(item.drops),
       ...extra,
     };
   }

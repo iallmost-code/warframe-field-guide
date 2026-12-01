@@ -1,0 +1,370 @@
+{
+  "source": "https://wiki.warframe.com/w/Module:Warframes/data",
+  "checkedAt": "2026-12-01",
+  "passives": {
+    "/Lotus/Powersuits/Ninja/Ninja": {
+      "name": "Ash",
+      "text": "Bleed effects inflicted on enemies do 25% increased damage and last 50% longer."
+    },
+    "/Lotus/Powersuits/Ninja/AshPrime": {
+      "name": "Ash Prime",
+      "text": "Bleed effects inflicted on enemies do 25% increased damage and last 50% longer."
+    },
+    "/Lotus/Powersuits/Banshee/Banshee": {
+      "name": "Banshee",
+      "text": "Banshee pierces the ears of enemies within a 20m radius when casting Abilities, applying max Puncture Status Effect. Additionally, Banshee's weapon noise is hushed."
+    },
+    "/Lotus/Powersuits/Banshee/BansheePrime": {
+      "name": "Banshee Prime",
+      "text": "Banshee pierces the ears of enemies within a 20m radius when casting Abilities, applying max Puncture Status Effect. Additionally, Banshee's weapon noise is hushed."
+    },
+    "/Lotus/Powersuits/Pacifist/Pacifist": {
+      "name": "Baruuk",
+      "text": "Each projectile dodged, each enemy lulled or disarmed, erodes Baruuk's restraint and fuels the storm within. As Baruuk's restraint is diminished he becomes up to 50% more resistant to damage."
+    },
+    "/Lotus/Powersuits/Pacifist/BaruukPrime": {
+      "name": "Baruuk Prime",
+      "text": "Each projectile dodged, each enemy lulled or disarmed, erodes Baruuk's restraint and fuels the storm within. As Baruuk's restraint is diminished he becomes up to 50% more resistant to damage."
+    },
+    "/Lotus/Powersuits/Sentient/Sentient": {
+      "name": "Caliban",
+      "text": "Allies within Affinity range gain increased resistance to the types of damage they are currently taking."
+    },
+    "/Lotus/Powersuits/Sentient/CalibanPrime": {
+      "name": "Caliban Prime",
+      "text": "Allies within Affinity range gain increased resistance to the types of damage they are currently taking."
+    },
+    "/Lotus/Powersuits/Geode/Geode": {
+      "name": "Citrine",
+      "text": "Citrine grants nearby allies 5 health regeneration per second. Pick up a Health Orb to increase regeneration by 0.1, up to a maximum of 25."
+    },
+    "/Lotus/Powersuits/Geode/CitrinePrime": {
+      "name": "Citrine Prime",
+      "text": "Citrine grants nearby allies 5 health regeneration per second. Pick up a Health Orb to increase regeneration by 0.1, up to a maximum of 25."
+    },
+    "/Lotus/Powersuits/Frumentarius/Frumentarius": {
+      "name": "Cyte-09",
+      "text": "Weak Point Kills increase Cyte-09's Weak Point Critical Chance by 1% up to 300% for the duration of the current mission."
+    },
+    "/Lotus/Powersuits/Dagath/Dagath": {
+      "name": "Dagath",
+      "text": "There is a 35% chance that Energy and Health Orbs will be 300% more effective on Dagath."
+    },
+    "/Lotus/Powersuits/Pagemaster/Pagemaster": {
+      "name": "Dante",
+      "text": "Noctua scans targets, recording information for your Codex. Status Chance increases by 50% on fully scanned targets."
+    },
+    "/Lotus/Powersuits/Ember/Ember": {
+      "name": "Ember",
+      "text": "Receive 5% Ability Strength for every enemy within Affinity Range affected by Heat."
+    },
+    "/Lotus/Powersuits/Ember/EmberPrime": {
+      "name": "Ember Prime",
+      "text": "Receive 5% Ability Strength for every enemy within Affinity Range affected by Heat."
+    },
+    "/Lotus/Powersuits/YinYang/YinYang": {
+      "name": "Equinox",
+      "text": "10% of Health Orbs are converted into Energy, and 10% of Energy Orbs are converted into Health."
+    },
+    "/Lotus/Powersuits/YinYang/EquinoxPrime": {
+      "name": "Equinox Prime",
+      "text": "10% of Health Orbs are converted into Energy, and 10% of Energy Orbs are converted into Health."
+    },
+    "/Lotus/Powersuits/Excalibur/Excalibur": {
+      "name": "Excalibur",
+      "text": "Excalibur deals 10% increased damage and attacks 10% faster when wielding swords."
+    },
+    "/Lotus/Powersuits/Excalibur/ExcaliburPrime": {
+      "name": "Excalibur Prime",
+      "text": "Excalibur Prime deals 10% increased damage and attacks 10% faster when wielding swords."
+    },
+    "/Lotus/Powersuits/Excalibur/ExcaliburUmbra": {
+      "name": "Excalibur Umbra",
+      "text": "Umbra exhibits sentience in combat without Transference control. Attacks 10% faster and deals 10% more damage while wielding swords."
+    },
+    "/Lotus/Powersuits/Inkblot/Inkblot": {
+      "name": "Follie",
+      "text": "INKBLOT: Follie's abilities coat enemies in ink that slows their movement by 50% for 10s. Afflicted enemies have a 20% chance to drop Health and Energy Orbs."
+    },
+    "/Lotus/Powersuits/Frost/Frost": {
+      "name": "Frost",
+      "text": "Cold Status Effects from Frost's Abilities last 100% longer. Frost gains 50 Armor per enemy afflicted with Cold Status within Affinity Range."
+    },
+    "/Lotus/Powersuits/Frost/FrostPrime": {
+      "name": "Frost Prime",
+      "text": "Cold Status Effects from Frost's Abilities last 100% longer. Frost gains 50 Armor per enemy afflicted with Cold Status within Affinity Range."
+    },
+    "/Lotus/Powersuits/Glass/Glass": {
+      "name": "Gara",
+      "text": "A chance to create a radial blind lasting 10s when Gara casts abilities."
+    },
+    "/Lotus/Powersuits/Glass/GaraPrime": {
+      "name": "Gara Prime",
+      "text": "A chance to create a radial blind lasting 10s when exposed to bright light."
+    },
+    "/Lotus/Powersuits/Garuda/Garuda": {
+      "name": "Garuda",
+      "text": "Garuda's damage temporarily increases with each enemy she kills, to a maximum of 100%. Slashes with her talons if no melee weapon is equipped."
+    },
+    "/Lotus/Powersuits/Garuda/GarudaPrime": {
+      "name": "Garuda Prime",
+      "text": "Garuda's damage temporarily increases with each enemy she kills, to a maximum of 100%. Slashes with her talons if no melee weapon is equipped."
+    },
+    "/Lotus/Powersuits/Runner/Runner": {
+      "name": "Gauss",
+      "text": "Moving generates an electrical current that fills Gauss' battery. Shields recharge up to 120% faster while the Recharge Delay is up to 80% shorter, based on the battery level."
+    },
+    "/Lotus/Powersuits/Runner/GaussPrime": {
+      "name": "Gauss Prime",
+      "text": "Moving generates an electrical current that fills Gauss' battery. Shields recharge up to 120% faster while the Recharge Delay is up to 80% shorter, based on the battery level."
+    },
+    "/Lotus/Powersuits/Devourer/Devourer": {
+      "name": "Grendel",
+      "text": "Each enemy consumed grants 250 bonus armor."
+    },
+    "/Lotus/Powersuits/Devourer/GrendelPrime": {
+      "name": "Grendel Prime",
+      "text": "Each enemy consumed grants 250 bonus armor."
+    },
+    "/Lotus/Powersuits/Pirate/Pirate": {
+      "name": "Hydroid",
+      "text": "Enemies damaged by Hydroid are more vulnerable to Corrosion Status, with initial status reducing armor by 50%."
+    },
+    "/Lotus/Powersuits/Pirate/HydroidPrime": {
+      "name": "Hydroid Prime",
+      "text": "Enemies damaged by Hydroid are more vulnerable to Corrosion Status, with initial status reducing armor by 50%."
+    },
+    "/Lotus/Powersuits/Ranger/Ranger": {
+      "name": "Ivara",
+      "text": "Senses nearby enemies within 50m."
+    },
+    "/Lotus/Powersuits/Ranger/IvaraPrime": {
+      "name": "Ivara Prime",
+      "text": "Senses nearby enemies within 50m."
+    },
+    "/Lotus/Powersuits/Choir/Choir": {
+      "name": "Jade",
+      "text": "Jade's profound understanding of the relationship between life and death grants her two Aura Mod Slots. Some of her Abilities apply Judgments, increasing enemy damage vulnerability by 50% for 10s."
+    },
+    "/Lotus/Powersuits/Khora/Khora": {
+      "name": "Khora",
+      "text": "The ferocious kavat, Venari, fights by Khora's side and provides her with a 15% speed boost while active. If killed, Venari will reappear after 45s."
+    },
+    "/Lotus/Powersuits/Khora/KhoraPrime": {
+      "name": "Khora Prime",
+      "text": "The ferocious kavat, Venari, fights by Khora Prime's side and provides her with a 15% speed boost while active. If killed, Venari will reappear after 45s."
+    },
+    "/Lotus/Powersuits/Koumei/Koumei": {
+      "name": "Koumei",
+      "text": "Every 60 seconds, one of Koumei's weapons will inflict random Status Effects for 60 seconds."
+    },
+    "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus": {
+      "name": "Kullervo",
+      "text": "Kullervo boasts +75% Heavy Attack Efficiency and +100% Heavy Attack Wind Up Speed on all melee weapons."
+    },
+    "/Lotus/Powersuits/Alchemist/Alchemist": {
+      "name": "Lavos",
+      "text": "Energy and Universal Orbs give Lavos status immunity for 10s. Hold any ability to imbue the next cast with additional Elemental Damage and Status."
+    },
+    "/Lotus/Powersuits/Alchemist/LavosPrime": {
+      "name": "Lavos Prime",
+      "text": "Energy and Universal Orbs give Lavos status immunity for 10s. Hold any ability to imbue the next cast with additional Elemental Damage and Status."
+    },
+    "/Lotus/Powersuits/Magician/Magician": {
+      "name": "Limbo",
+      "text": "Dodge to enter and exit the Rift. Entering leaves behind a small Rift portal lasting 5s. Energy slowly recharges in the Rift, and each enemy killed in there also gives 10 Energy."
+    },
+    "/Lotus/Powersuits/Magician/LimboPrime": {
+      "name": "Limbo Prime",
+      "text": "Dodge to enter and exit the Rift. Entering leaves behind a small Rift portal lasting 5s. Energy slowly recharges in the Rift, and each enemy killed in there also gives 10 Energy."
+    },
+    "/Lotus/Powersuits/Loki/Loki": {
+      "name": "Loki",
+      "text": "Able to hang from walls 10x longer than normal."
+    },
+    "/Lotus/Powersuits/Loki/LokiPrime": {
+      "name": "Loki Prime",
+      "text": "Able to hang from walls 10x longer than normal."
+    },
+    "/Lotus/Powersuits/Cowgirl/Cowgirl": {
+      "name": "Mesa",
+      "text": "Shoot dual-wielded sidearms 15% faster and reload single-handed sidearms 25% more rapidly. Gain 50 Bonus Health when not using Melee Weapons."
+    },
+    "/Lotus/Powersuits/Cowgirl/MesaPrime": {
+      "name": "Mesa Prime",
+      "text": "Shoot dual-wielded sidearms 15% faster and reload single-handed sidearms 25% more rapidly. Gain 50 Bonus Health when not using Melee Weapons."
+    },
+    "/Lotus/Powersuits/Harlequin/Harlequin": {
+      "name": "Mirage",
+      "text": "Sliding lasts 85% longer and acrobatic maneuvers are 50% faster."
+    },
+    "/Lotus/Powersuits/Harlequin/MiragePrime": {
+      "name": "Mirage Prime",
+      "text": "Sliding lasts 85% longer and acrobatic maneuvers are 50% faster."
+    },
+    "/Lotus/Powersuits/Duelist/Duelist": {
+      "name": "Narin",
+      "text": "Each stack of Cold Status Effect on enemies increase chance to spawn Sangodae pickup by 1%, granting Extra Cold Damage on Primary and Secondary weapons for 10s. Narin also gains Cold Damage for her abilities."
+    },
+    "/Lotus/Powersuits/Necro/Necro": {
+      "name": "Nekros",
+      "text": "Restore 5 Health with every enemy death within 10m."
+    },
+    "/Lotus/Powersuits/Necro/NekrosPrime": {
+      "name": "Nekros Prime",
+      "text": "Restore 5 Health with every enemy death within 10m."
+    },
+    "/Lotus/Powersuits/Nezha/Nezha": {
+      "name": "Nezha",
+      "text": "Slide 60% faster and go 35% farther."
+    },
+    "/Lotus/Powersuits/Nezha/NezhaPrime": {
+      "name": "Nezha Prime",
+      "text": "Slide 60% faster and go 35% farther."
+    },
+    "/Lotus/Powersuits/Infestation/Infestation": {
+      "name": "Nidus",
+      "text": "If Nidus is killed with at least 15 stacks of Mutation, those 15 stacks are consumed; this grants 5s of invulnerability and restores Health to 50%."
+    },
+    "/Lotus/Powersuits/Infestation/InfestationPrime": {
+      "name": "Nidus Prime",
+      "text": "If Nidus is killed with at least 15 stacks of Mutation, those 15 stacks are consumed; this grants 5s of invulnerability and restores Health to 50%."
+    },
+    "/Lotus/Powersuits/AntiMatter/Anti": {
+      "name": "Nova",
+      "text": "Enemies killed while slowed down have 15% to drop health orbs. Enemies killed while sped up have 15% to drop energy orbs."
+    },
+    "/Lotus/Powersuits/AntiMatter/NovaPrime": {
+      "name": "Nova Prime",
+      "text": "Enemies killed while slowed down have 15% to drop health orbs. Enemies killed while sped up have 15% to drop energy orbs."
+    },
+    "/Lotus/Powersuits/Jade/Jade": {
+      "name": "Nyx",
+      "text": "Nyx gains +40% Critical Chance on Primary and Secondary weapons per confused enemy within Affinity Range, up to +200%."
+    },
+    "/Lotus/Powersuits/Jade/NyxPrime": {
+      "name": "Nyx Prime",
+      "text": "Nyx gains +40% Critical Chance on Primary and Secondary weapons per confused enemy within Affinity Range, up to +200%."
+    },
+    "/Lotus/Powersuits/Paladin/Paladin": {
+      "name": "Oberon",
+      "text": "Oberon grants Righteous Negation to himself and his allies in Affinity Range when he collects Health Orbs, protecting players against the next instance of damage. Stacks up to 3 times."
+    },
+    "/Lotus/Powersuits/Paladin/PaladinPrime": {
+      "name": "Oberon Prime",
+      "text": "Oberon grants Righteous Negation to himself and his allies in Affinity Range when he collects Health Orbs, protecting players against the next instance of damage. Stacks up to 3 times."
+    },
+    "/Lotus/Powersuits/Bard/Bard": {
+      "name": "Octavia",
+      "text": "Replenish 30 energy over 30s for Octavia and allies within 15m when abilities are activated."
+    },
+    "/Lotus/Powersuits/Bard/OctaviaPrime": {
+      "name": "Octavia Prime",
+      "text": "Replenish 30 energy over 30s for Octavia and allies within 15m when abilities are activated."
+    },
+    "/Lotus/Powersuits/Oraxia/Oraxia": {
+      "name": "Oraxia",
+      "text": "Wall Latching grants Predator's Lurk, rendering Oraxia invisible for 8s."
+    },
+    "/Lotus/Powersuits/Odalisk/Odalisk": {
+      "name": "Protea",
+      "text": "Every 4th Power Cast is granted +100% Ability Strength."
+    },
+    "/Lotus/Powersuits/Odalisk/ProteaPrime": {
+      "name": "Protea Prime",
+      "text": "Every 4th Power Cast is granted +100% Ability Strength."
+    },
+    "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame": {
+      "name": "Qorvex",
+      "text": "Weapons wielded by Qorvex have an additional +3 Punch Through."
+    },
+    "/Lotus/Powersuits/Revenant/Revenant": {
+      "name": "Revenant",
+      "text": "Shield depletion smashes enemies within 7.5m with a 100 Damage knockdown shockwave."
+    },
+    "/Lotus/Powersuits/Revenant/RevenantPrime": {
+      "name": "Revenant Prime",
+      "text": "Shield depletion smashes enemies within 7.5m with a 100 Damage knockdown shockwave."
+    },
+    "/Lotus/Powersuits/Rhino/Rhino": {
+      "name": "Rhino",
+      "text": "Emit a shockwave dealing 100 damage after landing from a great height."
+    },
+    "/Lotus/Powersuits/Rhino/RhinoPrime": {
+      "name": "Rhino Prime",
+      "text": "Emit a shockwave dealing 100 damage after landing from a great height."
+    },
+    "/Lotus/Powersuits/Saryn/Saryn": {
+      "name": "Saryn",
+      "text": "Status Effects inflicted upon enemies last 25% longer."
+    },
+    "/Lotus/Powersuits/Saryn/SarynPrime": {
+      "name": "Saryn Prime",
+      "text": "Status Effects inflicted upon enemies last 25% longer."
+    },
+    "/Lotus/Powersuits/SiriusOrion/SiriusSuit": {
+      "name": "Sirius & Orion",
+      "text": "Swapping between them grants 45% Ability Efficiency for the next 2 casts. When below 50 energy, Sirius & Orion will steal energy from each other."
+    },
+    "/Lotus/Powersuits/Temple/Temple": {
+      "name": "Temple",
+      "text": "Play abilities in sync with the Backbeat metronome to invigorate ability effects while increasing Ability Efficiency by 50%."
+    },
+    "/Lotus/Powersuits/Trinity/Trinity": {
+      "name": "Trinity",
+      "text": "Allies in Affinity Range gain 50% of Trinity's Max Energy as Health."
+    },
+    "/Lotus/Powersuits/Trinity/TrinityPrime": {
+      "name": "Trinity Prime",
+      "text": "Allies in Affinity Range gain 50% of Trinity's Max Energy as Health."
+    },
+    "/Lotus/Powersuits/Berserker/Berserker": {
+      "name": "Valkyr",
+      "text": "Valkyr accumulates Rage when hitting or killing enemies with melee weapons, increasing her Melee Damage up to 300%. Taking fatal damage when the Rage meter is above 150% consumes the meter, preventing death and granting 5s of invulnerability."
+    },
+    "/Lotus/Powersuits/Berserker/ValkyrPrime": {
+      "name": "Valkyr Prime",
+      "text": "Valkyr accumulates Rage when hitting or killing enemies with melee weapons, increasing her Melee Damage up to 300%. Taking fatal damage when the Rage meter is above 150% consumes the meter, preventing death and granting 5s of invulnerability."
+    },
+    "/Lotus/Powersuits/Trapper/Trapper": {
+      "name": "Vauban",
+      "text": "Deal 25% Extra Damage to incapacitated enemies."
+    },
+    "/Lotus/Powersuits/Trapper/TrapperPrime": {
+      "name": "Vauban Prime",
+      "text": "Deal 25% Extra Damage to incapacitated enemies."
+    },
+    "/Lotus/Powersuits/Volt/Volt": {
+      "name": "Volt",
+      "text": "Grounded movement generates an electrical charge building up 1000 Damage per meter that is unleashed with the next attack."
+    },
+    "/Lotus/Powersuits/Volt/VoltPrime": {
+      "name": "Volt Prime",
+      "text": "Grounded movement generates an electrical charge building up 1000 Damage per meter that is unleashed with the next attack."
+    },
+    "/Lotus/Powersuits/BrokenFrame/BrokenFrame": {
+      "name": "Xaku",
+      "text": "25% Damage Reduction on AOE attacks and chance to avoid incoming weapon damage."
+    },
+    "/Lotus/Powersuits/BrokenFrame/XakuPrime": {
+      "name": "Xaku Prime",
+      "text": "25% Damage Reduction on AOE attacks and chance to avoid incoming weapon damage."
+    },
+    "/Lotus/Powersuits/Yareli/Yareli": {
+      "name": "Yareli",
+      "text": "Yareli gains +200% Critical Chance for Secondary weapons when she has been moving for at least 1.5s."
+    },
+    "/Lotus/Powersuits/Yareli/YareliPrime": {
+      "name": "Yareli Prime",
+      "text": "Yareli gains +200% Critical Chance for Secondary weapons when she has been moving for at least 1.5s."
+    },
+    "/Lotus/Powersuits/Tengu/Tengu": {
+      "name": "Zephyr",
+      "text": "Zephyr moves faster and falls slower while airborne. Also gain 150% Critical Hit chance with weapons while airborne."
+    },
+    "/Lotus/Powersuits/Tengu/ZephyrPrime": {
+      "name": "Zephyr Prime",
+      "text": "Zephyr moves faster and falls slower while airborne. Also gain 150% Critical Hit chance with weapons while airborne."
+    }
+  }
+}

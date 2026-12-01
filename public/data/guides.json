@@ -460,17 +460,31 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Begin a new account and follow the first set of mission markers. Choose your starting Warframe and weapons as the game introduces the controls."
+        "body": "A new account starts here. After the opening cinematic, choose Excalibur (balanced melee and mobility), Mag (crowd control) or Volt (speed and Electricity). You can earn the other two later."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Use your first ability to clear the Grineer around you. Vor has attached a control device, the Ascaris, to your Warframe.",
+          "Follow the markers through the movement and combat lessons: jumping, melee, sliding, secondary weapon, bullet jump, primary weapon, aim glide and hacking.",
+          "Pick your weapons as they appear: Skana or Bo, Lato or Kunai, Braton or Paris. You can take only one of each kind here, but the primary you leave behind is added to your inventory afterward.",
+          "At the first extraction point Vor destroys the craft. Fight him until his shields are gone and he withdraws.",
+          "Reach the impounded ship, meet Ordis, and hold off the Grineer for a couple of minutes while the engines charge."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Your starter loadout is available for Vor’s Prize. You can earn the other starting frames and weapons later."
+        "body": "You keep your starter Warframe and weapons, and Vor’s Prize begins immediately."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 42.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Awakening"
       }
     ]
   },
@@ -482,17 +496,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Begin from the new-player introduction and follow the marked missions. Check the Orbiter’s stations as they become available."
+        "body": "Starts automatically after Awakening. Your Orbiter has been looted, so each mission recovers one of its systems. Follow the white and yellow markers."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "E Prime, Earth: break into the Grineer data vault, hack the console and take the Communications segment. Installing it opens the Market and matchmaking.",
+          "Mariana, Earth: rescue Darvo. He rewards you with the Ascaris Negator blueprint.",
+          "Mantle, Earth: recover the Foundry segment and exterminate the Grineer.",
+          "Gaia, Earth: open the three Corpus supply caches for materials.",
+          "In the Foundry, build the Ascaris Negator: 100 Credits, 1 Morphics, 450 Salvage and 240 Polymer Bundle. It takes 10 seconds.",
+          "Pacific, Earth: take the Navigation segment from the galleon. You may then destroy the reactor to save a colonist convoy (you get 5 minutes to leave) or extract straight away.",
+          "Install the segment, then defeat Vor at Cambria, Earth. The Ascaris is disarmed."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest opens the Arsenal, Foundry, Codex and Navigation. Open The Teacher in the Codex after completion."
+        "body": "Your Arsenal, Market, Foundry, Codex and Navigation work. You receive 25,000 Credits and the Burston blueprint with most of its materials; farm the Ferrite on Earth. The Teacher is then in the Codex."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Vor’s Prize",
         "url": "https://www.warframe.com/en/guides/quest-guide/vors-prize"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Vor%27s_Prize"
       }
     ]
   },
@@ -504,17 +534,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Start it in the Codex immediately after Vor’s Prize. Follow the modding prompts and use the training rifle for the supplied exercises."
+        "body": "Available in the Codex straight after Vor’s Prize. It cannot be started while the Backroom is your base of operations."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Earth: follow the marker to the Orokin relic, touch it and defeat the Corpus reinforcements.",
+          "Take the Thornbak rifle and duel Teshin. Your abilities and other weapons are off. Keep your distance, avoid the marked lines and circles, and back away when his blade burns orange. The duel ends after two of his three health bars.",
+          "The first drones only take Electricity damage. At the yellow Arsenal console choose Upgrade on Thornbak and fit Stormbringer.",
+          "The second drones only take Magnetic damage. Add Cryo Rounds: Electricity and Cold combine into Magnetic.",
+          "Fight off a Corpus wave, fit Vitality to your Warframe, and clear the second wave.",
+          "Take the Mod Segment and leave within one minute. Your weapons and abilities come back on the way out.",
+          "In the Orbiter, install the segment, dissolve the spare Stormbringers into Endo, and use that Endo to rank up the equipped copy.",
+          "Board the Corpus ship, defeat the Wardens and hack Teshin free. Then capture him, hack the two terminals by the reactor, destroy the core and extract."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Earn Thornbak, starter Mods and access to the Mod Station. The quest is part of the Venus Junction checklist."
+        "body": "You keep Thornbak and gain the Mod Segment, Pressure Point, Fury, Serration, Hornet Strike, Heated Charge, Continuity, Equilibrium, Redirection, 500 Endo and 30,000 Credits. Cetus and Nightwave open. Next, clear the Venus Junction and go to Fortuna for Vox Solaris."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Teacher",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-teacher"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Teacher"
       }
     ]
   },
@@ -526,11 +573,23 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Visit Konzu in Cetus on Earth after opening the hub. Complete the requested bounty, then follow the quest prompt."
+        "body": "After Vor’s Prize, speak to Konzu in Cetus and finish a single-stage bounty on the Plains. Return to him and the quest begins. It is solo only, and a side quest."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Speak to Saya at the marker in Cetus and accept.",
+          "Plains: go west of the gate, clear the drill site, destroy the drill’s weak points and collect the Ostron Coffer from the cave. Extract at the green marker.",
+          "In the Orbiter, examine the coffer in the Codex. The Lotus gives you 25 Codex Scanners. Equip them in your Gear; the next mission will not start without them.",
+          "Plains by day: scan the three Shatter-lock shards inside the yellow circle. They glow orange through the scanner. Then clear the reinforcements and destroy the Bolkor gunship.",
+          "Pacific, Earth: survive the ambush in the shuttle bay. Aim for the Nox’s head, because the rest of its body takes far less damage. Hack the vault and scan the shard.",
+          "Plains by night: avoid the fight between the Grineer and the Teralyst. In the cave by the lake, remove the round stone on the mound, scan the last shard and leave by the other opening.",
+          "Return to the Orbiter to open the coffer."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest awards Gara’s main blueprint. Her component blueprints are available through Plains bounties."
+        "body": "You receive Gara’s main blueprint; her parts come from Konzu’s bounties. With Once Awake also finished, the Shrine Defense mission opens, which awards Koumei, Higasa and Amanata blueprints."
       }
     ],
     "sources": [
@@ -541,6 +600,10 @@
       {
         "label": "Digital Extremes · Saya’s Vigil quest changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Saya%27s_Vigil"
       }
     ]
   },
@@ -552,17 +615,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Access Venus, enter Fortuna and speak to Eudico. For the excavation stage, defeat the Power Carriers and deliver cells to the marked drill."
+        "body": "After The Teacher, clear the Venus Junction, enter Fortuna on Venus and speak to Eudico. The quest is solo only. Puncture and Magnetic damage are good against Corpus shields, and Toxin ignores them."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Speak to Thursby, then loot three caches inside the marked area of the Orb Vallis. Each gives off black smoke.",
+          "Shoot down the spy drone and kill 20 Corpus while Eudico erases its recording.",
+          "Speak to The Business. Enter the bunker and hack the terminal without being seen by cameras or drones.",
+          "Find the four agents inside the yellow circle.",
+          "Hack the terminal at the holding site and defend it. Terra Jailers drop data keys that speed up the hack.",
+          "Return to Eudico. Kill Power Carriers and deliver their cells to keep the excavator running for 100 seconds, then head for the coolant tower.",
+          "Return to Fortuna, take the package and detonate it at the Corpus line outside. Fight until you are told to retreat from the Profit-Taker Orb.",
+          "Take the K-Drive past the Orb, hack the tower’s control terminal and defend it, then deliver the Amarast."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Solaris United loop and provides a basic K-Drive for the Vallis."
+        "body": "You receive the K-Drive Launcher and Garuda’s main blueprint. Solaris United and Fortuna’s bounties open. The Mercury Junction is next: it asks for this quest, a Rhino blueprint bought for Credits, the Jackal defeated at Fossa, and a Rhino component started in the Foundry."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Vox Solaris",
         "url": "https://www.warframe.com/en/guides/quest-guide/vox-solaris"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Vox_Solaris_(Quest)"
       }
     ]
   },
@@ -574,11 +654,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete the Mercury Junction, then choose Once Awake in the Codex. Inside Spy vaults, avoid beams and blast doors and prioritize the terminal if an alarm starts."
+        "body": "Clear the Mercury Junction, then start it from the Codex. Bring a melee weapon or area damage. Infested are weak to Slash and Heat, and their Toxin ignores your shields, so carry healing."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "M Prime, Mercury (Spy): hack the three data vaults and extract. If an alarm starts, go straight to the terminal before the timer ends. The mission counts with at least one vault recovered.",
+          "Terminus, Mercury (Exterminate): clear the Infested from the galleon. This awards the Molten Impact mod.",
+          "Lares, Mercury (Defense): protect the power core for eight waves. The Infested have only two ways in."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion awards the Heat Sword blueprint and Molten Impact. Check the Star Chart and Codex for the next marked objective."
+        "body": "You receive the Heat Sword blueprint. The Mars Junction on Earth is next: it asks for this quest, a look at the Side Quest section of the Codex, a mission with the Boltor, and an MK1 weapon bought from the Market. If Saya’s Vigil is done, Shrine Defense opens."
       }
     ],
     "sources": [
@@ -589,6 +677,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Once_Awake"
       }
     ]
   },
@@ -600,11 +692,26 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After opening the Mars route and reaching the Deimos quest access, read Loid’s Inbox message and activate the quest. A loaner fishing spear is available during the relevant stage."
+        "body": "Clear the Mars Junction on Earth and read Loid’s Inbox message, then start it from the Codex. To reach Deimos, finish Ares, Augustus and War on Mars, pass the Deimos Junction (no tasks), then clear Horend and Phlegyas. The quest is solo only."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Destroy the two Infested hives in the Cambion Drift, killing what each one spawns, to be let into the Necralisk.",
+          "Ask Mother all three of her questions.",
+          "Search the Drift for Father, then return and speak to Daughter.",
+          "Collect 10 Fass Residue and spear 3 fish. They can only be hit while out of the exocrine. A spear is supplied if you have none.",
+          "Clear the ambush at the Necralisk door, then take the passage down toward the Heart.",
+          "Vault door: memorize the four symbols and activate the matching crystals from top to bottom. You can retry.",
+          "After the rogue Necramech disables your Warframe, walk back to the surface. You cannot fail this part, because you respawn.",
+          "Take the loaner Voidrig, destroy the three hives on the way, stand on the panels that light up, and repair the Heart with the Omni.",
+          "Defeat the rogue Necramech: hit its shoulders, face plate and the blue crack on its back.",
+          "Return to the Necralisk and speak to Grandmother."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Entrati progression loop and awards Xaku’s main blueprint. Look for Xaku’s component blueprints in Cambion Drift bounties."
+        "body": "You receive Xaku’s main blueprint and the Voidrig blueprints. The Entrati, their bounties and Mirror Defense open. Mother’s bounties award Xaku’s parts."
       }
     ],
     "sources": [
@@ -615,6 +722,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Heart_of_Deimos"
       }
     ]
   },
@@ -626,17 +737,31 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Clear the Mars Junction on Earth first, since the quest unlocks from it. Then activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
+        "body": "Clear the Mars Junction on Earth, then activate the quest in the Codex. Heart of Deimos comes before it on the main route. You receive the Odonata blueprint by Inbox."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Tessera, Venus (Orokin Sabotage): defend the generator to reverse the portal, take the Void Key from the Lynx, find the marked cache with the archive, then overload the Torsion Beam Device.",
+          "Excavate for the Odonata parts at Aphrodite (Venus), Mantle (Earth) and E Gate (Venus). Each needs only one completed dig, with four Power Cells to fill the excavator and 100 seconds to finish. You cannot use your primary while carrying a cell.",
+          "Build the Harness, Wings and Systems in the Foundry, then the Odonata itself.",
+          "Montes, Venus: exterminate until the mission turns into an escape and you launch in your Archwing. Weapons are supplied.",
+          "Destroy the Zeplens that cast energy nets, stay out of the Fomorian’s line of fire, and reach extraction."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Finish the introductory flight to open Archwing missions. Equip the awarded Archwing Launcher in your Gear Wheel for supported open landscapes."
+        "body": "You receive the Odonata, Imperator, Veritux and the Archwing Launcher for open landscapes. Archwing missions and the Empyrean (Railjack) section of the Star Chart open, and Natah becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Archwing",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-archwing"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Archwing"
       }
     ]
   },
@@ -648,11 +773,22 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish the Saturn-to-Uranus Junction and choose the quest in the Codex. You can complete it immediately or return before The Hex."
+        "body": "Available once you clear the Uranus Junction on Saturn. It is solo only and can wait, but it is required before The Hex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Follow the Guiding Hand and avoid combat at first, using Smoke Screen if needed. You are weak at this point.",
+          "Find your Kaithe, ride to the objectives, and buy the Summon Kaithe intrinsic when asked.",
+          "Complete the combat lessons with Sun & Moon. Block or parry ordinary attacks, dodge the ones marked with a red braided circle, and shoot your sidearm to stop attacks that show a target symbol.",
+          "Reflect ranged attacks by blocking as the blue circle closes. A parried melee attack opens the enemy to a finishing strike.",
+          "Continue through the Drifter and Warframe sections. The Warframes and weapons are supplied.",
+          "Fight to the stronghold on foot, then control the Orowyrm: jump pitches it up, crouch pitches it down, and fire breathes flame."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest opens Duviri’s replayable activities, including the Circuit. Start the Circuit in its normal mode to find weekly Warframe reward paths."
+        "body": "You receive the Sun & Moon blueprint, the Mountain’s Edge stance and the Kaithe. The Duviri Experience, The Lone Story and The Circuit open. Drifter Intrinsics are permanent; Decrees reset when you leave Duviri."
       }
     ],
     "sources": [
@@ -663,6 +799,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Duviri_Paradox"
       }
     ],
     "spoiler": true
@@ -675,11 +815,21 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "The Archwing unlocks Natah under the current progression route. Select its marked mission and equip Codex Scanners in the Gear Wheel."
+        "body": "It appears after The Archwing, but its missions reach Saturn and Uranus, so clear the Uranus Junction first. Equip Codex Scanners. If your Codex entry for the Oculyst is already complete, bring a Synthesis Scanner instead, because an ordinary scanner will no longer register it."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Scan the strange drones and the wreckage at the marker, then the two further targets. Missing one of those fails the mission. The wiki places this at Gaia on Earth, while the official guide describes it on the Grineer Sealab tileset of Uranus; follow the quest marker.",
+          "Cassini, Saturn: hack three consoles and defend each one for Teshin.",
+          "Sycorax, Uranus: find and capture Sergeant Scur, a Drahk Master with a Grakata.",
+          "Ariel, Uranus: survive 10 minutes.",
+          "Desdemona, Uranus: defend for 5 waves. The objective can move between four places after each wave, so be ready to run."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing Natah awards an Exilus Warframe Adapter and satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
+        "body": "You receive an Exilus Warframe Adapter. The Neptune Junction on Uranus is next: it asks for this quest, Tyl Regor defeated at Titania, a Uranus mission with only a melee weapon equipped, and a Rescue at Caliban."
       }
     ],
     "sources": [
@@ -690,6 +840,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Natah_(Quest)"
       }
     ],
     "spoiler": true
@@ -702,17 +856,35 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open the Codex after unlocking Neptune. Prepare a familiar loadout and set aside time for the cinematic sequence."
+        "body": "Clear the Neptune Junction, then start it from the Codex. Bring a primary, secondary and melee weapon you trust, a working Archwing, and time for a long story. Be comfortable with hacking."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Umbriel, Uranus (Archwing Spy): hack both vaults. Both are required.",
+          "Cressida, Uranus (Archwing): search the shipwreck for a tunnel blocked by rocks, break it open and reach the fragment. If you take about five minutes, the place is marked for you.",
+          "Neso, Neptune: defeat the Sentient in the portal room, put its Void Key in the Torsion Beam Device and go through.",
+          "In the tower, use the navigation console, then hack the hidden console in the generator room. Four panels open; destroy the blue vial in each. Only one is free of electricity at a time.",
+          "Plato, Lua: hack the center console and stand close to each of the three void compasses in turn, letting it drain your shields. The Shadow Stalker attacks here.",
+          "Break the four Pendula by making the floating Security Eye’s energy hit them. Your weapons cannot hurt either one.",
+          "Grimaldi, Lua (solo): reach the Reservoir. Afterward you move slowly with no weapons, but the figure you carry can fire a beam; use it on the Sentients and walk to extraction.",
+          "In the Orbiter, go to the room at the rear and fill the Somatic Link three times while the Stalker attacks.",
+          "Customize your Operator and choose a Focus school. The earlier answers only change the order the schools are shown in."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens Lua and Focus progression. Check the Pluto Junction checklist next."
+        "body": "You unlock the Operator, Focus and Lua, and receive Broken War. The Pluto Junction is next: it asks for this quest, the Hyena Pack defeated at Psamathe, the Archwing Launcher in your Gear, and the same Invasion played three times for one side."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Second Dream",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-second-dream"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Second_Dream"
       }
     ],
     "spoiler": true
@@ -725,11 +897,26 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Second Dream and the Neptune-to-Pluto Junction, then start the quest from the Codex."
+        "body": "Finish The Second Dream and clear the Pluto Junction, then start it from the Codex. Bring an Archwing and a good melee weapon: the final fight allows melee only."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Zeipel, Lua: follow Teshin, then down and capture his Specter. It fights back.",
+          "Carpo, Jupiter: down and capture a second Specter.",
+          "Naga, Sedna (solo, Archwing): stay behind the moving transport so it shields you from the red scanners. Defend the hangar console for 2 minutes and clear the room. The game then asks before locking you in; you cannot change gear after this.",
+          "Kuva Fortress: sneak past or run through the scanners. Find three Elevator Keys and insert all three to go down.",
+          "Aboard the Orbiter, fire your Void Beam at the Somatic Link, then reach the front of the ship within 1 minute, avoiding the Sentinel and steam vents.",
+          "Mountain Pass: follow the path to the cave, break the ice on the Ayatan sculpture with your beam and activate it.",
+          "Cross the bone chambers without staying on the bones. You learn Void Sling, then Void Mode, then Transference. In the last chamber, Void Sling into a Golden Maw to stun it and take control.",
+          "Queens’ chamber: Void Sling through each Kuva Guardian to disarm it, then damage it. After each group dies, three red braids can be destroyed with your beam. Repeat until all nine are gone.",
+          "Defeat Teshin with your Warframe’s melee. Then wait for the Queen to lower her shield to fire, and Void Sling into her. The choice that follows only changes the scene.",
+          "Return to the Mountain Pass and climb to the summit with Void Sling."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion expands your abilities and awards the Personal Quarters Segment blueprint. Craft the segment when preparing for Apostasy Prologue."
+        "body": "Transference is yours permanently. You also receive Broken Scepter, the Orvius blueprint, a Riven mod and the Personal Quarters Segment blueprint, which you will need for Apostasy Prologue. Sorties, the Kuva Fortress, Kuva Liches, the Quills, Vox Solaris and Rising Tide open."
       }
     ],
     "sources": [
@@ -740,6 +927,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_War_Within"
       }
     ],
     "spoiler": true
@@ -752,17 +943,35 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After the quest appears, read the Inbox for the Railjack Cephalon blueprint. Craft it in the Foundry and install it at a Relay or Dojo Dry Dock."
+        "body": "Finish The War Within and start it from the Codex. It can be played with a squad. Build the Railjack Cephalon: 5,000 Credits, 15 Mutagen Sample, 15 Detonite Ampule and 15 Fieldron Sample (10 seconds). Install it at a Dry Dock, in your Dojo or at the Kronia (Saturn) or Orcus (Pluto) Relay."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Each recovery mission works the same way: plant the beacon, stay in the circle, keep enemies out of it, and kill the Interference Drones that stop the scan. Then deposit the repair materials at the Dry Dock. Each repair costs 25,000 Credits.",
+          "Fuselage, Ares (Mars): 250 Plastids, 1,250 Rubedo, 3 Neural Sensors.",
+          "Propulsion, Cervantes (Earth): 250 Cryotic, 1 Orokin Cell, 1,250 Nano Spores.",
+          "Port Nacelle, Plato (Lua): 400 Circuits, 2,000 Alloy Plate, 500 Polymer Bundle.",
+          "Starboard Nacelle, Tessera (Venus): 400 Circuits, 2,000 Alloy Plate, 500 Polymer Bundle.",
+          "Tail Section, Berehynia (Sedna): 750 Ferrite, 300 Polymer Bundle, 250 Cryotic.",
+          "Engine Cowling, Orias (Europa): 10 Detonite Ampule, 750 Ferrite, 1,000 Salvage.",
+          "Confirm Cephalon Cy’s integration at the Dry Dock console. Older guides ask for Carbides and Cubic Diodes; those were removed from the repairs.",
+          "Board the Railjack, use the Reliquary Drive, collect the Void Key on Lua and bring it back. The ship cannot fly missions until you do."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Repair the recovered pieces and follow the power-source objective. A personal Railjack opens your own Proxima runs."
+        "body": "You own a Railjack and can play Empyrean missions. Chains of Harrow becomes available after you visit Onkko in Cetus."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Rising Tide",
         "url": "https://www.warframe.com/en/guides/quest-guide/rising-tide"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Rising_Tide"
       }
     ],
     "spoiler": true
@@ -775,11 +984,24 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The War Within, visit Onkko, the Quills representative, in Cetus and get the Mote Amp. He is behind a door in a rocky alley behind Konzu, the bounty giver, and the door only opens while you are in Operator form. Once both are done, the quest appears in the Codex. Bring Kinetic Siphon Traps from Simaris for the later marked objectives."
+        "body": "Finish The War Within, then visit Onkko in Cetus and get the Mote Amp. His door is in the rocky alley behind Konzu and opens only in Operator form. The quest then appears in the Codex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Pacific, Earth: search the two marked areas of the dark ship, reach Palladino and defend her until the timer ends.",
+          "Iron Wake, Earth: use Transference to enter her quarters as your Operator.",
+          "Hydra, Pluto: find and take Rell’s relic, the Donda.",
+          "Iron Wake: match each drawn face to its emotion.",
+          "Buy Kinetic Siphon Traps with Credits from Cephalon Simaris on any Relay and put several in your Gear.",
+          "Exequias (Deimos), Stephano (Uranus) and Everest (Earth): in each, trap three black figures with drawn white faces and kill them quickly before they teleport. Rell’s own apparition cannot be killed; stay away from it.",
+          "Tiwaz, Void: enter the hole at the base of the red tree and continue as your Operator.",
+          "Altar: kill all the Red Veil Fanatics, then use your Void Beam on the chains that turn blue. Repeat until every chain is gone."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion awards Harrow’s main blueprint and opens the route toward Apostasy Prologue."
+        "body": "You receive Harrow’s main blueprint and permanent access to Iron Wake. Follie’s Hunt opens. Build and install the Personal Quarters Segment before Apostasy Prologue."
       }
     ],
     "sources": [
@@ -790,6 +1012,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Chains_of_Harrow"
       }
     ],
     "spoiler": true
@@ -802,17 +1028,29 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish Chains of Harrow, craft and install the Personal Quarters Segment, and follow the interact prompt in the Quarters. Set your matchmaking to Solo first, or you cannot reach the glowing orb."
+        "body": "Finish Chains of Harrow, then build and install the Personal Quarters Segment from The War Within. You cannot be in a squad, so set matchmaking to Solo."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Enter the Personal Quarters at the rear port side of the Orbiter and touch the glowing orb by the window.",
+          "On Lua, approach the second orb and follow the purple trail.",
+          "Drop into the pit at the end, continue as your Operator and approach the pod at the end of the hall."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The Sacrifice becomes available after the prologue."
+        "body": "The Sacrifice becomes available. There is no combat and no item reward."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Apostasy Prologue",
         "url": "https://www.warframe.com/en/guides/quest-guide/apostasy-prologue"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Apostasy_Prologue"
       }
     ],
     "spoiler": true
@@ -825,17 +1063,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Start it from the Codex after completing Apostasy Prologue, then go to your Personal Quarters and interact with the helmet to begin the cinematic. Read the on-screen puzzle prompts and have your starter Amp equipped if that is the one you own."
+        "body": "Finish Apostasy Prologue, start it from the Codex, then touch the helmet in your Personal Quarters. Equip Codex or Synthesis Scanners. An Amp better than the Mote Amp helps."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Lith, Earth: clear the vines from the Orokin door, survive the Ghouls and scan four objects in the grove: the sword by the tree, the helmet down the steps from it near a large rock, the debris in the grass near the entrance, and the cloth on the stone pillar.",
+          "Pavlov, Lua: find every symbol in the marked area before using each Orokin cipher. The correct answer does not work until you have found them all. A second cipher uses four pairs.",
+          "Insert the Vitruvian in the Orbiter and build Excalibur Umbra: 10,000 Credits, 1 Orokin Cell, 60 Kuva, 1,200 Nano Spores and 1,600 Alloy Plate (10 seconds). Equip him to continue.",
+          "Nuovo, Ceres: find Umbra. Your Warframe cannot damage him: stun him with Void Sling, then use Transference.",
+          "Triton, Neptune: this time he has shields. Break them with your Void Beam, stun him with Void Sling, then use Transference.",
+          "Tycho, Lua: do the same as your Operator alone, then walk to the tree and choose a response.",
+          "Lith, Earth: return with Umbra and defeat the Sentients."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens Prelude to War. Excalibur Umbra can be crafted during the quest, but it only becomes fully usable once the quest is complete. Check your Arsenal and Inbox after the finale for the gear you earned."
+        "body": "You keep Excalibur Umbra at rank 30 with Skiajati, Umbral Intensify, Umbral Fiber, Umbral Vitality, Sacrificial Steel and Sacrificial Pressure. Prelude to War becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Sacrifice",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-sacrifice"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Sacrifice"
       }
     ],
     "spoiler": true
@@ -848,17 +1102,29 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Sacrifice, open Prelude to War under Main Quests in the Codex."
+        "body": "After The Sacrifice, open Prelude to War under Main Quests in the Codex. It has three short chapters, played in order."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Chimera Prologue: a chase on Lua with three short fights. Awards the Paracesis blueprint.",
+          "Erra: starts in your Personal Quarters. Awards the Shedu blueprint.",
+          "The Maker: a cutscene only."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Complete Chimera Prologue, Erra and The Maker in that order. Finish the entire group to satisfy the Prelude requirement."
+        "body": "The New War becomes available. Read its entry before you start, because it locks you out of other activities."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Prelude_to_War"
       }
     ],
     "spoiler": true
@@ -874,8 +1140,17 @@
         "body": "After The Sacrifice, open Prelude to War in the Codex and select Chimera Prologue."
       },
       {
+        "title": "Walkthrough",
+        "bullets": [
+          "Touch the Lotus’s headgear in your Personal Quarters.",
+          "On Lua, follow the figure. Three times it traps you in a barrier with shadows of the Lotus; defeat them to continue.",
+          "Enter the portal at the end of the chamber.",
+          "In the Sentient chamber, press fire to Void Sling to each glowing spot."
+        ]
+      },
+      {
         "title": "On completion",
-        "body": "The first chapter awards the Paracesis blueprint and opens Erra."
+        "body": "You receive the Paracesis blueprint, and the Ropalolyst fight opens. Erra is next."
       }
     ],
     "sources": [
@@ -886,6 +1161,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Chimera_Prologue"
       }
     ],
     "spoiler": true
@@ -898,17 +1177,28 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open Prelude to War in the Codex after finishing Chimera Prologue and choose Erra."
+        "body": "After Chimera Prologue, open Prelude to War in the Codex and choose Erra."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Touch the glowing headgear in your Personal Quarters.",
+          "Watch the flashback and follow any prompts to the end."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Finish the cinematic, then return to Prelude to War for The Maker."
+        "body": "You receive the Shedu blueprint. The Maker is next."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Erra_(Quest)"
       }
     ],
     "spoiler": true
@@ -921,17 +1211,27 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open Prelude to War in the Codex after completing Erra and choose The Maker."
+        "body": "After Erra, open Prelude to War in the Codex and choose The Maker."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Watch the cutscene. There is no mission."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check the Main Quests list for The New War when all three Prelude chapters show as completed."
+        "body": "All of Prelude to War is complete and The New War becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Maker"
       }
     ],
     "spoiler": true
@@ -944,17 +1244,39 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete Prelude to War and start the quest only when you have time for a longer story. The current official guide confirms loaner Railjack and Necramech equipment if either is missing. You do need an Operator Amp of your own: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”."
+        "body": "Finish Prelude to War and own an Amp. Without one the game says “You must obtain an Operator Amp to begin this Quest”. The official guide says a Railjack and Necramech are lent if you lack them, while the wiki lists owning a Railjack as required, so finish Rising Tide first to be safe. Expect 2 to 6 hours. Progress saves between missions, but other activities are locked until you finish and your loadout is limited. Type NEWWAR to confirm."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Kahl: fight across the Plains, sneak past the Sentient patrols, take the bomb and reach the Condrix. He has grenades and deployable cover, and refills at ammo dispensers.",
+          "Veso: use Breacher MOAs to reach terminals and clear debris, and Shield Drones to get past turrets. Against the Jackal, shoot its front legs until it fires its laser, break its shields, then detonate a Breacher MOA beneath it while it repairs.",
+          "Railjack: fight the Sentient fleet, clear the boarding party that sabotages the slingshot, wait for it to repair, then face the mothership and launch Teshin.",
+          "Teshin: match your element to each Sentient’s shield (first ability Heat, second Cold, third Electricity). Break the energy locks with the thrown Orvius; you have 25 seconds between locks.",
+          "Drifter: infiltrate the Narmer outpost, then slip past the Deacons in Fortuna and the Spaceport without being noticed.",
+          "Uranus: reach Hunhow, take the Nataruk bow and fight back out. Releasing slightly before full draw is the strongest shot.",
+          "Answer the classroom questions. There is no penalty for a wrong answer.",
+          "Archons: Boreal (Earth), Amar (Mars) and Nira (Jupiter) can be fought in any order, and two are needed to continue. Break their grapple by pressing melee quickly. Abort the mission if you want to choose a different one.",
+          "Choose the Drifter or the Operator. This only changes appearance and dialogue.",
+          "Cetus and the Murex: free the Ostrons, climb the Unum’s tower by hitting the reactive crystals, and activate the two at the top within 60 seconds.",
+          "Praghasa: shelter your Railjack behind wreckage during heat waves, then clear the way in a Necramech. Destroy the three Orphix generators and defeat the last Archon.",
+          "Final fight: stand so that the Lotus’s beam, and later Ballas’s, hits the Narmer lenses, then attack Ballas with your Void Beam when his shield drops.",
+          "Choose who the Lotus becomes. The name cannot be changed later."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Normal activities are unavailable until completion, with progress saved in segments. Check your Inbox afterward for Nataruk and the other quest rewards."
+        "body": "You receive the Sirocco Amp, Nataruk, Rumblejack and 3-day Affinity and Credit Boosters, and unlock the Drifter. Narmer and Deepmines bounties open, along with Angels of the Zariman, Veilbreaker, Jade Shadows and Whispers in the Walls."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The New War",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-new-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_New_War"
       }
     ],
     "spoiler": true
@@ -967,17 +1289,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The New War, then start Angels of the Zariman from the Codex. Follow the tutorial prompts for the marked missions."
+        "body": "Finish The New War, then start it from the Codex. It is solo only and cannot be replayed. Spend any Focus points and equip a better Amp than the Mote Amp, such as Sirocco."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Search the Zariman for the source of the song and meet the Holdfasts.",
+          "Void Cascade: close the three rifts on each Exolizer with Void damage or Void Sling, destroy the manifestation above it, then kill the Thrax. Beat its body first, then finish its spectral form with Void damage.",
+          "Speak to Quinn.",
+          "Void Flood: collect Vitoplast and deposit it at three Void Ruptures. Sealing one lowers the danger gauge by 30%. Defeat the Thrax and extract.",
+          "Void Armageddon: collect Argozene and build a turret to protect the Exodampers. Costs are Mazuka 40, Faradon 50, Corralizer 60 and Giottica 60.",
+          "After two Exodampers, fight Kira. Empty her first health bar, jump into the bubble above her, and attack her ethereal form as your Operator. Break the two protecting spheres with Void Sling. Then finish her body.",
+          "Return to Quinn and place the memorial."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens Zariman bounties, Voidplume standing and Cavalero’s Incarnon offerings."
+        "body": "The Zariman’s missions, the Holdfasts and the Chrysalith open, along with your Dormizone. You receive a Voidplume Pinion and Voidshell sets. Quinn’s bounties award Gyre, Aeolak and Hespar parts, and Cavalero sells Incarnon weapons."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 31.5.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Angels_of_the_Zariman"
       }
     ],
     "spoiler": true
@@ -990,17 +1328,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The New War, select Veilbreaker in the Codex and follow the solo mission prompts."
+        "body": "Finish The New War, then start it from the Codex. It is a solo side quest and you mostly play as Kahl."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Aboard the Murex, disable the Medusa Hub by shooting its nine energy nodes in order in under a minute.",
+          "As Kahl, pick up the Grakata. Its ammo does not run out, and enemies may drop grenades.",
+          "Free prisoners by standing in each dissipation field until the gauge fills. The field moves.",
+          "Command freed soldiers: the waypoint button enters command mode, fire gives the order and aim calls them back. They can blow up debris, focus a target, hold a spot or revive an ally.",
+          "Use the jetpack you find, then have your squad hold separate fields at the same time.",
+          "Blow up the nodes around the trapped Bolkor, fire its gun during the flight, and continue on foot after the crash.",
+          "Free two more Grineer and reach the hangar.",
+          "Return to the Drifter’s Camp and speak to Kahl."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Archon Hunt route and starts the camp’s Garrison progression. Check your Inbox and the camp after the quest."
+        "body": "Archon Hunts, Kahl’s Garrison and his weekly Break Narmer missions open. An Inbox message contains the Helminth Archon Shard Segment blueprint."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 32.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/32-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Veilbreaker"
       }
     ],
     "spoiler": true
@@ -1013,11 +1368,25 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The New War, choose Jade Shadows from the Codex. Reserve time to finish the self-contained quest before doing other activities."
+        "body": "Finish The New War, then start it from the Codex. It is not required for the main story, but Constellations needs it. You play as the Stalker."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Follow the green feathers and markers, then board his ship.",
+          "Learn his abilities: Teleport finishes an enemy, Marked stuns one and makes it explode on death, Smoke Screen hides him, and Punishment reflects damage while healing him. He deals far more critical damage while unseen.",
+          "Bioplasma: hack at least three of the four vaults and extract. He hacks terminals automatically, so run for the terminal if you are caught.",
+          "Inject the medicine and defeat the Corpus.",
+          "Orbiter: avoid Ordis’s orange light. The rear door opens only for him, so wait until he approaches it and slip in behind.",
+          "Defeat the Juggernaut Behemoth. Hit its underbelly when it rears up, and use Punishment to heal.",
+          "Press the matching button as the marker crosses each dot in the rhythm section.",
+          "Escape with the charged scythe. You cannot be harmed here.",
+          "Walk forward under the bombardment and make the final choice. It carries into Constellations."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens Ascension at Brutus and the later Jade Shadows: Constellations quest."
+        "body": "You receive Jade’s blueprint and the Stalker’s Lair scene and portraits. Ascension at Brutus and Constellations open."
       }
     ],
     "sources": [
@@ -1028,6 +1397,10 @@
       {
         "label": "Digital Extremes · Update 36.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Jade_Shadows"
       }
     ],
     "spoiler": true
@@ -1040,17 +1413,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Jade Shadows, activate Constellations in the Codex. Digital Extremes estimates roughly 30–40 minutes and regular content is unavailable until it is complete."
+        "body": "Finish Jade Shadows, then start it from the Codex. It takes about 30 to 40 minutes, locks other activities until complete, and cannot be replayed. Type FATHER to confirm."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Fight the two Warframes over the Orb Vallis as the Stalker. Revives are unlimited. When one runs out of health, interact and press melee for the clash.",
+          "Speak to Hunhow, then board the Orbiter and use the Helminth to distract Ordis so you can enter the Personal Quarters.",
+          "Venus: complete one round of Interception with Umbra.",
+          "Choose which mentor to hunt first; you fight both. Vena: a Spy mission with Blood Binds on the terminals, then the fight. Ryoku: avoid the laser grids, defeat the Shadow Clones in the lockdown, then the fight.",
+          "Between hunts you can switch to Umbra’s weapons.",
+          "Uranus Proxima: clear the Murmur, defeat the false Jade (she can disable Smoke Screen), take the Void Spark and extract.",
+          "Return to the lair, deliver the Spark and follow the closing scenes."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Unlock Pontis Tower and two Uranus Proxima missions. Check the Inbox for the Sirius & Orion main blueprint."
+        "body": "The Inbox contains the Sirius & Orion main blueprint. Pontis Tower and two Uranus Proxima missions open."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 43.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Jade_Shadows:_Constellations"
       }
     ],
     "spoiler": true
@@ -1063,11 +1452,23 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish The New War and Heart of Deimos, then use the Codex to start the quest. Follow the objective markers through its introductory mission modes."
+        "body": "Finish Heart of Deimos and The New War, then meet Loid in the Necralisk. Bring a strong primary, because you lose your secondary for part of the quest. The Murmur are usually weak to Electricity and Radiation and resist Viral."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Explore Albrecht’s Laboratories and take the Grimoire. Its alternate fire throws a large orb, which recharges faster as you land hits.",
+          "Survive the first Murmur attack and wake the Sleeper. In the 1999 section you play as Arthur.",
+          "Mirror Defense: protect the two objectives in turn for two waves, and collect Vosphene Glyphs to strengthen them.",
+          "Netracell: get the Keyglyph, hack the three marked terminals to find the vault, then clear enemies and destroy each Necramite. With this Keyglyph, enemies explode with Void energy when they die.",
+          "Build the Jahu Gargoyle in the Foundry: 19 Credits and 1 Shrill Voca, 99 seconds.",
+          "Exterminate to recover the missing page.",
+          "Defend the Sanctum and defeat the Fragmented Suzerain. Aim for the teal spheres it exposes."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Earn the Grimoire and open the Sanctum Anatomica, Cavia and associated mission modes."
+        "body": "You receive the Grimoire at rank 30 with a Catalyst and slot, Qorvex’s blueprint, a Melee Upgrade Segment, Mentor’s Legacy and a Melee Arcane Adapter. The Cavia and their missions open, and The Lotus Eaters is next."
       }
     ],
     "sources": [
@@ -1078,6 +1479,10 @@
       {
         "label": "Digital Extremes · Update 35.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/35-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Whispers_in_the_Walls"
       }
     ],
     "spoiler": true
@@ -1090,11 +1495,18 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Whispers in the Walls, start the quest from the Codex. Allow time for a brief cinematic with no demanding combat."
+        "body": "Finish Whispers in the Walls, then start it from the Codex. It is a short, solo story scene that cannot be replayed, with no combat or puzzles."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Go to the cliff edge in Sanctum Anatomica and meet the Lotus.",
+          "Answer the pager, then follow the Kavat through the mall to the second one."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens The Old Peace and checks a prerequisite for The Hex."
+        "body": "The Old Peace becomes available. The Hex also needs The Duviri Paradox."
       }
     ],
     "sources": [
@@ -1105,6 +1517,10 @@
       {
         "label": "Digital Extremes · Update 36.1.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Lotus_Eaters"
       }
     ],
     "spoiler": true
@@ -1117,11 +1533,25 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Lotus Eaters and The Duviri Paradox, then start The Hex in the Codex. Most sections provide gear or characters specific to the quest."
+        "body": "Finish The Lotus Eaters and The Duviri Paradox, then start it from the Codex. It takes about an hour and a half and locks other activities. Type KALYMOS to confirm. Most sections supply characters and gear, but short ones use your own loadout."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Ride the Atomicycle as Arthur. Its abilities are a boost, homing missiles, a cloaked dismount and a bomb. Recall it from the Gear Wheel.",
+          "H-04 Efervon Tank: destroy the eight vents above its treads, pick up the Scaldra rocket launcher and fire until the prompt appears to finish it.",
+          "Enter the cave and continue to the clash with the Warframe.",
+          "Exterminate the Scaldra as the Drifter with the supplied Excalibur.",
+          "Hell-Scrub: survive 10 minutes. Shoot the blue growth off infested Hell-Scrubbers before they turn hostile.",
+          "Follow Kalymos to the Backroom and enter KALYMOS at the computer.",
+          "Convoy: free Aoi, board the truck and continue.",
+          "Choose Arthur, Amir, Leticia or Aoi for the next fight, then play Eleanor’s section and destroy the Rotpods.",
+          "Finish the Zariman and reactor sections."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check the Inbox for Cyte-09’s blueprint. The Höllvania hub, bounties and Hex relationship system become available."
+        "body": "You receive Cyte-09’s blueprint, Magnetic Might and a built Forma. Höllvania, its bounties and the Hex open. The Finale follows when you reach Liked with all six members."
       }
     ],
     "sources": [
@@ -1132,6 +1562,10 @@
       {
         "label": "Digital Extremes · Update 38.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/38-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Hex_(Quest)"
       }
     ],
     "spoiler": true
@@ -1144,11 +1578,18 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Hex, advance the Syndicate and reach Liked with all six original members using the relationship system. Follow the resulting quest prompt."
+        "body": "After The Hex, reach Rank 3 (2-for-1) with the Syndicate, then Liked with all six members. Raise chemistry by chatting or sending gifts on KIM and by running each member’s bounties, once a day each. Then choose “Attempt New Year’s Eve Again?” in the Backroom. Allow at least 15 minutes, with other activities locked."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "On the Zariman, fight the Murmur and reach each member’s moment to change what happens to them.",
+          "Continue until the sequence is complete."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the Finale allows you to reach Rank 4 with The Hex when you meet its other requirements."
+        "body": "You receive The Hex Noggle Collection and can advance to Rank 4 (Hot & Fresh) when you meet its other costs."
       }
     ],
     "sources": [
@@ -1159,6 +1600,10 @@
       {
         "label": "Warframe Wiki · The Hex Finale",
         "url": "https://wiki.warframe.com/w/The_Hex_%28Syndicate%29"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Hex_(Quest)"
       }
     ],
     "spoiler": true
@@ -1171,11 +1616,27 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Lotus Eaters, choose The Old Peace from the Codex and launch its new Star Chart mission."
+        "body": "Finish The Lotus Eaters, choose The Old Peace in the Codex and launch its new Star Chart mission. It cannot be started with the Backroom as your base. Bring a Warframe that can handle the Murmur, for a section in the present day. In most other places, dying returns you to a checkpoint without a revive."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Reach the Hunhullus, avoiding its beams and quietly killing the small Sentients with your bow.",
+          "Hunhullus: break the weak points on its knees, then damage the body. Dead Sentients leave grapple points, which also add Void damage to your attacks. Empty two of its three health bars.",
+          "Explore the Tauron Academy. No dialogue choice fails.",
+          "Boro Overlook: defeat the Dax, use Tauron Strike on the Makvoss Cannon, then defeat the Dacolyst. Jump its rotating projectiles and kill its summons quickly.",
+          "Gharman Plains: down and interrogate each marked Lustratus. Before the third, collect three codes from Anarchs while the targeting node fills.",
+          "Perintol Crater: stay beside the palanquin so it keeps moving, then defeat the Typholyst.",
+          "Defend Itzam.",
+          "Take a buff from the spectral Warframe (90 seconds) and defeat Commandeered Protea Prime. Then, on Deimos, do the same with Commandeered Caliban Prime.",
+          "Fight the Hunhullus again and empty all three health bars.",
+          "Burn down the Grineer and gunships with your Operator’s beam.",
+          "Walk to the marker and take control of Uriel. Use Infernalis to break blocked doors, then decide Daklo’s fate."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the update’s replayable modes and counts toward Prologue to Tau."
+        "body": "You receive Uriel’s blueprint, 75 each of Lyroic Bridge, Ren Hypercore and Ascaris Prime, and an Operator accessory. The Dark Refractory (The Perita Rebellion and The Descendia) and La Cathédrale open. With The Hex also done, Prologue to Tau is next."
       }
     ],
     "sources": [
@@ -1186,6 +1647,10 @@
       {
         "label": "Digital Extremes · Update 41.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Old_Peace"
       }
     ],
     "spoiler": true
@@ -1198,11 +1663,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish both The Hex and The Old Peace. Open Prologue to Tau in the Codex and complete Lua, Vessel and Eris Mortem in order."
+        "body": "Finish both The Hex and The Old Peace, then open Prologue to Tau in the Codex. It has three short chapters, played in order."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Lua: a memory played as the Lotus.",
+          "Vessel: pilot a Vessel on Eris.",
+          "Eris Mortem: a cutscene."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the series prepares your account for the next cinematic quest announced for Warframe: Tau."
+        "body": "The current main story is complete. After Eris Mortem, Eris appears as a debris field, but its Infested Ship missions remain."
       }
     ],
     "sources": [
@@ -1213,6 +1686,10 @@
       {
         "label": "Digital Extremes · Update 44.1.2",
         "url": "https://www.warframe.com/en/patch-notes/pc/44-1-2"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Prologue_to_Tau"
       }
     ],
     "spoiler": true
@@ -1225,11 +1702,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Hex and The Old Peace, then select Lua from the Prologue to Tau entry in the Codex."
+        "body": "Finish The Hex and The Old Peace, then choose Lua under Prologue to Tau in the Codex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "In Sanctum Anatomica, go to the Dark Refractory, use Transference and speak to the Operator.",
+          "Enter the pool.",
+          "As the Lotus, fight through the Sentients to the Void Pendula. Ability 1 fires a projectile and ability 2 releases a shockwave. She has no weapons and can only dash."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Return to the Codex afterward for the second chapter, Vessel."
+        "body": "Vessel follows immediately."
       }
     ],
     "sources": [
@@ -1252,11 +1737,20 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete Lua and start Vessel from the same Prologue to Tau Codex entry."
+        "body": "Starts straight after Lua."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Go to the Dry Dock at Kronia Relay, Saturn, and customize your Vessel. The wiki reports that you cannot change it at a Dry Dock afterward, while the official guide says you can, so take your time here.",
+          "Deploy to Eris Dermacrust.",
+          "Walk the Vessel to the Moonflesh. It cannot be harmed. Ability 1 stomps and ability 2 fires a continuous beam.",
+          "Defeat the Wyrm and watch the scene."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Follow the mission’s objective prompts and return to the Codex to continue the series."
+        "body": "Eris Mortem is next."
       }
     ],
     "sources": [
@@ -1279,11 +1773,17 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Vessel, start Eris Mortem from Prologue to Tau in the Codex."
+        "body": "Available as soon as Vessel is complete."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Watch the cutscene. There is no mission."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check that the full Prologue to Tau shows as complete before starting the next Tau story release."
+        "body": "You receive the Praghasa Awakened Scene. Eris becomes a debris field on the Star Chart, and its Infested Ship missions remain playable."
       }
     ],
     "sources": [
@@ -1294,6 +1794,10 @@
       {
         "label": "Digital Extremes · Iceblade Known Issues",
         "url": "https://forums.warframe.com/topic/1523875-known-issues-iceblade-of-narin-updated-nov-12/"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Eris_Mortem"
       }
     ],
     "spoiler": true
@@ -2788,7 +3292,7 @@
       },
       {
         "title": "Alternative route",
-        "body": "Plasm comes from the mode’s completion intervals and Thrax drops. Check the official table if you are also targeting a Voruna component in a specific rotation."
+        "body": "Plasm comes from the mode’s completion intervals and Thrax drops. Voruna’s parts are on rotation C of both missions. Circulus: main blueprint 11.54%, Chassis, Neuroptics and Systems 7.69% each. Yuvarium: main blueprint 6.12%, the three parts 4.08% each."
       },
       {
         "title": "What to watch",
@@ -3076,7 +3580,7 @@
         "title": "Start with rewards you can repeat",
         "body": "Speak to Little Duck using the required character mode after the relevant quests. Redeem Toroids or other eligible items for standing and check which systems each rank requires.",
         "bullets": [
-          "For basic Toroids, Corpus facility farms in the Vallis are useful. Check the official table for the boss-specific Toroids and which Heist phase drops a requested component.",
+          "Toroids by area: Vega from Spaceport enemies, Calda from Enrichment Labs enemies and Sola from Temple of Profit enemies, about 2% per kill each. Kyta Raknoids drop Sola and Scyto Raknoids drop Calda, 20% per kill each.",
           "Solaris United ranks govern access to some Heists. Advance that standing loop alongside your Vox Solaris targets."
         ]
       }

@@ -111,7 +111,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Cerulean Fungus Extract exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Items/Plants/MiscItems/OroFungusAPlantItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
@@ -133,7 +133,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Frostcap exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Gameplay/Venus/Resources/VenusMushroomItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
@@ -155,7 +155,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Orokin Monitor exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Gameplay/Venus/Resources/OrokinSensorItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
