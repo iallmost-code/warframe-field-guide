@@ -3183,16 +3183,34 @@
     "description": "Gather a supply for Riven rerolls and recipes through the Kuva Fortress and reward vendors.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "After The War Within, find Kuva Siphon and Kuva Flood alerts, or use Taveuni Survival in the Kuva Fortress where you can convert life-support towers into Kuva Harvesters."
+        "title": "Unlock",
+        "body": "Finish The War Within and reach Mastery Rank 5."
       },
       {
-        "title": "Alternative route",
-        "body": "Compare vendor offerings from Arbitration Honors, Teshin and other unlocked vendors against the currencies you need for equipment. Some offers have purchase limits."
+        "title": "Siphons and Floods",
+        "body": "Kuva missions appear on up to two planets near the Kuva Fortress, marked with a Kuva icon. They are never endless.",
+        "bullets": [
+          "Up to six are available. Five are level 25 to 35 and give 550 to 700 Kuva each.",
+          "The sixth is the harder Kuva Flood, which gives 1,100 to 1,400.",
+          "Intercept the Kuva clouds as your Operator to break the Siphon’s Braids. The payout is the same however many clouds it catches."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Keep your current Riven roll if the new roll is worse. Read the disposition and weapon variant before committing to a Riven project."
+        "title": "Survival",
+        "body": "Taveuni in the Kuva Fortress: use life-support towers as Kuva harvesters and defend each one."
+      },
+      {
+        "title": "Buy it",
+        "bullets": [
+          "Teshin: 10,000 Kuva for 15 Steel Essence.",
+          "Arbitration Honors: 10,000 for 25 Vitus Essence.",
+          "Yonta: 35,000 for five Voidplume Pinions, once a week.",
+          "Acrithis sometimes sells 5,000 for 10 Pathos Clamps."
+        ]
+      },
+      {
+        "title": "What it costs",
+        "body": "Cycling a Riven starts at 900 Kuva and rises to 3,500. The first nine cycles cost 16,450 in total."
       }
     ],
     "sources": [
@@ -3207,6 +3225,14 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Warframe Wiki · Kuva Siphon",
+        "url": "https://wiki.warframe.com/w/Kuva_Siphon"
+      },
+      {
+        "label": "Warframe Wiki · Riven Mods",
+        "url": "https://wiki.warframe.com/w/Riven_Mods"
       }
     ]
   },
@@ -3217,16 +3243,30 @@
     "description": "Collect Zariman tokens for The Holdfasts without emptying your rank-up reserves.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "After Angels of the Zariman, open a Zariman bounty whose Voidplume reward matches your goal. Complete the special bounty objective as well as the mission."
+        "title": "What each Voidplume is worth",
+        "body": "Trade them to Yonta in the Chrysalith after Angels of the Zariman.",
+        "bullets": [
+          "Down: 500 standing.",
+          "Vane: 1,000.",
+          "Crest: 2,000.",
+          "Quill: 2,500.",
+          "Pinion: 5,000."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Explore side rooms for hidden Voidplumes, use Zarium Accolades at Cephalon Melica kiosks for a Quill, and fight Void Angels for Pinions."
+        "title": "Where each one comes from",
+        "bullets": [
+          "Down, Vane and Crest: eight hidden pickups per Zariman mission. One is always a Crest, two are always Vanes, and five are Down or Vane.",
+          "Quill: Quinn’s bounties give 1 to 5 by tier. Each Zarium Accolade delivered to a Melica cache gives one, as does the Ravenous Void Angel in Void Armageddon.",
+          "Pinion: wake and defeat a dormant Void Angel."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Save the rarer Voidplumes for a rank sacrifice or Incarnon project before spending excess for standing."
+        "title": "Keep these before trading",
+        "bullets": [
+          "Holdfast ranks use 5 Down, 10 Vane, 10 Crest, 15 Quill and 5 Pinion in total.",
+          "The five Incarnon weapons use 46 Pinions and 80 Quills together: Laetum 1 and 5, Innodem 5 and 10, Phenmor 15 and 20, Felarx 10 and 15, Praedos 15 and 30."
+        ]
       }
     ],
     "sources": [
@@ -3252,16 +3292,34 @@
     "description": "Collect uncommon crafting materials in the late Deimos and Zariman missions.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "On the Zariman, run bounties that list Lanthorns and break containers along the way. In the Sanctum, check Netracell completion and Gruzzling drops as repeatable Lanthorn sources."
+        "title": "Entrati Lanthorn",
+        "bullets": [
+          "Netracell: one guaranteed per run, even after your five weekly rewarded runs.",
+          "Halako Perimeter (Zariman Exterminate): 8.89% on completion.",
+          "Everview Arc and Tuvul Commons: 5.75% on rotation B.",
+          "Persto (Survival), Cambire (Alchemy) and Munio (Defense) on Deimos: 5% on rotation B.",
+          "Gruzzlings in the laboratories can leave a pickup worth three. Zariman storage containers rarely hold one."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Run Labs bounties and collect enemy and environment drops for Necracoils and Stela. Look for destructible Murmur Sarcophages for Stela."
+        "title": "Necracoil",
+        "body": "Enemies and storage containers in Albrecht’s Laboratories. Run any laboratory bounty and break containers on the way."
       },
       {
-        "title": "What to watch",
-        "body": "Keep the materials required for Cavia or Holdfasts rank sacrifices before building multiple recipes. Check bounty rotation and source first."
+        "title": "Stela",
+        "bullets": [
+          "Murmur Sarcophages in the laboratories’ Murmur areas always give it. Look for six fingers holding a container shut, with faint brown dust, often on ledges above or below you.",
+          "Murmur enemies drop it occasionally (Rogue Necramechs do not).",
+          "In laboratory Mirror Defense, collecting 50 Vosphene Glyphs also gives some."
+        ]
+      },
+      {
+        "title": "Keep these before crafting",
+        "bullets": [
+          "Cavia ranks use 15 Lanthorn, 52 Necracoil and 56 Stela in total.",
+          "Holdfast ranks use 30 Lanthorn.",
+          "Combining Archon Shards costs 50 Stela, and upgrading three into a Tauforged costs 100."
+        ]
       }
     ],
     "sources": [
@@ -3276,6 +3334,14 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Warframe Wiki · Stela",
+        "url": "https://wiki.warframe.com/w/Stela"
+      },
+      {
+        "label": "Warframe Wiki · Necracoil",
+        "url": "https://wiki.warframe.com/w/Necracoil"
       }
     ],
     "spoiler": true
@@ -3322,16 +3388,30 @@
     "description": "Collect the materials used by Cetus, Fortuna and Necralisk without spending away rank requirements.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "For ores and gems, equip a Cutter or Sunpoint Plasma Drill and follow deposit cues. Buy individual refining blueprints where your recipe requires a processed material."
+        "title": "Fishing",
+        "body": "Buy a spear, equip it in your Gear, and use the right bait for rare fish. Have the vendor cut the catch into parts.",
+        "bullets": [
+          "Cetus (Hai-Luk): Lanzo, Tulok and Peram spears, 500 each. Bait: Peppered 50, Twilight 100 (rank 1), Murkray 200 (rank 2), Norg 300 (rank 3), Cuthol 400 (rank 4), Glappid 500 (rank 5).",
+          "Fortuna (The Business): Shockprod spear 500, Stunna 5,000 (rank 3). Bait: Broad-Spectrum 50, Kriller and Narrow-Spectrum 100 (rank 1), Mirewinder and Longwinder 200 (rank 2), Tromyzon and Charamote 300 (rank 3), Synathid 400 (rank 4).",
+          "Necralisk: Daughter handles fishing. Fass or Vome Residue works as bait."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "For fish, equip the local spear and check the location, weather or cycle, and bait required for the species. Have the vendor cut spare catches for components after reserving rank requirements."
+        "title": "Mining",
+        "bullets": [
+          "Sunpoint Plasma Drill (Smokefinger, Fortuna): 2,500 standing at Neutral. It is the best tool and works without rank.",
+          "Nosam Cutters (Suumbaat, Cetus): 500, then 750 at rank 2 and 1,000 at rank 4.",
+          "Refining blueprints: Cetus 500 to 10,000, Fortuna 1,000 to 12,000, Necralisk 1,000 to 8,000, by rank. They can be reused."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "For tags, use the local Tranq Rifle and check the named species or subspecies. For Deimos standing, run Mother bounties, then exchange surplus tokens with Grandmother."
+        "title": "Conservation",
+        "body": "You need a Tranq Rifle: 500 from The Business or Son. Echo-Lures are reusable and let you track a chosen animal; pheromones are optional and used once.",
+        "bullets": [
+          "Cetus lures (Teasonai): Kuaka 500, Condroc 1,000 (rank 1), Mergoo 2,000 (rank 2), Vasca Kavat 3,000 (rank 3).",
+          "Fortuna lures (The Business): Pobbers 500, Virmink 1,000 (rank 1), Sawgaw 2,000 (rank 2), Bolarola 4,000 (rank 3), Horrasque and Stover 8,000 (rank 4), Kubrodon 10,000 (rank 5).",
+          "Necralisk lures (Son): Cryptilex 500, Vulpaphyla and Predasite 1,000 (rank 1), Avichaea 2,000 (rank 2), Undazoa 3,000 (rank 3)."
+        ]
       }
     ],
     "sources": [
@@ -3342,6 +3422,18 @@
       {
         "label": "Digital Extremes official drop tables",
         "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Fishing",
+        "url": "https://wiki.warframe.com/w/Fishing"
+      },
+      {
+        "label": "Warframe Wiki · Mining",
+        "url": "https://wiki.warframe.com/w/Mining"
+      },
+      {
+        "label": "Warframe Wiki · Conservation",
+        "url": "https://wiki.warframe.com/w/Conservation"
       }
     ]
   },
@@ -3425,20 +3517,26 @@
     "description": "Cetus standing unlocks Plains equipment, Zaw parts and access to higher-tier local wares.",
     "sections": [
       {
-        "title": "Earn standing in the Plains",
-        "body": "Run Konzu’s bounties, turn in fish or gems to the appropriate local vendor, or complete conservation captures. Read bounty stages first so you can combine them with other Plains goals.",
+        "title": "Earn standing",
+        "body": "After reaching Cetus, run Konzu’s bounties, or turn in fish (Hai-Luk), gems (Old Man Suumbaat) and conservation captures (Master Teasonai)."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Keep these items aside; do not sell them for standing. Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Save fish parts and refined gems that appear in your next sacrifice. Buy fishing tools or refining blueprints when your recipe needs them.",
-          "For Zaws, inspect Hok’s parts and gilding requirements before committing to a build."
+          "Rank 1, Offworlder: 5,000 standing, 10,000 Credits, 25 Nistlepod, 25 Iradite, 25 Grokdrul.",
+          "Rank 2, Visitor: 22,000 standing, 25,000 Credits, 10 Tear Azurite, 40 Pyrol, 60 Fish Scales.",
+          "Rank 3, Trusted: 44,000 standing, 50,000 Credits, 1 Cetus Wisp, 5 Maprico. Opens Zaw gilding.",
+          "Rank 4, Surah: 70,000 standing, 100,000 Credits, 10 Maprico, 40 Fersteel Alloy, 5 Murkray Liver.",
+          "Rank 5, Kin: 99,000 standing, 200,000 Credits, 1 Nyth, 1 Sentirum, 1 Norg Brain, 1 Cuthol Tendrils."
         ]
       },
       {
-        "title": "Run your first Cetus standing loop",
-        "body": "Complete the Cetus introduction, then speak to Konzu at the Plains gate.",
+        "title": "Tools to buy first",
         "bullets": [
-          "1. Choose an unlocked bounty tier whose enemy level you handle reliably. Read the featured reward and the enemy level before accepting.",
-          "2. Enter the Plains, complete the marked stages and return through Cetus’s gate when ready to leave. Check the stage payout and standing earned.",
-          "3. Find Konzu in town and inspect the next rank. Reserve required fish parts, gems and the Credits before buying optional equipment."
+          "Lanzo, Tulok and Peram fishing spears: 500 each, no rank needed.",
+          "Nosam Cutter: 500. Focused: 750 at rank 2. Advanced: 1,000 at rank 4.",
+          "Refining blueprints from Suumbaat: 500 at Neutral, 2,500 at rank 1, 5,000 at rank 2, 7,000 at rank 3, 10,000 at rank 4."
         ]
       }
     ],
@@ -3474,20 +3572,32 @@
     "description": "Start Amp progression with core turn-ins at the Quills’ room.",
     "sections": [
       {
-        "title": "Claim your first Amp",
-        "body": "After The War Within, check the Quills’ invitation and enter their room in Cetus as directed. The first visit can give you the Mote Amp. Improve it with a crafted Amp as you unlock parts.",
+        "title": "Unlock",
+        "body": "After The War Within, enter the hidden cave behind Konzu in Cetus as your Operator and speak to Onkko. He provides the Mote Amp. This standing is separate from Ostron."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Trade Sentient Cores to Onkko. At night on the Plains, damage Vomvalysts and finish their spectral form with your Amp. Sentients on Lua drop cores too."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Keep the cores and shards for the next rank.",
         "bullets": [
-          "Trade spare Sentient Cores for standing and retain the ones listed for your next sacrifice.",
-          "Use Plains night cycles if you are gathering Cores from Vomvalysts or organizing Eidolon hunts."
+          "Rank 1, Mote: 5,000 standing, 30,000 Credits, 10 Intact Sentient Cores.",
+          "Rank 2, Observer: 22,000 standing, 50,000 Credits, 20 Intact Sentient Cores. Opens Mask of the Revenant.",
+          "Rank 3, Adherent: 44,000 standing, 100,000 Credits, 10 Eidolon Shards. Opens Amp gilding.",
+          "Rank 4, Instrument: 70,000 standing, 250,000 Credits, 20 Eidolon Shards.",
+          "Rank 5, Architect: 99,000 standing, 500,000 Credits, 30 Eidolon Shards. Sells Cetus Wisps (2,000)."
         ]
       },
       {
-        "title": "Turn a first batch of Sentient Cores into progress",
-        "body": "Use the Plains day/night display to plan a Vomvalyst run. You can also check whether your Junction rewards granted Cores.",
+        "title": "Amp parts",
+        "body": "One Prism, one Scaffold and one Brace make an Amp.",
         "bullets": [
-          "1. In Cetus, use the Operator to approach the Quills’ door after the required story unlock. Speak to Onkko and check any Amp onboarding prompt.",
-          "2. At night in the Plains, look for Vomvalysts. After making one spectral, finish it with Amp fire and collect its Core.",
-          "3. Return to Onkko. Check the Core value and spend only what you can spare after reading the next rank’s needs."
+          "Rank 1, 1,000 each: Raplak Prism, Pencha Scaffold, Clapkra Brace.",
+          "Rank 2, 1,500 each: Shwaak Prism, Shraksun Scaffold, Juttni Brace.",
+          "Rank 3, 2,000 each: Granmu Prism, Klebrik Scaffold, Lohrin Brace.",
+          "Rank 4, 2,500 each: Rahn Prism, Phahd Scaffold, Anspatha Brace."
         ]
       }
     ],
@@ -3524,20 +3634,37 @@
     "description": "Build an Orb Vallis standing loop and reserve your Debt-Bonds for promotion.",
     "sections": [
       {
-        "title": "Complete Vox Solaris",
-        "body": "Run Eudico’s bounties to earn standing and check their reward preview for the Debt-Bond tier you need. Visit Ticker for rotating debt offers paid with Credits and materials.",
+        "title": "Earn standing",
+        "body": "Finish Vox Solaris, then run Eudico’s bounties or turn in fish, gems and conservation captures. Debt-Bonds can also be traded for standing, but keep the ones below."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Stock the next rank’s Debt-Bonds first. Trade excess or use conservation, fishing and mining turn-ins for daily standing.",
-          "Rank 5, Old Mate, opens the standard Profit-Taker Heist path. It also opens late local equipment purchases."
+          "Rank 1, Outworlder: 5,000 standing, 10,000 Credits, 2 Training Debt-Bonds.",
+          "Rank 2, Rapscallion: 22,000 standing, 25,000 Credits, 3 Shelter and 2 Training.",
+          "Rank 3, Doer: 44,000 standing, 50,000 Credits, 4 Medical, 3 Shelter and 2 Training. Opens gilding.",
+          "Rank 4, Cove: 70,000 standing, 100,000 Credits, 5 Advances, 4 Medical and 3 Shelter.",
+          "Rank 5, Old Mate: 99,000 standing, 200,000 Credits, 5 Familial, 5 Advances and 3 Medical. Opens Heists.",
+          "Total: 6 Training, 9 Shelter, 11 Medical, 10 Advances and 5 Familial."
         ]
       },
       {
-        "title": "Target one Debt-Bond tier at a time",
-        "body": "Visit Eudico in Fortuna after Vox Solaris. Read the rank-up item names before choosing the reward pool.",
+        "title": "Where each Debt-Bond drops",
+        "body": "Eudico’s first five bounty tiers each hold one type, and the final stage has the best chance. Ticker also sells bonds for Credits and materials.",
         "bullets": [
-          "1. Check Eudico’s bounty reward preview for the named Debt-Bond. Equip a frame and weapon that can keep bounty objectives alive at that tier.",
-          "2. Run the bounty and check the reward after each stage. Return through Fortuna’s elevator when you have finished the bounty.",
-          "3. Check Ticker for that exact bond tier before making another run. Compare the offered bond count with the quoted Credits and materials, then keep the rank-up portion in reserve."
+          "Training: bounty 1, 46.00% on the final stage.",
+          "Shelter: bounty 2, 37.50%.",
+          "Medical: bounty 3, 37.50%.",
+          "Advances: bounty 4, 33.33%.",
+          "Familial: bounty 5."
+        ]
+      },
+      {
+        "title": "Tools to buy first",
+        "bullets": [
+          "Tranq Rifle (The Business): 500. Shockprod Fishing Spear: 500.",
+          "Sunpoint Plasma Drill (Smokefinger): 2,500, no rank needed."
         ]
       }
     ],
@@ -3549,6 +3676,10 @@
       {
         "label": "Warframe Wiki · Solaris United",
         "url": "https://wiki.warframe.com/w/Solaris_United"
+      },
+      {
+        "label": "Warframe Wiki · Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Debt-Bond"
       }
     ],
     "related": [
@@ -3577,11 +3708,38 @@
     "description": "Progress a separate Fortuna Syndicate for Amp parts, Arcanes and higher-tier items.",
     "sections": [
       {
-        "title": "Start with rewards you can repeat",
-        "body": "Speak to Little Duck using the required character mode after the relevant quests. Redeem Toroids or other eligible items for standing and check which systems each rank requires.",
+        "title": "Unlock",
+        "body": "Finish Vox Solaris and The War Within and visit Onkko in Cetus. Then speak to Little Duck in Fortuna as your Operator or Drifter."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Vega, Calda and Sola Toroids are worth 1,000 standing each.",
         "bullets": [
-          "Toroids by area: Vega from Spaceport enemies, Calda from Enrichment Labs enemies and Sola from Temple of Profit enemies, about 2% per kill each. Kyta Raknoids drop Sola and Scyto Raknoids drop Calda, 20% per kill each.",
-          "Solaris United ranks govern access to some Heists. Advance that standing loop alongside your Vox Solaris targets."
+          "Vega: Spaceport enemies, about 2% per kill.",
+          "Calda: Enrichment Labs enemies, about 2%; Scyto Raknoids, 20%.",
+          "Sola: Temple of Profit enemies, about 2%; Kyta Raknoids, 20%.",
+          "Toroids can also be found in Orb Vallis caves. A rank-30 Amp can be traded in for standing too."
+        ]
+      },
+      {
+        "title": "Every rank, with its cost",
+        "bullets": [
+          "Rank 1, Operative: 5,000 standing, 50,000 Credits, 1 Vega, 1 Calda and 1 Sola Toroid.",
+          "Rank 2, Agent: 22,000 standing, 100,000 Credits, 1 Gyromag Systems, 1 Vega Toroid.",
+          "Rank 3, Hand: 44,000 standing, 250,000 Credits, 1 Atmo Systems, 1 Calda Toroid.",
+          "Rank 4, Instrument: 70,000 standing, 500,000 Credits, 1 Repeller Systems, 1 Sola Toroid.",
+          "Rank 5, Shadow: 99,000 standing, 1,000,000 Credits, 1 Crisma Toroid (from Profit-Taker).",
+          "Little Duck sells Gyromag Systems (1,000), Atmo Systems (2,500) and Repeller Systems (5,000). Each rank also gives one free offering of that rank."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Rank 2: Cantic Prism, Exard Scaffold and Sao Brace blueprints (3,000 each); Baruuk and Hildryn main blueprints (5,000 each); Virtuos Surge and Spike (5,000 each).",
+          "Rank 3: Lega Prism, Dissic Scaffold and Plaga Brace blueprints (3,000 each); Baruuk Chassis, Neuroptics and Systems blueprints (5,000 each); Virtuos Forge and Trojan (7,500 each).",
+          "Rank 4: Klamora Prism, Propa Scaffold and Certus Brace blueprints (3,000 each); Magus Anomaly, Destruct, Lockdown, Firewall, Drive (10,000 each).",
+          "Rank 5, 10,000 each: Magus Repair, Melt, Overload, Accelerant, Glitch, Revert.",
+          "All of Baruuk costs 20,000 standing. Hildryn’s parts come from the Exploiter Orb."
         ]
       }
     ],
@@ -3593,6 +3751,10 @@
       {
         "label": "Warframe Wiki · Vox Solaris (Syndicate)",
         "url": "https://wiki.warframe.com/w/Vox_Solaris_(Syndicate)"
+      },
+      {
+        "label": "Warframe Wiki · Toroid",
+        "url": "https://wiki.warframe.com/w/Toroid"
       }
     ],
     "spoiler": true
@@ -3604,11 +3766,36 @@
     "description": "Advance K-Drive gear through Fortuna’s trick and race standing loop.",
     "sections": [
       {
-        "title": "Start with races",
-        "body": "Enter Orb Vallis with K-Drive access and look for active races or use terrain to chain tricks. Repeating a short route you can finish cleanly makes a good standing session.",
+        "title": "Earn standing",
+        "body": "Boon runs races in the Orb Vallis (22 locations) and Grandmother runs them in the Cambion Drift (8). Five are active in each place, changing daily.",
         "bullets": [
-          "Spend early standing on a complete modular board setup if that is your goal. Save higher-rank standing for the specific K-Drive mods and parts you want.",
-          "Waverider asks for specific maneuvers. Read each page goal and practice that maneuver away from enemy traffic."
+          "A race costs 5 standing per gate to enter and pays 200 per gate when you finish. A 10-gate race costs 50 and pays 2,000.",
+          "Trick chains pay 25% of their score. One chain counts for 3,000 points at most by default, which is 750 standing, so races are faster.",
+          "Each gate adds 5 seconds and 500 K-Drive Affinity; the last gate adds 2,500 Affinity.",
+          "Pick one short race you can finish cleanly and repeat it."
+        ]
+      },
+      {
+        "title": "Every rank",
+        "body": "Ventkids ranks need standing only, with no items. Each rank lets you choose one free offering of that rank.",
+        "bullets": [
+          "Rank 1, Glinty: 5,000.",
+          "Rank 2, Whozit: 22,000.",
+          "Rank 3, Proper Felon: 44,000.",
+          "Rank 4, Primo: 70,000.",
+          "Rank 5, Logical: 99,000."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Neutral, 5,000 each: Bad Baby, Coldfusor, Beaky and Twin Kavats blueprints, a full board.",
+          "Rank 1, 7,500 each: Air Time, Trail Blazer, Mag Locks, Rail Guards.",
+          "Rank 2: Flatbelly, Arc Twelve, Wingnut and Step Tens blueprints (10,000 each); Poppin’ Vert, Pop Top and Perfect Balance (7,500 each).",
+          "Rank 3, 12,500 each: Kinetic Friction, Venerdo Hoverdrive, Inertia Dampeners, Slay Board.",
+          "Rank 4, 15,000 each: Needlenose, Hothead, Dink-A-Donk and Fatboys blueprints, Cold Arrival, Mad Stack, Quick Escape.",
+          "Rank 5: Runway, Highbrow, Two-Sloops and Thugs blueprints (15,000 each); Sonic Boost, Extreme Velocity, Nitro Boost, Thrash Landing, Vapor Trail, Primo Flair, Juice and Bomb The Landin’ (20,000 each).",
+          "Kompressa, rank 5: the main, Barrel and Receiver blueprints cost 25,000 each, 75,000 in total."
         ]
       }
     ],
@@ -3620,6 +3807,10 @@
       {
         "label": "Warframe Wiki · Ventkids",
         "url": "https://wiki.warframe.com/w/Ventkids"
+      },
+      {
+        "label": "Warframe Wiki · K-Drive Race",
+        "url": "https://wiki.warframe.com/w/K-Drive_Race"
       }
     ]
   },
@@ -3630,20 +3821,28 @@
     "description": "Use Mother Tokens and targeted conservation or fishing to climb the Necralisk ranks.",
     "sections": [
       {
-        "title": "Turn in only what you need",
-        "body": "Run Mother bounties in Cambion Drift and exchange tokens with Grandmother up to your cap. Check the next rank’s sacrifice first, since several ranks ask for a mix of specific tags, tokens and blueprints.",
+        "title": "Earn standing",
+        "body": "Finish Heart of Deimos, run Mother’s bounties for Mother Tokens, and exchange tokens with Grandmother."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Rank 3, Associate, unlocks Son’s Helminth Segment blueprint at Mastery Rank 8. It is a useful stopping point if subsuming abilities is your goal.",
-          "Do the local fishing or conservation when the next rank calls for it. Keep surplus materials for future crafting."
+          "Rank 1, Stranger: 5,000 standing, 6 Benign Infested Tumor, 6 Ferment Bladder.",
+          "Rank 2, Acquaintance: 22,000 standing, 1 Keratinos Blade blueprint, 1 Father Token, 1 Daughter Token.",
+          "Rank 3, Associate: 44,000 standing, 3 Sly Vulpaphyla Tags, 3 Vizier Predasite Tags, 1 Mother Token, 1 Son Token.",
+          "Rank 4, Friend: 70,000 standing, 1 Zarim Mutagen blueprint, 1 Arioli Mutagen blueprint, 1 Father Token, 1 Son Token.",
+          "Rank 5, Family: 99,000 standing, 1 Seriglass Shard (10 Grandmother Tokens), 1 Mother Token, 1 Father Token.",
+          "Son sells the Zarim and Arioli Mutagen blueprints for 4,000 each at rank 3."
         ]
       },
       {
-        "title": "Go from Necralisk to your next Entrati rank",
-        "body": "Finish Heart of Deimos. Decide if your next target is standing, a rank sacrifice or a recipe before going into Cambion Drift.",
+        "title": "Best stopping points",
         "bullets": [
-          "1. Speak to Mother and choose a bounty at a manageable level. Complete its stages and check how many Mother Tokens you received.",
-          "2. In Necralisk, visit Grandmother and choose the token turn-in. Save the specific tokens and materials requested by your next rank.",
-          "3. Return to Mother to review the rank and confirm the required sacrifice. At Associate, check Son’s Offerings for the Helminth Segment and its Mastery requirement."
+          "Rank 2: Lavos main and Sepulcrum blueprints from Father.",
+          "Rank 3: Helminth Segment blueprint from Son (15,000, Mastery Rank 8), the Lavos parts, and Trumna.",
+          "Rank 4: Cedo main blueprint. Rank 5: Cedo’s parts and the Helminth Invigoration Segment.",
+          "Son’s Tranq Rifle costs 500 and needs no rank."
         ]
       }
     ],
@@ -3687,11 +3886,35 @@
     "description": "Earn Necraloid standing and groundwork for owning a Necramech.",
     "sections": [
       {
-        "title": "Run Isolation Vaults",
-        "body": "After the appropriate Deimos and story unlocks, speak to Loid in the Necralisk through the side entrance in the required character mode. Complete Isolation Vault bounties and collect Orokin Matrices from their Necramechs.",
+        "title": "Unlock",
+        "body": "Finish Heart of Deimos and The War Within, then enter the Necralisk’s back room as your Operator and speak to Loid."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Run Mother’s Isolation Vault bounties in the Cambion Drift and trade Orokin Matrices to Loid.",
         "bullets": [
-          "Trade the right matrices to Loid for standing and preserve what the next sacrifice asks for.",
-          "Read Foundry requirements for damaged components and refined materials before targeting a complete Voidrig build. The New War supplies a loaner if you do the quest first."
+          "Tier 1: Orokin Orientation Matrix, 1,000 standing each.",
+          "Tier 2: Orokin Ballistics Matrix, 2,500 each.",
+          "Tier 3: Orokin Animus Matrix, 5,000 each.",
+          "The Necramechs in the last stage each drop one, and finishing the bounty can add more."
+        ]
+      },
+      {
+        "title": "Every rank, with its cost",
+        "bullets": [
+          "Rank 1, Agnesis: 5,000 standing, 10 Orientation Matrix, 150 Void Traces, 1 Zymos Barrel blueprint, 20 Father Tokens.",
+          "Rank 2, Modus: 22,000 standing, 15 Ballistics Matrix, 250 Void Traces, 1 Sepulcrum Barrel blueprint, 20 Father Tokens.",
+          "Rank 3, Odima: 44,000 standing, 15 Animus Matrix, 350 Void Traces, 1 Trumna Barrel blueprint, 20 Father Tokens."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Rank 1: Voidrig Casing, Engine, Capsule and Weapon Pod blueprints (2,000 each).",
+          "Rank 2: Voidrig blueprint (5,000); Bonewidow Casing, Engine, Capsule and Weapon Pod blueprints (3,500 each); Cortege and Morgha Barrel, Receiver and Stock blueprints (4,000 each); Arum Spinosa (8,000, parts 6,000 each); Necramech Vitality and Refuel (10,000 each).",
+          "Rank 3: Bonewidow blueprint (10,000); Cortege and Morgha blueprints (8,000 each); Sporothrix (8,000, parts 6,000 each); Necramech Intensify, Pressure Point, Efficiency, Drift, Friction and Flow (25,000 each).",
+          "A whole Voidrig costs 13,000 standing in blueprints, before the free ones you pick at ranks 1 and 2. Heart of Deimos also awards a Voidrig set.",
+          "Damaged Necramech parts come from the vault Necramechs or from Father (2,000 Entrati standing each)."
         ]
       }
     ],
@@ -3703,6 +3926,10 @@
       {
         "label": "Warframe Wiki · Necraloid",
         "url": "https://wiki.warframe.com/w/Necraloid"
+      },
+      {
+        "label": "Warframe Wiki · Orokin Matrix",
+        "url": "https://wiki.warframe.com/w/Orokin_Matrix"
       }
     ],
     "spoiler": true
@@ -3763,20 +3990,28 @@
     "description": "Rank the Sanctum for Labs vendors, melee Arcanes and Deep Archimedea.",
     "sections": [
       {
-        "title": "Run bounties and collect Voca",
-        "body": "After Whispers in the Walls, use Fibonacci’s bounties and pick up Shrill, Bellow and Echo Voca in the Labs. Trade spares to Loid. Keep the next sacrifice’s Voca and Lab resources in reserve.",
+        "title": "Earn standing",
+        "body": "After Whispers in the Walls, run Fibonacci’s bounties and trade Voca to Loid: Shrill 500, Bellow 1,000, Echo 2,000. Netracells and Deep Archimedea also give standing."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Netracells and Deep Archimedea can also give Cavia standing. At Rank 5, Illuminate, check the required completed Netracell to open Deep Archimedea.",
-          "Plan Necracoil, Stela and Entrati Lanthorn around both rank sacrifices and crafting."
+          "Rank 1, Assistant: 5,000 standing, 10,000 Credits, 3 Shrill Voca, 300 Entrati Obols, 1,100 Rubedo.",
+          "Rank 2, Researcher: 22,000 standing, 25,000 Credits, 5 Shrill Voca, 60 Voidgel Orb, 12 Necracoil, 8 Stela.",
+          "Rank 3, Colleague: 44,000 standing, 50,000 Credits, 2 Bellow Voca, 8 Shrill Voca, 15 Necracoil, 16 Stela.",
+          "Rank 4, Scholar: 70,000 standing, 100,000 Credits, 1 Echo Voca, 10 Bellow Voca, 1,500 Entrati Obols, 5 Entrati Lanthorn.",
+          "Rank 5, Illuminate: 99,000 standing, 200,000 Credits, 10 Echo Voca, 25 Necracoil, 10 Entrati Lanthorn, 32 Stela. Opens Deep Archimedea.",
+          "Voidgel Orbs come from the Zariman."
         ]
       },
       {
-        "title": "Use a bounty and targeted Voca turn-ins",
-        "body": "Return to Sanctum Anatomica after Whispers in the Walls.",
+        "title": "What Bird 3 sells",
         "bullets": [
-          "1. Read the next Cavia rank requirements before touring the Labs. Pick a manageable Fibonacci bounty and check its extra objective.",
-          "2. Search side rooms for Voca as you complete the normal mission. Mark pickups for your squad when helpful.",
-          "3. Return to Sanctum and use Loid’s trade screen for spare Voca. Keep the rarer Voca or crafting materials shown in the rank sacrifice."
+          "Rank 2: Qorvex parts (20,000 each), Helminth Coalescent Segment blueprint (30,000).",
+          "Rank 3: Melee Arcane Adapter (50,000), Melee Retaliation and Fortification (5,000 each), Ekhein.",
+          "Rank 4: Qorvex main blueprint (50,000), Melee Exposure and Influence (7,500 each).",
+          "Rank 5: one rotating Archon Shard a week (30,000)."
         ]
       }
     ],
@@ -3816,11 +4051,26 @@
     "description": "Build Hex standing for 1999 vendor gear and Temporal Archimedea.",
     "sections": [
       {
-        "title": "Combine bounties and pickups",
-        "body": "After The Hex, take Höllvania bounties, look for Syndicate treasures and trade eligible ones with Leticia. Reserve the requested rank-up items before trading them away.",
+        "title": "Earn standing",
+        "body": "After The Hex, run Höllvania bounties (1,000 to 6,000 standing by tier; the Antivirus bounty pays 7,500) and trade Syndicate treasures with Lettie. Keep the treasures listed below."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Ranks cost Höllars instead of Credits, and each gives one free offering of that rank.",
         "bullets": [
-          "Reach Liked with all six original members to trigger The Hex Finale and open Rank 4. Use daily KIM conversations, gifts or the relevant bounties alongside regular standing.",
-          "Rank 5, Pizza Party, opens Temporal Archimedea. Talk to Kaya and plan your shared Search Pulses before spending them on other activities."
+          "Rank 1, Leftovers: 5,000 standing, 10,000 Höllars, 15 Efervon Sample, 15 Höllvanian Pitchweave Fragment.",
+          "Rank 2, Fresh Slice: 22,000 standing, 25,000 Höllars, 5 Experimental Arc-Relay, 12 Entrati Obols, 25 Höllvanian Pitchweave Fragment.",
+          "Rank 3, 2-For-1: 44,000 standing, 50,000 Höllars, and 1 each of The Countessa Comic, On-lyne CD, Chuggin’ Along Sixpack, Mood Crystal, Cheddar Crowns Cereal and 35mm Film.",
+          "Rank 4, Hot & Fresh: 70,000 standing, 100,000 Höllars, 25 Techrot Chitin, 25 Necracoil, 40 Efervon Sample. You must also be Liked by all six members and finish The Hex Finale.",
+          "Rank 5, Pizza Party: 99,000 standing, 200,000 Höllars, 5 Techrot Motherboard, and 1 each of the six treasures from rank 3. Opens Temporal Archimedea."
+        ]
+      },
+      {
+        "title": "What to aim for",
+        "bullets": [
+          "Rank 2: Cyte-09 parts from Amir (20,000 each).",
+          "Rank 4: Stage Defense and Flare’s shop, Cyte-09 main blueprint (50,000), Reconifex (15,000, parts 5,000 each).",
+          "Rank 5: Elemental Vice (50,000) from Eleanor, and Minerva’s weapons (main 15,000, parts 5,000 each)."
         ]
       }
     ],
@@ -3895,11 +4145,28 @@
     "description": "Unlock a weekly Stock loop through Veilbreaker.",
     "sections": [
       {
-        "title": "Complete a weekly mission",
-        "body": "Finish Veilbreaker after The New War and visit Kahl at the camp. Break Narmer missions advance the Garrison through weekly completions, with challenge objectives that contribute Stock.",
+        "title": "How it works",
+        "body": "Finish Veilbreaker, then speak to Kahl in the Drifter’s Camp. There is no standing: completing the weekly Break Narmer mission raises the Garrison one rank, so reaching the top takes four weeks. Missions are solo and rotate Sneaky Sabotage, Junk Run, Prison Break, changing Monday 00:00 UTC."
+      },
+      {
+        "title": "Earn Stock",
+        "body": "Six bonus challenges pay 105 Stock a week.",
         "bullets": [
-          "Inspect this week’s prerequisites before committing to the run. Mark progression using the Garrison rank screen.",
-          "Chipper’s catalog includes Archon Mods and other gear, with purchase requirements shown in-game."
+          "Deathless pays 30. The other five pay 15 each.",
+          "Challenge progress and Stock are kept even if you abort, and you can replay the mission that week to finish the rest.",
+          "Blue Stock crates pay 2 each, up to 5 per run. You must extract to keep them, and they return on replays."
+        ]
+      },
+      {
+        "title": "What Chipper sells",
+        "body": "Chipper joins at rank 2.",
+        "bullets": [
+          "Rank 2, Encampment: Styanax Systems (60), Slaytra blueprint (30).",
+          "Rank 3, Fort: Styanax Neuroptics (60); Archon Continuity, Stretch, Intensify, Vitality and Flow (40 each).",
+          "Rank 4, Settlement: Styanax Chassis (60), Aegrit blueprint (30). You can also start Archon Hunts here.",
+          "Rank 5, Home: Styanax blueprint (90), Afentis blueprint (60), Skaut landing craft (120), Fog of War, Shard Hex and Shard Bane Ephemeras (45 each).",
+          "All four Styanax blueprints cost 270 Stock: three weeks of full challenges.",
+          "The weekly Archon Shard is now sold by Bird 3 in Sanctum Anatomica, not here."
         ]
       }
     ],
@@ -3911,6 +4178,10 @@
       {
         "label": "Warframe Wiki · Kahl's Garrison",
         "url": "https://wiki.warframe.com/w/Kahl%27s_Garrison"
+      },
+      {
+        "label": "Warframe Wiki · Break Narmer",
+        "url": "https://wiki.warframe.com/w/Break_Narmer"
       }
     ],
     "spoiler": true
@@ -3953,15 +4224,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Steel Meridian helps Red Veil. It reduces standing with New Loka at 50% and The Perrin Sequence at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Steel Meridian also gives Red Veil 50% of the standing you earn. New Loka loses 50% and The Perrin Sequence loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 1,000 Salvage.",
+          "Rank 1, Brave: 5,000 standing, 30,000 Credits and 2 Morphics. Opens Roller Specters and the daily Syndicate missions.",
+          "Rank 2, Valiant: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Defender: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Health Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Protector: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, General: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Vaykor Hek or Vaykor Marelok. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Vaykor Marelok: 100,000 standing.",
+          "Vaykor Hek: 125,000 standing.",
+          "Vaykor Sydon: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Steel Meridian room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3987,15 +4279,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Arbiters of Hexis helps Cephalon Suda. It reduces standing with The Perrin Sequence at 50% and Red Veil at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Arbiters of Hexis also gives Cephalon Suda 50% of the standing you earn. The Perrin Sequence loses 50% and Red Veil loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Alloy Plate.",
+          "Rank 1, Principled: 5,000 standing, 30,000 Credits and 2 Gallium. Opens Corrupted Lancer Specters and the daily Syndicate missions.",
+          "Rank 2, Authentic: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Lawful: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Energy Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Crusader: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Maxim: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Telos Boltor or Telos Akbolto. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Telos Akbolto: 100,000 standing.",
+          "Telos Boltor: 125,000 standing.",
+          "Telos Boltace: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Arbiters of Hexis room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -4021,15 +4334,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Cephalon Suda helps Arbiters of Hexis. It reduces standing with Red Veil at 50% and New Loka at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Cephalon Suda also gives Arbiters of Hexis 50% of the standing you earn. Red Veil loses 50% and New Loka loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Circuits.",
+          "Rank 1, Competent: 5,000 standing, 30,000 Credits and 2 Control Modules. Opens Shield Osprey Specters and the daily Syndicate missions.",
+          "Rank 2, Intriguing: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Intelligent: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Shield Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Wise: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Genius: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Synoid Simulor or Synoid Gammacor. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Synoid Gammacor: 100,000 standing.",
+          "Synoid Simulor: 125,000 standing.",
+          "Synoid Heliocor: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Cephalon Suda room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -4055,15 +4389,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to The Perrin Sequence helps New Loka. It reduces standing with Arbiters of Hexis at 50% and Steel Meridian at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to The Perrin Sequence also gives New Loka 50% of the standing you earn. Arbiters of Hexis loses 50% and Steel Meridian loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 100 Polymer Bundle.",
+          "Rank 1, Associate: 5,000 standing, 30,000 Credits and 2 Detonite Ampules. Opens MOA Specters and the daily Syndicate missions.",
+          "Rank 2, Senior Associate: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Executive: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Energy Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Senior Executive: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Partner: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Secura Penta or Secura Dual Cestra. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Secura Dual Cestra: 100,000 standing.",
+          "Secura Penta: 125,000 standing.",
+          "Secura Lecta: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the The Perrin Sequence room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -4089,15 +4444,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Red Veil helps Steel Meridian. It reduces standing with Cephalon Suda at 50% and Arbiters of Hexis at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Red Veil also gives Steel Meridian 50% of the standing you earn. Cephalon Suda loses 50% and Arbiters of Hexis loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Alloy Plate.",
+          "Rank 1, Respected: 5,000 standing, 30,000 Credits and 2 Gallium. Opens Charger Specters and the daily Syndicate missions.",
+          "Rank 2, Honored: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Esteemed: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Ammo Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Revered: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Exalted: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Rakta Cernos or Rakta Ballistica. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Rakta Ballistica: 100,000 standing.",
+          "Rakta Cernos: 125,000 standing.",
+          "Rakta Dark Dagger: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Red Veil room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -4123,15 +4499,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to New Loka helps The Perrin Sequence. It reduces standing with Steel Meridian at 50% and Cephalon Suda at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to New Loka also gives The Perrin Sequence 50% of the standing you earn. Steel Meridian loses 50% and Cephalon Suda loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 1,000 Ferrite.",
+          "Rank 1, Humane: 5,000 standing, 30,000 Credits and 2 Fieldron Samples. Opens Ancient Protector Specters and the daily Syndicate missions.",
+          "Rank 2, Bountiful: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Benevolent: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Health Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Pure: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Flawless: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Sancti Tigris or Sancti Castanas. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Sancti Castanas: 100,000 standing.",
+          "Sancti Tigris: 125,000 standing.",
+          "Sancti Magistar: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the New Loka room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -4187,19 +4584,35 @@
     "description": "Unlock harder Star Chart missions and build up Steel Path rewards.",
     "sections": [
       {
-        "title": "Finish the required Star Chart nodes",
-        "body": "Clear the connected normal Star Chart nodes accessible before The New War that count toward Steel Path, then speak with Teshin at a Relay. If you are stuck, check remaining nodes via the in-game completion prompts or the Arbitration representative.",
+        "title": "Unlock",
+        "body": "Complete every connected Star Chart node available before The New War, then ask Teshin “Steel Path?” in any Relay. Mutalist Alad V, Jordas Golem and Brutus are not needed.",
         "bullets": [
-          "Start with an Incursion in a mission type you know. You can collect Steel Essence while learning how much damage and survivability your build needs.",
-          "When an Acolyte arrives, pay attention to its attacks and collect the Arcane and Steel Essence drops before extraction."
+          "Quest-locked nodes do count, including Tyana Pass, Follie’s Hunt, the Ropalolyst, Saya’s Visions, and all of Lua and the Kuva Fortress.",
+          "For Duviri, also finish The Duviri Paradox and play its three base nodes once: The Duviri Experience, The Lone Story and The Circuit.",
+          "Switch it on with the toggle on the right of the Star Chart."
         ]
       },
       {
-        "title": "Tune for one failure at a time",
-        "body": "Kill an ordinary group, handle an Eximus and keep the mission objective intact. Improve the most obvious failure first with a weapon upgrade, better element, crowd control or a repeatable defensive loop.",
+        "title": "Earn Steel Essence",
         "bullets": [
-          "Use Steel Essence with Teshin. Check his current wares and planned Arcane Adapter needs before spending it on a rotating purchase."
+          "Incursions: six a day, 5 Essence each, 30 in total, new at 00:00 UTC. You can play one on a node you have not unlocked, and finishing it unlocks that node.",
+          "Acolytes: 2 Essence each. Pick it up within a minute or so; it can disappear.",
+          "Eidolons: 1 Essence each, killed or captured."
         ]
+      },
+      {
+        "title": "Spend it with Teshin",
+        "bullets": [
+          "Primary or Secondary Arcane Adapter: 15 each.",
+          "10,000 Kuva: 15. Relic pack: 15.",
+          "Stance Forma blueprint: 10.",
+          "Veiled Riven Cipher: 20.",
+          "Umbra Forma blueprint: 150, once every eight weeks in the weekly rotation."
+        ]
+      },
+      {
+        "title": "Make your build ready",
+        "body": "Test against one ordinary group and one Eximus before staying long. If you die, add defense. If enemies live, add damage or the right element. If the objective fails, add crowd control."
       }
     ],
     "sources": [
@@ -4218,6 +4631,10 @@
       {
         "label": "Hotfix 38.5.3 · Steel Path node requirements",
         "url": "https://www.warframe.com/en/patch-notes/pc/38-5-3"
+      },
+      {
+        "label": "Warframe Wiki · Steel Essence",
+        "url": "https://wiki.warframe.com/w/Steel_Essence"
       }
     ]
   },
@@ -4266,12 +4683,35 @@
     "description": "Pick a daily or weekly challenge and use its reward economy to upgrade a core loadout.",
     "sections": [
       {
-        "title": "Daily and weekly objectives",
-        "body": "The War Within opens Sorties. Check all three modifiers or mission rules before setting your loadout. After Veilbreaker, Archon Hunts offer a weekly three-mission sequence and an Archon Shard for completing it.",
+        "title": "Sorties (daily)",
+        "body": "Needs Mastery Rank 5, The War Within, and Oro on Earth completed. Your Warframe must be rank 30. Three missions, starting at level 50 to 60 and rising. They reset at noon Eastern Time."
+      },
+      {
+        "title": "Archon Hunts (weekly)",
+        "body": "Needs Veilbreaker and a rank-30 Warframe. Three missions at level 130 to 150, reset Monday 00:00 UTC. Ciphers do not work.",
         "bullets": [
-          "For a weekly hunt, plan for limited revives and a long boss encounter. Stay close to allies when someone needs help.",
-          "The Helminth Archon Shard Segment is used to install shards. The Coalescent segment enables additional fusion options.",
-          "Netracells and Archimedea can add other chances at Shards. Check the currently offered reward track and shared Search Pulses."
+          "Mission 1: Capture, Exterminate, Mobile Defense, Rescue, Sabotage or Spy (all three vaults).",
+          "Mission 2: Defense (6 waves), Disruption (8 conduits), Excavation (500 Cryotic), Interception (2 waves) or Survival (10 minutes).",
+          "Mission 3: the Archon.",
+          "You cannot revive yourself. Teammates can pick you up, but each bleedout is shorter, down to 5 seconds, and dying puts you out of the mission. Bring a full squad."
+        ]
+      },
+      {
+        "title": "Which shard you get",
+        "body": "Boreal, Amar and Nira rotate weekly.",
+        "bullets": [
+          "Archon Boreal (Earth): Azure.",
+          "Archon Amar (Mars): Crimson.",
+          "Archon Nira (Jupiter): Amber.",
+          "Tauforged chance starts at 20% and rises 20 points each time you get a normal one. Each color is tracked separately."
+        ]
+      },
+      {
+        "title": "Use and upgrade shards",
+        "bullets": [
+          "Install the Helminth Archon Shard Segment from Veilbreaker. Each Warframe has five slots.",
+          "Coalescent Segment blueprint: Bird 3, 30,000 standing at Cavia rank 2. It combines two colors (50 Stela) or three of one color into a Tauforged (100 Stela).",
+          "Other sources: Netracells, Deep and Temporal Archimedea, and Bird 3’s weekly shard (30,000 standing at Cavia rank 5)."
         ]
       }
     ],
@@ -4291,6 +4731,18 @@
       {
         "label": "Update 44 · Iceblade of Narin",
         "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Archon Hunt",
+        "url": "https://wiki.warframe.com/w/Archon_Hunt"
+      },
+      {
+        "label": "Warframe Wiki · Sortie",
+        "url": "https://wiki.warframe.com/w/Sortie"
+      },
+      {
+        "label": "Warframe Wiki · Archon Shard",
+        "url": "https://wiki.warframe.com/w/Archon_Shard"
       }
     ],
     "spoiler": true
