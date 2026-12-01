@@ -1,0 +1,3772 @@
+[
+  {
+    "names": [
+      "35mm Film"
+    ],
+    "method": "Open-world pickup",
+    "summary": "A Hex Treasure found within Höllvania that you can trade for Hex standing.",
+    "steps": [
+      "Find it while exploring Höllvania.",
+      "Trade it to Lettie for standing with The Hex: the game describes 35mm Film as a Hex Treasure you take to her."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - 35mm Film",
+        "url": "https://wiki.warframe.com/w/35mm_Film"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Advances Debt-Bond"
+    ],
+    "method": "Bounty reward and vendor",
+    "summary": "A Solaris debt-bond from Orb Vallis bounties, also sold by Ticker in Fortuna.",
+    "steps": [
+      "Complete bounties in the Orb Vallis on Venus; Debt-Bonds are among the rewards.",
+      "You can instead buy it from Ticker in Fortuna.",
+      "The four Debt-Bond types are all obtained the same way."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Advances Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Advances_Debt-Bond"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Aggristone"
+    ],
+    "method": "Open-world pickup",
+    "summary": "A common resource found within Duviri.",
+    "steps": [
+      "Gather it while exploring Duviri.",
+      "The game says Duviri citizens believe Aggristones are powerful talismans, made from hardened Orowyrm saliva."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Aggristone",
+        "url": "https://wiki.warframe.com/w/Aggristone"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Aya"
+    ],
+    "method": "Published drop sources",
+    "summary": "Raw Orokin memory plasma. Varzia's Foundry can consume Aya to create Void Relics. Find her in Maroo's Bazaar on Mars. It has 178 published drop sources; the best is Level 100 - 100 Cambion Drift Bounty at 43.48%.",
+    "steps": [
+      "Where it is found: Void Missions and Bounties.",
+      "Best published drop sources (178 in total): Level 100 - 100 Cambion Drift Bounty, rotation A, Final Stage — Common, 43.48%; Level 40 - 60 Cambion Drift Bounty, rotation A, Final Stage — Common, 43.48%; Level 100 - 100 Cetus Bounty, rotation A, Final Stage — Common, 38.78%; Level 100 - 100 Cetus Bounty, rotation B, Final Stage — Common, 38.78%; Level 100 - 100 Cetus Bounty, rotation C, Final Stage — Common, 38.78%; Level 40 - 60 Cetus Bounty, rotation A, Final Stage — Common, 38.78%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Aya to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Aya",
+        "url": "https://wiki.warframe.com/w/Aya"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Amber Star"
+    ],
+    "method": "Published drop sources",
+    "summary": "Place these stars into Ayatan Sculptures to power their movement. May also be a source of Endo. It has 42 published drop sources; the best is Level 25 - 30 Cambion Drift Bounty at 55.56%.",
+    "steps": [
+      "Best published drop sources (42 in total): Level 25 - 30 Cambion Drift Bounty, rotation A, Stage 1 — Common, 55.56%; Level 25 - 30 Cambion Drift Bounty, rotation C, Stage 1 — Common, 55.56%; Level 25 - 30 Cambion Drift Bounty, rotation B, Stage 1 — Common, 53.33%; Level 100 - 100 Cambion Drift Bounty, rotation A, Stage 1 — Common, 45.45%; Level 40 - 60 Cambion Drift Bounty, rotation A, Stage 1 — Common, 45.45%; Level 100 - 100 Cambion Drift Bounty, rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 28.57%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Amber Star to see every row.",
+      "Crafting: it is built from 2× Ayatan Cyan Star, 1× Ayatan Amber Star Blueprint, 1× Vitus Essence."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Amber Star",
+        "url": "https://wiki.warframe.com/w/Ayatan_Amber_Star"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Anasa Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 1 published drop source; the best is Sortie at 28%.",
+    "steps": [
+      "Best published drop sources (1 in total): Sortie — Uncommon, 28%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Anasa Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Anasa Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Anasa_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Ayr Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 2 published drop sources; the best is Arbitrations at 9%.",
+    "steps": [
+      "Best published drop sources (2 in total): Arbitrations, rotation A — Rare, 9%; Recall: Ten-Zero Week 1 — Rare, 5.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Ayr Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Ayr Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Ayr_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Chattraka Sculpture"
+    ],
+    "method": "Vendor purchase",
+    "summary": "A single weekly purchase from Nightcap for Fergolyte, then fill it with Ayatan Stars and trade it to Maroo for Endo.",
+    "steps": [
+      "Reach Rank 3 - Seeker with Nightcap. Nightcap sells the Chattraka Sculpture for 75 Fergolyte, limited to one purchase per week.",
+      "Other sculptures can also appear as hidden pickups in eligible missions, but this one is documented as a Nightcap purchase only.",
+      "Open Mods in the Orbiter, choose Ayatan Sculptures, and slot the Stars its sockets ask for. A sculpture has 3 to 5 sockets.",
+      "Trade the sculpture to Maroo at her Bazaar on Mars for Endo. Filled sockets raise the payout; it can also stay in the Orbiter as a decoration."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Chattraka Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Chattraka_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Cyan Star"
+    ],
+    "method": "Published drop sources",
+    "summary": "Place these stars into Ayatan Sculptures to power their movement. May also be a source of Endo. It has 5 published drop sources; the best is Recall: Ten-Zero Week 1 at 14.29%.",
+    "steps": [
+      "Best published drop sources (5 in total): Recall: Ten-Zero Week 1 — Uncommon, 14.29%; Recall: Ten-Zero Week 2 — Uncommon, 14.29%; Recall: Ten-Zero Week 3 — Uncommon, 14.29%; Recall: Ten-Zero Week 4 — Uncommon, 14.29%; Recall: Ten-Zero Week 5 — Uncommon, 14.29%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Cyan Star to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Cyan Star",
+        "url": "https://wiki.warframe.com/w/Ayatan_Cyan_Star"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Hemakara Sculpture"
+    ],
+    "method": "Event and Nightwave reward",
+    "summary": "A reward-only sculpture: Operation: Orphix Venom Advanced or a high Nightwave rank, not a drop you can farm.",
+    "steps": [
+      "Earn it by finishing Operation: Orphix Venom Advanced with 1,000 points.",
+      "Or reach Rank 22 of Nightwave Intermission III, Nora's Mix Vol. 3 or Nora's Mix Vol. 5, or Rank 23 of Nora's Mix Vol. 6.",
+      "Open Mods in the Orbiter, choose Ayatan Sculptures, and slot the Stars its sockets ask for. A sculpture has 3 to 5 sockets.",
+      "Trade it to Maroo at her Bazaar on Mars for Endo, or keep it as an Orbiter decoration. Sculptures can also be traded between players."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Hemakara Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Hemakara_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Kitha Sculpture"
+    ],
+    "method": "Vendor purchase",
+    "summary": "Bought from Loid for 50,000 Necraloid standing after Rank 3, then filled with Stars and traded to Maroo for Endo.",
+    "steps": [
+      "Reach Rank 3 - Clearance: Odima with the Necraloid.",
+      "Buy the Kitha Sculpture from Loid for 50,000 Standing. It is documented as sold there only.",
+      "Open Mods in the Orbiter, choose Ayatan Sculptures, and slot the Stars its sockets ask for. A sculpture has 3 to 5 sockets.",
+      "Trade it to Maroo at her Bazaar on Mars for Endo, or keep it as an Orbiter decoration."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Kitha Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Kitha_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Orta Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 1 published drop source; the best is Arbitrations at 20%.",
+    "steps": [
+      "Best published drop sources (1 in total): Arbitrations, rotation C — Uncommon, 20%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Orta Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Orta Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Orta_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Piv Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 2 published drop sources; the best is Arbitrations at 12%.",
+    "steps": [
+      "Best published drop sources (2 in total): Arbitrations, rotation B — Uncommon, 12%; Recall: Ten-Zero Week 4 — Rare, 5.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Piv Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Piv Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Piv_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Sah Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 2 published drop sources; the best is Arbitrations at 9%.",
+    "steps": [
+      "Best published drop sources (2 in total): Arbitrations, rotation A — Rare, 9%; Recall: Ten-Zero Week 2 — Rare, 5.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Sah Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Sah Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Sah_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Valana Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 2 published drop sources; the best is Arbitrations at 9%.",
+    "steps": [
+      "Best published drop sources (2 in total): Arbitrations, rotation A — Rare, 9%; Recall: Ten-Zero Week 3 — Rare, 5.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Valana Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Valana Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Valana_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Vaya Sculpture"
+    ],
+    "method": "Published drop sources",
+    "summary": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo. It has 2 published drop sources; the best is Arbitrations at 12%.",
+    "steps": [
+      "Best published drop sources (2 in total): Arbitrations, rotation B — Uncommon, 12%; Recall: Ten-Zero Week 5 — Rare, 5.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Ayatan Vaya Sculpture to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Vaya Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Vaya_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ayatan Zambuka Sculpture"
+    ],
+    "method": "Vendor purchase",
+    "summary": "Bought from the Arbitration Honors store for 50 Vitus Essence, then filled with Stars and traded to Maroo for Endo.",
+    "steps": [
+      "Earn Vitus Essence from Arbitration missions.",
+      "Buy the Zambuka Sculpture from the Arbitration Honors store for 50 Vitus Essence. It is documented as sold there only.",
+      "Open Mods in the Orbiter, choose Ayatan Sculptures, and slot the Stars its sockets ask for. A sculpture has 3 to 5 sockets.",
+      "Trade it to Maroo at her Bazaar on Mars for Endo, or keep it as an Orbiter decoration."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ayatan Zambuka Sculpture",
+        "url": "https://wiki.warframe.com/w/Ayatan_Zambuka_Sculpture"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Big Bytes Pizza"
+    ],
+    "method": "Published drop sources",
+    "summary": "Who doesn't like pizza? Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 105 - 110 WF1999 Bounty at 4%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 105 - 110 WF1999 Bounty, Final stage — Rare, 4%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Big Bytes Pizza to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Big Bytes Pizza",
+        "url": "https://wiki.warframe.com/w/Big_Bytes_Pizza"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bonewidow Capsule"
+    ],
+    "method": "Crafting",
+    "summary": "A capsule component for the Bonewidow Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 20× Biotic Filter, 1× Bonewidow Capsule Blueprint, 1× Damaged Necramech Pod, 4× Scintillant, 6× Star Crimzian."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bonewidow Capsule",
+        "url": "https://wiki.warframe.com/w/Bonewidow_Capsule"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bonewidow Casing"
+    ],
+    "method": "Crafting",
+    "summary": "A casing component for the Bonewidow Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 1× Bonewidow Casing Blueprint, 1× Damaged Necramech Casing, 15× Goblite Tears, 100× Tempered Bapholite, 20× Thaumic Distillate."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bonewidow Casing",
+        "url": "https://wiki.warframe.com/w/Bonewidow_Casing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bonewidow Engine"
+    ],
+    "method": "Crafting",
+    "summary": "A engine component for the Bonewidow Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 120× Adramal Alloy, 1× Bonewidow Engine Blueprint, 2× Cranial Foremount, 1× Damaged Necramech Engine, 750× Titanium."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bonewidow Engine",
+        "url": "https://wiki.warframe.com/w/Bonewidow_Engine"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bonewidow Weapon Pod"
+    ],
+    "method": "Crafting",
+    "summary": "A weapon pod component for the Bonewidow Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 1× Bonewidow Weapon Pod Blueprint, 1× Damaged Necramech Weapon Pod, 80× Devolved Namalon, 45× Scrap, 6× Spinal Core Section."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bonewidow Weapon Pod",
+        "url": "https://wiki.warframe.com/w/Bonewidow_Weapon_Pod"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bountiful Seed"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the New Loka syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Bountiful Seed to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bountiful Seed",
+        "url": "https://wiki.warframe.com/w/Bountiful_Seed"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bracoid"
+    ],
+    "method": "Removed material",
+    "summary": "A past Railjack material that is no longer obtainable in the live game.",
+    "steps": [
+      "The Warframe Wiki lists it as unavailable in the live game. It was used for upgrading Railjack.",
+      "Blueprints that needed it were updated to use current resources, and its drops were swapped to Ticor Plate where appropriate.",
+      "There is nothing to farm.",
+      "Crafting: it is built from 1× Bracoid Blueprint, 20× Mutagen Sample, 13000× Nano Spores, 75× Neurodes."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Bracoid",
+        "url": "https://wiki.warframe.com/w/Bracoid"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Brickie Muon Battery"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Brickie servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Brickie servofish in the Orb Vallis (ponds during warm weather) on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Brickie Muon Battery comes from the Brickie.",
+      "It also drops from resource containers across the Orb Vallis, so you can pick some up while you explore."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Brickie Muon Battery",
+        "url": "https://wiki.warframe.com/w/Brickie_Muon_Battery"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cephalite Resonance"
+    ],
+    "method": "Past event drop",
+    "summary": "An event drop that was used to enter the Glassmaker's Weave. It cannot currently be earned.",
+    "steps": [
+      "It dropped as an event item and each run gave one. The Warframe Wiki lists it as unavailable in the live game.",
+      "Its only use was entry to the Glassmaker's Weave during the event, so there is nothing to farm for now.",
+      "Check the in-game Codex and the current event calendar if it returns."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cephalite Resonance",
+        "url": "https://wiki.warframe.com/w/Cephalite_Resonance"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cerulean Fungus Extract"
+    ],
+    "method": "Item reference",
+    "summary": "A plant extract taken from a Cerulean Fungus colony. No farming source is published.",
+    "steps": [
+      "The game describes it as extracted from a Cerulean Fungus colony.",
+      "The official drop tables and the item catalog list no mission, enemy or vendor source for it, and the Warframe Wiki has no page for it.",
+      "If you find a source in game, it is probably a world pickup rather than a mission reward. Treat any specific location as unconfirmed until the drop tables list it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cetus Wisp"
+    ],
+    "method": "Published drop sources",
+    "summary": "Most common at night, these stone lifeforms are drawn to shorelines touched by the Eidolon. They linger around lakes on the Plains of Eidolon at all hours. Their origin remains mysterious. It has 21 published drop sources; the best is Level 20 - 40 Cetus Bounty at 29.31%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (21 in total): Level 20 - 40 Cetus Bounty, rotation A, Stage 1 — Uncommon, 29.31%; Level 30 - 50 Cetus Bounty, rotation A, Final Stage — Uncommon, 24.32%; Level 30 - 50 Cetus Bounty, rotation B, Final Stage — Uncommon, 24.32%; Level 30 - 50 Cetus Bounty, rotation C, Final Stage — Uncommon, 22.22%; Level 20 - 40 Cetus Bounty, rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 19.21%; Level 20 - 40 Cetus Bounty, rotation A, Stage 4 of 5 — Uncommon, 18.78%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Cetus Wisp to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cetus Wisp",
+        "url": "https://wiki.warframe.com/w/Cetus_Wisp"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Charamote Sagan Module"
+    ],
+    "method": "Published drop sources",
+    "summary": "A device used to reconstruct degenerated matter into Orokin bio-material. It has 1 published drop source; the best is Exploiter Orb at 16.67%.",
+    "steps": [
+      "Where it is found: Dismantled from Charamote servofish via The Business in Fortuna (Venus). Catch Charamote in Orb Vallis cave hotspots during any weather. Also drops from the Exploiter Orb in the Orb Vallis.",
+      "Best published drop sources (1 in total): Exploiter Orb — Uncommon, 16.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Charamote Sagan Module to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Charamote Sagan Module",
+        "url": "https://wiki.warframe.com/w/Charamote_Sagan_Module"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cheddar Crowns Cereal"
+    ],
+    "method": "Published drop sources",
+    "summary": "A nostalgic treat for the ultimate ‘90s kid! Remember those commercials with the cheerful mouse quartet? Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 95 - 100 WF1999 Bounty at 11.76%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 95 - 100 WF1999 Bounty, Final stage — Uncommon, 11.76%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Cheddar Crowns Cereal to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cheddar Crowns Cereal",
+        "url": "https://wiki.warframe.com/w/Cheddar_Crowns_Cereal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Chromatic Atramentum"
+    ],
+    "method": "Event vendor purchase",
+    "summary": "Bought from Aspirant Zorba for 360 Atramentum. It turns an ordinary mod into a cosmetic work of art.",
+    "steps": [
+      "Earn Atramentum during Operation: Atramentum.",
+      "Buy Chromatic Atramentum from Aspirant Zorba for 360 Atramentum.",
+      "Use it on a conventional mod to give that mod the chromatic appearance. It changes how the mod looks, not what it does."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Chromatic Atramentum",
+        "url": "https://wiki.warframe.com/w/Chromatic_Atramentum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Chuggin' Along Sixpack"
+    ],
+    "method": "Published drop sources",
+    "summary": "A set of liquid comfort perfect for anyone who deserves a moment to unwind. Ideal for someone carrying the weight of the world on their shoulders. Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 75 - 80 WF1999 Bounty at 15.56%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 75 - 80 WF1999 Bounty, Final stage — Uncommon, 15.56%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Chuggin' Along Sixpack to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Chuggin' Along Sixpack",
+        "url": "https://wiki.warframe.com/w/Chuggin'_Along_Sixpack"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Condroc Wing"
+    ],
+    "method": "Published drop sources",
+    "summary": "The talon on a condroc's wing is sharp enough to tear through bone. It has 3 published drop sources; the best is Common Condroc at 100%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (3 in total): Common Condroc — Very Common, 100%; Emperor Condroc — Very Common, 100%; Rogue Condroc — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Condroc Wing to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Condroc Wing",
+        "url": "https://wiki.warframe.com/w/Condroc_Wing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Copernics"
+    ],
+    "method": "Catalog location",
+    "summary": "A cell of encapsulated Void energy.",
+    "steps": [
+      "Where it is found: Lua.",
+      "Crafting: it is built from 1× Copernics Blueprint, 800× Cryotic, 8500× Ferrite, 13000× Rubedo."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Copernics",
+        "url": "https://wiki.warframe.com/w/Copernics"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Corpus Cipher"
+    ],
+    "method": "Past event reward",
+    "summary": "A special component given as a reward in special alerts during Operation: Arid Fear. It cannot currently be earned.",
+    "steps": [
+      "It was only available as a reward in the special alerts of Operation: Arid Fear.",
+      "The Warframe Wiki lists no current way to obtain it, so there is nothing to farm."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Corpus Cipher",
+        "url": "https://wiki.warframe.com/w/Corpus_Cipher"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Corpus Datamass"
+    ],
+    "method": "Past event reward",
+    "summary": "A special component found only as a reward in special alerts during Operation: Arid Fear. It cannot currently be earned.",
+    "steps": [
+      "It was only available as a reward in the special alerts of Operation: Arid Fear.",
+      "The Warframe Wiki lists no current way to obtain it, so there is nothing to farm."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Corpus Datamass",
+        "url": "https://wiki.warframe.com/w/Corpus_Datamass"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cortege Barrel"
+    ],
+    "method": "Syndicate vendor",
+    "summary": "A Cortege barrel component made from a blueprint bought from the Necraloid.",
+    "steps": [
+      "Reach Rank 2 - Clearance: Modus with the Necraloid. Component blueprints cost 4,000 standing each.",
+      "The Cortege main blueprint is a rank-up reward; the Necraloid sells additional main blueprints for 8,000 standing.",
+      "Fersteel Alloy is needed to build it, which requires Rank 2 - Visitor with the Ostron.",
+      "A built Cortege comes with a Gravimag pre-installed.",
+      "Crafting: it is built from 80× Adramal Alloy, 1× Cortege Barrel Blueprint, 1× Damaged Necramech Weapon Barrel, 20× Fersteel Alloy, 20× Spinal Core Section."
+    ],
+    "guideId": "necraloid",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cortege Barrel",
+        "url": "https://wiki.warframe.com/w/Cortege_Barrel"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cortege Receiver"
+    ],
+    "method": "Syndicate vendor",
+    "summary": "A Cortege receiver component made from a blueprint bought from the Necraloid.",
+    "steps": [
+      "Reach Rank 2 - Clearance: Modus with the Necraloid. Component blueprints cost 4,000 standing each.",
+      "The Cortege main blueprint is a rank-up reward; the Necraloid sells additional main blueprints for 8,000 standing.",
+      "Fersteel Alloy is needed to build it, which requires Rank 2 - Visitor with the Ostron.",
+      "A built Cortege comes with a Gravimag pre-installed.",
+      "Crafting: it is built from 1× Cortege Receiver Blueprint, 1× Damaged Necramech Weapon Receiver, 80× Devolved Namalon, 15× Tink Dissipator Coil, 10× Trapezium Xenorhast."
+    ],
+    "guideId": "necraloid",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cortege Receiver",
+        "url": "https://wiki.warframe.com/w/Cortege_Receiver"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cortege Stock"
+    ],
+    "method": "Syndicate vendor",
+    "summary": "A Cortege stock component made from a blueprint bought from the Necraloid.",
+    "steps": [
+      "Reach Rank 2 - Clearance: Modus with the Necraloid. Component blueprints cost 4,000 standing each.",
+      "The Cortege main blueprint is a rank-up reward; the Necraloid sells additional main blueprints for 8,000 standing.",
+      "Fersteel Alloy is needed to build it, which requires Rank 2 - Visitor with the Ostron.",
+      "A built Cortege comes with a Gravimag pre-installed.",
+      "Crafting: it is built from 1× Cortege Stock Blueprint, 10× Cabochon Embolos, 1× Damaged Necramech Weapon Stock, 250× Hexenon, 80× Tempered Bapholite."
+    ],
+    "guideId": "necraloid",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cortege Stock",
+        "url": "https://wiki.warframe.com/w/Cortege_Stock"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cryptographic Alu"
+    ],
+    "method": "Enemy drop",
+    "summary": "Excess circuitry that appears near Corpus Archwing units on Jupiter and Neptune while a Razorback Armada is active.",
+    "steps": [
+      "Wait for a Razorback Armada to be active; the circuitry only appears after one has launched.",
+      "Fight Corpus Archwing units on Jupiter or Neptune. It appears near high-level outer-orbit Corpus facilities."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Cryptographic Alu",
+        "url": "https://wiki.warframe.com/w/Cryptographic_Alu"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Curse Of Hearing"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Gargoyle's Cry item from Effervo on Deimos, fed to the Jahu Gargoyle.",
+    "steps": [
+      "Collect it at Effervo on Deimos while Operation: Gargoyle's Cry is running.",
+      "Feed it to the Jahu Gargoyle in your Clan Dojo to re-calibrate its defenses and raise the Curse progress."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Curse Of Hearing",
+        "url": "https://wiki.warframe.com/w/Curse_Of_Hearing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Curse Of Knowing"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Gargoyle's Cry item from Effervo on Deimos, fed to the Jahu Gargoyle.",
+    "steps": [
+      "Collect it at Effervo on Deimos while Operation: Gargoyle's Cry is running.",
+      "Feed it to the Jahu Gargoyle in your Clan Dojo to re-calibrate its defenses and raise the Curse progress."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Curse Of Knowing",
+        "url": "https://wiki.warframe.com/w/Curse_Of_Knowing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Curse Of Seeing"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Gargoyle's Cry item from Effervo on Deimos, fed to the Jahu Gargoyle.",
+    "steps": [
+      "Collect it at Effervo on Deimos while Operation: Gargoyle's Cry is running.",
+      "Feed it to the Jahu Gargoyle in your Clan Dojo to re-calibrate its defenses and raise the Curse progress."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Curse Of Seeing",
+        "url": "https://wiki.warframe.com/w/Curse_Of_Seeing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Damaged Necramech Weapon Barrel"
+    ],
+    "method": "Published drop sources",
+    "summary": "The damaged barrel of a heavy-duty Necramech weapon. It has 9 published drop sources; the best is Level 30 - 40 Arcana Isolation Vault at 6%.",
+    "steps": [
+      "Where it is found: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest.",
+      "Best published drop sources (9 in total): Level 30 - 40 Arcana Isolation Vault, rotation A, Final Stage — Rare, 6%; Level 40 - 50 Arcana Isolation Vault, rotation A, Final Stage — Rare, 6%; Level 50 - 60 Arcana Isolation Vault, rotation A, Final Stage — Rare, 6%; Level 30 - 40 Arcana Isolation Vault, rotation A, Stage 4 of 5 — Rare, 3%; Level 30 - 40 Isolation Vault, rotation A, Final Stage — Rare, 3%; Level 40 - 50 Arcana Isolation Vault, rotation A, Stage 4 of 5 — Rare, 3%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Damaged Necramech Weapon Barrel to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Damaged Necramech Weapon Barrel",
+        "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Barrel"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Damaged Necramech Weapon Receiver"
+    ],
+    "method": "Published drop sources",
+    "summary": "A broken frame that can be used in the construction of a Necramech weapon. It has 9 published drop sources; the best is Level 30 - 40 Arcana Isolation Vault at 6%.",
+    "steps": [
+      "Where it is found: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest.",
+      "Best published drop sources (9 in total): Level 30 - 40 Arcana Isolation Vault, rotation B, Final Stage — Rare, 6%; Level 40 - 50 Arcana Isolation Vault, rotation B, Final Stage — Rare, 6%; Level 50 - 60 Arcana Isolation Vault, rotation B, Final Stage — Rare, 6%; Level 30 - 40 Arcana Isolation Vault, rotation B, Stage 4 of 5 — Rare, 3%; Level 30 - 40 Isolation Vault, rotation B, Final Stage — Rare, 3%; Level 40 - 50 Arcana Isolation Vault, rotation B, Stage 4 of 5 — Rare, 3%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Damaged Necramech Weapon Receiver to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Damaged Necramech Weapon Receiver",
+        "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Receiver"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Damaged Necramech Weapon Stock"
+    ],
+    "method": "Published drop sources",
+    "summary": "The fractured back portion of a large Necramech weapon. It has 9 published drop sources; the best is Level 30 - 40 Arcana Isolation Vault at 6%.",
+    "steps": [
+      "Where it is found: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest.",
+      "Best published drop sources (9 in total): Level 30 - 40 Arcana Isolation Vault, rotation C, Final Stage — Rare, 6%; Level 40 - 50 Arcana Isolation Vault, rotation C, Final Stage — Rare, 6%; Level 50 - 60 Arcana Isolation Vault, rotation C, Final Stage — Rare, 6%; Level 30 - 40 Arcana Isolation Vault, rotation C, Stage 4 of 5 — Rare, 3%; Level 30 - 40 Isolation Vault, rotation C, Final Stage — Rare, 3%; Level 40 - 50 Arcana Isolation Vault, rotation C, Stage 4 of 5 — Rare, 3%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Damaged Necramech Weapon Stock to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Damaged Necramech Weapon Stock",
+        "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Stock"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Datum"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Cephalon Suda syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Datum to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Datum",
+        "url": "https://wiki.warframe.com/w/Datum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Daughter Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "An Entrati family token from Daughter in the Necralisk, worth 500 standing when traded to Grandmother.",
+    "steps": [
+      "Get it from Daughter in the Necralisk on Deimos.",
+      "Trade it to Grandmother for 500 Entrati standing, or trade it into Grandmother Tokens."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Daughter Token",
+        "url": "https://wiki.warframe.com/w/Daughter_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Defender Insignia"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Steel Meridian syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Defender Insignia to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Defender Insignia",
+        "url": "https://wiki.warframe.com/w/Defender_Insignia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "DNA Stabilizers"
+    ],
+    "method": "Item reference",
+    "summary": "A pack of 6 DNA Stabilizers used to keep a Kubrow or Kavat healthy. No farming source is published.",
+    "steps": [
+      "The game describes the item as containing 6 DNA Stabilizers to maintain the health of a Kubrow or Kavat.",
+      "The official drop tables and the item catalog list no mission, enemy or vendor source for it, and the Warframe Wiki has no page for it.",
+      "Do not plan a farm around this item. Check your companion's incubator and loadout screens in game for how it is supplied."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dominus Aureus"
+    ],
+    "method": "Event currency",
+    "summary": "Operation: Eight Claw currency from Duviri Isleweaver missions, traded to Dominus Thrax for event rewards.",
+    "steps": [
+      "Complete Isleweaver missions in Duviri while Operation: Eight Claw is running. This does not apply to bounty or end-of-mission rewards.",
+      "Trade Dominus Aureus with Dominus Thrax in the Dormizone, Zariman, or Teshin's Cave in Duviri for event rewards.",
+      "It has no use outside the operation and cannot be sold."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Dominus Aureus",
+        "url": "https://wiki.warframe.com/w/Dominus_Aureus"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dusklight Sarracenia"
+    ],
+    "method": "Plant pickup",
+    "summary": "A carnivorous plant found only in Grineer Shipyards, mostly on Ceres.",
+    "steps": [
+      "Find it in Grineer Shipyards, most commonly on Ceres, growing in pools of toxic waste.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Dusklight Sarracenia",
+        "url": "https://wiki.warframe.com/w/Dusklight_Sarracenia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Echowinder Anoscopic Sensor"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Echowinder servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Echowinder servofish in the Orb Vallis (lakes during warm weather) on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Echowinder Anoscopic Sensor comes from the Echowinder."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Echowinder Anoscopic Sensor",
+        "url": "https://wiki.warframe.com/w/Echowinder_Anoscopic_Sensor"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Efervon Sample"
+    ],
+    "method": "Open-world drop",
+    "summary": "A common resource in Höllvania, from enemies, loot containers and Efervon Sample Stockpiles.",
+    "steps": [
+      "Fight in Höllvania and collect it from defeated enemies.",
+      "Break loot containers and Efervon Sample Stockpiles to collect more."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Efervon Sample",
+        "url": "https://wiki.warframe.com/w/Efervon_Sample"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Enigma Gyrum"
+    ],
+    "method": "Puzzle reward",
+    "summary": "A Duviri resource from solving Enigma Puzzles, and a possible Isleweaver mission reward.",
+    "steps": [
+      "Solve the Enigma Puzzles you find in Duviri.",
+      "It can also appear as an end-of-mission reward from Isleweaver missions in Duviri.",
+      "Spend it on decorations from Acrithis."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Enigma Gyrum",
+        "url": "https://wiki.warframe.com/w/Enigma_Gyrum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Entrati Obols"
+    ],
+    "method": "Open-world pickup",
+    "summary": "A common resource in Albrecht's Laboratories on Deimos.",
+    "steps": [
+      "Gather it in Albrecht's Laboratories on Deimos.",
+      "The game describes it as a mark of the Entrati family that some Archimedeans kept as a good luck talisman."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Entrati Obols",
+        "url": "https://wiki.warframe.com/w/Entrati_Obols"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Exalted Mark"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare Red Veil medallion worth 5,000 standing when redeemed at the Red Veil enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at Red Veil's enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Exalted Mark",
+        "url": "https://wiki.warframe.com/w/Exalted_Mark"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Executive Quittance"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of The Perrin Sequence syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Executive Quittance to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Executive Quittance",
+        "url": "https://wiki.warframe.com/w/Executive_Quittance"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Exilus Weapon Adapter"
+    ],
+    "method": "Published drop sources",
+    "summary": "Fuses with a compatible weapon to unlock its Exilus Mod Slot. It has 1 published drop source; the best is Void Surplus at 8%.",
+    "steps": [
+      "Best published drop sources (1 in total): Void Surplus — Uncommon, 8%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Exilus Weapon Adapter to see every row.",
+      "Crafting: it is built from 1× Exilus Weapon Adapter Blueprint, 1× Exceptional Sentient Core, 1× Forma, 1× Orokin Cell."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Exilus Weapon Adapter",
+        "url": "https://wiki.warframe.com/w/Exilus_Weapon_Adapter"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Experimental Arc-Relay"
+    ],
+    "method": "Published drop sources",
+    "summary": "Höllvanian ingenuity knows no bounds, and this unregulated marvel is proof! A cutting-edge device brimming with untamed innovation. It has 2 published drop sources; the best is Experimental Arc-Relay Reserve at 100%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (2 in total): Experimental Arc-Relay Reserve — Very Common, 100%; Level 55 - 60 WF1999 Bounty, Final stage — Rare, 4.88%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Experimental Arc-Relay to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Experimental Arc-Relay",
+        "url": "https://wiki.warframe.com/w/Experimental_Arc-Relay"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Familial Debt-Bond"
+    ],
+    "method": "Bounty reward and vendor",
+    "summary": "A Solaris debt-bond from Orb Vallis bounties, also sold by Ticker in Fortuna.",
+    "steps": [
+      "Complete bounties in the Orb Vallis on Venus; Debt-Bonds are among the rewards.",
+      "You can instead buy it from Ticker in Fortuna.",
+      "The four Debt-Bond types are all obtained the same way."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Familial Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Familial_Debt-Bond"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Father Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "An Entrati family token from Father in the Necralisk, worth 500 standing when traded to Grandmother.",
+    "steps": [
+      "Get it from Father in the Necralisk on Deimos.",
+      "Trade it to Grandmother for 500 Entrati standing, or trade it into Grandmother Tokens.",
+      "Father Tokens are also needed to gild Kitguns with Father: 25 per Kitgun. Moving from Neutral to each rank with the Necraloid costs 20, for a total of 60 to reach Clearance: Odima."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Father Token",
+        "url": "https://wiki.warframe.com/w/Father_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Flawless Seed"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare New Loka medallion worth 5,000 standing when redeemed at the New Loka enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at New Loka's enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Flawless Seed",
+        "url": "https://wiki.warframe.com/w/Flawless_Seed"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Fresnels"
+    ],
+    "method": "Removed material",
+    "summary": "A past Railjack material that is no longer obtainable in the live game.",
+    "steps": [
+      "The Warframe Wiki lists it as unavailable in the live game. It was used for upgrading Railjack and Protea's Mavv helmet.",
+      "Blueprints that needed it were updated to use current resources, and its drops were swapped to Ticor Plate where appropriate.",
+      "There is nothing to farm.",
+      "Crafting: it is built from 1× Fresnels Blueprint, 200× Cryotic, 40× Morphics, 50× Orokin Cell."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Fresnels",
+        "url": "https://wiki.warframe.com/w/Fresnels"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Frostcap"
+    ],
+    "method": "Item reference",
+    "summary": "An Orokin-engineered mushroom that converts airborne chemicals into breathable air. No farming source is published.",
+    "steps": [
+      "The game describes it as engineered by the Orokin to convert airborne chemicals into breathable air.",
+      "The official drop tables and the item catalog list no mission, enemy or vendor source for it, and the Warframe Wiki has no page for it.",
+      "Treat any specific location as unconfirmed until the drop tables list it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Frostleaf"
+    ],
+    "method": "Plant pickup",
+    "summary": "A plant found only on cliffsides of Corpus Outposts on Venus, Neptune and Pluto.",
+    "steps": [
+      "Find it in Corpus Outposts on Venus, Neptune and Pluto, growing on and around the cliffsides.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Frostleaf",
+        "url": "https://wiki.warframe.com/w/Frostleaf"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ganglion"
+    ],
+    "method": "Open-world pickup",
+    "summary": "Found on Haptic Fronds in the Cambion Drift, and sometimes a bounty reward.",
+    "steps": [
+      "Search the Cambion Drift on Deimos for Haptic Fronds and gather the Ganglion from them.",
+      "You may also receive it as a reward from Cambion Drift bounties."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ganglion",
+        "url": "https://wiki.warframe.com/w/Ganglion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "General Insignia"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare Steel Meridian medallion worth 5,000 standing when redeemed at the Steel Meridian enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at Steel Meridian's enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - General Insignia",
+        "url": "https://wiki.warframe.com/w/General_Insignia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Genetic Code Template"
+    ],
+    "method": "Companion imprint",
+    "summary": "A saved copy of a living companion's genes, used when breeding.",
+    "steps": [
+      "Make one by imprinting a living Kubrow or Kavat.",
+      "Use it as a parent for a new pet: it raises the chance that traits from the original carry across to the newborn.",
+      "Imprints can be traded, and two can be used together for a combined incubation.",
+      "Crafting: it is built from 1× Genetic Code Template Blueprint, 300× Circuits, 1× Control Module, 700× Nano Spores."
+    ],
+    "guideId": "companion-acquisition",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Genetic Code Template",
+        "url": "https://wiki.warframe.com/w/Genetic_Code_Template"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Genius Datum"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare Cephalon Suda medallion worth 5,000 standing when redeemed at the Cephalon Suda enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at Cephalon Suda's enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Genius Datum",
+        "url": "https://wiki.warframe.com/w/Genius_Datum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Grandmother Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "Gotten from Grandmother in the Necralisk by trading in other family tokens.",
+    "steps": [
+      "Trade other family tokens to Grandmother. A Grandmother Token is always worth 50% more than the tokens you gave for it.",
+      "Other tokens trade for standing at: Mother 100, Father, Daughter and Otak 500, Son 1,000.",
+      "Spend Grandmother Tokens on Decorations, or trade 10 for 1 Seriglass Shard, a weapon crafting component."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Grandmother Token",
+        "url": "https://wiki.warframe.com/w/Grandmother_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Grokdrul"
+    ],
+    "method": "Published drop sources",
+    "summary": "A noxious mix of polysaccharides and long-chain polymers, Grokdrul is a standard chemical used in Grineer manufacturing. It has 7 published drop sources; the best is Grokdrul Drum at 100%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (7 in total): Grokdrul Drum — Very Common, 100%; Narmer Thumper — Rare, 4.17%; Narmer Thumper Bull — Rare, 4.17%; Narmer Thumper Doma — Rare, 4.17%; Tusk Thumper — Rare, 4.17%; Tusk Thumper Bull — Rare, 4.17%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Grokdrul to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Grokdrul",
+        "url": "https://wiki.warframe.com/w/Grokdrul"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Grotesque Splinter"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Gargoyle's Cry currency from Effervo on Deimos, traded to the Vigile Jahu Gargoyle.",
+    "steps": [
+      "Collect it at Effervo on Deimos while Operation: Gargoyle's Cry is running.",
+      "Take it to the Vigile Jahu Gargoyle, which you must build in your Clan Dojo, for event rewards: new Sigils, Glyphs and Eidolon Arcane Enhancements.",
+      "You cannot use it to add to the Curse progress, but you can buy wares with it."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Grotesque Splinter",
+        "url": "https://wiki.warframe.com/w/Grotesque_Splinter"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hemocyte Cystolith"
+    ],
+    "method": "Event drop",
+    "summary": "A Plague Star event drop from Hemocytes, used to build the event's clan trophies.",
+    "steps": [
+      "Run Plague Star event bounties on the Plains of Eidolon on Earth and kill the Hemocytes.",
+      "Hemocytes drop Hemocyte Cystoliths, which build the event's clan trophies.",
+      "Cystoliths cannot be traded between players and cannot be sold for credits."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Hemocyte Cystolith",
+        "url": "https://wiki.warframe.com/w/Hemocyte_Cystolith"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hexenon"
+    ],
+    "method": "Published drop sources",
+    "summary": "A reagent commonly used to produce highly combustible fuel. It has 19 published drop sources; the best is Amalgam Alkonost at 71.9%.",
+    "steps": [
+      "Where it is found: Jupiter.",
+      "Best published drop sources (19 in total): Amalgam Alkonost — Very Common, 71.9%; Amalgam Arca Heqet — Very Common, 71.9%; Amalgam Arca Kucumatz — Very Common, 71.9%; Amalgam Cinder Machinist — Very Common, 71.9%; Amalgam Heqet — Very Common, 71.9%; Amalgam Kucumatz — Very Common, 71.9%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Hexenon to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Hexenon",
+        "url": "https://wiki.warframe.com/w/Hexenon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Höllvanian Pitchweave Fragment"
+    ],
+    "method": "Open-world drop",
+    "summary": "A common resource in Höllvania, from enemies and loot containers, and a bounty reward.",
+    "steps": [
+      "Fight in Höllvania and collect it from defeated enemies and loot containers.",
+      "Höllvania Central Mall bounties also list it as a reward.",
+      "Reaching Höllvania Central Mall requires completing The Hex quest."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Höllvanian Pitchweave Fragment",
+        "url": "https://wiki.warframe.com/w/H%C3%B6llvanian_Pitchweave_Fragment"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Honored Mark"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of Red Veil syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Honored Mark to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Honored Mark",
+        "url": "https://wiki.warframe.com/w/Honored_Mark"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Insignia"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Steel Meridian syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Insignia to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Insignia",
+        "url": "https://wiki.warframe.com/w/Insignia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Intriguing Datum"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Cephalon Suda syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Intriguing Datum to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Intriguing Datum",
+        "url": "https://wiki.warframe.com/w/Intriguing_Datum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Iradite"
+    ],
+    "method": "Published drop sources",
+    "summary": "A mineral valuable to the Ostrons. It has 7 published drop sources; the best is Iradite Formation at 100%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (7 in total): Iradite Formation — Very Common, 100%; Narmer Thumper — Rare, 4.17%; Narmer Thumper Bull — Rare, 4.17%; Narmer Thumper Doma — Rare, 4.17%; Tusk Thumper — Rare, 4.17%; Tusk Thumper Bull — Rare, 4.17%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Iradite to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Iradite",
+        "url": "https://wiki.warframe.com/w/Iradite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Javlok Capacitor"
+    ],
+    "method": "Enemy drop",
+    "summary": "Dropped by Prosecutors with a 100% chance. Needed to build the Javlok.",
+    "steps": [
+      "Prosecutors are commonly found in the Grineer Shipyard tileset. Run a Grineer Shipyard mission and kill one.",
+      "A Prosecutor drops a Javlok Capacitor every time. It is the only listed source.",
+      "Carry the capacitor to the Foundry and use it in the Javlok recipe."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Javlok Capacitor",
+        "url": "https://wiki.warframe.com/w/Javlok_Capacitor"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kavat Genetic Code"
+    ],
+    "method": "Published drop sources",
+    "summary": "Contains the genetic code sequence of a Kavat. It has 2 published drop sources; the best is Hallowed Flame Endurance Caches at 11.06%.",
+    "steps": [
+      "Where it is found: Obtained by using a Codex Scanner on Feral Kavats that roam the Orokin Derelict on Deimos.",
+      "Best published drop sources (2 in total): Hallowed Flame Endurance Caches, rotation C — Uncommon, 11.06%; Hallowed Flame Mission Caches, rotation C — Rare, 5.53%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Kavat Genetic Code to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Kavat Genetic Code",
+        "url": "https://wiki.warframe.com/w/Kavat_Genetic_Code"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kesslers"
+    ],
+    "method": "Removed material",
+    "summary": "A past Railjack material that is no longer obtainable in the live game.",
+    "steps": [
+      "The Warframe Wiki lists it as unavailable in the live game. It was used for research and upgrading Railjack.",
+      "Blueprints that needed it were updated to use current resources, and its drops were swapped to Ticor Plate where appropriate.",
+      "There is nothing to farm.",
+      "Crafting: it is built from 1× Kesslers Blueprint, 400× Cryotic, 65× Morphics, 4500× Rubedo."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Kesslers",
+        "url": "https://wiki.warframe.com/w/Kesslers"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kuaka Spinal Claw"
+    ],
+    "method": "Published drop sources",
+    "summary": "The sinew from the Kuaka's spinal claws can be tanned to make resilient and flexible leather. It has 6 published drop sources; the best is Ashen Kuaka at 100%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (6 in total): Ashen Kuaka — Very Common, 100%; Coastal Mergoo — Very Common, 100%; Ghost Kuaka — Very Common, 100%; Plains Kuaka — Very Common, 100%; Splendid Mergoo — Very Common, 100%; Woodland Mergoo — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Kuaka Spinal Claw to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Kuaka Spinal Claw",
+        "url": "https://wiki.warframe.com/w/Kuaka_Spinal_Claw"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lamentus"
+    ],
+    "method": "Published drop sources",
+    "summary": "A whisper of the fallen. It has 5 published drop sources; the best is Dax Arcus at 100%.",
+    "steps": [
+      "Where it is found: Duviri.",
+      "Best published drop sources (5 in total): Dax Arcus — Very Common, 100%; Dax Equitem — Very Common, 100%; Dax Gladius — Very Common, 100%; Dax Herald — Very Common, 100%; Dax Malleus — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Lamentus to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lamentus",
+        "url": "https://wiki.warframe.com/w/Lamentus"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lawful Medallion"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Arbiters of Hexis syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 1,000 standing.",
+    "steps": [
+      "This is the uncommon medallion for its syndicate and pays 1,000 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt) Extra, rotation A — Rare, 4.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Lawful Medallion to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lawful Medallion",
+        "url": "https://wiki.warframe.com/w/Lawful_Medallion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Longwinder Lathe Coagulant"
+    ],
+    "method": "Published drop sources",
+    "summary": "A liquid that mixes with coolant fluid to produce a resilient gel that repairs leaks. It has 1 published drop source; the best is Exploiter Orb at 16.67%.",
+    "steps": [
+      "Where it is found: Dismantled from Longwinder servofish via The Business in Fortuna (Venus). Catch Longwinder in Orb Vallis lake hotspots during Warm weather.",
+      "Best published drop sources (1 in total): Exploiter Orb — Uncommon, 16.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Longwinder Lathe Coagulant to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Longwinder Lathe Coagulant",
+        "url": "https://wiki.warframe.com/w/Longwinder_Lathe_Coagulant"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lucent Teroglobe"
+    ],
+    "method": "Open-world pickup",
+    "summary": "A resource found in the Cambion Drift. It is needed in large amounts for Voidrig parts.",
+    "steps": [
+      "Gather it from the Cambion Drift on Deimos. The wiki lists no more specific spawn than the Drift itself.",
+      "Voidrig Necramech parts use it in bulk, for example 140 per Voidrig Casing, so expect to farm it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lucent Teroglobe",
+        "url": "https://wiki.warframe.com/w/Lucent_Teroglobe"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Lunar Pitcher"
+    ],
+    "method": "Plant pickup",
+    "summary": "A carnivorous plant found only on Lua's Orokin Moon.",
+    "steps": [
+      "Find it in Lua's Orokin Moon, planted among other decorative plants, inside rooms and on the lunar soil. Two overgrown ones sit in the Helminth Room.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Lunar Pitcher",
+        "url": "https://wiki.warframe.com/w/Lunar_Pitcher"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Maprico"
+    ],
+    "method": "Published drop sources",
+    "summary": "This hardy fruit is thick-skinned to withstand harsh conditions, concealing a mouthful of sweet pulp within. It has 6 published drop sources; the best is Narmer Thumper Bull at 25%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (6 in total): Narmer Thumper Bull — Uncommon, 25%; Narmer Thumper Doma — Uncommon, 25%; Tusk Thumper Bull — Uncommon, 25%; Tusk Thumper Doma — Uncommon, 25%; Narmer Thumper — Rare, 4.17%; Tusk Thumper — Rare, 4.17%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Maprico to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Maprico",
+        "url": "https://wiki.warframe.com/w/Maprico"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mark"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of Red Veil syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Mark to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mark",
+        "url": "https://wiki.warframe.com/w/Mark"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Marks Of Valiance"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Blood of Perita currency from Perita Rebellion and event alerts, exchanged with Roathe.",
+    "steps": [
+      "Earn it from Perita Rebellion (Dark Refractory) and special Operation Alerts during Operation: Blood of Perita.",
+      "Exchange it with Grand Carnus Roathe after completing The Old Peace quest."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Marks Of Valiance",
+        "url": "https://wiki.warframe.com/w/Marks_Of_Valiance"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Maxim Medallion"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare Arbiters of Hexis medallion worth 5,000 standing when redeemed at the Arbiters of Hexis enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at the Arbiters of Hexis enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Maxim Medallion",
+        "url": "https://wiki.warframe.com/w/Maxim_Medallion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Medallion"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the Arbiters of Hexis syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Medallion to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Medallion",
+        "url": "https://wiki.warframe.com/w/Medallion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Medical Debt-Bond"
+    ],
+    "method": "Bounty reward and vendor",
+    "summary": "A Solaris debt-bond from Orb Vallis bounties, also sold by Ticker in Fortuna.",
+    "steps": [
+      "Complete bounties in the Orb Vallis on Venus; Debt-Bonds are among the rewards.",
+      "You can instead buy it from Ticker in Fortuna.",
+      "The four Debt-Bond types are all obtained the same way."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Medical Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Medical_Debt-Bond"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mirewinder Parallel Biode"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Mirewinder servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Mirewinder servofish in the Orb Vallis on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Mirewinder Parallel Biode comes from the Mirewinder.",
+      "It also drops from resource containers across the Orb Vallis, so you can pick some up while you explore."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mirewinder Parallel Biode",
+        "url": "https://wiki.warframe.com/w/Mirewinder_Parallel_Biode"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mood Crystal"
+    ],
+    "method": "Published drop sources",
+    "summary": "Sleek, stylish, and soothing, mood crystals are the perfect gift for anyone in need of a little calm. Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 85 - 90 WF1999 Bounty at 11.11%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 85 - 90 WF1999 Bounty, Final stage — Uncommon, 11.11%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Mood Crystal to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mood Crystal",
+        "url": "https://wiki.warframe.com/w/Mood_Crystal"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Moonlight Dragonlily"
+    ],
+    "method": "Plant pickup",
+    "summary": "A plant gathered at night in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests at night, often near grassy areas or water.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Moonlight Dragonlily",
+        "url": "https://wiki.warframe.com/w/Moonlight_Dragonlily"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Moonlight Jadeleaf"
+    ],
+    "method": "Plant pickup",
+    "summary": "A rare plant gathered at night in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests at night, often near grass or water.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Moonlight Jadeleaf",
+        "url": "https://wiki.warframe.com/w/Moonlight_Jadeleaf"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Moonlight Threshcone"
+    ],
+    "method": "Plant pickup",
+    "summary": "A common plant gathered at night in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests at night, often near trees.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Moonlight Threshcone",
+        "url": "https://wiki.warframe.com/w/Moonlight_Threshcone"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mother Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "An Entrati family token from Mother's bounties in the Cambion Drift, traded to Grandmother for standing.",
+    "steps": [
+      "Complete the bounties Mother gives out in the Cambion Drift on Deimos.",
+      "You can also find Mother Tokens lying around the Cambion Drift, or trade a mixed set of Cambion Drift resources to Grandmother using the Mend the Family option.",
+      "Trade each Mother Token to Grandmother for 100 Entrati standing. Family tokens can also be traded into Grandmother Tokens.",
+      "Mother Tokens are also spent on event-only items in the yearly Nights of Naberus event."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Mother Token",
+        "url": "https://wiki.warframe.com/w/Mother_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nav Coordinate"
+    ],
+    "method": "Published drop sources",
+    "summary": "Coordinate used to locate lost ships. It has 23 published drop sources; the best is Common Corpus Storage Container at 22.56%.",
+    "steps": [
+      "Where it is found: Dropped from Storage Containers.",
+      "Best published drop sources (23 in total): Common Corpus Storage Container — Uncommon, 22.56%; Common Grineer Storage Container — Uncommon, 22.56%; Corrupted Drahk — Uncommon, 22.56%; Drahk — Uncommon, 22.56%; Dusty Storage Container — Uncommon, 22.56%; Hyekka — Uncommon, 22.56%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Nav Coordinate to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nav Coordinate",
+        "url": "https://wiki.warframe.com/w/Nav_Coordinate"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Necracoil"
+    ],
+    "method": "Enemy and container drop",
+    "summary": "An uncommon resource in Albrecht's Laboratories, dropped by enemies and found in Storage Containers.",
+    "steps": [
+      "Fight in Albrecht's Laboratories on Deimos and collect it from defeated enemies.",
+      "Break Storage Containers there; they also hold Necracoil.",
+      "It is an uncommon resource, so expect to need several runs."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Necracoil",
+        "url": "https://wiki.warframe.com/w/Necracoil"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nightmare Tatters"
+    ],
+    "method": "Event currency",
+    "summary": "Operation: Atramentum currency from Follie's Hunt and Nightmare missions, traded to Aspirant Zorba.",
+    "steps": [
+      "Complete Follie's Hunt missions on the Vesper Relay, or Nightmare missions, while Operation: Atramentum is running. This does not apply to bounty or end-of-mission rewards.",
+      "Trade Nightmare Tatters with Aspirant Zorba in any Relay for the operation's rewards.",
+      "It has no use outside the operation and cannot be sold."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nightmare Tatters",
+        "url": "https://wiki.warframe.com/w/Nightmare_Tatters"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nistlepod"
+    ],
+    "method": "Published drop sources",
+    "summary": "Used by the Nistlebrush to trap and kill prey. It has 6 published drop sources; the best is Narmer Thumper at 4.17%.",
+    "steps": [
+      "Where it is found: Plains of Eidolon on Earth.",
+      "Best published drop sources (6 in total): Narmer Thumper — Rare, 4.17%; Narmer Thumper Bull — Rare, 4.17%; Narmer Thumper Doma — Rare, 4.17%; Tusk Thumper — Rare, 4.17%; Tusk Thumper Bull — Rare, 4.17%; Tusk Thumper Doma — Rare, 4.17%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Nistlepod to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Nistlepod",
+        "url": "https://wiki.warframe.com/w/Nistlepod"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Omega Isotope"
+    ],
+    "method": "Enemy drop",
+    "summary": "An uncommon drop from enemies on any planet with an active Fomorian Sabotage alert.",
+    "steps": [
+      "Check the Star Chart for a planet with an active Fomorian Sabotage alert.",
+      "Run any non-Archwing mission on that planet. Enemies there drop Omega Isotope as an uncommon resource.",
+      "It is produced by a Fomorian's power core, so it only appears while that alert is active."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Omega Isotope",
+        "url": "https://wiki.warframe.com/w/Omega_Isotope"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Omni Forma"
+    ],
+    "method": "Published drop sources",
+    "summary": "Modifies any slot to be compatible with any Mod Polarity. *Umbra Polarity not included. It has 4 published drop sources; the best is Temporal Archimedea Legendary Rewards at 11.2%.",
+    "steps": [
+      "Best published drop sources (4 in total): Temporal Archimedea Legendary Rewards — Uncommon, 11.2%; The Icebind: Crested Frozen Chests, rotation A — Uncommon, 10%; Temporal Archimedea Gold Rewards — Rare, 7.09%; Void Surplus — Rare, 2.5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Omni Forma to see every row.",
+      "Crafting: it is built from 1× Argon Crystal, 1× Omni Forma Blueprint, 4× Forma, 10× Nitain Extract."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Omni Forma",
+        "url": "https://wiki.warframe.com/w/Omni_Forma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "On-Lyne Cd"
+    ],
+    "method": "Published drop sources",
+    "summary": "The ultimate gift for fans of On-lyne! Show your love and support with this must-have merch for any music lover's collection. Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 65 - 70 WF1999 Bounty at 13.95%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 65 - 70 WF1999 Bounty, Final stage — Uncommon, 13.95%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for On-Lyne Cd to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - On-Lyne Cd",
+        "url": "https://wiki.warframe.com/w/On-Lyne_Cd"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Orokin Monitor"
+    ],
+    "method": "Item reference",
+    "summary": "An Orokin device that emerges when floating glaciers hit Venus's surface. No farming source is published.",
+    "steps": [
+      "The game says these Orokin devices emerge when the floating glaciers impact the surface of Venus, and that their purpose is unknown.",
+      "The official drop tables and the item catalog list no mission, enemy or vendor source for it, and the Warframe Wiki has no page for it.",
+      "Treat any specific location as unconfirmed until the drop tables list it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Otak Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "An Entrati family token from Otak in the Necralisk, worth 500 standing when traded to Grandmother.",
+    "steps": [
+      "Get it from Otak in the Necralisk on Deimos.",
+      "Trade it to Grandmother for 500 Entrati standing, or trade it into Grandmother Tokens."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Otak Token",
+        "url": "https://wiki.warframe.com/w/Otak_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Partner Quittance"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "A rare Perrin Sequence medallion worth 5,000 standing when redeemed at The Perrin Sequence enclave in a Relay.",
+    "steps": [
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions. A mission can hold up to 8, and exactly one is guaranteed to be the rare 5,000 standing kind.",
+      "Walk to each medallion and interact with it to pick it up. They are physical objects scattered through the map.",
+      "Redeem it at The Perrin Sequence's enclave in any Relay for standing. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Medallions can be redeemed even if you have already reached the daily standing cap."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Partner Quittance",
+        "url": "https://wiki.warframe.com/w/Partner_Quittance"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pustrels"
+    ],
+    "method": "Catalog location",
+    "summary": "A parasitic growth that often infects Eximus units operating in Infested environs.",
+    "steps": [
+      "Where it is found: Eris.",
+      "Crafting: it is built from 1× Pustrels Blueprint, 8500× Ferrite, 52000× Nano Spores, 2500× Plastids."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Pustrels",
+        "url": "https://wiki.warframe.com/w/Pustrels"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pustulite"
+    ],
+    "method": "Open-world pickup",
+    "summary": "Found in Gravid Blastemas in the Cambion Drift, and sometimes a bounty reward.",
+    "steps": [
+      "Search the Cambion Drift on Deimos for Gravid Blastemas and break them to collect Pustulite.",
+      "You may also receive it as a reward from Cambion Drift bounties."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Pustulite",
+        "url": "https://wiki.warframe.com/w/Pustulite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pyrus Essence"
+    ],
+    "method": "Past event material",
+    "summary": "A prized building compound from a past event. It cannot currently be earned.",
+    "steps": [
+      "It was an event material, described in game as a compound prized by ship and station architects. Players needed 30 Pyrus Essence in total for the event goal.",
+      "The Warframe Wiki lists it as unavailable in the live game, so there is nothing to farm."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Pyrus Essence",
+        "url": "https://wiki.warframe.com/w/Pyrus_Essence"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Quittance"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of The Perrin Sequence syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Quittance to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Quittance",
+        "url": "https://wiki.warframe.com/w/Quittance"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Relay Strut Component"
+    ],
+    "method": "Event crafting",
+    "summary": "A building block for Tenno relays, crafted for a past event.",
+    "steps": [
+      "In the event, players had to craft 5 Relay Strut Components, which needed 75 Trembera Essence in total.",
+      "Trembera Essence is no longer obtainable, so the item cannot currently be made.",
+      "Crafting: it is built from 1× Relay Strut Component Blueprint, 2× Morphics, 5000× Salvage, 15× Trembera Essence."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Relay Strut Component",
+        "url": "https://wiki.warframe.com/w/Relay_Strut_Component"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ruk's Claw"
+    ],
+    "method": "Plant pickup",
+    "summary": "A plant found only in Mars's Grineer Settlements.",
+    "steps": [
+      "Find it in Mars's Grineer Settlements, usually in damp areas shaded from the sun.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Ruk's Claw",
+        "url": "https://wiki.warframe.com/w/Ruk's_Claw"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Rune Marrow"
+    ],
+    "method": "Published drop sources",
+    "summary": "Rune Marrow erupts from Duviri’s core. It has 2 published drop sources; the best is Corrupted Jackal at 100%.",
+    "steps": [
+      "Where it is found: The Undercroft in Duviri.",
+      "Best published drop sources (2 in total): Corrupted Jackal — Very Common, 100%; Corrupted Vor — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Rune Marrow to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Rune Marrow",
+        "url": "https://wiki.warframe.com/w/Rune_Marrow"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Saggen Pearl"
+    ],
+    "method": "Open-world pickup",
+    "summary": "An uncommon resource obtained in Duviri.",
+    "steps": [
+      "Gather it in Duviri. The game says Thrax warriors polish their weapons with the heavy liquid drawn from Saggen Wells.",
+      "The sources give no more specific spawn than Duviri, so treat any exact location as unconfirmed."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Saggen Pearl",
+        "url": "https://wiki.warframe.com/w/Saggen_Pearl"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sapcaddy Venedo Case"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Sapcaddy servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Sapcaddy servofish in the Orb Vallis on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Sapcaddy Venedo Case comes from the Sapcaddy.",
+      "It also drops from resource containers across the Orb Vallis, so you can pick some up while you explore."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sapcaddy Venedo Case",
+        "url": "https://wiki.warframe.com/w/Sapcaddy_Venedo_Case"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Scintillant"
+    ],
+    "method": "Published drop sources",
+    "summary": "These scarce, hovering relics of the Orokin era can still be found monitoring the isolation vaults deep beneath the surface of Deimos. It has 15 published drop sources; the best is Level 15 - 25 Cambion Drift Bounty at 18.42%.",
+    "steps": [
+      "Where it is found: Cambion Drift on Deimos.",
+      "Best published drop sources (15 in total): Level 15 - 25 Cambion Drift Bounty, rotation A, Stage 1 — Uncommon, 18.42%; Level 15 - 25 Cambion Drift Bounty, rotation B, Stage 1 — Uncommon, 18.42%; Level 15 - 25 Cambion Drift Bounty, rotation C, Stage 1 — Uncommon, 18.42%; Level 15 - 25 Cambion Drift Bounty, rotation A, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 10.29%; Level 15 - 25 Cambion Drift Bounty, rotation B, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 10.29%; Level 15 - 25 Cambion Drift Bounty, rotation C, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 10.29%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Scintillant to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Scintillant",
+        "url": "https://wiki.warframe.com/w/Scintillant"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Scrap"
+    ],
+    "method": "Fishing",
+    "summary": "Scrap comes from dismantling any Orb Vallis servofish.",
+    "steps": [
+      "Catch any servofish in the Orb Vallis on Venus.",
+      "Dismantle the catch at The Business in Fortuna to receive Scrap.",
+      "Scrap is used for crafting several Kitgun and K-Drive components and for crafting the Oxylus sentinel."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Scrap",
+        "url": "https://wiki.warframe.com/w/Scrap"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Scrubber Exa Brain"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Scrubber servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Scrubber servofish in the Orb Vallis (caves) on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Scrubber Exa Brain comes from the Scrubber.",
+      "It also drops from resource containers across the Orb Vallis, so you can pick some up while you explore."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Scrubber Exa Brain",
+        "url": "https://wiki.warframe.com/w/Scrubber_Exa_Brain"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Seed"
+    ],
+    "method": "Syndicate medallion",
+    "summary": "Medallion of the New Loka syndicate. Can be traded in on relay syndicate hubs for additional standing. Redeeming it is worth 500 standing.",
+    "steps": [
+      "This is the common medallion for its syndicate and pays 500 standing when redeemed.",
+      "Faction syndicate medallions are documented as pickups in the daily Syndicate Alert missions: up to 8 per mission, picked up by interacting with each one on the map.",
+      "Redeem it at the syndicate enclave in any Relay. This also gains standing with allied syndicates and loses it with opposing ones, as affinity does.",
+      "Best published drop sources (1 in total): Venus/Vesper Relay (Follie's Hunt), rotation A — Rare, 5%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Seed to see every row."
+    ],
+    "guideId": "relay-syndicates",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Seed",
+        "url": "https://wiki.warframe.com/w/Seed"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shelter Debt-Bond"
+    ],
+    "method": "Bounty reward and vendor",
+    "summary": "A Solaris debt-bond from Orb Vallis bounties, also sold by Ticker in Fortuna.",
+    "steps": [
+      "Complete bounties in the Orb Vallis on Venus; Debt-Bonds are among the rewards.",
+      "You can instead buy it from Ticker in Fortuna.",
+      "The four Debt-Bond types are all obtained the same way."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Shelter Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Shelter_Debt-Bond"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Somatic Fibers"
+    ],
+    "method": "Published drop sources",
+    "summary": "Neural fibers sampled from an early Warframe prototype and preserved in a stabilized cerebral fluid. It has 6 published drop sources; the best is Demolisher Anti Moa at 100%.",
+    "steps": [
+      "Where it is found: Demolishers on Apollo (Lua), and Conjunction Survival Missions (Lua).",
+      "Best published drop sources (6 in total): Demolisher Anti Moa — Very Common, 100%; Demolisher Bursa — Very Common, 100%; Demolisher Hyena — Very Common, 100%; Demolisher Machinist — Very Common, 100%; Lua/Circulus (Survival), rotation A — Common, 38.72%; Lua/Yuvarium (Survival), rotation A — Common, 38.72%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Somatic Fibers to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Somatic Fibers",
+        "url": "https://wiki.warframe.com/w/Somatic_Fibers"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Son Token"
+    ],
+    "method": "Entrati family token",
+    "summary": "An Entrati family token from Son in the Necralisk, worth 1,000 standing when traded to Grandmother.",
+    "steps": [
+      "Get it from Son in the Necralisk on Deimos.",
+      "Trade it to Grandmother for 1,000 Entrati standing, or trade it into Grandmother Tokens.",
+      "Son Tokens can also come from trading Tags to Son under the Capture Deimos Wildlife option. 10 are needed to gild a Predasite or Vulpaphyla."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Son Token",
+        "url": "https://wiki.warframe.com/w/Son_Token"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Spectral Debris"
+    ],
+    "method": "Published drop sources",
+    "summary": "Discharged specter particles form an inert dust that can be collected and re-energized for various robotic projects. It has 1 published drop source; the best is Specter Particles at 100%.",
+    "steps": [
+      "Where it is found: Errant Specters in the Granum Void (Corpus Ship Tileset).",
+      "Best published drop sources (1 in total): Specter Particles — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Spectral Debris to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Spectral Debris",
+        "url": "https://wiki.warframe.com/w/Spectral_Debris"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Stance Forma"
+    ],
+    "method": "Event vendor purchase",
+    "summary": "Stance Forma blueprints were sold during several operations; the Forma itself is crafted.",
+    "steps": [
+      "The blueprint was sold during Operation: Orphix Venom (from Father, 1,000 Phasic Cells), Operation: Gargoyle's Cry (from the Vigile Jahu Gargoyle, 3 Grotesque Splinters) and Operation: Belly of the Beast (from Ordis, 15 Volatile Motes). Each sale had a purchase limit of 2.",
+      "Craft it from the blueprint plus 1 Argon Crystal, 1 Forma and 5 Nitain Extract.",
+      "Stance Forma lets a melee weapon's Stance slot take any mod polarity."
+    ],
+    "guideId": "mods-capacity",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Stance Forma",
+        "url": "https://wiki.warframe.com/w/Stance_Forma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Steel Essence"
+    ],
+    "method": "Published drop sources",
+    "summary": "Tokens of Teshin's Esteem earned from Incursion Alerts or Acolytes on The Steel Path. Can be exchanged for items that prove your warrior capabilities by visiting Teshin in any Relay. It has 9 published drop sources; the best is Angst at 100%.",
+    "steps": [
+      "Best published drop sources (9 in total): Angst — Very Common, 100%; H-09 Apex — Very Common, 100%; Malice — Very Common, 100%; Mania — Very Common, 100%; Misery — Very Common, 100%; Sentient Eidolons (Steel Path) — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Steel Essence to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Steel Essence",
+        "url": "https://wiki.warframe.com/w/Steel_Essence"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Stela"
+    ],
+    "method": "Enemy and container drop",
+    "summary": "A rare resource in Albrecht's Laboratories, mostly from Murmur sources.",
+    "steps": [
+      "It occasionally drops from Murmur Fragments and Murmur Constructs. Rogue Necramechs do not drop it.",
+      "Murmur Sarcophage containers hidden in the Murmur tileset always drop it, giving 2 to 3 Stela when broken.",
+      "You can also earn it by collecting 50 Vosphene Glyphs in Mirror Defense on Munio.",
+      "The catalog lists the area as Albrecht's Laboratories on Deimos."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Stela",
+        "url": "https://wiki.warframe.com/w/Stela"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sunlight Dragonlily"
+    ],
+    "method": "Plant pickup",
+    "summary": "A plant gathered during the day in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests during the day, on the surface near grassy areas or water.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sunlight Dragonlily",
+        "url": "https://wiki.warframe.com/w/Sunlight_Dragonlily"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sunlight Jadeleaf"
+    ],
+    "method": "Plant pickup",
+    "summary": "A rare plant gathered during the day in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests during the day, often near grass or water.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sunlight Jadeleaf",
+        "url": "https://wiki.warframe.com/w/Sunlight_Jadeleaf"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sunlight Threshcone"
+    ],
+    "method": "Plant pickup",
+    "summary": "A common plant gathered during the day in Earth's Grineer Forests.",
+    "steps": [
+      "Find it in Earth's Grineer Forests during the day, often near trees.",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Sunlight Threshcone",
+        "url": "https://wiki.warframe.com/w/Sunlight_Threshcone"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Synathid Ecosynth Analyzer"
+    ],
+    "method": "Published drop sources",
+    "summary": "A processing unit that efficiently monitors environmental data. It has 1 published drop source; the best is Exploiter Orb at 16.67%.",
+    "steps": [
+      "Where it is found: Dismantled from Synathid servofish via The Business in Fortuna (Venus). Catch Synathid in Orb Vallis cave hotspots during any weather. Also drops from the Exploiter Orb in the Orb Vallis.",
+      "Best published drop sources (1 in total): Exploiter Orb — Uncommon, 16.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Synathid Ecosynth Analyzer to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Synathid Ecosynth Analyzer",
+        "url": "https://wiki.warframe.com/w/Synathid_Ecosynth_Analyzer"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Synthetic Eidolon Shard"
+    ],
+    "method": "Published drop sources",
+    "summary": "Synthetic Eidolon Shard. It has 3 published drop sources; the best is Sanctuary/Elite Sanctuary Onslaught (Sanctuary Onslaught) at 8.43%.",
+    "steps": [
+      "Best published drop sources (3 in total): Sanctuary/Elite Sanctuary Onslaught (Sanctuary Onslaught), rotation B — Rare, 8.43%; Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught), rotation A — Rare, 7.14%; Sanctuary/Sanctuary Onslaught (Sanctuary Onslaught), rotation B — Rare, 7.14%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Synthetic Eidolon Shard to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Synthetic Eidolon Shard",
+        "url": "https://wiki.warframe.com/w/Synthetic_Eidolon_Shard"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Techrot Chitin"
+    ],
+    "method": "Published drop sources",
+    "summary": "This twisted husk barely resembles the electronic device it once was, consumed and reshaped by the Techrot’s relentless spread. It has 1 published drop source; the best is Proto-Infested Clump at 100%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Proto-Infested Clump — Very Common, 100%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Techrot Chitin to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Techrot Chitin",
+        "url": "https://wiki.warframe.com/w/Techrot_Chitin"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Techrot Motherboard"
+    ],
+    "method": "Published drop sources",
+    "summary": "This motherboard likely served as a nerve center, facilitating the Techrot's communication network. It has 2 published drop sources; the best is Techrot Motherboard Cluster at 100%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (2 in total): Techrot Motherboard Cluster — Very Common, 100%; Level 65 - 70 WF1999 Bounty, Final stage — Rare, 4.65%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Techrot Motherboard to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Techrot Motherboard",
+        "url": "https://wiki.warframe.com/w/Techrot_Motherboard"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Temporal Dust"
+    ],
+    "method": "Mission drop",
+    "summary": "An uncommon resource from the Murmur in Duviri Isleweaver missions.",
+    "steps": [
+      "Run Isleweaver missions in Duviri and defeat the Murmur enemies.",
+      "It is an uncommon drop, so expect several runs."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Temporal Dust",
+        "url": "https://wiki.warframe.com/w/Temporal_Dust"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tepa Nodule"
+    ],
+    "method": "Open-world pickup",
+    "summary": "A resource growing in clusters in Orb Vallis caves, and a bounty reward.",
+    "steps": [
+      "Search the caves of the Orb Vallis on Venus; Tepa Nodules grow there in clusters.",
+      "Orb Vallis bounties can also reward it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Tepa Nodule",
+        "url": "https://wiki.warframe.com/w/Tepa_Nodule"
+      }
+    ]
+  },
+  {
+    "names": [
+      "The Countessa Comic"
+    ],
+    "method": "Published drop sources",
+    "summary": "The Countessa isn't just an icon—she's a hero! Issues from this cult classic comic series are sought after by subculture enthusiasts who know the value of a strong and stylish protagonist. Trade this Hex Treasure with Lettie to earn standing with The Hex. It has 1 published drop source; the best is Level 55 - 60 WF1999 Bounty at 14.63%.",
+    "steps": [
+      "Where it is found: 1999 (Höllvania).",
+      "Best published drop sources (1 in total): Level 55 - 60 WF1999 Bounty, Final stage — Uncommon, 14.63%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for The Countessa Comic to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - The Countessa Comic",
+        "url": "https://wiki.warframe.com/w/The_Countessa_Comic"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tink Dissipator Coil"
+    ],
+    "method": "Fishing",
+    "summary": "Dismantled from a Tink servofish caught in the Orb Vallis.",
+    "steps": [
+      "Catch a Tink servofish in the Orb Vallis (ponds during cold or freezing weather) on Venus.",
+      "Take the catch to The Business in Fortuna and dismantle it. The Tink Dissipator Coil comes from the Tink."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Tink Dissipator Coil",
+        "url": "https://wiki.warframe.com/w/Tink_Dissipator_Coil"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Trachons"
+    ],
+    "method": "Removed material",
+    "summary": "A past Railjack material that is no longer obtainable in the live game.",
+    "steps": [
+      "The Warframe Wiki lists it as unavailable in the live game. It was used for upgrading Railjack.",
+      "Blueprints that needed it were updated to use current resources, and its drops were swapped to Ticor Plate where appropriate.",
+      "There is nothing to farm.",
+      "Crafting: it is built from 1× Trachons Blueprint, 45× Mutagen Sample, 26000× Nano Spores, 1500× Plastids."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trachons",
+        "url": "https://wiki.warframe.com/w/Trachons"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Training Debt-Bond"
+    ],
+    "method": "Published drop sources",
+    "summary": "The Taxmen call it an investment in our future, but loans to cover vocational and specialist training almost always cost more than you'll ever earn. Especially with the interest. It has 3 published drop sources; the best is Level 5 - 15 Orb Vallis Bounty at 46%.",
+    "steps": [
+      "Where it is found: Obtained from Bounties in the Orb Vallis (Venus), or purchased from Ticker in Fortuna (Venus).",
+      "Best published drop sources (3 in total): Level 5 - 15 Orb Vallis Bounty, rotation C, Final Stage — Common, 46%; Level 5 - 15 Orb Vallis Bounty, rotation C, Stage 2, Stage 3 of 4, and Stage 3 of 5 — Uncommon, 20%; Level 5 - 15 Orb Vallis Bounty, rotation C, Stage 4 of 5 — Uncommon, 19.33%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Training Debt-Bond to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Training Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Training_Debt-Bond"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Trembera Essence"
+    ],
+    "method": "Past event material",
+    "summary": "A purified mineral compound used to build Tenno relays during a past event. It cannot currently be earned.",
+    "steps": [
+      "It was an event material widely used in the construction of Tenno relays.",
+      "The Warframe Wiki lists it as unavailable in the live game, so there is nothing to farm."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Trembera Essence",
+        "url": "https://wiki.warframe.com/w/Trembera_Essence"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tromyzon Entroplasma"
+    ],
+    "method": "Published drop sources",
+    "summary": "A solvent that reconstitutes waste product from the Weeping Towers into degenerated matter. It has 1 published drop source; the best is Exploiter Orb at 16.67%.",
+    "steps": [
+      "Where it is found: Dismantled from Tromyzon servofish via The Business in Fortuna (Venus). Catch Tromyzon in Orb Vallis Pond Hotspots during Cold weather. Also drops from the Exploiter Orb in the Orb Vallis.",
+      "Best published drop sources (1 in total): Exploiter Orb — Uncommon, 16.67%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Tromyzon Entroplasma to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Tromyzon Entroplasma",
+        "url": "https://wiki.warframe.com/w/Tromyzon_Entroplasma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Umbra Forma"
+    ],
+    "method": "Crafting",
+    "summary": "A Forma that applies the Umbra polarity to a max-rank Warframe or melee weapon.",
+    "steps": [
+      "Craft it from its blueprint plus 1 Forma, 500 Kuva, 1,100 Nano Spores and 1 Neurodes.",
+      "It works only on max rank Warframes and melee weapons, to cut the drain of an equipped Umbra mod.",
+      "It cannot polarize a Warframe's Exilus or aura slot directly."
+    ],
+    "guideId": "mods-capacity",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Umbra Forma",
+        "url": "https://wiki.warframe.com/w/Umbra_Forma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Universal Medallion"
+    ],
+    "method": "Published drop sources",
+    "summary": "A medallion prized by all the syndicates. Can be traded in on relay syndicate hubs for additional standing. It has 10 published drop sources; the best is Uranus/Ur (Disruption) at 5.08%.",
+    "steps": [
+      "Best published drop sources (10 in total): Uranus/Ur (Disruption), rotation C — Rare, 5.08%; Kuva Fortress/Tamu (Disruption), rotation C — Rare, 5%; Neptune/Laomedeia (Disruption), rotation C — Rare, 5%; Jupiter/Ganymede (Disruption), rotation C — Rare, 4.76%; Sedna/Kappa (Disruption), rotation C — Rare, 4.63%; Lua/Apollo (Disruption), rotation C — Rare, 4.48%.",
+      "Chances are per roll of that reward table and are Digital Extremes' published figures. Open Drops in this guide and search for Universal Medallion to see every row."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "Digital Extremes - PC drop tables",
+        "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Universal Medallion",
+        "url": "https://wiki.warframe.com/w/Universal_Medallion"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vestan Moss"
+    ],
+    "method": "Plant pickup",
+    "summary": "A plant found only on Grineer Asteroids.",
+    "steps": [
+      "Find it in Grineer Asteroids, on rocky terrain away from light and out of sight (the catalog lists Mercury, Saturn and Sedna).",
+      "Plants are world pickups, not enemy drops. Walk up to the plant and interact with it to collect it."
+    ],
+    "guideId": "open-world-materials",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Vestan Moss",
+        "url": "https://wiki.warframe.com/w/Vestan_Moss"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voidrig Capsule"
+    ],
+    "method": "Crafting",
+    "summary": "A capsule component for the Voidrig Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 1× Voidrig Capsule Blueprint, 1× Damaged Necramech Pod, 50× Devolved Namalon, 3× Morphics, 12× Spinal Core Section."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Voidrig Capsule",
+        "url": "https://wiki.warframe.com/w/Voidrig_Capsule"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voidrig Casing"
+    ],
+    "method": "Crafting",
+    "summary": "A casing component for the Voidrig Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 60× Adramal Alloy, 1× Voidrig Casing Blueprint, 1× Damaged Necramech Casing, 30× Faceted Tiametrite, 140× Lucent Teroglobe."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Voidrig Casing",
+        "url": "https://wiki.warframe.com/w/Voidrig_Casing"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voidrig Engine"
+    ],
+    "method": "Crafting",
+    "summary": "A engine component for the Voidrig Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 1× Voidrig Engine Blueprint, 1× Damaged Necramech Engine, 10× Orokin Cell, 4× Parasitic Tethermaw, 50× Tempered Bapholite."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Voidrig Engine",
+        "url": "https://wiki.warframe.com/w/Voidrig_Engine"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voidrig Weapon Pod"
+    ],
+    "method": "Crafting",
+    "summary": "A weapon pod component for the Voidrig Necramech, built in the Foundry.",
+    "steps": [
+      "Get the damaged part first: hostile Necramechs in Mother's Isolation Vault bounties in the Cambion Drift drop damaged parts. At Necraloid rank 1, Loid sells damaged Casings, Engines, Pods and Weapon Pods for 2,500 standing each.",
+      "A damaged part is an ingredient, not the finished component. Build the finished part in the Foundry from the blueprint and the ingredients listed below.",
+      "Necraloid Loid sits in the northern Necralisk back room and is reached as the Operator after Heart of Deimos and The War Within.",
+      "Crafting: it is built from 3× Biotic Filter, 1× Voidrig Weapon Pod Blueprint, 1× Damaged Necramech Weapon Pod, 30× Purged Dagonic, 40× Purified Heciphron."
+    ],
+    "guideId": "farm-necramech-build",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Voidrig Weapon Pod",
+        "url": "https://wiki.warframe.com/w/Voidrig_Weapon_Pod"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Volatile Motes"
+    ],
+    "method": "Event currency",
+    "summary": "An Operation: Belly of the Beast currency from Operation Ascension and special alerts.",
+    "steps": [
+      "Earn it from Operation Ascension missions (Brutus on Uranus) and special Operation Alerts during Operation: Belly of the Beast.",
+      "Spend it with Ordis during the operation: a Stance Forma blueprint cost 15 Volatile Motes, limit 2.",
+      "The game describes it as the source of Jade's light and power."
+    ],
+    "guideId": "event-gear",
+    "sources": [
+      {
+        "label": "WFCD - Warframe Items",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Warframe Wiki - Volatile Motes",
+        "url": "https://wiki.warframe.com/w/Volatile_Motes"
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 import { normalize } from './core.mjs?v=4';
 
 export const contentPacks = ['adversary', 'zariman', 'system', 'foundation', 'advanced', 'quest', 'frame'];
-export const acquisitionPacks = [...contentPacks, 'procurement', 'equipment'];
+export const acquisitionPacks = [...contentPacks, 'procurement', 'equipment', 'resource'];
 
 export function acquisitionIndex(records) {
   const index = new Map();

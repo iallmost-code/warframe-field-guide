@@ -11,7 +11,8 @@ const officialUrl = 'https://www.warframe.com/droptables';
 const output = new URL('../public/data/', import.meta.url);
 
 async function remote(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(60_000) });
+  const headers = process.env.GITHUB_TOKEN && url.startsWith('https://api.github.com/') ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {};
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(60_000) });
   if (!response.ok) throw new Error(`${response.status} ${response.statusText} for ${url}`);
   return response.text();
 }
@@ -233,7 +234,8 @@ function buildCatalog(items, official, metadata, imageManifest) {
 
   const compareName = (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true });
   const named = (category, group) => items[category].filter((item) => !item.excludeFromCodex).map((item) => entry(item, group));
-  const modAvailable = (item) => !item.excludeFromCodex || (item.wikiAvailable && !!item.releaseDate && item.type !== 'Focus Way');
+  // 'Mod Set Mod' entries are empty set-bonus placeholders, not mods a player can acquire.
+  const modAvailable = (item) => item.type !== 'Mod Set Mod' && (!item.excludeFromCodex || (item.wikiAvailable && !!item.releaseDate && item.type !== 'Focus Way'));
   const mods = items.Mods.filter(modAvailable)
     .sort((a, b) => compareName(a, b) || Number(!!modVariant(a)) - Number(!!modVariant(b)) || (b.fusionLimit ?? 0) - (a.fusionLimit ?? 0))
     .map((item) => entry(item, 'mod', { variant: modVariant(item) }));
