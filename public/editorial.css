@@ -5,7 +5,25 @@
   --art-inner: #100d16;
 }
 
-body { background: radial-gradient(ellipse at 100% 0%, var(--accent-soft), transparent 48rem), var(--bg); }
+body { background: var(--bg); isolation: isolate; }
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, var(--bg), color-mix(in srgb, var(--bg) 66%, transparent) 48%, color-mix(in srgb, var(--bg) 49%, transparent)),
+    linear-gradient(0deg, var(--bg), transparent 72%),
+    url('./assets/visuals/guides.webp') 64% center / cover no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: backdrop-arrival 4.5s ease-out both; }
+}
+@keyframes backdrop-arrival {
+  from { transform: scale(1.035); }
+  to { transform: scale(1); }
+}
 .layout { grid-template-columns: 210px minmax(0, 1fr); }
 .top { background: color-mix(in srgb, var(--deep) 94%, var(--accent)); }
 .sidebar { background: linear-gradient(160deg, color-mix(in srgb, var(--accent-soft) 37%, var(--deep)), var(--deep) 63%); scrollbar-width: thin; scrollbar-color: var(--line) transparent; }

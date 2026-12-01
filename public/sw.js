@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
 const shell = [
-  './', './index.html', './style.css?v=3', './editorial.css?v=4', './app.mjs?v=4',
+  './', './index.html', './style.css?v=3', './editorial.css?v=5', './app.mjs?v=4',
   './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=4', './view.mjs?v=3', './live.mjs?v=3',
   './player.mjs', './vault.mjs?v=3', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
   './assets/POM-2Theme.png', './assets/visuals/sources.json',
