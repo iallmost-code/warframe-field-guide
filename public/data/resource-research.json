@@ -1,0 +1,2878 @@
+[
+  {
+    "name": "35mm Film",
+    "url": "https://wiki.warframe.com/w/35mm_Film",
+    "checkedAt": "2026-12-01T03:42:23.722Z",
+    "status": "reference-excerpt",
+    "excerpt": "35mm Film is a Hex Treasure found within Höllvania. It can be exchanged for 750 standing with The Hex. 1x 35mm Film is required to …",
+    "catalogLocation": "Location: 1999 (Höllvania)"
+  },
+  {
+    "name": "Adramal Alloy",
+    "url": "https://wiki.warframe.com/w/Adramal_Alloy",
+    "checkedAt": "2026-12-01T03:36:34.956Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 1,000 Standing 1,000 , requiring Rank 0 - Neutral with the Entrati .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Adramalium",
+    "url": "https://wiki.warframe.com/w/Adramalium",
+    "checkedAt": "2026-12-01T03:36:34.970Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Adramalium can be acquired from two different sources:",
+    "catalogLocation": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Spitia Infested Cysts, and Rolizor Infested Cysts."
+  },
+  {
+    "name": "Advances Debt-Bond",
+    "url": "https://wiki.warframe.com/w/Advances_Debt-Bond",
+    "checkedAt": "2026-12-01T03:36:34.954Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Debt-bonds may be acquired from finishing Bounties in Orb Vallis as part of the common reward pools. The following is the drop table for each …",
+    "catalogLocation": "Obtained from Bounties in the Orb Vallis (Venus), or purchased from Ticker in Fortuna (Venus)."
+  },
+  {
+    "name": "Aggristone",
+    "url": "https://wiki.warframe.com/w/Aggristone",
+    "checkedAt": "2026-12-01T03:36:34.948Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Aggristone can be obtained by completing Spiral objectives, The Circuit or by destroying Aggristone Formations found throughout Duviri's landscape.",
+    "catalogLocation": "Location: Duviri"
+  },
+  {
+    "name": "Agnovidisc",
+    "url": "https://wiki.warframe.com/w/Agnovidisc",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Agnovidisc is a common resource that can be found in The Perita Rebellion within the Dark Refractory. It can be acquired from enemies, lockers and …",
+    "catalogLocation": "Location: Obtained from crates and enemies in Perita Rebellion missions (Dark Refractory)."
+  },
+  {
+    "name": "Alertfusionbundlelarge",
+    "url": "https://wiki.warframe.com/w/Alertfusionbundlelarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Alertfusionbundlemedium",
+    "url": "https://wiki.warframe.com/w/Alertfusionbundlemedium",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Alertfusionbundlesmall",
+    "url": "https://wiki.warframe.com/w/Alertfusionbundlesmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Alertrewardfusionbundle",
+    "url": "https://wiki.warframe.com/w/Alertrewardfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Alloy Plate",
+    "url": "https://wiki.warframe.com/w/Alloy_Plate",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Alloy Plate is a common resource that can be found on Venus, Jupiter, Sedna, Ceres, Phobos, Pluto, and the Zariman Ten Zero. It is usually …",
+    "catalogLocation": "Location: Venus, Phobos, Ceres, Jupiter, Pluto, and Sedna."
+  },
+  {
+    "name": "Amarast",
+    "url": "https://wiki.warframe.com/w/Amarast",
+    "checkedAt": "2026-12-01T03:36:35.057Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Amarast can be acquired from two different sources:",
+    "catalogLocation": "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers"
+  },
+  {
+    "name": "Antiserum Injector Fragment",
+    "url": "https://wiki.warframe.com/w/Antiserum_Injector_Fragment",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Antiserum Injector Fragment is a component that is used to make the Antiserum Injector for Infested Salvage mission. It is dropped by enemies during Infested …",
+    "catalogLocation": "Location: Oestrus on Eris"
+  },
+  {
+    "name": "Argon Crystal",
+    "url": "https://wiki.warframe.com/w/Argon_Crystal",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Void based radioactive resource that decays every day it is out of the Void. —In-Game Description",
+    "catalogLocation": "Location: Missions in the Void"
+  },
+  {
+    "name": "Ariette Scale",
+    "url": "https://wiki.warframe.com/w/Ariette_Scale",
+    "checkedAt": "2026-12-01T03:36:35.131Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Acquired via the Maw Feeding activity in Duviri.",
+    "catalogLocation": "Location: Maw Feeding in The Duviri Experience"
+  },
+  {
+    "name": "Ascaris Prime",
+    "url": "https://wiki.warframe.com/w/Ascaris_Prime",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Ascaris Prime is a special resource that can be obtained from the \"Recall: Vanguard\" mission in The Perita Rebellion.",
+    "catalogLocation": "Obtained from Recall: Vanguard missions in The Perita Rebellion (The Dark Refractory)."
+  },
+  {
+    "name": "Asterite",
+    "url": "https://wiki.warframe.com/w/Asterite",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Asterite is an uncommon resource that can be found in any Empyrean mission. It is used in upgrading the Railjack.",
+    "catalogLocation": "Location: Railjack Missions"
+  },
+  {
+    "name": "Atmo Systems",
+    "url": "https://wiki.warframe.com/w/Atmo_Systems",
+    "checkedAt": "2026-12-01T03:36:35.194Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Can be purchased from Little Duck for 2,500 Standing 2,500 at Rank 2 - Agent .",
+    "catalogLocation": "Location: Obtained by completing Heists on the Orb Vallis (Venus)"
+  },
+  {
+    "name": "Atramentum",
+    "url": "https://wiki.warframe.com/w/Atramentum",
+    "checkedAt": "2026-12-01T03:36:35.196Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "After completing the Chains of Harrow quest, the Vesper Relay becomes a playable gamemode - Follie's Hunt .",
+    "catalogLocation": "Obtained from Atramentum Balloons and completing Follie's Hunt missions (Vesper Relay). Exchanged with Aspirant Zorba in any Relay."
+  },
+  {
+    "name": "Aucrux Capacitors",
+    "url": "https://wiki.warframe.com/w/Aucrux_Capacitors",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Aucrux Capacitors are a rare resource that can be found in any Empyrean mission. They are used in upgrading the Railjack.",
+    "catalogLocation": "Location: Railjack missions in Venus, Neptune, and Pluto Proximas"
+  },
+  {
+    "name": "Auron",
+    "url": "https://wiki.warframe.com/w/Auron",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Auron is a resource obtainable by mining the red mineral veins in the Plains of Eidolon. Its main use is in crafting Auroxium Alloy.",
+    "catalogLocation": "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers"
+  },
+  {
+    "name": "Auroxium Alloy",
+    "url": "https://wiki.warframe.com/w/Auroxium_Alloy",
+    "checkedAt": "2026-12-01T03:36:35.246Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 7,500 Standing 7,500 , requiring the rank of Trusted with the Ostron .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Autoshareddogtag",
+    "url": "https://wiki.warframe.com/w/Autoshareddogtag",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Axidite",
+    "url": "https://wiki.warframe.com/w/Axidite",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Axidite is a resource obtainable by Mining the red mineral veins in Orb Vallis. Its main use is in crafting Axidrol Alloy. It can also …",
+    "catalogLocation": "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers"
+  },
+  {
+    "name": "Axidrol Alloy",
+    "url": "https://wiki.warframe.com/w/Axidrol_Alloy",
+    "checkedAt": "2026-12-01T03:36:35.286Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 1,000 Standing 1,000 , requiring the rank of Neutral with Solaris United .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Aya",
+    "url": "https://wiki.warframe.com/w/Aya",
+    "checkedAt": "2026-12-01T03:42:23.723Z",
+    "status": "reference-excerpt",
+    "excerpt": "Aya is an in-game currency which can be used to purchase Void Relics and some cosmetics from Varzia's Prime Resurgence in Maroo's Bazaar. It can …",
+    "catalogLocation": "Location: Void Missions and Bounties"
+  },
+  {
+    "name": "Ayatan Amber Star",
+    "url": "https://wiki.warframe.com/w/Ayatan_Amber_Star",
+    "checkedAt": "2026-12-01T03:36:35.351Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "As of Update 24.0 (2018-11-08), a reusable Ayatan Amber Star blueprint can be acquired for 10 Vitus Essence from the Arbiters of Hexis room in …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Anasa Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Anasa_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.362Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Ayr Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Treasures",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Ayatan Chattraka Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Chattraka_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.423Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Cyan Star",
+    "url": "https://wiki.warframe.com/w/Ayatan_Cyan_Star",
+    "checkedAt": "2026-12-01T03:36:35.375Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "As of Update 24.0 (2018-11-08), a reusable Ayatan Amber Star blueprint can be acquired for 10 Vitus Essence from the Arbiters of Hexis room in …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Hemakara Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Hemakara_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.397Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Kitha Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Kitha_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.424Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Orta Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Orta_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.443Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Ayatan Piv Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Treasures",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Ayatan Sah Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Treasures",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Ayatan Valana Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Treasures",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:23.723Z"
+  },
+  {
+    "name": "Ayatan Vaya Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Treasures",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Ayatan Zambuka Sculpture",
+    "url": "https://wiki.warframe.com/w/Ayatan_Zambuka_Sculpture",
+    "checkedAt": "2026-12-01T03:36:35.548Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Additionally, Sculptures and Stars can be traded between players.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Azurite",
+    "url": "https://wiki.warframe.com/w/Azurite",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Azurite is a gem that can be mined from blue mineral veins on the Plains of Eidolon. Can be turned into Old Man Suumbaat for …",
+    "catalogLocation": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers"
+  },
+  {
+    "name": "Bapholite",
+    "url": "https://wiki.warframe.com/w/Bapholite",
+    "checkedAt": "2026-12-01T03:36:35.522Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Bapholite can be acquired from three different sources:",
+    "catalogLocation": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Rolizor Infested Cysts, and Bonus Vaults in Isolation Vault Bounties."
+  },
+  {
+    "name": "Beating Heartstrings",
+    "url": "https://wiki.warframe.com/w/Beating_Heartstrings",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Beating Heartstrings is a rare component that can be obtained from Stage Defense, Solstice Square in Höllvania. It is used to purchase Temple and Riot-848 …",
+    "catalogLocation": "Location: Stage Defense missions in Höllvania."
+  },
+  {
+    "name": "Bellow Voca",
+    "url": "https://wiki.warframe.com/w/Bellow_Voca",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Bellow Voca is an uncommon resource found within Albrecht's Laboratories on Deimos. They can be exchanged for 1000 standing with the Cavia. 2x Bellow Voca …",
+    "catalogLocation": "Location: Albrecht's Laboratories (Deimos)"
+  },
+  {
+    "name": "Benign Infested Tumor",
+    "url": "https://wiki.warframe.com/w/Benign_Infested_Tumor",
+    "checkedAt": "2026-12-01T03:36:35.633Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Benign Infested Tumors can be acquired by taking Deimos fish to Daughter to have them filleted. The number of tumors increases with the size of …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Big Bytes Pizza",
+    "url": "https://wiki.warframe.com/w/Big_Bytes_Pizza",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Big Bytes Pizza is a popular pizza chain in Höllvania.",
+    "catalogLocation": "Location: 1999 (Höllvania)"
+  },
+  {
+    "name": "Biotic Filter",
+    "url": "https://wiki.warframe.com/w/Biotic_Filter",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Biotic Filter is a resource that can be obtained by filleting following Deimos fish:",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Bonewidow Capsule",
+    "url": "https://wiki.warframe.com/w/Bonewidow",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Bonewidow Casing",
+    "url": "https://wiki.warframe.com/w/Bonewidow",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Bonewidow Engine",
+    "url": "https://wiki.warframe.com/w/Bonewidow",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Bonewidow Weapon Pod",
+    "url": "https://wiki.warframe.com/w/Bonewidow",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Bountiful Seed",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Syndicate Medallions are items that can be traded for Standing with a respective Syndicate. In a mission where medallions can spawn, medallions can be found …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Bracoid",
+    "url": "https://wiki.warframe.com/w/Bracoid",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Bracoid was a rare resource that can be found in any Proxima, primarily in Veil Proxima missions. It was used in upgrading the Railjack.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Brickie Muon Battery",
+    "url": "https://wiki.warframe.com/w/Brickie_Muon_Battery",
+    "checkedAt": "2026-12-01T03:36:35.741Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Muon Batteries are acquired by dismantling Brickies caught through Fishing . Go to The Business in Fortuna , select the desired amount of Brickies available, …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Brilliant Eidolon Shard",
+    "url": "https://wiki.warframe.com/w/Brilliant_Eidolon_Shard",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "The Brilliant Eidolon Shard is a resource needed to unbind way-bound Focus nodes. They can also be converted into 25,000 Focus for any unlocked Focus …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cabochon Embolos",
+    "url": "https://wiki.warframe.com/w/Cabochon_Embolos",
+    "checkedAt": "2026-12-01T03:36:35.743Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 8,000 Standing 8,000 , requiring Rank 3 - Associate with the Entrati .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Calda Toroid",
+    "url": "https://wiki.warframe.com/w/Calda_Toroid",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "The Calda Toroid is a rare resource that can be acquired in caves or as a rare drop from enemies near the Enrichment Labs in …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Carbides",
+    "url": "https://wiki.warframe.com/w/Carbides",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Carbides are an uncommon Resource dropped by Eximus units found in the Grineer Shipyard tileset, primarily Ceres and Sedna, and can also be found in …",
+    "catalogLocation": "Location: Eximus units in the Grineer Shipyard Tileset, and Railjack missions in Earth, Saturn, and Veil Proximas"
+  },
+  {
+    "name": "Cephalite Resonance",
+    "url": "https://wiki.warframe.com/w/Cephalite_Resonance",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cephalite Resonance is a unique resource that drops during Nightwave Series 3. It has a chance to drop from Cepahlites: enemies that have been vitrified …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cerulean Fungus Extract",
+    "url": "https://wiki.warframe.com/w/Cerulean_Fungus_Extract",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Cetus Wisp",
+    "url": "https://wiki.warframe.com/w/Cetus_Wisp",
+    "checkedAt": "2026-12-01T03:42:24.044Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cetus Wisps are odd beings found hovering on the edge of most bodies of water in the Plains of Eidolon, and are also purchasable from …",
+    "catalogLocation": "Location: Plains of Eidolon on Earth"
+  },
+  {
+    "name": "Cetustieraendocommon",
+    "url": "https://wiki.warframe.com/w/Cetustieraendocommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Cetustieraendouncommon",
+    "url": "https://wiki.warframe.com/w/Cetustieraendouncommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:24.044Z"
+  },
+  {
+    "name": "Cetustierbendocommon",
+    "url": "https://wiki.warframe.com/w/Cetustierbendocommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Cetustierbendouncommon",
+    "url": "https://wiki.warframe.com/w/Cetustierbendouncommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Cetustiercendouncommon",
+    "url": "https://wiki.warframe.com/w/Cetustiercendouncommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Cetustierdendouncommon",
+    "url": "https://wiki.warframe.com/w/Cetustierdendouncommon",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Charamote Sagan Module",
+    "url": "https://wiki.warframe.com/w/Charamote_Sagan_Module",
+    "checkedAt": "2026-12-01T03:36:36.025Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Sagan Modules are acquired by dismantling Charamotes caught through Fishing . Go to The Business in Fortuna , select the desired amount of Charamotes available, …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Charc Electroplax",
+    "url": "https://wiki.warframe.com/w/Charc_Electroplax",
+    "checkedAt": "2026-12-01T03:36:36.041Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Charc Electroplax are acquired by cutting up Charc Eels caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Charc …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cheddar Crowns Cereal",
+    "url": "https://wiki.warframe.com/w/Cheddar_Crowns_Cereal",
+    "checkedAt": "2026-12-01T03:42:25.697Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cheddar Crowns Cereal is a Hex Treasure found within Höllvania. It can be exchanged for 750 standing with The Hex. 1x Cheddar Crowns Cereal is …",
+    "catalogLocation": "Location: 1999 (Höllvania)"
+  },
+  {
+    "name": "Chromatic Atramentum",
+    "url": "https://wiki.warframe.com/w/Chromatic_Atramentum",
+    "checkedAt": "2026-12-01T03:36:36.132Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Chromatic Atramentum is purchased from Aspirant Zorba for 360 Atramentum .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Chuggin' Along Sixpack",
+    "url": "https://wiki.warframe.com/w/Chuggin'_Along_Sixpack",
+    "checkedAt": "2026-12-01T03:42:25.697Z",
+    "status": "reference-excerpt",
+    "excerpt": "Chuggin' Along Sixpack is a Hex Treasure found within Höllvania. It can be exchanged for 750 standing with The Hex. 1x Chuggin' Along Sixpack is …",
+    "catalogLocation": "Location: 1999 (Höllvania)"
+  },
+  {
+    "name": "Circuitrepeatablenormalfusionbundle",
+    "url": "https://wiki.warframe.com/w/Circuitrepeatablenormalfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Circuitrepeatablesteelpathfusionbundle",
+    "url": "https://wiki.warframe.com/w/Circuitrepeatablesteelpathfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.697Z"
+  },
+  {
+    "name": "Circuits",
+    "url": "https://wiki.warframe.com/w/Circuits",
+    "checkedAt": "2026-12-01T03:42:25.697Z",
+    "status": "reference-excerpt",
+    "excerpt": "Circuits are an uncommon resource that can be found on Venus, Ceres, and the Kuva Fortress. They are usually found in quantities of 35 to …",
+    "catalogLocation": "Location: Venus, Ceres, and the Kuva Fortress"
+  },
+  {
+    "name": "Circuitsilvernormalfusionbundle",
+    "url": "https://wiki.warframe.com/w/Circuitsilvernormalfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.698Z"
+  },
+  {
+    "name": "Circuitsilversteelpathfusionbundle",
+    "url": "https://wiki.warframe.com/w/Circuitsilversteelpathfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.698Z"
+  },
+  {
+    "name": "Commonfusionbundle",
+    "url": "https://wiki.warframe.com/w/Commonfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:25.698Z"
+  },
+  {
+    "name": "Condroc Wing",
+    "url": "https://wiki.warframe.com/w/Condroc_Wing",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Condroc Wing is a component found from Condrocs in the Plains of Eidolon. They drop in quantities of 1 per Condroc.",
+    "catalogLocation": "Location: Plains of Eidolon on Earth"
+  },
+  {
+    "name": "Connla Sprout",
+    "url": "https://wiki.warframe.com/w/Connla_Sprout",
+    "checkedAt": "2026-12-01T03:36:36.231Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Typically found near water sources and caves in Duviri but are most commonly found near the Lunaro Court.",
+    "catalogLocation": "Location: Duviri"
+  },
+  {
+    "name": "Control Module",
+    "url": "https://wiki.warframe.com/w/Control_Module",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Control Module is a rare resource that can be found on Neptune, Europa and the Void. It is usually found in quantities of 1 to …",
+    "catalogLocation": "Location: Europa, Neptune, and the Void"
+  },
+  {
+    "name": "Copernics",
+    "url": "https://wiki.warframe.com/w/Copernics",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Copernics were a common Resource dropped by Eximus units found in the Orokin Moon tileset, primarily Lua. They could have also been found in Empyrean …",
+    "catalogLocation": "Location: Lua"
+  },
+  {
+    "name": "Coprite Alloy",
+    "url": "https://wiki.warframe.com/w/Coprite_Alloy",
+    "checkedAt": "2026-12-01T03:36:36.233Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 2,500 Standing 2,500 , requiring the rank of Offworlder with the Ostron .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Coprun",
+    "url": "https://wiki.warframe.com/w/Coprun",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Coprun is a common resource acquired through mining red ore veins on the Plains of Eidolon. Its main use is in the creation of Coprite …",
+    "catalogLocation": "Location: Plains of Eidolon (Earth) from Red Mining Veins"
+  },
+  {
+    "name": "Corpus Cipher",
+    "url": "https://wiki.warframe.com/w/Corpus_Cipher",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Corpus Cipher is a special component which could only be received as rewards in special alerts during the Operation: Arid Fear. It is one of …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Corpus Datamass",
+    "url": "https://wiki.warframe.com/w/Corpus_Datamass",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Corpus Datamass is a special component found only as rewards in special alerts during the Operation: Arid Fear. It is one of two components required …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cortege Barrel",
+    "url": "https://wiki.warframe.com/w/Cortege_Barrel",
+    "checkedAt": "2026-12-01T03:36:36.363Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The Cortege main blueprint can be acquired by reaching Rank 3 - Clearance: Odima with the Necraloid . The main blueprint is offered as a …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cortege Receiver",
+    "url": "https://wiki.warframe.com/w/Cortege_Receiver",
+    "checkedAt": "2026-12-01T03:36:36.372Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The Cortege main blueprint can be acquired by reaching Rank 3 - Clearance: Odima with the Necraloid . The main blueprint is offered as a …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cortege Stock",
+    "url": "https://wiki.warframe.com/w/Cortege_Stock",
+    "checkedAt": "2026-12-01T03:36:36.374Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The Cortege main blueprint can be acquired by reaching Rank 3 - Clearance: Odima with the Necraloid . The main blueprint is offered as a …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cranial Foremount",
+    "url": "https://wiki.warframe.com/w/Cranial_Foremount",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cranial Foremounts are a resource that can be obtained by filleting the Myxostomata from the Cambion Drift.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Crimson Talent",
+    "url": "https://wiki.warframe.com/w/Crimson_Talent",
+    "checkedAt": "2026-12-01T03:36:36.387Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "After completing Jade Shadows: Constellations , Scoria's Angel node becomes available. It can be started either from within Pontis Tower , or directly from Railjack …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Crimzian",
+    "url": "https://wiki.warframe.com/w/Crimzian",
+    "checkedAt": "2026-12-01T03:42:25.698Z",
+    "status": "reference-excerpt",
+    "excerpt": "Crimzian is a gem that can be mined from blue mineral veins on the Plains of Eidolon, with a chance as a bonus from red …",
+    "catalogLocation": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers"
+  },
+  {
+    "name": "Crisma Toroid",
+    "url": "https://wiki.warframe.com/w/Crisma_Toroid",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "The Crisma Toroid is a resource that drops after defeating the Profit-Taker Orb during Phase 4 Heist in Orb Vallis.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Cryotic",
+    "url": "https://wiki.warframe.com/w/Cryotic",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cryotic is a uncommon resource, acquired through playing the Excavation game mode. It was introduced in Update 14.5 (2014-08-28), during the Operation Cryotic Front event.",
+    "catalogLocation": "Location: Excavation Missions on Venus, Earth, Phobos, Europa, and Neptune"
+  },
+  {
+    "name": "Cryptographic Alu",
+    "url": "https://wiki.warframe.com/w/Cryptographic_ALU",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Cubic Diodes",
+    "url": "https://wiki.warframe.com/w/Cubic_Diodes",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "Cubic Diodes are an uncommon resource that can be found from Eximus units on the Corpus Ice Planet tileset, primarily Europa. They can also be …",
+    "catalogLocation": "Location: Eximus units in the Corpus Ice Planet Tileset, and Railjack missions in Venus, Neptune, and Pluto Proximas"
+  },
+  {
+    "name": "Curse Of Hearing",
+    "url": "https://wiki.warframe.com/w/Curse_of_Hearing",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Curse Of Knowing",
+    "url": "https://wiki.warframe.com/w/Curse_of_Knowing",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Curse Of Seeing",
+    "url": "https://wiki.warframe.com/w/Curse_of_Seeing",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Cuthol Tendrils",
+    "url": "https://wiki.warframe.com/w/Cuthol_Tendrils",
+    "checkedAt": "2026-12-01T03:36:36.530Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Cuthol Tendrils are acquired by cutting up Cuthol caught through Fishing . Go to Fisher Hai-Luk , select the desired amount of Cuthol available, and …",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Dagonic",
+    "url": "https://wiki.warframe.com/w/Dagonic",
+    "checkedAt": "2026-12-01T03:36:36.551Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Dagonic can be acquired from three different sources:",
+    "catalogLocation": "Location: Cambion Drift (Deimos) from Blue Mining Lesions, Sagiant Entrati Casket, and Bonus Vaults in Isolation Vault Bounties."
+  },
+  {
+    "name": "Damaged Necramech Casing",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Casing",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Casing is a special component needed solely for the construction of player-controlled Necramechs.",
+    "catalogLocation": "Location: Enemy Necramechs found in Isolation Vault Bounties on the Cambion Drift, and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Engine",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Engine",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Engine is a special component needed solely for the construction of player-controlled Necramechs.",
+    "catalogLocation": "Location: Enemy Necramechs found in Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Pod",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Pod",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Pod is a special component needed solely for the construction of player-controlled Necramechs.",
+    "catalogLocation": "Location: Enemy Necramechs found in Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Weapon Barrel",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Barrel",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Weapon Barrel is a special component needed solely for the construction of Entrati Archguns that are designed to be used by Necramechs.",
+    "catalogLocation": "Location: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Weapon Pod",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Pod",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Weapon Pod is a special component needed solely for the construction of player-controlled Necramechs.",
+    "catalogLocation": "Location: Enemy Necramechs found in Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Weapon Receiver",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Receiver",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Weapon Receiver is a special component needed solely for the construction of Entrati Archguns that are designed to be used by Necramechs.",
+    "catalogLocation": "Location: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Damaged Necramech Weapon Stock",
+    "url": "https://wiki.warframe.com/w/Damaged_Necramech_Weapon_Stock",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "A Damaged Necramech Weapon Stock is a special component needed solely for the construction of Entrati Archguns that are designed to be used by Necramechs.",
+    "catalogLocation": "Location: Isolation Vault and Arcana Isolation Vault Bounties on the Cambion Drift (Deimos), and purchased from Loid in the Necralisk (Deimos) after completing The War Within quest"
+  },
+  {
+    "name": "Datum",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "related-reference",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Daughter Token",
+    "url": "https://wiki.warframe.com/w/Daughter_Token",
+    "checkedAt": "2026-12-01T03:36:36.705Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "There are currently 3 ways of obtaining Daughter Tokens:",
+    "catalogLocation": "Obtained from Daughter in the Necralisk on Deimos."
+  },
+  {
+    "name": "Deepspacecommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Deepspacecommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Deepspaceuncommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Deepspaceuncommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:27.303Z"
+  },
+  {
+    "name": "Defender Insignia",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "related-reference",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Dendrite Blastoma",
+    "url": "https://wiki.warframe.com/w/Dendrite_Blastoma",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "Dendrite Blastoma are a resource that can be obtained by filleting Deimos fish.",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Detonite Ampule",
+    "url": "https://wiki.warframe.com/w/Detonite_Ampule",
+    "checkedAt": "2026-12-01T03:42:27.303Z",
+    "status": "reference-excerpt",
+    "excerpt": "Detonite Ampule is a resource that can be found in Grineer controlled territory on Mercury, Earth, Ceres, Saturn, Uranus and Sedna. It is usually found …",
+    "catalogLocation": "Location: Venus, Earth, Lua, Ceres, Saturn, Sedna, and the Kuva Fortress"
+  },
+  {
+    "name": "Detonite Injector",
+    "url": "https://wiki.warframe.com/w/Detonite_Injector",
+    "checkedAt": "2026-12-01T03:42:28.146Z",
+    "status": "reference-excerpt",
+    "excerpt": "Detonite Injector is a component used in the crafting of weapons from the Dojo Chemical Lab.",
+    "catalogLocation": "Location: Clan Research (Chem Lab in the Dojo) and Grineer Invasion Rewards"
+  },
+  {
+    "name": "Devar",
+    "url": "https://wiki.warframe.com/w/Devar",
+    "checkedAt": "2026-12-01T03:42:28.146Z",
+    "status": "reference-excerpt",
+    "excerpt": "Devar is a gem that can be mined from blue mineral veins on the Plains of Eidolon. They can be sold to Old Man Suumbaat …",
+    "catalogLocation": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers"
+  },
+  {
+    "name": "Devolved Namalon",
+    "url": "https://wiki.warframe.com/w/Devolved_Namalon",
+    "checkedAt": "2026-12-01T03:36:37.252Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 2,000 Standing 2,000 , requiring Rank 1 - Stranger with the Entrati .",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Dna Stabilizers",
+    "url": "https://wiki.warframe.com/w/Dna_Stabilizers",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.146Z"
+  },
+  {
+    "name": "Dogtag",
+    "url": "https://wiki.warframe.com/w/Dogtag",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.146Z"
+  },
+  {
+    "name": "Dominus Aureus",
+    "url": "https://wiki.warframe.com/w/Dominus_Aureus",
+    "checkedAt": "2026-12-01T03:36:37.345Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Dominus Aureus can be obtained by:",
+    "catalogLocation": ""
+  },
+  {
+    "name": "Dracroot",
+    "url": "https://wiki.warframe.com/w/Dracroot",
+    "checkedAt": "2026-12-01T03:36:37.332Z",
+    "status": "acquisition-excerpt",
+    "excerpt": "Dracroot can often be found near cliffs on the central island of Duviri , near Lonesome Outlook, Fair Shores Hamlet, Watershed Hamlet, Hermit Landing and …",
+    "catalogLocation": "Location: Duviri"
+  },
+  {
+    "name": "Dusklight Sarracenia",
+    "url": "https://wiki.warframe.com/w/Dusklight_Sarracenia",
+    "checkedAt": "2026-12-01T03:42:28.146Z",
+    "status": "reference-excerpt",
+    "excerpt": "Dusklight Sarracenias are Plants found only in Grineer Shipyards, which are most commonly found on Ceres within pools of toxic waste.",
+    "catalogLocation": "Location: Obtained by gathering Dusklight Sarracenia plants growing in Grineer Shipyards found commonly on Ceres"
+  },
+  {
+    "name": "Earthcommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Earthcommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.146Z"
+  },
+  {
+    "name": "Earthuncommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Earthuncommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.146Z"
+  },
+  {
+    "name": "Echo Voca",
+    "url": "https://wiki.warframe.com/w/Echo_Voca",
+    "status": "reference-excerpt",
+    "excerpt": "Echo Voca is a rare resource found within Albrecht's Laboratories on Deimos. They can be exchanged for 2000 standing with the Cavia. 1x Echo Voca …",
+    "checkedAt": "2026-12-01T03:42:28.146Z"
+  },
+  {
+    "name": "Echowinder Anoscopic Sensor",
+    "url": "https://wiki.warframe.com/w/Echowinder_Anoscopic_Sensor",
+    "status": "acquisition-excerpt",
+    "excerpt": "Anoscopic Sensors are acquired by dismantling Echowinders caught through Fishing . Go to The Business in Fortuna , select the desired amount of Echowinders available, …",
+    "checkedAt": "2026-12-01T03:37:19.423Z"
+  },
+  {
+    "name": "Eevani",
+    "url": "https://wiki.warframe.com/w/Eevani",
+    "status": "acquisition-excerpt",
+    "excerpt": "Eevani is found in the Amphitheater and Archarbor of Duviri . The Archarbor has a much higher quantity of Eevani than the Amphitheater; if specifically …",
+    "checkedAt": "2026-12-01T03:37:21.044Z"
+  },
+  {
+    "name": "Efervon Sample",
+    "url": "https://wiki.warframe.com/w/Efervon_Sample",
+    "status": "reference-excerpt",
+    "excerpt": "Efervon Samples are a common resource found in Höllvania. They can be acquired from enemies, loot containers, and Efervon Sample Stockpiles.",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Eidolon Shard",
+    "url": "https://wiki.warframe.com/w/Eidolon_Shard",
+    "status": "acquisition-excerpt",
+    "excerpt": "The Eidolon Teralyst , Gantulyst , and Hydrolyst will drop one, three, and five Eidolon Shards respectively regardless of whether they are killed or captured.",
+    "checkedAt": "2026-12-01T03:37:23.706Z"
+  },
+  {
+    "name": "Elementary, My Dear",
+    "url": "https://wiki.warframe.com/w/Elementary%2C_My_Dear",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Elitealertfusionbundlelarge",
+    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlelarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Elitealertfusionbundlemedium",
+    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlemedium",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Elitealertfusionbundlesmall",
+    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlesmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Embolos",
+    "url": "https://wiki.warframe.com/w/Embolos",
+    "status": "reference-excerpt",
+    "excerpt": "Embolos is a gem that can be found in the Cambion Drift. It can be refined into Cabochon Embolos.",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Emerald Talent",
+    "url": "https://wiki.warframe.com/w/Emerald_Talent",
+    "status": "acquisition-excerpt",
+    "excerpt": "After completing Jade Shadows: Constellations , The Kuva Wytch node becomes available. The mission can be started either from within Pontis Tower , or directly …",
+    "checkedAt": "2026-12-01T03:37:32.151Z"
+  },
+  {
+    "name": "Endojackpotbundle",
+    "url": "https://wiki.warframe.com/w/Endojackpotbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Enigma Gyrum",
+    "url": "https://wiki.warframe.com/w/Enigma_Gyrum",
+    "status": "reference-excerpt",
+    "excerpt": "Enigma Gyrum is a resource obtained by solving Duviri Enigma Puzzles in Duviri, as well as being a possible end-of-mission reward from Isleweaver missions in …",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Entrati Lanthorn",
+    "url": "https://wiki.warframe.com/w/Entrati_Lanthorn",
+    "status": "reference-excerpt",
+    "excerpt": "Entrati Lanthorn is a rare resource that can be found in the Zariman Ten Zero and Albrecht's Laboratories.",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Entrati Obols",
+    "url": "https://wiki.warframe.com/w/Entrati_Obols",
+    "status": "reference-excerpt",
+    "excerpt": "Entrati Obols are a common resource found in the Albrecht's Laboratories. They can be acquired from enemies and loot containers.",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Entratilabdogtag",
+    "url": "https://wiki.warframe.com/w/Entratilabdogtag",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Entropic Kuva",
+    "url": "https://wiki.warframe.com/w/Entropic_Kuva",
+    "status": "acquisition-excerpt",
+    "excerpt": "Entropic Kuva can be obtained by defeating Entropic Eximus units found exclusively on the Zariman Ten Zero . When defeated, Entropic Eximus units can drop …",
+    "checkedAt": "2026-12-01T03:37:40.391Z"
+  },
+  {
+    "name": "Esher Devar",
+    "url": "https://wiki.warframe.com/w/Esher_Devar",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 2,500 Standing 2,500 , requiring the rank of Offworlder with the Ostron .",
+    "checkedAt": "2026-12-01T03:37:41.942Z"
+  },
+  {
+    "name": "Evergreenloginrewardfusionbundle",
+    "url": "https://wiki.warframe.com/w/Evergreenloginrewardfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:28.147Z"
+  },
+  {
+    "name": "Exalted Mark",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Exceptional Sentient Core",
+    "url": "https://wiki.warframe.com/w/Sentient_Core",
+    "status": "reference-excerpt",
+    "excerpt": "Sentient Cores are Sentient objects that can be traded in for Standing with The Quills in Cetus. They are also used to craft Revenant and …",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Executive Quittance",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Exilus Warframe Adapter",
+    "url": "https://wiki.warframe.com/w/Exilus_Warframe_Adapter",
+    "status": "reference-excerpt",
+    "excerpt": "The Exilus Warframe Adapter is a special item that can be fused with a Warframe to unlock an Exilus Mod Slot, which is a special …",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Exilus Weapon Adapter",
+    "url": "https://wiki.warframe.com/w/Exilus_Weapon_Adapter",
+    "status": "reference-excerpt",
+    "excerpt": "The Exilus Weapon Adapter is a special item that can be fused with a Primary, Secondary or Melee weapon to unlock an Exilus Mod Slot, …",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Experimental Arc-Relay",
+    "url": "https://wiki.warframe.com/w/Experimental_Arc-Relay",
+    "status": "reference-excerpt",
+    "excerpt": "Experimental Arc-Relays are an uncommon resource found in Höllvania. They can be acquired from enemies and loot containers.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Eye-Eye Rotoblade",
+    "url": "https://wiki.warframe.com/w/Eye-Eye_Rotoblade",
+    "status": "acquisition-excerpt",
+    "excerpt": "Rotoblades are acquired by dismantling Eye-Eyes caught through Fishing . Go to The Business in Fortuna , select the desired amount of Eye-Eyes available, and …",
+    "checkedAt": "2026-12-01T03:37:53.681Z"
+  },
+  {
+    "name": "Faceted Tiametrite",
+    "url": "https://wiki.warframe.com/w/Faceted_Tiametrite",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 1,000 Standing 1,000 , requiring Rank 0 - Neutral with the Entrati .",
+    "checkedAt": "2026-12-01T03:37:55.140Z"
+  },
+  {
+    "name": "Familial Debt-Bond",
+    "url": "https://wiki.warframe.com/w/Familial_Debt-Bond",
+    "status": "acquisition-excerpt",
+    "excerpt": "Debt-bonds may be acquired from finishing Bounties in Orb Vallis as part of the common reward pools. The following is the drop table for each …",
+    "checkedAt": "2026-12-01T03:37:56.579Z"
+  },
+  {
+    "name": "Father Token",
+    "url": "https://wiki.warframe.com/w/Father_Token",
+    "status": "acquisition-excerpt",
+    "excerpt": "There are currently 3 ways of obtaining Father Tokens:",
+    "checkedAt": "2026-12-01T03:37:58.487Z"
+  },
+  {
+    "name": "Ferment Bladder",
+    "url": "https://wiki.warframe.com/w/Ferment_Bladder",
+    "status": "acquisition-excerpt",
+    "excerpt": "Ferment Bladders can be obtained by filleting following Deimos fish with Daughter:",
+    "checkedAt": "2026-12-01T03:37:59.840Z"
+  },
+  {
+    "name": "Ferros",
+    "url": "https://wiki.warframe.com/w/Ferros",
+    "status": "reference-excerpt",
+    "excerpt": "Ferros is an uncommon resource obtainable by mining red ore veins in the Plains of Eidolon. Its main use is in crafting Fersteel Alloy.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Fersteel Alloy",
+    "url": "https://wiki.warframe.com/w/Fersteel_Alloy",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 5,000 Standing 5,000 , requiring the rank of Visitor with the Ostron .",
+    "checkedAt": "2026-12-01T03:38:02.916Z"
+  },
+  {
+    "name": "Fieldron",
+    "url": "https://wiki.warframe.com/w/Fieldron",
+    "status": "reference-excerpt",
+    "excerpt": "The Fieldron is a component used in the crafting of weapons from the Dojo Energy Lab.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Fieldron Sample",
+    "url": "https://wiki.warframe.com/w/Fieldron_Sample",
+    "status": "reference-excerpt",
+    "excerpt": "Fieldron Sample is a resource that can be found in Corpus controlled territory on Venus, Phobos, Jupiter, Europa, Neptune and Pluto. It is usually found …",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Fish Meat",
+    "url": "https://wiki.warframe.com/w/Fish_Meat",
+    "status": "acquisition-excerpt",
+    "excerpt": "Fish Meat can be acquired by taking fish to Fisher Hai-Luk to have them filleted. The number of meat increases with the size of the …",
+    "checkedAt": "2026-12-01T03:38:07.031Z"
+  },
+  {
+    "name": "Fish Oil",
+    "url": "https://wiki.warframe.com/w/Fish_Oil",
+    "status": "acquisition-excerpt",
+    "excerpt": "Fish Oil can be acquired by speaking to Fisher Hai-Luk with fish in your inventory and choosing \"Cut Fish\". The number of oil increases with …",
+    "checkedAt": "2026-12-01T03:38:08.906Z"
+  },
+  {
+    "name": "Fish Scales",
+    "url": "https://wiki.warframe.com/w/Fish_Scales",
+    "status": "acquisition-excerpt",
+    "excerpt": "Fish Scales can be acquired by taking fish to Fisher Hai-Luk to have them filleted. The number of scales increases with the size of the …",
+    "checkedAt": "2026-12-01T03:38:10.398Z"
+  },
+  {
+    "name": "Flawless Seed",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Flawless Sentient Core",
+    "url": "https://wiki.warframe.com/w/Sentient_Core",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Forma",
+    "url": "https://wiki.warframe.com/w/Forma",
+    "status": "acquisition-excerpt",
+    "excerpt": "All drop rates data is obtained from DE's official drop tables stored on Module:DropTables/data . See Mission Rewards#Standard Missions for definitions on reward table rotations.",
+    "checkedAt": "2026-12-01T03:38:15.127Z"
+  },
+  {
+    "name": "Fresnels",
+    "url": "https://wiki.warframe.com/w/Fresnels",
+    "status": "reference-excerpt",
+    "excerpt": "Fresnels were a rare resource that can be found in any Empyrean mission. They were used in upgrading the Railjack and for Protea's Mavv Helmet.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Frostcap",
+    "url": "https://wiki.warframe.com/w/Frostcap",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Frostleaf",
+    "url": "https://wiki.warframe.com/w/Frostleaf",
+    "status": "reference-excerpt",
+    "excerpt": "Frostleaves are Plants found only in Corpus Outposts on Venus, Neptune, and Pluto, growing on and around the cliffsides.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Gallium",
+    "url": "https://wiki.warframe.com/w/Gallium",
+    "status": "acquisition-excerpt",
+    "excerpt": "By purchasing this item you can directly exchange 10 Platinum 10 for 1 Gallium . —In-Game Description",
+    "checkedAt": "2026-12-01T03:38:20.724Z"
+  },
+  {
+    "name": "Gallos Rods",
+    "url": "https://wiki.warframe.com/w/Gallos_Rods",
+    "status": "reference-excerpt",
+    "excerpt": "Gallos Rods are an uncommon resource that can be found in any Grineer Empyrean mission. They are used in upgrading the Railjack.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Ganglion",
+    "url": "https://wiki.warframe.com/w/Ganglion",
+    "status": "reference-excerpt",
+    "excerpt": "Ganglion is a resource that can be found in the Cambion Drift. They are found on Haptic Fronds, and may also be rewarded from Bounties.",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "General Insignia",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Genericdojocolorpigment",
+    "url": "https://wiki.warframe.com/w/Genericdojocolorpigment",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Genetic Code Template",
+    "url": "https://wiki.warframe.com/w/Genetic_Code_Template",
+    "status": "reference-excerpt",
+    "excerpt": "A Genetic Code Template is a medium used for saving genetic information of a living companion. Pet imprints can be traded or used for a …",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Genius Datum",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:29.168Z"
+  },
+  {
+    "name": "Goblite",
+    "url": "https://wiki.warframe.com/w/Goblite",
+    "status": "acquisition-excerpt",
+    "excerpt": "Goblite can be acquired from three different sources:",
+    "checkedAt": "2026-12-01T03:38:30.619Z"
+  },
+  {
+    "name": "Goblite Tears",
+    "url": "https://wiki.warframe.com/w/Goblite_Tears",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 2,000 Standing 2,000 , requiring the rank of Outworlder with Solaris United .",
+    "checkedAt": "2026-12-01T03:38:31.957Z"
+  },
+  {
+    "name": "Goopolla Spleen",
+    "url": "https://wiki.warframe.com/w/Goopolla_Spleen",
+    "status": "acquisition-excerpt",
+    "excerpt": "Goopolla Spleens are acquired by cutting up Goopolla caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Goopolla available, …",
+    "checkedAt": "2026-12-01T03:38:33.302Z"
+  },
+  {
+    "name": "Gorgaricus Spore",
+    "url": "https://wiki.warframe.com/w/Gorgaricus_Spore",
+    "status": "reference-excerpt",
+    "excerpt": "Gorgaricus Spore is resource that can be found all over Orb Vallis, being purple sacs that can be found hanging beneath the caps of the …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Grandmother Token",
+    "url": "https://wiki.warframe.com/w/Grandmother_Token",
+    "status": "acquisition-excerpt",
+    "excerpt": "There are currently 3 ways of obtaining Grandmother Tokens:",
+    "checkedAt": "2026-12-01T03:38:36.090Z"
+  },
+  {
+    "name": "Grokdrul",
+    "url": "https://wiki.warframe.com/w/Grokdrul",
+    "status": "reference-excerpt",
+    "excerpt": "Grokdrul is a resource that can be found in Grineer camps on Plains of Eidolon, stored in drums. Grokdrul is also rewarded by Bounties. The …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Grotesque Splinter",
+    "url": "https://wiki.warframe.com/w/Grotesque_Splinter",
+    "status": "acquisition-excerpt",
+    "excerpt": "Grotesque Splinter can be obtained by:",
+    "checkedAt": "2026-12-01T03:38:38.878Z"
+  },
+  {
+    "name": "Gyromag Systems",
+    "url": "https://wiki.warframe.com/w/Gyromag_Systems",
+    "status": "acquisition-excerpt",
+    "excerpt": "Can be purchased from Little Duck for 1,000 Standing 1,000 at Rank 1 - Operative .",
+    "checkedAt": "2026-12-01T03:38:40.196Z"
+  },
+  {
+    "name": "Heart Noctrul",
+    "url": "https://wiki.warframe.com/w/Heart_Noctrul",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 1,000 Standing 1,000 , requiring the rank of Neutral with Solaris United .",
+    "checkedAt": "2026-12-01T03:38:41.500Z"
+  },
+  {
+    "name": "Heart Nyth",
+    "url": "https://wiki.warframe.com/w/Heart_Nyth",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 10,000 Standing 10,000 , requiring the rank of Rank 4 Surah with the Ostron …",
+    "checkedAt": "2026-12-01T03:38:42.811Z"
+  },
+  {
+    "name": "Heciphron",
+    "url": "https://wiki.warframe.com/w/Heciphron",
+    "status": "reference-excerpt",
+    "excerpt": "Heciphron is a gem that can be found in the Cambion Drift. It can be refined into Purified Heciphron.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Hemocyte Cystolith",
+    "url": "https://wiki.warframe.com/w/Hemocyte_Cystolith",
+    "status": "reference-excerpt",
+    "excerpt": "Hemocyte Cystoliths are a resource dropped by the Hemocyte during Operation: Plague Star, and used to build that event's clan trophies.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Hespazym Alloy",
+    "url": "https://wiki.warframe.com/w/Hespazym_Alloy",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 4,000 Standing 4,000 , requiring the Rank 2: Rapscallion with Solaris United .",
+    "checkedAt": "2026-12-01T03:38:47.823Z"
+  },
+  {
+    "name": "Hesperon",
+    "url": "https://wiki.warframe.com/w/Hesperon",
+    "status": "reference-excerpt",
+    "excerpt": "Hesperon is a resource obtainable by Mining the red mineral veins in Orb Vallis. Its main use is in crafting Hespazym Alloy. It can also …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Hexenon",
+    "url": "https://wiki.warframe.com/w/Hexenon",
+    "status": "reference-excerpt",
+    "excerpt": "Hexenon is a uncommon resource that can be found on Jupiter. It is usually found in quantities of 5 to 10.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Hexsyndicatedogtag",
+    "url": "https://wiki.warframe.com/w/Hexsyndicatedogtag",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Höllvanian Pitchweave Fragment",
+    "url": "https://wiki.warframe.com/w/H%C3%B6llvanian_Pitchweave_Fragment",
+    "status": "reference-excerpt",
+    "excerpt": "Höllvanian Pitchweave Fragments are a common resource found in Höllvania. They can be acquired from enemies and loot containers.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Honored Mark",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Ignia",
+    "url": "https://wiki.warframe.com/w/Ignia",
+    "status": "reference-excerpt",
+    "excerpt": "Ignia is an uncommon special resource from The Descendia, used to buy the Descendia Arcane Collection from Roathe.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Incubator Power Core",
+    "url": "https://wiki.warframe.com/w/Incubator_Power_Core",
+    "status": "acquisition-excerpt",
+    "excerpt": "Players may purchase a fully-built Power Core or a reusable blueprint from the Market . A single Incubator Core is given as a reward for …",
+    "checkedAt": "2026-12-01T03:38:58.270Z"
+  },
+  {
+    "name": "Insignia",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Intact Sentient Core",
+    "url": "https://wiki.warframe.com/w/Sentient_Core",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Intriguing Datum",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Iradite",
+    "url": "https://wiki.warframe.com/w/Iradite",
+    "status": "reference-excerpt",
+    "excerpt": "Iradite is a resource that can be found on low-elevated areas on the Plains of Eidolon, which includes Twin Horns, Seaside Ruin, Hek's Stiletto, Er-Phryah's …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Isos",
+    "url": "https://wiki.warframe.com/w/Isos",
+    "status": "reference-excerpt",
+    "excerpt": "Isos is an uncommon resource that can be found in Corpus Railjack missions. It is used in upgrading the Railjack and building the Basmu.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Javlok Capacitor",
+    "url": "https://wiki.warframe.com/w/Javlok_Capacitor",
+    "status": "reference-excerpt",
+    "excerpt": "The Javlok Capacitor is a special resource that is used exclusively for crafting the Javlok. Javlok Capacitors can be sold for 2,500. Alternatively, Helminth may …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Junctionrewardnpfusionbundlea",
+    "url": "https://wiki.warframe.com/w/Junctionrewardnpfusionbundlea",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Junctionrewardnpfusionbundleb",
+    "url": "https://wiki.warframe.com/w/Junctionrewardnpfusionbundleb",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Karkina Antenna",
+    "url": "https://wiki.warframe.com/w/Karkina_Antenna",
+    "status": "acquisition-excerpt",
+    "excerpt": "Karkina Antennae are acquired by cutting up Karkina caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Karkina available, …",
+    "checkedAt": "2026-12-01T03:39:11.288Z"
+  },
+  {
+    "name": "Kavat Genetic Code",
+    "url": "https://wiki.warframe.com/w/Kavat_Genetic_Code",
+    "status": "acquisition-excerpt",
+    "excerpt": "Kavat Genetic Codes can be earned when scanning alive Feral Kavats at a 25.0% chance (while their corpses may be scanned too for Cephalon Simaris …",
+    "checkedAt": "2026-12-01T03:39:12.594Z"
+  },
+  {
+    "name": "Kesslers",
+    "url": "https://wiki.warframe.com/w/Kesslers",
+    "status": "reference-excerpt",
+    "excerpt": "Kesslers were an uncommon resource that could be found in any Empyrean mission. They were used in researches and upgrading the Railjack. They seemed to …",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Khut-Khut Venom Sac",
+    "url": "https://wiki.warframe.com/w/Khut-Khut_Venom_Sac",
+    "status": "acquisition-excerpt",
+    "excerpt": "Khut-Khut Venom Sacs are acquired by cutting up Khut-Khut caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Khut-Khut …",
+    "checkedAt": "2026-12-01T03:39:15.867Z"
+  },
+  {
+    "name": "Komms",
+    "url": "https://wiki.warframe.com/w/Komms",
+    "status": "reference-excerpt",
+    "excerpt": "Komms is a rare resource that can be found in any Empyrean mission. They are used in upgrading the Railjack.",
+    "checkedAt": "2026-12-01T03:42:30.137Z"
+  },
+  {
+    "name": "Kovnik",
+    "url": "https://wiki.warframe.com/w/Kovnik",
+    "status": "acquisition-excerpt",
+    "excerpt": "Hack the console shoot down the canister",
+    "checkedAt": "2026-12-01T03:39:19.146Z"
+  },
+  {
+    "name": "Kriller Thermal Laser",
+    "url": "https://wiki.warframe.com/w/Kriller_Thermal_Laser",
+    "status": "acquisition-excerpt",
+    "excerpt": "Thermal Lasers are acquired by dismantling Krillers caught through Fishing . Go to The Business in Fortuna , select the desired amount of Krillers available, …",
+    "checkedAt": "2026-12-01T03:39:20.482Z"
+  },
+  {
+    "name": "Kuaka Spinal Claw",
+    "url": "https://wiki.warframe.com/w/Kuaka_Spinal_Claw",
+    "status": "reference-excerpt",
+    "excerpt": "The Kuaka Spinal Claw is found by killing Kuakas in the Plains of Eidolon.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Kubrow Egg",
+    "url": "https://wiki.warframe.com/w/Kubrow_Egg",
+    "status": "reference-excerpt",
+    "excerpt": "Kubrow Eggs can be incubated to hatch into either a natural Kubrow of a random species or according to two Genetic Imprints of the same …",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Kullervo's Bane",
+    "url": "https://wiki.warframe.com/w/Kullervo's_Bane",
+    "status": "acquisition-excerpt",
+    "excerpt": "In Duviri, players must travel to Kullervo's Hold , which only appears during the Anger, Fear, or Sorrow Spirals. In The Lone Story mode, Kullervo …",
+    "checkedAt": "2026-12-01T03:39:24.491Z"
+  },
+  {
+    "name": "Kuva",
+    "url": "https://wiki.warframe.com/w/Kuva",
+    "status": "acquisition-excerpt",
+    "excerpt": "See in-game World State Window , must complete Veilbreaker quest",
+    "checkedAt": "2026-12-01T03:39:26.074Z"
+  },
+  {
+    "name": "Lamentus",
+    "url": "https://wiki.warframe.com/w/Lamentus",
+    "status": "acquisition-excerpt",
+    "excerpt": "Lamentus is dropped from Dax enemies the player will encounter during their time in Duviri.",
+    "checkedAt": "2026-12-01T03:39:27.380Z"
+  },
+  {
+    "name": "Laudavi",
+    "url": "https://wiki.warframe.com/w/Laudavi",
+    "status": "reference-excerpt",
+    "excerpt": "Laudavi is an uncommon resource that can be found in the The Perita Rebellion within the Dark Refractory. It can be acquired from enemies, lockers …",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Lawful Medallion",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Lazulite Toroid",
+    "url": "https://wiki.warframe.com/w/Lazulite_Toroid",
+    "status": "reference-excerpt",
+    "excerpt": "The Lazulite Toroid is a resource that drops from the Exploiter Orb during the Deck 12 portion of Operation: Buried Debts.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Loginrewardfusionbundle",
+    "url": "https://wiki.warframe.com/w/Loginrewardfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Longwinder Lathe Coagulant",
+    "url": "https://wiki.warframe.com/w/Longwinder_Lathe_Coagulant",
+    "status": "acquisition-excerpt",
+    "excerpt": "Lathe Coagulant is acquired by dismantling Longwinders caught through Fishing . Go to The Business in Fortuna , select the desired amount of Longwinders available, …",
+    "checkedAt": "2026-12-01T03:39:34.305Z"
+  },
+  {
+    "name": "Lua Thrax Plasm",
+    "url": "https://wiki.warframe.com/w/Lua_Thrax_Plasm",
+    "status": "reference-excerpt",
+    "excerpt": "Lua Thrax Plasm is a rare resource found in Conjunction Survival.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Lucent Teroglobe",
+    "url": "https://wiki.warframe.com/w/Lucent_Teroglobe",
+    "status": "reference-excerpt",
+    "excerpt": "Lucent Teroglobe is a resource found in the Cambion Drift. They can be retrieved from Vitrific Outcrops, which appear around certain points of interests such …",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Lunar Pitcher",
+    "url": "https://wiki.warframe.com/w/Lunar_Pitcher",
+    "status": "reference-excerpt",
+    "excerpt": "Lunar Pitchers are Plants found only on Lua's Orokin Moon, planted among other decorative plants, inside rooms, and on the lunar soil.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Lyroic Bridge",
+    "url": "https://wiki.warframe.com/w/Lyroic_Bridge",
+    "status": "reference-excerpt",
+    "excerpt": "Lyroic Bridge is a special resource that can be obtained from the \"Recall: Hunhullus\" mission in The Perita Rebellion.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Maphica",
+    "url": "https://wiki.warframe.com/w/Maphica",
+    "status": "reference-excerpt",
+    "excerpt": "Maphica is a rare resource from The Descendia, used to buy wares from Roathe.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Maprico",
+    "url": "https://wiki.warframe.com/w/Maprico",
+    "status": "reference-excerpt",
+    "excerpt": "Maprico is resource that can be found all over Plains of Eidolon, growing on squatty trees. Maprico is also rewarded by Bounties.",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Mark",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier1crewshipfusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier1crewshipfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier1fusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier1fusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier2crewshipfusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier2crewshipfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier2fusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier2fusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier3crewshipfusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier3crewshipfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Markettier3fusionbundle",
+    "url": "https://wiki.warframe.com/w/Markettier3fusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Marks Of Valiance",
+    "url": "https://wiki.warframe.com/w/Marks_of_Valiance",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:30.911Z"
+  },
+  {
+    "name": "Marquise Thyst",
+    "url": "https://wiki.warframe.com/w/Marquise_Thyst",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 12,000 Standing 12,000 , requiring the rank of Rank 4 Cove with Solaris United .",
+    "checkedAt": "2026-12-01T03:39:55.325Z"
+  },
+  {
+    "name": "Marquise Veridos",
+    "url": "https://wiki.warframe.com/w/Marquise_Veridos",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 5,000 Standing 5,000 , requiring the rank of Visitor with the Ostron .",
+    "checkedAt": "2026-12-01T03:39:56.625Z"
+  },
+  {
+    "name": "Maw Fang",
+    "url": "https://wiki.warframe.com/w/Maw_Fang",
+    "status": "acquisition-excerpt",
+    "excerpt": "Acquired via the Maw Feeding activity in Duviri . The feeding platforms are usually located next to small ponds. You need to be in \"The …",
+    "checkedAt": "2026-12-01T03:39:57.955Z"
+  },
+  {
+    "name": "Mawfish Bones",
+    "url": "https://wiki.warframe.com/w/Mawfish_Bones",
+    "status": "acquisition-excerpt",
+    "excerpt": "Mawfish Bones are acquired by cutting up Mawfish caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Mawfish available, …",
+    "checkedAt": "2026-12-01T03:39:59.398Z"
+  },
+  {
+    "name": "Maxim Medallion",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Medallion",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Medical Debt-Bond",
+    "url": "https://wiki.warframe.com/w/Medical_Debt-Bond",
+    "status": "acquisition-excerpt",
+    "excerpt": "Debt-bonds may be acquired from finishing Bounties in Orb Vallis as part of the common reward pools. The following is the drop table for each …",
+    "checkedAt": "2026-12-01T03:40:03.775Z"
+  },
+  {
+    "name": "Mirewinder Parallel Biode",
+    "url": "https://wiki.warframe.com/w/Mirewinder_Parallel_Biode",
+    "status": "acquisition-excerpt",
+    "excerpt": "Parallel Biodes are acquired by dismantling Mirewinders caught through Fishing . Go to The Business in Fortuna , select the desired amount of Mirewinders available, …",
+    "checkedAt": "2026-12-01T03:40:05.205Z"
+  },
+  {
+    "name": "Mood Crystal",
+    "url": "https://wiki.warframe.com/w/Mood_Crystal",
+    "status": "reference-excerpt",
+    "excerpt": "Mood Crystal is a Hex Treasure found within Höllvania. It can be exchanged for 750 standing with The Hex. 1x Mood Crystal is required to …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Moonlight Dragonlily",
+    "url": "https://wiki.warframe.com/w/Moonlight_Dragonlily",
+    "status": "reference-excerpt",
+    "excerpt": "Moonlight Dragonlilies are Plants found only in Earth's Grineer Forests during nighttime, often growing near grassy areas or bodies of water.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Moonlight Jadeleaf",
+    "url": "https://wiki.warframe.com/w/Moonlight_Jadeleaf",
+    "status": "reference-excerpt",
+    "excerpt": "Moonlight Jadeleaves are Plants found only in Earth's Grineer Forests during nighttime, often growing near grass or water.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Moonlight Threshcone",
+    "url": "https://wiki.warframe.com/w/Moonlight_Threshcone",
+    "status": "reference-excerpt",
+    "excerpt": "Moonlight Threshcones are Plants found only in Earth's Grineer Forests during nighttime, often growing near trees.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Morphics",
+    "url": "https://wiki.warframe.com/w/Morphics",
+    "status": "acquisition-excerpt",
+    "excerpt": "By purchasing this item you can directly exchange 10 Platinum 10 for 1 Morphics. —In-Game Description",
+    "checkedAt": "2026-12-01T03:40:12.092Z"
+  },
+  {
+    "name": "Mortus Horn",
+    "url": "https://wiki.warframe.com/w/Mortus_Horn",
+    "status": "acquisition-excerpt",
+    "excerpt": "Mortus Horns are acquired by cutting up Mortus Lungfish caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Mortus …",
+    "checkedAt": "2026-12-01T03:40:13.770Z"
+  },
+  {
+    "name": "Mother Token",
+    "url": "https://wiki.warframe.com/w/Mother_Token",
+    "status": "acquisition-excerpt",
+    "excerpt": "There are currently 3 ways of obtaining Mother Tokens:",
+    "checkedAt": "2026-12-01T03:40:15.261Z"
+  },
+  {
+    "name": "Mpvdualpackfusionbundle",
+    "url": "https://wiki.warframe.com/w/Mpvdualpackfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Mpvsinglepackfusionbundle",
+    "url": "https://wiki.warframe.com/w/Mpvsinglepackfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Murkray Liver",
+    "url": "https://wiki.warframe.com/w/Murkray_Liver",
+    "status": "acquisition-excerpt",
+    "excerpt": "Murkray Livers are acquired by cutting up Murkray caught through Fishing . Go to Fisher Hai-Luk in Cetus , select the desired amount of Murkray …",
+    "checkedAt": "2026-12-01T03:40:20.097Z"
+  },
+  {
+    "name": "Mutagen Mass",
+    "url": "https://wiki.warframe.com/w/Mutagen_Mass",
+    "status": "reference-excerpt",
+    "excerpt": "Mutagen Mass is a component used in the crafting of weapons from the Dojo Bio Lab.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Mutagen Sample",
+    "url": "https://wiki.warframe.com/w/Mutagen_Sample",
+    "status": "reference-excerpt",
+    "excerpt": "Mutagen Sample is a resource that can be obtained from enemies and containers on Deimos and Eris. It is usually found in quantities of 1.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Mutalist Alad V Nav Coordinate",
+    "url": "https://wiki.warframe.com/w/Mutalist_Alad_V_Nav_Coordinate",
+    "status": "reference-excerpt",
+    "excerpt": "Mutalist Alad V Nav Coordinates are required to craft the Mutalist Alad V Assassinate Key. These coordinates are a battle pay reward from high-level Infested …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Mytocardia Spore",
+    "url": "https://wiki.warframe.com/w/Mytocardia_Spore",
+    "status": "reference-excerpt",
+    "excerpt": "Mytocardia Spore is resource that can be found in Mytocardia Sacs strewn all over Orb Vallis, dropping 1-3 Spores per Sac. growing beneath giant mushrooms …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Nacreous Pebble",
+    "url": "https://wiki.warframe.com/w/Nacreous_Pebble",
+    "status": "acquisition-excerpt",
+    "excerpt": "Acquired via the Maw Feeding activity in Duviri .",
+    "checkedAt": "2026-12-01T03:40:27.147Z"
+  },
+  {
+    "name": "Namalon",
+    "url": "https://wiki.warframe.com/w/Namalon",
+    "status": "acquisition-excerpt",
+    "excerpt": "Namalon can be acquired from two different sources:",
+    "checkedAt": "2026-12-01T03:40:28.636Z"
+  },
+  {
+    "name": "Nano Spores",
+    "url": "https://wiki.warframe.com/w/Nano_Spores",
+    "status": "reference-excerpt",
+    "excerpt": "Nano Spores are a common resource that can be found on Deimos, Saturn, Neptune and Eris. They are usually found in quantities of 150 to …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Nav Coordinate",
+    "url": "https://wiki.warframe.com/w/Nav_Coordinate",
+    "status": "reference-excerpt",
+    "excerpt": "The Nav Coordinate is a resource appearing as spheres with a dark \"space\" effect inside. They are commonly found inside storage containers and lockers on …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Necracoil",
+    "url": "https://wiki.warframe.com/w/Necracoil",
+    "status": "reference-excerpt",
+    "excerpt": "Necracoil is an uncommon resource found in the Albrecht's Laboratories. It can be acquired from enemies and Storage Containers.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Necrathene",
+    "url": "https://wiki.warframe.com/w/Necrathene",
+    "status": "reference-excerpt",
+    "excerpt": "Necrathene is a gem that can be found in the Cambion Drift. It can be refined into Stellated Necrathene.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Neural Sensors",
+    "url": "https://wiki.warframe.com/w/Neural_Sensors",
+    "status": "acquisition-excerpt",
+    "excerpt": "By purchasing this item you can directly exchange 10 Platinum 10 for 1 Neural Sensors . —In-Game Description",
+    "checkedAt": "2026-12-01T03:40:35.498Z"
+  },
+  {
+    "name": "Nightmare Tatters",
+    "url": "https://wiki.warframe.com/w/Nightmare_Tatters",
+    "status": "acquisition-excerpt",
+    "excerpt": "Nightmare Tatters can be obtained by:",
+    "checkedAt": "2026-12-01T03:40:36.886Z"
+  },
+  {
+    "name": "Nightwatchfusionbundle",
+    "url": "https://wiki.warframe.com/w/Nightwatchfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Nistlepod",
+    "url": "https://wiki.warframe.com/w/Nistlepod",
+    "status": "reference-excerpt",
+    "excerpt": "Nistlepod is resource that can be found in high-elevated areas of the Plains of Eidolon, located on the mountainous regions of Mount Nang and Ostwan …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Noctrul",
+    "url": "https://wiki.warframe.com/w/Noctrul",
+    "status": "acquisition-excerpt",
+    "excerpt": "Noctrul can be acquired from two different sources:",
+    "checkedAt": "2026-12-01T03:40:41.196Z"
+  },
+  {
+    "name": "Norg Brain",
+    "url": "https://wiki.warframe.com/w/Norg_Brain",
+    "status": "acquisition-excerpt",
+    "excerpt": "Norg Brains are acquired by cutting up Norg caught through Fishing . Go to Fisher Hai-Luk in Cetus, select the desired amount of Norg available, …",
+    "checkedAt": "2026-12-01T03:40:42.641Z"
+  },
+  {
+    "name": "Nullstones",
+    "url": "https://wiki.warframe.com/w/Nullstones",
+    "status": "reference-excerpt",
+    "excerpt": "Nullstones are a rare resource that can be found in any Empyrean mission. They are used in upgrading the Railjack.",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Nyth",
+    "url": "https://wiki.warframe.com/w/Nyth",
+    "status": "reference-excerpt",
+    "excerpt": "Nyth is a resource acquired through mining in the Plains of Eidolon. It can be refined into Heart Nyth, or traded for Ostron faction standing …",
+    "checkedAt": "2026-12-01T03:42:32.116Z"
+  },
+  {
+    "name": "Ocular Stem-Root",
+    "url": "https://wiki.warframe.com/w/Ocular_Stem-Root",
+    "status": "reference-excerpt",
+    "excerpt": "Ocular Stem-Roots are a resource that can be obtained by filleting the Flagellocanth from the Cambion Drift.",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Omega Isotope",
+    "url": "https://wiki.warframe.com/w/Omega_Isotope",
+    "status": "reference-excerpt",
+    "excerpt": "Omega Isotope is a resource exclusive to planets where Balor Fomorians are present. Omega Isotopes drop as an uncommon resource from enemies on any non-Archwing …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Omni Forma",
+    "url": "https://wiki.warframe.com/w/Omni_Forma",
+    "status": "acquisition-excerpt",
+    "excerpt": "Sourced from the official drop table repository . See Module:DropTables/data to edit on the wiki.",
+    "checkedAt": "2026-12-01T03:40:49.528Z"
+  },
+  {
+    "name": "On-Lyne Cd",
+    "url": "https://wiki.warframe.com/w/On-lyne_CD",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Orokin Animus Matrix",
+    "url": "https://wiki.warframe.com/w/Orokin_Animus_Matrix",
+    "status": "acquisition-excerpt",
+    "excerpt": "Orokin Animus Matrices are a rare reward in the Isolation Vault bounties offered by Mother .",
+    "checkedAt": "2026-12-01T03:40:52.987Z"
+  },
+  {
+    "name": "Orokin Ballistics Matrix",
+    "url": "https://wiki.warframe.com/w/Orokin_Ballistics_Matrix",
+    "status": "acquisition-excerpt",
+    "excerpt": "Orokin Ballistics Matrices are an uncommon reward in the Tier 1, Tier 2, and Tier 3 Isolation Vault bounties offered by Mother . They are …",
+    "checkedAt": "2026-12-01T03:40:54.452Z"
+  },
+  {
+    "name": "Orokin Cell",
+    "url": "https://wiki.warframe.com/w/Orokin_Cell",
+    "status": "acquisition-excerpt",
+    "excerpt": "By purchasing this item you can directly exchange 10 Platinum 10 for 1 Orokin Cell. —In-Game Description",
+    "checkedAt": "2026-12-01T03:40:55.829Z"
+  },
+  {
+    "name": "Orokin Monitor",
+    "url": "https://wiki.warframe.com/w/Orokin_Monitor",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Orokin Orientation Matrix",
+    "url": "https://wiki.warframe.com/w/Orokin_Orientation_Matrix",
+    "status": "acquisition-excerpt",
+    "excerpt": "Orokin Orientation Matrix are a common reward in the Isolation Vault bounties offered by Mother . One is also guaranteed to drop by killing the …",
+    "checkedAt": "2026-12-01T03:40:59.360Z"
+  },
+  {
+    "name": "Otak Token",
+    "url": "https://wiki.warframe.com/w/Otak_Token",
+    "status": "acquisition-excerpt",
+    "excerpt": "There are currently 3 ways of obtaining Otak Tokens:",
+    "checkedAt": "2026-12-01T03:41:00.792Z"
+  },
+  {
+    "name": "Oxium",
+    "url": "https://wiki.warframe.com/w/Oxium",
+    "status": "reference-excerpt",
+    "excerpt": "Oxium is an uncommon resource that is a drop from the Oxium Osprey. It is usually found in quantities of 7 to 12, and will …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Parasitic Tethermaw",
+    "url": "https://wiki.warframe.com/w/Parasitic_Tethermaw",
+    "status": "reference-excerpt",
+    "excerpt": "Parasitic Tethermaws are a resource that can be obtained by filleting the Lobotriscid from the Cambion Drift.",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Partner Quittance",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Pathos Clamp",
+    "url": "https://wiki.warframe.com/w/Pathos_Clamp",
+    "status": "reference-excerpt",
+    "excerpt": "Pathos Clamp is a special resource from Duviri acquired from defeating Orowyrms.",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Phasmin",
+    "url": "https://wiki.warframe.com/w/Phasmin",
+    "status": "acquisition-excerpt",
+    "excerpt": "Phasmin can be acquired from two different sources:",
+    "checkedAt": "2026-12-01T03:41:08.258Z"
+  },
+  {
+    "name": "Plantitem",
+    "url": "https://wiki.warframe.com/w/Plantitem",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Plastids",
+    "url": "https://wiki.warframe.com/w/Plastids",
+    "status": "reference-excerpt",
+    "excerpt": "Plastids are an uncommon resource that can be found on Saturn, Uranus, Phobos, Pluto and Eris regions. They are usually found in quantities of 15 …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Polymer Bundle",
+    "url": "https://wiki.warframe.com/w/Polymer_Bundle",
+    "status": "reference-excerpt",
+    "excerpt": "Polymer Bundle is an uncommon resource that can be found on Mercury, Venus and Uranus. It is usually found in quantities of 40 to 75. …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Purgatoryblacktokenfusionbundle",
+    "url": "https://wiki.warframe.com/w/Purgatoryblacktokenfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Purgatorybluetokenfusionbundle",
+    "url": "https://wiki.warframe.com/w/Purgatorybluetokenfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Purgatorygoldtokenfusionbundle",
+    "url": "https://wiki.warframe.com/w/Purgatorygoldtokenfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Purged Dagonic",
+    "url": "https://wiki.warframe.com/w/Purged_Dagonic",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 1,000 Standing 1,000 , requiring Rank 0 - Neutral with the Entrati .",
+    "checkedAt": "2026-12-01T03:41:18.098Z"
+  },
+  {
+    "name": "Purified Heciphron",
+    "url": "https://wiki.warframe.com/w/Purified_Heciphron",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Otak for 2,000 Standing 2,000 , requiring Rank 1 - Stranger with the Entrati .",
+    "checkedAt": "2026-12-01T03:41:19.398Z"
+  },
+  {
+    "name": "Pustrels",
+    "url": "https://wiki.warframe.com/w/Pustrels",
+    "status": "reference-excerpt",
+    "excerpt": "Pustrels were a common Resource dropped by Eximus units found in the Infested Ship tileset, primarily on Eris. They could also be found in Empyrean …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Pustulent Cognitive Nodule",
+    "url": "https://wiki.warframe.com/w/Pustulent_Cognitive_Nodule",
+    "status": "reference-excerpt",
+    "excerpt": "Pustulent Cognitive Nodules are a resource that can be obtained by filleting Deimos fish.",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Pustulite",
+    "url": "https://wiki.warframe.com/w/Pustulite",
+    "status": "reference-excerpt",
+    "excerpt": "Pustulite is a resource found in the Cambion Drift. It is found in Gravid Blastemas and may also be rewarded from completing Bounties.",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Pyrol",
+    "url": "https://wiki.warframe.com/w/Pyrol",
+    "status": "reference-excerpt",
+    "excerpt": "Pyrol is obtainable by mining red mineral veins on the Plains of Eidolon. It can also drop from Tusk Thumpers. It is mainly used in …",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Pyrotic Alloy",
+    "url": "https://wiki.warframe.com/w/Pyrotic_Alloy",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 500 Standing 500 , requiring the rank of Neutral with the Ostron .",
+    "checkedAt": "2026-12-01T03:41:26.253Z"
+  },
+  {
+    "name": "Pyrus Essence",
+    "url": "https://wiki.warframe.com/w/Pyrus_Essence",
+    "status": "acquisition-excerpt",
+    "excerpt": "Pyrus Essence can be gained on either Earth , Mercury , Ceres , or Saturn by knocking down and capturing Pyrus Essence Carrier , Eximus …",
+    "checkedAt": "2026-12-01T03:41:27.673Z"
+  },
+  {
+    "name": "Quittance",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Radian Sentirum",
+    "url": "https://wiki.warframe.com/w/Radian_Sentirum",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 10,000 Standing 10,000 , requiring the rank of Rank 4 Surah with the Ostron …",
+    "checkedAt": "2026-12-01T03:41:30.448Z"
+  },
+  {
+    "name": "Radiant Eidolon Shard",
+    "url": "https://wiki.warframe.com/w/Radiant_Eidolon_Shard",
+    "status": "acquisition-excerpt",
+    "excerpt": "Eidolon Gantulysts will drop one Radiant Shard while Eidolon Hydrolysts will drop two Radiant Shards if they are captured with charged Eidolon Lures at the …",
+    "checkedAt": "2026-12-01T03:41:31.783Z"
+  },
+  {
+    "name": "Radiant Zodian",
+    "url": "https://wiki.warframe.com/w/Radiant_Zodian",
+    "status": "acquisition-excerpt",
+    "excerpt": "The reusable blueprint can be purchased from Smokefinger for 8,000 Standing 8,000 , requiring the rank of Rank 3 Doer with Solaris United .",
+    "checkedAt": "2026-12-01T03:41:33.100Z"
+  },
+  {
+    "name": "Railjackendotieralarge",
+    "url": "https://wiki.warframe.com/w/Railjackendotieralarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:32.780Z"
+  },
+  {
+    "name": "Railjackendotierasmall",
+    "url": "https://wiki.warframe.com/w/Railjackendotierasmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotierblarge",
+    "url": "https://wiki.warframe.com/w/Railjackendotierblarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotierbsmall",
+    "url": "https://wiki.warframe.com/w/Railjackendotierbsmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotierclarge",
+    "url": "https://wiki.warframe.com/w/Railjackendotierclarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotiercsmall",
+    "url": "https://wiki.warframe.com/w/Railjackendotiercsmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotierdlarge",
+    "url": "https://wiki.warframe.com/w/Railjackendotierdlarge",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Railjackendotierdsmall",
+    "url": "https://wiki.warframe.com/w/Railjackendotierdsmall",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Rarefusionbundle",
+    "url": "https://wiki.warframe.com/w/Rarefusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Recaster Neural Relay",
+    "url": "https://wiki.warframe.com/w/Recaster_Neural_Relay",
+    "status": "acquisition-excerpt",
+    "excerpt": "Neural Relay is acquired by dismantling Recasters caught through Fishing . Go to The Business in Fortuna , select the desired amount of Recasters available, …",
+    "checkedAt": "2026-12-01T03:41:47.648Z"
+  },
+  {
+    "name": "Relay Strut Component",
+    "url": "https://wiki.warframe.com/w/Relay_Strut_Component",
+    "status": "acquisition-excerpt",
+    "excerpt": "Relay Strut Component can be crafted from Trembera Essence .",
+    "checkedAt": "2026-12-01T03:41:49.104Z"
+  },
+  {
+    "name": "Ren Hypercore",
+    "url": "https://wiki.warframe.com/w/Ren_Hypercore",
+    "status": "reference-excerpt",
+    "excerpt": "Ren Hypercore is a special resource that can be obtained from the \"Recall: Dactolyst\" mission in The Perita Rebellion.",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Repeller Systems",
+    "url": "https://wiki.warframe.com/w/Repeller_Systems",
+    "status": "acquisition-excerpt",
+    "excerpt": "Can be purchased from Little Duck for 5,000 Standing 5,000 at Rank 3 - Hand .",
+    "checkedAt": "2026-12-01T03:41:51.758Z"
+  },
+  {
+    "name": "Riven Sliver",
+    "url": "https://wiki.warframe.com/w/Riven_Sliver",
+    "status": "reference-excerpt",
+    "excerpt": "Riven Sliver is a fragmented part of a Riven Mod.",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Rubedo",
+    "url": "https://wiki.warframe.com/w/Rubedo",
+    "status": "reference-excerpt",
+    "excerpt": "Rubedo is an uncommon resource that can be found on Phobos, Earth, Pluto, Europa, Sedna and the Orokin Void regions. It is usually found in …",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Ruk's Claw",
+    "url": "https://wiki.warframe.com/w/Ruk's_Claw",
+    "status": "reference-excerpt",
+    "excerpt": "Ruk's Claws are Plants found only in Mars' Grineer Settlements, usually in damp areas shaded from the sun.",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Rune Marrow",
+    "url": "https://wiki.warframe.com/w/Rune_Marrow",
+    "status": "acquisition-excerpt",
+    "excerpt": "Rune Marrow can be found in Runic Compact deposits that only appear in The Undercroft or The Circuit . They are also guaranteed to drop …",
+    "checkedAt": "2026-12-01T03:41:57.054Z"
+  },
+  {
+    "name": "Saggen Pearl",
+    "url": "https://wiki.warframe.com/w/Saggen_Pearl",
+    "status": "acquisition-excerpt",
+    "excerpt": "Hack the console shoot down the canister",
+    "checkedAt": "2026-12-01T03:41:58.514Z"
+  },
+  {
+    "name": "Salvage",
+    "url": "https://wiki.warframe.com/w/Salvage",
+    "status": "reference-excerpt",
+    "excerpt": "Salvage is a common resource that can be found on Mars, Jupiter and Sedna. It is usually found in quantities of 75 to 150.",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Sapcaddy Venedo Case",
+    "url": "https://wiki.warframe.com/w/Sapcaddy_Venedo_Case",
+    "status": "acquisition-excerpt",
+    "excerpt": "Venedo Case is acquired by dismantling Sapcaddies caught through Fishing . Go to The Business in Fortuna , select the desired amount of Sapcaddy available, …",
+    "checkedAt": "2026-12-01T03:42:01.243Z"
+  },
+  {
+    "name": "Saturated Muscle Mass",
+    "url": "https://wiki.warframe.com/w/Saturated_Muscle_Mass",
+    "status": "reference-excerpt",
+    "excerpt": "Saturated Muscle Mass is a resource that can be obtained by filleting Deimos fish.",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Saturncommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Saturncommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Saturnuncommonavionicsendo",
+    "url": "https://wiki.warframe.com/w/Saturnuncommonavionicsendo",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Scintillant",
+    "url": "https://wiki.warframe.com/w/Scintillant",
+    "status": "acquisition-excerpt",
+    "excerpt": "Scintillant can be obtained in the following ways:",
+    "checkedAt": "2026-12-01T03:42:06.859Z"
+  },
+  {
+    "name": "Scrap",
+    "url": "https://wiki.warframe.com/w/Scrap",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.290Z",
+    "excerpt": "Scrap is resource that is used for crafting several Kitgun and K-Drive components as well as for crafting the Oxylus sentinel."
+  },
+  {
+    "name": "Scrubber Exa Brain",
+    "url": "https://wiki.warframe.com/w/Scrubber_Exa_Brain",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.290Z",
+    "excerpt": "Scrubber Exa Brain is a Resource extracted from the Scrubber, a Servofish found in caves during cold/warm weather in Orb Vallis. Broad-Spectrum Bait is recommended."
+  },
+  {
+    "name": "Scuttler Husk",
+    "url": "https://wiki.warframe.com/w/Scuttler_Husk",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.290Z",
+    "excerpt": "Scuttler Husk is a special resource from Duviri acquired from Isleweaver."
+  },
+  {
+    "name": "Seed",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:33.290Z"
+  },
+  {
+    "name": "Sentirum",
+    "url": "https://wiki.warframe.com/w/Sentirum",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Sentirum is a gem acquired through mining in the Plains of Eidolon that can be acquired from blue veins. Additionally, successfully hitting the special narrow …"
+  },
+  {
+    "name": "Seram Beetle Shell",
+    "url": "https://wiki.warframe.com/w/Seram_Beetle_Shell",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "The Seram Beetle Shell is a Resource extracted from Glappids, saltwater fish rarely found at night on coastlines around Cetus."
+  },
+  {
+    "name": "Seriglass Shard",
+    "url": "https://wiki.warframe.com/w/Seriglass_Shard",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "A Seriglass Shard is a resource that can be purchased from Grandmother in the Necralisk and is used to craft Entrati weapons. It is also …"
+  },
+  {
+    "name": "Servoris",
+    "url": "https://wiki.warframe.com/w/Servoris",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Servoris is a rare resource that can be found in the The Perita Rebellion within the Dark Refractory. It can be acquired from enemies, lockers …"
+  },
+  {
+    "name": "Sharrac Teeth",
+    "url": "https://wiki.warframe.com/w/Sharrac_Teeth",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Sharrac Teeth are a Resource extracted from Sharrac, shark-like saltwater fish found in coastlines near Cetus."
+  },
+  {
+    "name": "Shelter Debt-Bond",
+    "url": "https://wiki.warframe.com/w/Debt-Bond",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Debt-Bonds are Resources used for various transactions in Solaris United, such as gaining standing and ranking up, trading for decorations, or gilding Kitguns, MOA Companions, …"
+  },
+  {
+    "name": "Shrill Voca",
+    "url": "https://wiki.warframe.com/w/Shrill_Voca",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Shrill Voca is a common resource found within Albrecht's Laboratories on Deimos. They can be exchanged for 500 standing with the Cavia. 3x Shrill Voca …"
+  },
+  {
+    "name": "Silphsela",
+    "url": "https://wiki.warframe.com/w/Silphsela",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Silphsela is a resource in Duviri."
+  },
+  {
+    "name": "Smooth Phasmin",
+    "url": "https://wiki.warframe.com/w/Smooth_Phasmin",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Smooth Phasmin is a resource crafted from Phasmin. Each build yields 10 Smooth Phasmin."
+  },
+  {
+    "name": "Sola Toroid",
+    "url": "https://wiki.warframe.com/w/Sola_Toroid",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "The Sola Toroid is a rare resource that can be acquired in caves or as a rare drop from enemies near the Temple of Profit …"
+  },
+  {
+    "name": "Somatic Fibers",
+    "url": "https://wiki.warframe.com/w/Somatic_Fibers",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Somatic Fibers are a resource introduced in Update 25.7 (2019-08-29)."
+  },
+  {
+    "name": "Son Token",
+    "url": "https://wiki.warframe.com/w/Son_Token",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "A Son Token is one of the Entrati Family Tokens."
+  },
+  {
+    "name": "Spectral Debris",
+    "url": "https://wiki.warframe.com/w/Spectral_Debris",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Spectral Debris is a resource that can be obtained by defeating Errant Specters (5% chance) in Granum Void. They are used in building components for …"
+  },
+  {
+    "name": "Spinal Core Section",
+    "url": "https://wiki.warframe.com/w/Spinal_Core_Section",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Spinal Core Section is a resource obtainable from fishing and cutting Vitreospina and Chondricord, found in caves in the Cambion Drift."
+  },
+  {
+    "name": "Sporulate Sac",
+    "url": "https://wiki.warframe.com/w/Sporulate_Sac",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Sporulate Sacs are a resource that can be obtained by filleting Glutinox."
+  },
+  {
+    "name": "Stance Forma",
+    "url": "https://wiki.warframe.com/w/Stance_Forma",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Stance Forma is a Forma variant that allows any Stance mod to fit in the stance slot of Melee weapons, regardless of Polarity."
+  },
+  {
+    "name": "Star Amarast",
+    "url": "https://wiki.warframe.com/w/Star_Amarast",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Star Amarast is a resource crafted from Amarast. Each build yields 6 Star Amarast."
+  },
+  {
+    "name": "Star Crimzian",
+    "url": "https://wiki.warframe.com/w/Star_Crimzian",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Star Crimzian is a resource crafted from Crimzian. Each build yields 6 Star Crimzians."
+  },
+  {
+    "name": "Steel Essence",
+    "url": "https://wiki.warframe.com/w/Steel_Essence",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Steel Essence is a special resource that only appears during The Steel Path mode."
+  },
+  {
+    "name": "Stela",
+    "url": "https://wiki.warframe.com/w/Stela",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:33.666Z",
+    "excerpt": "Stela is a rare resource that can be found in the Albrecht's Laboratories. It can be occasionally acquired from The Murmur Fragments and Constructs (but …"
+  },
+  {
+    "name": "Stellated Necrathene",
+    "url": "https://wiki.warframe.com/w/Stellated_Necrathene",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Stellated Necrathene is a resource crafted from Necrathene. Each build yields 6 Stellated Necrathene."
+  },
+  {
+    "name": "Sunlight Dragonlily",
+    "url": "https://wiki.warframe.com/w/Sunlight_Dragonlily",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Sunlight Dragonlilies are Plants found only in Earth's Grineer Forests during the daytime, often growing on the surface near grassy areas or bodies of water."
+  },
+  {
+    "name": "Sunlight Jadeleaf",
+    "url": "https://wiki.warframe.com/w/Sunlight_Jadeleaf",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Sunlight Jadeleaves are Plants found only in Earth's Grineer Forests during daytime, often growing near grass or water."
+  },
+  {
+    "name": "Sunlight Threshcone",
+    "url": "https://wiki.warframe.com/w/Sunlight_Threshcone",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Sunlight Threshcones are Plants found only in Earth's Grineer Forests during daytime, often growing near trees."
+  },
+  {
+    "name": "Synathid Ecosynth Analyzer",
+    "url": "https://wiki.warframe.com/w/Synathid_Ecosynth_Analyzer",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Synathid Ecosynth Analyzer is a Resource extracted from Synathid, a Servofish found in cave hotspots in Orb Vallis. Synathid Bait is recommended."
+  },
+  {
+    "name": "Synthetic Eidolon Shard",
+    "url": "https://wiki.warframe.com/w/Synthetic_Eidolon_Shard",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "The Synthetic Eidolon Shard is a resource that can be converted into 5,000 Focus points for any unlocked Focus School, similar to Brilliant Eidolon Shards …"
+  },
+  {
+    "name": "Synthula",
+    "url": "https://wiki.warframe.com/w/Synthula",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Synthula is a special resource that is used exclusively for researching and crafting Stims, which are consumable gear equipment used to buff allied NPCs, such …"
+  },
+  {
+    "name": "Tasoma Extract",
+    "url": "https://wiki.warframe.com/w/Tasoma_Extract",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Tasoma Extract is a resource from Duviri."
+  },
+  {
+    "name": "Tear Azurite",
+    "url": "https://wiki.warframe.com/w/Tear_Azurite",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Tear Azurite is a resource crafted from Azurite. Each build yields 10 Tear Azurites."
+  },
+  {
+    "name": "Techrot Chitin",
+    "url": "https://wiki.warframe.com/w/Techrot_Chitin",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Techrot Chitin is a common resource found in Höllvania. It can be acquired from enemies and loot containers."
+  },
+  {
+    "name": "Techrot Motherboard",
+    "url": "https://wiki.warframe.com/w/Techrot_Motherboard",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.486Z",
+    "excerpt": "Techrot Motherboards are a rare resource found in Höllvania. They can be acquired from enemies and loot containers."
+  },
+  {
+    "name": "Tellurium",
+    "url": "https://wiki.warframe.com/w/Tellurium",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Tellurium is a rare resource that can be found in Archwing missions. Tellurium can also be acquired from enemies encountered in any tileset that contain …"
+  },
+  {
+    "name": "Tempered Bapholite",
+    "url": "https://wiki.warframe.com/w/Tempered_Bapholite",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Tempered Bapholite is a resource crafted from Bapholite. Each build yields 20 Tempered Bapholite."
+  },
+  {
+    "name": "Temporal Dust",
+    "url": "https://wiki.warframe.com/w/Temporal_Dust",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Temporal Dust is an uncommon resource that can be obtained in the Isleweaver mission of Duviri."
+  },
+  {
+    "name": "Tepa Nodule",
+    "url": "https://wiki.warframe.com/w/Tepa_Nodule",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Tepa Nodule is resource that can be found all over Orb Vallis, growing in caves as clusters. Drops in rates of 3-4. It is also …"
+  },
+  {
+    "name": "Thaumic Distillate",
+    "url": "https://wiki.warframe.com/w/Thaumic_Distillate",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Thaumic Distillate is a resource crafted from Thaumica. Each build yields 20 Thaumic Distillate."
+  },
+  {
+    "name": "Thaumica",
+    "url": "https://wiki.warframe.com/w/Thaumica",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Thaumica is a rare ore found in yellow mineral veins in the Cambion Drift. It's used to craft Thaumic Distillate."
+  },
+  {
+    "name": "The Countessa Comic",
+    "url": "https://wiki.warframe.com/w/The_Countessa_Comic",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "The Countessa Comic is a Hex Treasure found within Höllvania. It can be exchanged for 750 standing with The Hex. 1x The Countessa Comic is …"
+  },
+  {
+    "name": "Thermal Sludge",
+    "url": "https://wiki.warframe.com/w/Thermal_Sludge",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "Thermal Sludge is resource that can be found in special containers located in Corpus encampments all over Orb Vallis. It is also rewarded by Bounties."
+  },
+  {
+    "name": "Thrax Plasm",
+    "url": "https://wiki.warframe.com/w/Thrax_Plasm",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:34.487Z",
+    "excerpt": "The Thrax Plasm is a rare resource dropped by Thrax Centurions and Thrax Legatus on the Zariman Ten Zero."
+  },
+  {
+    "name": "Thyst",
+    "url": "https://wiki.warframe.com/w/Thyst",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Thyst is a special gem that is obtainable by Mining the blue gem veins in Orb Vallis. Can be turned in to Solaris United's Standing …"
+  },
+  {
+    "name": "Tiametrite",
+    "url": "https://wiki.warframe.com/w/Tiametrite",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Tiametrite is a gem that can be found in the Cambion Drift. It can be refined into Faceted Tiametrite."
+  },
+  {
+    "name": "Tink Dissipator Coil",
+    "url": "https://wiki.warframe.com/w/Tink_Dissipator_Coil",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Tink Dissipator Coil is a Resource extracted from Tink, a Servofish found in ponds during Cold/Freezing Weather in Orb Vallis. Broad-spectrum Bait is recommended."
+  },
+  {
+    "name": "Titanium",
+    "url": "https://wiki.warframe.com/w/Titanium",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Titanium is a common resource that can be found in any Empyrean mission. It is used in upgrading the Railjack."
+  },
+  {
+    "name": "Trachons",
+    "url": "https://wiki.warframe.com/w/Trachons",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Trachons were an uncommon resource that could be found in any Empyrean mission. They were used in upgrading the Railjack."
+  },
+  {
+    "name": "Training Debt-Bond",
+    "url": "https://wiki.warframe.com/w/Debt-Bond",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:35.377Z"
+  },
+  {
+    "name": "Tralok Eyes",
+    "url": "https://wiki.warframe.com/w/Tralok_Eyes",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Tralok Eyes are a Resource extracted from Tralok, a saltwater fish found in coastlines near Cetus."
+  },
+  {
+    "name": "Trapezium Xenorhast",
+    "url": "https://wiki.warframe.com/w/Trapezium_Xenorhast",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Trapezium Xenorhast is a resource crafted from Xenorhast. Each build yields 3 Trapezium Xenorhast."
+  },
+  {
+    "name": "Travocyte Alloy",
+    "url": "https://wiki.warframe.com/w/Travocyte_Alloy",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Travocyte Alloy is a resource crafted from Travoride. Each build yields 20 Travocyte Alloy."
+  },
+  {
+    "name": "Travoride",
+    "url": "https://wiki.warframe.com/w/Travoride",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Travoride is obtainable by Mining the red mineral veins in Orb Vallis. Its main use is in crafting Travocyte Alloy. It is one of the …"
+  },
+  {
+    "name": "Trembera Essence",
+    "url": "https://wiki.warframe.com/w/Trembera_Essence",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Trembera Essence is a material used for the Relay Construction event, which began on August 30th, 2018 on PC and October 4, 2018 on Xbox …"
+  },
+  {
+    "name": "Tromyzon Entroplasma",
+    "url": "https://wiki.warframe.com/w/Tromyzon_Entroplasma",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Tromyzon Entroplasma is a Resource extracted from Tromyzon, a Servofish found in pond hotspots during cold weather in Orb Vallis. Tromyzon Bait is recommended."
+  },
+  {
+    "name": "Tubercular Gill System",
+    "url": "https://wiki.warframe.com/w/Tubercular_Gill_System",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "A Tubercular Gill System is a Resource used for crafting various Mutagens or for trading with Daughter in exchange for Daughter Tokens."
+  },
+  {
+    "name": "Ueymag",
+    "url": "https://wiki.warframe.com/w/Ueymag",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Ueymag is a resource found within Duviri."
+  },
+  {
+    "name": "Umbra Forma",
+    "url": "https://wiki.warframe.com/w/Umbra_Forma",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Umbra Forma is a special variant of Forma that can be used to apply an Umbra Polarity to any Warframe or Melee Weapon to reduce …"
+  },
+  {
+    "name": "Uncommonfusionbundle",
+    "url": "https://wiki.warframe.com/w/Uncommonfusionbundle",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:35.377Z"
+  },
+  {
+    "name": "Universal Medallion",
+    "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:35.377Z"
+  },
+  {
+    "name": "Vega Toroid",
+    "url": "https://wiki.warframe.com/w/Vega_Toroid",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "The Vega Toroid is a rare resource that can be acquired in caves, or as a rare drop from Mite Raknoids and any enemies near …"
+  },
+  {
+    "name": "Venerdo Alloy",
+    "url": "https://wiki.warframe.com/w/Venerdo_Alloy",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Venerdo Alloy is a resource crafted from Venerol. Each build yields 20 Venerdo Alloy."
+  },
+  {
+    "name": "Venerol",
+    "url": "https://wiki.warframe.com/w/Venerol",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:35.377Z",
+    "excerpt": "Venerol is a resource that is obtainable by Mining the red mineral veins in Orb Vallis. Its main use is in crafting Venerdo Alloy. It …"
+  },
+  {
+    "name": "Veridos",
+    "url": "https://wiki.warframe.com/w/Veridos",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Veridos is a gem that can be mined from blue mineral veins on the Plains of Eidolon. They can be traded to Old Man Suumbaat …"
+  },
+  {
+    "name": "Vessel Capillaries",
+    "url": "https://wiki.warframe.com/w/Vessel_Capillaries",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Vessel Capillaries is a resource found in Disruption in Albrecht's Laboratories. These are used to purchase Dante's components from Loid, along with other Rotation rewards."
+  },
+  {
+    "name": "Vestan Moss",
+    "url": "https://wiki.warframe.com/w/Vestan_Moss",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Vestan Moss is a Plant found only on Grineer Asteroids, growing on rocky terrain away from light and out of sight."
+  },
+  {
+    "name": "Vestigial Motes",
+    "url": "https://wiki.warframe.com/w/Vestigial_Motes",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Vestigial Motes are a special resource introduced in the Jade Shadows update."
+  },
+  {
+    "name": "Vitus Essence",
+    "url": "https://wiki.warframe.com/w/Vitus_Essence",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Vitus Essence is a special resource obtained from Arbitrations."
+  },
+  {
+    "name": "Void Traces",
+    "url": "https://wiki.warframe.com/w/Void_Traces",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Void Traces are a resource found in Void Fissures, used to refine Void Relics or create Dragon Keys."
+  },
+  {
+    "name": "Voidgel Orb",
+    "url": "https://wiki.warframe.com/w/Voidgel_Orb",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Voidgel Orb is an uncommon resource found on the Zariman Ten Zero. It is found in quantities of 1."
+  },
+  {
+    "name": "Voidplume Crest",
+    "url": "https://wiki.warframe.com/w/Voidplume_Crest",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "The Voidplume Crest is a rare resource found on the Zariman Tileset. They can be exchanged for 2,000 standing with The Holdfasts. 10x Voidplume Crests …"
+  },
+  {
+    "name": "Voidplume Down",
+    "url": "https://wiki.warframe.com/w/Voidplume_Down",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "The Voidplume Down is a common resource found on the Zariman Tileset. They can be exchanged for 500 standing with The Holdfasts. 5x Voidplume Down …"
+  },
+  {
+    "name": "Voidplume Pinion",
+    "url": "https://wiki.warframe.com/w/Voidplume_Pinion",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "The Voidplume Pinion is a resource that is dropped from defeated Dormant Void Angels, found in the Zariman tileset. They can be exchanged for 5,000 …"
+  },
+  {
+    "name": "Voidplume Quill",
+    "url": "https://wiki.warframe.com/w/Voidplume_Quill",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "The Voidplume Quill is an uncommon resource that is given to you when you use a Zarium Accolade on a Cephalon Melica console or defeating …"
+  },
+  {
+    "name": "Voidplume Vane",
+    "url": "https://wiki.warframe.com/w/Voidplume_Vane",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "The Voidplume Vane is a resource that is found on the Zariman Tileset. They can be exchanged for 1,000 standing with The Holdfasts. 10x Voidplume …"
+  },
+  {
+    "name": "Voidrig Capsule",
+    "url": "https://wiki.warframe.com/w/Voidrig",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:36.115Z"
+  },
+  {
+    "name": "Voidrig Casing",
+    "url": "https://wiki.warframe.com/w/Voidrig",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:36.115Z"
+  },
+  {
+    "name": "Voidrig Engine",
+    "url": "https://wiki.warframe.com/w/Voidrig",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:36.115Z"
+  },
+  {
+    "name": "Voidrig Weapon Pod",
+    "url": "https://wiki.warframe.com/w/Voidrig",
+    "status": "related-reference",
+    "checkedAt": "2026-12-01T03:42:36.115Z"
+  },
+  {
+    "name": "Volatile Motes",
+    "url": "https://wiki.warframe.com/w/Volatile_Motes",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Volatile Motes are the event currency of Operation: Belly of the Beast, which can be traded with Ordis in Larunda Relay, Mercury for rewards during …"
+  },
+  {
+    "name": "Waxen Sebum Deposit",
+    "url": "https://wiki.warframe.com/w/Waxen_Sebum_Deposit",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Waxen Sebum Deposit are resources gained from the Amniophysi fish. The fish are found in cave hotspots in the Cambion Drift."
+  },
+  {
+    "name": "Xenorhast",
+    "url": "https://wiki.warframe.com/w/Xenorhast",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Xenorhast is a gem that can be found in the Cambion Drift. It can be refined into Trapezium Xenorhast."
+  },
+  {
+    "name": "Yao Shrub",
+    "url": "https://wiki.warframe.com/w/Yao_Shrub",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.115Z",
+    "excerpt": "Yao Shrub is a resource from Duviri."
+  },
+  {
+    "name": "Yogwun Stomach",
+    "url": "https://wiki.warframe.com/w/Yogwun_Stomach",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.337Z",
+    "excerpt": "The Yogwun Stomach is a Resource extracted from Yogwun, a freshwater fish found in lakes around Cetus."
+  },
+  {
+    "name": "Zarimandogtag",
+    "url": "https://wiki.warframe.com/w/Zarimandogtag",
+    "status": "reference-unavailable",
+    "checkedAt": "2026-12-01T03:42:36.337Z"
+  },
+  {
+    "name": "Zodian",
+    "url": "https://wiki.warframe.com/w/Zodian",
+    "status": "reference-excerpt",
+    "checkedAt": "2026-12-01T03:42:36.337Z",
+    "excerpt": "Zodian is a special gem that is obtainable by Mining the blue gem veins in Orb Vallis. It can be turned in to Solaris United's …"
+  }
+]

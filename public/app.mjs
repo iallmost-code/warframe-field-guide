@@ -28,6 +28,7 @@ let catalogError = false;
 let guidesError = false;
 let acquisition = new Map();
 let acquisitionLoadErrors = [];
+let resourceResearch = new Map();
 let renderVersion = 0;
 let questProgress = localRead('wf-guide-quests', {});
 
@@ -280,6 +281,7 @@ function renderGear(detail, item) {
     ${item.vaulted === true ? `<p class="availability-note"><strong>Vaulted</strong> in the catalog. Check the <a href="#vault/${encodeURIComponent(item.name)}">Prime Vault</a> for temporary rotation and other ways to get it.</p>` : ''}
     ${quickStats.length ? `<dl class="quick-stats">${quickStats.map(([label, value]) => `<div><dt>${label === 'Power' ? 'Energy' : label}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     ${acquisitionHtml(item)}
+    ${resourceInfoHtml(item)}
     <div class="buttons">
       ${preferred ? `<a class="secondary-button" href="#build/${encodeURIComponent(item.id)}">Plan a build</a>` : ''}
       <a class="secondary-button" href="#drops/${encodeURIComponent(item.name)}">Search official drops</a>
@@ -322,6 +324,20 @@ function acquisitionHtml(item) {
       ${guide ? `<p><a class="primary-button" href="${guideLink(guide.id)}">${escape(guide.name)}</a></p>` : ''}
       <p class="footnote">${(method.sources ?? []).map(source => link(source.url, source.label)).join(' · ')}</p></div>`;
   }).join('')}</section>`;
+}
+
+function resourceInfoHtml(item) {
+  if (item.group !== 'resources') return '';
+  const research = resourceResearch.get(normalize(item.name));
+  const location = /(?:Location:|Source:|Obtained from|Blueprint sold by)[\s\S]+/i.exec(item.description ?? '')?.[0];
+  const rewardBundle = /\/FusionBundles\//i.test(item.uniqueName ?? '');
+  return `<section class="panel"><h3>Resource locations &amp; source notes</h3>
+    ${rewardBundle ? `<p>This is an internal Endo reward-bundle entry in the catalog. ${queryLink('Endo')} has the material’s farming instructions.</p>` : ''}
+    ${location ? `<p>${escape(location)}</p><p class="footnote">Location supplied by the ${link('https://github.com/WFCD/warframe-items', 'game-data catalog')}.</p>` : ''}
+    ${research?.excerpt ? `<blockquote>${escape(research.excerpt)}</blockquote><p class="footnote">${research.status === 'acquisition-excerpt' ? 'Acquisition' : 'Reference'} excerpt from ${link(research.url, 'Warframe Wiki')} · Checked ${escape(formatDate(research.checkedAt))}</p>` : ''}
+    ${!acquisition.has(normalize(item.name)) ? `<p class="availability-note">A full farming walkthrough for this resource is still under review. ${link(research?.url ?? itemWiki(item), 'Read the item’s acquisition reference')}.</p>` : ''}
+    ${item.components?.length ? '<p>This resource has a crafting recipe. Check its ingredients and quantities below before gathering materials.</p>' : ''}
+    </section>`;
 }
 
 function listPage({ title, intro, records, labelSet, initial = '', query = '', showSearch = true, autoOpen = false, art, before = '', finder = searchEntries, placeholder = 'Filter these results', onGroup }) {
@@ -479,7 +495,7 @@ async function dropsPage(query, current) {
     <p class="browse-back"><a href="${guideCategory('Farming')}">Open farming guides</a> for recommended missions, rotation tips, and alternatives.</p>
     <div class="toolbar"><input id="drop-search" type="search" aria-label="Search drop tables" placeholder="Try Orokin Cell or Hydron">
       <select id="drop-section" aria-label="Drop category"><option value="">All drop categories</option>${(data.sections ?? []).map(s => `<option>${escape(s.name)}</option>`).join('')}</select></div>
-    <p class="count" role="status"></p><div data-results></div><button class="secondary-button" data-more>Load more</button>
+    <div data-acquisition-results></div><p class="count" role="status"></p><div data-results></div><button class="secondary-button" data-more>Load more</button>
     <p class="footnote">${data.updatedAt ? `Official snapshot ${escape(formatDate(data.updatedAt))} · ` : ''}${link('https://www.warframe.com/droptables', 'Digital Extremes drop tables')}</p>`;
   const search = main.querySelector('#drop-search');
   const select = main.querySelector('#drop-section');
@@ -505,6 +521,10 @@ async function dropsPage(query, current) {
   function update() {
     shown = pageSize;
     matches = matchDrops(rows, search.value, select.value);
+    const term = normalize(search.value);
+    const exactItems = entries.filter(item => item.group && normalize(item.name) === term);
+    const matchingItems = exactItems.length ? exactItems : term ? searchEntries(entries, search.value).filter(item => item.group).slice(0, 8) : [];
+    main.querySelector('[data-acquisition-results]').innerHTML = matchingItems.map(item => `<section><h2>${queryLink(item.name)}</h2>${acquisitionHtml(item)}${resourceInfoHtml(item)}<p>${queryLink(item.name)} — open the catalog entry for its recipe, stats and component sources.</p></section>`).join('');
     paintRows(0);
   }
   let timer;
@@ -685,7 +705,8 @@ window.addEventListener('hashchange', () => {
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
 route();
 const supplementalNames = [...contentPacks.map(pack => pack + '-guides'), ...acquisitionPacks.map(pack => pack + '-acquisition')];
-Promise.allSettled([readData('catalog'), readData('guides'), ...supplementalNames.map(readData)]).then(([catalogResult, guidesResult, ...extra]) => {
+Promise.allSettled([readData('catalog'), readData('guides'), readData('resource-research'), ...supplementalNames.map(readData)]).then(([catalogResult, guidesResult, resourceResult, ...extra]) => {
+  if (resourceResult.status === 'fulfilled') resourceResearch = new Map(resourceResult.value.map(row => [normalize(row.name), row]));
   if (catalogResult.status === 'fulfilled') catalog = catalogResult.value;
   else catalogError = true;
   if (guidesResult.status === 'fulfilled') guides = guidesResult.value;
@@ -700,5 +721,5 @@ Promise.allSettled([readData('catalog'), readData('guides'), ...supplementalName
   connectGuideOverviews();
   loaded = true;
   entries = catalogEntries(catalog);
-  if (/^(home|codex|guides|guide|subjects|coverage|vault|search|build|mastery)(\/|$)/.test(hashRoute())) route();
+  if (/^(home|codex|guides|guide|subjects|coverage|vault|search|build|mastery|drops)(\/|$)/.test(hashRoute())) route();
 });

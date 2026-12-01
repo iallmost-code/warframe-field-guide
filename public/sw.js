@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const cacheName = 'warframe-field-guide-v1';
 const shell = [
-  './', './index.html', './style.css?v=3', './editorial.css?v=5', './app.mjs?v=4',
+  './', './index.html', './style.css?v=3', './editorial.css?v=5', './app.mjs?v=5',
   './core.mjs?v=3', './core.mjs?v=4', './knowledge.mjs?v=4', './view.mjs?v=3', './live.mjs?v=3',
   './player.mjs', './vault.mjs?v=3', './assets/DarkLotusTheme.png', './assets/VitruvianTheme.png',
   './assets/POM-2Theme.png', './assets/visuals/sources.json',
@@ -9,7 +9,7 @@ const shell = [
 ];
 const guidePacks = ['adversary', 'zariman', 'system', 'foundation', 'advanced', 'quest', 'frame'];
 const database = [
-  'catalog', 'guides', 'drops', 'market', 'world',
+  'catalog', 'guides', 'drops', 'market', 'world', 'resource-research',
   ...guidePacks.map(name => name + '-guides'),
   ...[...guidePacks, 'procurement', 'equipment'].map(name => name + '-acquisition'),
 ].map(name => `./data/${name}.json`);

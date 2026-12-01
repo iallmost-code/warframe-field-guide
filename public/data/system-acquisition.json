@@ -1,24 +1,2827 @@
 [
- {"names":["Dante","Vessel Capillaries"],"guideId":"farm-dante-armatus","summary":"Armatus Disruption, Deimos; missing Dante blueprints are purchasable with Vessel Capillaries.","steps":["Finish Whispers in the Walls and The Deadlock Protocol.","Farm Armatus C rewards; stop Necramech Demolishers and collect their Capillaries.","At human Loid in Sanctum Anatomica, use Research Dante to buy missing blueprints; craft the three components, then the frame."],"method":"Disruption + currency shop","sources":[{"label":"Dante acquisition","url":"https://wiki.warframe.com/w/Dante"},{"label":"DE · Dante Unbound","url":"https://forums.warframe.com/topic/1388638-pc-update-355-dante-unbound/"}]},
- {"names":["Onos","Ruvox"],"guideId":"farm-dante-armatus","summary":"Armatus reward tables and Loid’s Research Dante offerings provide the weapon blueprints/components.","steps":["Unlock Armatus, Deimos, through Whispers in the Walls and The Deadlock Protocol.","Complete Disruption rounds and collect Vessel Capillaries from Demolishers.","Inspect Research Dante at Loid for the exact missing weapon blueprint or component, then craft its recipe."],"method":"Disruption + currency shop","sources":[{"label":"DE · Dante Unbound","url":"https://forums.warframe.com/topic/1388638-pc-update-355-dante-unbound/"}]},
- {"names":["Qorvex"],"guideId":"farm-cavia-qorvex","summary":"Whispers in the Walls gives the main blueprint; components come from Sanctum bounties or Bird 3.","steps":["Complete Whispers in the Walls and retain Qorvex’s main blueprint.","Check Fibonacci’s current bounty reward pools for the needed components.","Alternatively reach Cavia rank 2 Researcher and buy missing component blueprints from Bird 3 for 20,000 standing each."],"method":"Quest + bounties + standing shop","sources":[{"label":"Qorvex","url":"https://wiki.warframe.com/w/Qorvex"},{"label":"Bird 3","url":"https://wiki.warframe.com/w/Bird_3"}]},
- {"names":["Ekhein","Grimoire","Melee Arcane Adapter","Melee Influence","Melee Exposure","Melee Animosity","Melee Vortex","Melee Retaliation","Melee Fortification"],"guideId":"farm-cavia-qorvex","summary":"Bird 3 sells rank-gated blueprints, melee Arcanes and adapters for Cavia standing.","steps":["Complete Whispers in the Walls for Sanctum access.","Collect Voca in Albrecht’s Laboratories and complete Fibonacci bounties. Reserve rank sacrifices before trading spare Voca to Loid.","Rank up the Cavia and purchase the specific Bird 3 offering. Blueprint purchases still need Foundry crafting."],"method":"Cavia standing shop","sources":[{"label":"Bird 3 offerings","url":"https://wiki.warframe.com/w/Bird_3"},{"label":"Cavia","url":"https://wiki.warframe.com/w/Cavia"}]},
- {"names":["Shrill Voca","Bellow Voca","Echo Voca"],"guideId":"farm-cavia-qorvex","summary":"Find Voca in Albrecht’s Laboratories; Fibonacci bounty pools and limited Loid resource exchanges provide additional sources.","steps":["Enter an Albrecht’s Laboratories mission after Whispers in the Walls and search for Voca pickups.","Inspect Fibonacci bounty rewards or Loid’s limited resource-for-Voca offerings if a specific type is missing.","Keep the next Cavia rank sacrifice first; exchange spare Voca to Loid for standing within the daily cap."],"method":"Laboratory pickups + bounty/vendor alternatives","sources":[{"label":"Loid Voca offerings","url":"https://wiki.warframe.com/w/Loid_(Original)"},{"label":"Cavia","url":"https://wiki.warframe.com/w/Cavia"}]},
- {"names":["Citrine","Steflos","Corufell","Belric Crystal Fragment","Rania Crystal Fragment"],"guideId":"farm-citrine-mirror-defense","summary":"Tyana Pass Mirror Defense on Mars; missing rewards are sold by Otak for both crystal-fragment types.","steps":["Complete Heart of Deimos and unlock Tyana Pass.","Defend both crystals and collect Citrine’s Remnants for extra fragments; reach four full cycles for C and a Citrine blueprint roll.","After checking all drops, visit Otak → Unearth Citrine in the Necralisk and buy only the missing pieces."],"method":"Mirror Defense + crystal shop","sources":[{"label":"Citrine","url":"https://wiki.warframe.com/w/Citrine"},{"label":"Otak","url":"https://wiki.warframe.com/w/Otak"}]},
- {"names":["Arcane Steadfast","Secondary Encumber","Primary Plated Round","Secondary Kinship","Arcane Double Back"],"guideId":"farm-citrine-mirror-defense","summary":"Tyana Pass reward pools or direct purchases from Otak using Belric and Rania Crystal Fragments.","steps":["Farm Tyana Pass on Mars, collecting Remnants while defending.","Keep track of both fragment balances and check your natural Arcane drops.","Buy the desired Arcane from Otak’s Unearth Citrine offerings instead of waiting for another random copy."],"method":"Mirror Defense + crystal shop","sources":[{"label":"Otak Arcane offerings","url":"https://wiki.warframe.com/w/Otak"}]},
- {"names":["Voruna","Perigale","Sarofang","Lua Thrax Plasm"],"guideId":"farm-voruna-conjunction","summary":"Lua Conjunction Survival; buy missing blueprints from Archimedean Yonta using Lua Thrax Plasm.","steps":["Run Yuvarium or Circulus on Lua after The War Within.","Stay to 20 minutes for a first C reward when farming Voruna. Kill the interval Thrax and collect Lua Thrax Plasm.","After Angels of the Zariman, buy missing Yonta offerings in the Chrysalith. Save additional Plasm for the Foundry recipes."],"method":"Conjunction Survival + Yonta shop","sources":[{"label":"Voruna","url":"https://wiki.warframe.com/w/Voruna"},{"label":"Yonta","url":"https://wiki.warframe.com/w/Archimedean_Yonta"}]},
- {"names":["Dagath","Dorrclave","Vainthorn","Abyssal Beacon"],"guideId":"farm-dagath-abyssal","summary":"Blueprints from Dagath’s Hollow in a Dojo; Vainthorn from Abyssal Zone on Ceres.","steps":["Replicate the recipes from Dagath’s Hollow.","At rank 2 with a main Relay faction, buy Abyssal Beacons for standing. Coordinate the mission initiator whose Beacon will be spent.","Clear Abyssal Zone and deliver Defixios. Farm 102 Vainthorn for Dagath’s components, plus 80 if building Dorrclave."],"method":"Dojo blueprints + Abyssal Zone currency","sources":[{"label":"Dagath","url":"https://wiki.warframe.com/w/Dagath"},{"label":"Dorrclave","url":"https://wiki.warframe.com/w/Dorrclave"}]},
- {"names":["Jade","Harmony","Cantare","Evensong","Vestigial Motes"],"guideId":"farm-jade-ascension","summary":"Brutus Ascension, Uranus; missing rewards are permanent Vestigial Mote purchases from Ordis.","steps":["Complete Jade Shadows and retain the quest’s Jade main blueprint.","Run Brutus. Collect all three Sister Beacons during the climb for the optional encounter and extra Motes.","After checking drops, spend Vestigial Motes on missing Ordis offerings in the Drifter’s Camp."],"method":"Ascension + Vestigial Mote shop","sources":[{"label":"Jade","url":"https://wiki.warframe.com/w/Jade"},{"label":"Ascension","url":"https://wiki.warframe.com/w/Ascension"}]},
- {"names":["Koumei","Higasa","Amanata","Fate Pearl"],"guideId":"farm-koumei-shrine","summary":"Saya’s Visions / Shrine Defense through Koumei’s Shrine in Cetus; Fate Pearls buy missing offerings.","steps":["Complete Once Awake and Saya’s Vigil.","Talk to Saya, select Saya’s Visions and locate Koumei’s Shrine. Complete Shrine Defense and defeat the Infested Oni.","Use Offer Fate Pearls for missing rewards. Reserve extra Pearls for crafting instead of spending the entire balance on blueprints."],"method":"Shrine Defense + Fate Pearl shop","sources":[{"label":"Koumei","url":"https://wiki.warframe.com/w/Koumei/Main"},{"label":"DE · Koumei & the Five Fates","url":"https://www.warframe.com/en/patch-notes/pc/37-0-0"}]},
- {"names":["Protea"],"guideId":"farm-protea-granum","summary":"Quest main blueprint; components from C rewards in three different Granum Void tiers.","steps":["Complete The Deadlock Protocol and retain Xoris.","Use basic Granum / Exemplar / Zenith Crowns for Neuroptics / Chassis / Systems respectively.","Reach rank 3 (75 kills solo, +25 per extra squad member) in each required tier and extract from the surrounding Corpus Ship mission."],"method":"Quest + Granum Void C rewards","sources":[{"label":"Protea acquisition","url":"https://wiki.warframe.com/w/Protea"},{"label":"Granum Void","url":"https://wiki.warframe.com/w/Granum_Void"}]},
- {"names":["Kullervo","Kullervo's Bane","Rauta"],"guideId":"farm-kullervo-duviri","summary":"Defeat Kullervo and the Orowyrm in a qualifying Duviri Spiral; spend Bane at Acrithis.","steps":["Choose The Duviri Experience during Anger, Fear or Sorrow.","Complete Kullervo’s Hold combat and the Orowyrm to earn Bane.","Buy missing frame/weapon blueprints at Acrithis. Gather the separate Duviri crafting ingredients and retain Pathos Clamps for the recipes."],"method":"Duviri boss currency shop","sources":[{"label":"Kullervo","url":"https://wiki.warframe.com/w/Kullervo"},{"label":"Rauta","url":"https://wiki.warframe.com/w/Rauta"}]},
- {"names":["Torid Incarnon Genesis","Lex Incarnon Genesis","Ceramic Dagger Incarnon Genesis","Braton Incarnon Genesis","Latron Incarnon Genesis","Strun Incarnon Genesis","Burston Incarnon Genesis","Dual Toxocyst Incarnon Genesis","Incarnon Genesis"],"guideId":"farm-genesis-circuit","summary":"Select Genesis adapters in Steel Path Circuit; install them on separately owned compatible weapons at Cavalero.","steps":["Check the current Steel Path Circuit offerings and select the adapter as your tier-5 or tier-10 reward.","Claim it through Circuit progress; farm its Pathos Clamps and other Duviri materials separately.","After Angels of the Zariman, bring the adapter and compatible weapon to Cavalero, pay installation materials and complete evolution challenges."],"method":"Weekly Circuit adapter + installation","sources":[{"label":"Circuit offerings","url":"https://wiki.warframe.com/w/The_Circuit"},{"label":"Incarnon","url":"https://wiki.warframe.com/w/Incarnon"}]},
- {"names":["Pathos Clamp","Syam","Azothane","Edun","Sampotes","Argo & Vel"],"guideId":"farm-pathos-weapons","summary":"Complete Duviri boss runs for Clamps; buy melee unlocks in Teshin’s Cave and craft their Warframe blueprints.","steps":["Complete a Spiral and open its boss reward chest: 10 Clamps normally, 15 on Steel Path.","Use Clamps at the weapon in Teshin’s Cave. Syam/Azothane/Edun cost 50; Sampotes/Argo & Vel cost 60.","The purchase includes a Warframe weapon blueprint; craft it in the Foundry for your Arsenal."],"method":"Duviri boss currency + Cave unlock","sources":[{"label":"Pathos Clamp sources and purchases","url":"https://wiki.warframe.com/w/Pathos_Clamp"},{"label":"Orowyrm","url":"https://wiki.warframe.com/w/Orowyrm"}]},
- {"names":["Voidrig","Bonewidow","Damaged Necramech Casing","Damaged Necramech Engine","Damaged Necramech Pod","Damaged Necramech Weapon Pod","Orokin Orientation Matrix","Orokin Ballistics Matrix","Orokin Animus Matrix"],"guideId":"farm-necramech-build","summary":"Isolation Vault guardians drop damaged parts and Matrices; Necraloid Loid sells blueprints and missing damaged parts.","steps":["Unlock Necraloid after Heart of Deimos and The War Within.","Kill Isolation Vault guardians and collect drops. Trade Matrices to Loid and rank up, retaining rank sacrifices.","Buy missing damaged components, craft the repaired mech components and then build the main mech. Equip its summon in Gear."],"method":"Isolation Vault drops + Necraloid shop","sources":[{"label":"Necraloid","url":"https://wiki.warframe.com/w/Necraloid"},{"label":"Voidrig","url":"https://wiki.warframe.com/w/Voidrig"},{"label":"Bonewidow","url":"https://wiki.warframe.com/w/Bonewidow"}]},
- {"names":["Sporothrix","Arum Spinosa"],"guideId":"farm-isolation-arcana-weapons","summary":"Matching Isolation/Arcana Vault bounty pools, with Necraloid purchases for missing pieces.","steps":["Permanently unlock the Isolation Vault tiers with Mother.","For Arcana repeats, speak to the Mother outside the matching vault in the Cambion Drift; inspect the active part pool.","Check Necraloid Loid’s alternative offerings: Arum Spinosa at rank 2, Sporothrix at rank 3. Blueprint/component trades can also finish Sporothrix."],"method":"Isolation/Arcana bounty + Necraloid shop","sources":[{"label":"Isolation Vault","url":"https://wiki.warframe.com/w/Isolation_Vault"},{"label":"Sporothrix","url":"https://wiki.warframe.com/w/Sporothrix"},{"label":"Necraloid offerings","url":"https://wiki.warframe.com/w/Necraloid"}]},
- {"names":["Mote Amp","Raplak Prism","Pencha Scaffold","Clapkra Brace","Intact Sentient Core","Exceptional Sentient Core","Flawless Sentient Core"],"guideId":"farm-quills-amp","summary":"Quill Onkko in Cetus provides the Mote Amp and custom Amp progression funded by Sentient Cores.","steps":["Visit Onkko as Operator after The War Within.","Collect Sentient Cores, reserve rank sacrifices and trade spares for Quills standing.","Buy and craft a Prism, Scaffold and Brace, assemble at an Amp vendor, level to 30 and gild when eligible."],"method":"Quills standing + modular assembly","sources":[{"label":"The Quills","url":"https://wiki.warframe.com/w/The_Quills"},{"label":"Amp assembly","url":"https://wiki.warframe.com/w/Amp"}]},
- {"names":["Vega Toroid","Calda Toroid","Sola Toroid","Crisma Toroid","Lazulite Toroid","Klamora Prism","Propa Scaffold","Certus Brace","Magus Lockdown","Magus Repair","Baruuk"],"guideId":"farm-vox-toroids","summary":"Vox Solaris offerings use Little Duck’s standing and rank gates, funded by Toroids and other eligible turn-ins.","steps":["Unlock Little Duck. Farm Vega at Spaceport, Calda at Enrichment Labs, Sola at Temple of Profit; Orb bosses supply their separate Toroids.","Save the required rank-sacrifice items before converting resources to standing. Vox is separate from Solaris United.","Buy the desired blueprint or Arcane at the required rank. Craft Amp parts before assembly; Baruuk needs his components before the main craft."],"method":"Vox Solaris standing shop","sources":[{"label":"Vox Solaris","url":"https://wiki.warframe.com/w/Vox_Solaris_(Syndicate)"},{"label":"Baruuk","url":"https://wiki.warframe.com/w/Baruuk"},{"label":"Amp parts","url":"https://wiki.warframe.com/w/Amp"}]},
- {"names":["Xoris","Odonata"],"guideId":"farm-simaris-replacement","summary":"Original quest rewards; eligible replacement blueprints/components are purchased from Cephalon Simaris after the quest.","steps":["Complete The Deadlock Protocol for Xoris or The Archwing for Odonata.","If rebuilding lost gear, inspect Simaris’s recovered offerings in a Relay for the exact missing blueprint/components.","Earn Synthesis standing with Synthesis Scanners, buy missing offerings and craft the recipe."],"method":"Quest reward + Simaris replacement","sources":[{"label":"Simaris offerings","url":"https://wiki.warframe.com/w/Cephalon_Simaris"},{"label":"DE Support · Quest tips","url":"https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"}]},
- {"names":["Grendel","Grendel Neuroptics Locator","Grendel Chassis Locator","Grendel Systems Locator"],"guideId":"farm-grendel-locators","summary":"Spend Vitus Essence on Locators and complete special Europa missions for guaranteed Grendel components.","steps":["Buy Grendel’s main blueprint from the Market.","Buy the three 25-Vitus Locators from Arbitration Honors, or join a prepared host who owns them.","Finish the restricted 20-minute Survival, 6-wave Defense and 800-Cryotic Excavation. Ordinary mods/Arcanes are disabled; read the dedicated guide before entering."],"method":"Arbitration currency + guaranteed Locator missions","sources":[{"label":"Grendel","url":"https://wiki.warframe.com/w/Grendel"},{"label":"Arbitrations","url":"https://wiki.warframe.com/w/Arbitrations"}]},
- {"names":["Styanax","Afentis","Aegrit","Slaytra","Skaut","Stock","Archon Stretch","Archon Vitality","Archon Continuity","Archon Flow","Archon Intensify"],"guideId":"farm-kahl-styanax","summary":"Kahl’s weekly Break Narmer advances camp rank; bonus-challenge Stock buys Chipper’s gear.","steps":["Finish Veilbreaker and visit Kahl in the Drifter’s Camp.","Complete the weekly mission for rank and its bonus challenges for Stock. Replay for missed challenges, not duplicate challenge awards.","Buy the rank-gated offering from Chipper. Styanax components unlock at ranks 2/3/4, main blueprint at rank 5. Craft the recipes afterward."],"method":"Kahl weekly progression + Stock shop","sources":[{"label":"Styanax","url":"https://wiki.warframe.com/w/Styanax"},{"label":"Kahl’s Garrison","url":"https://wiki.warframe.com/w/Kahl%27s_Garrison"},{"label":"Chipper offerings","url":"https://wiki.warframe.com/w/Chipper"}]}
+  {
+    "names": [
+      "Dante",
+      "Vessel Capillaries"
+    ],
+    "guideId": "farm-dante-armatus",
+    "summary": "Armatus Disruption, Deimos; missing Dante blueprints are purchasable with Vessel Capillaries.",
+    "steps": [
+      "Finish Whispers in the Walls and The Deadlock Protocol.",
+      "Farm Armatus C rewards; stop Necramech Demolishers and collect their Capillaries.",
+      "At human Loid in Sanctum Anatomica, use Research Dante to buy missing blueprints; craft the three components, then the frame."
+    ],
+    "method": "Disruption + currency shop",
+    "sources": [
+      {
+        "label": "Dante acquisition",
+        "url": "https://wiki.warframe.com/w/Dante"
+      },
+      {
+        "label": "DE · Dante Unbound",
+        "url": "https://forums.warframe.com/topic/1388638-pc-update-355-dante-unbound/"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Onos",
+      "Ruvox"
+    ],
+    "guideId": "farm-dante-armatus",
+    "summary": "Armatus reward tables and Loid’s Research Dante offerings provide the weapon blueprints/components.",
+    "steps": [
+      "Unlock Armatus, Deimos, through Whispers in the Walls and The Deadlock Protocol.",
+      "Complete Disruption rounds and collect Vessel Capillaries from Demolishers.",
+      "Inspect Research Dante at Loid for the exact missing weapon blueprint or component, then craft its recipe."
+    ],
+    "method": "Disruption + currency shop",
+    "sources": [
+      {
+        "label": "DE · Dante Unbound",
+        "url": "https://forums.warframe.com/topic/1388638-pc-update-355-dante-unbound/"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Qorvex"
+    ],
+    "guideId": "farm-cavia-qorvex",
+    "summary": "Whispers in the Walls gives the main blueprint; components come from Sanctum bounties or Bird 3.",
+    "steps": [
+      "Complete Whispers in the Walls and retain Qorvex’s main blueprint.",
+      "Check Fibonacci’s current bounty reward pools for the needed components.",
+      "Alternatively reach Cavia rank 2 Researcher and buy missing component blueprints from Bird 3 for 20,000 standing each."
+    ],
+    "method": "Quest + bounties + standing shop",
+    "sources": [
+      {
+        "label": "Qorvex",
+        "url": "https://wiki.warframe.com/w/Qorvex"
+      },
+      {
+        "label": "Bird 3",
+        "url": "https://wiki.warframe.com/w/Bird_3"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ekhein",
+      "Grimoire",
+      "Melee Arcane Adapter",
+      "Melee Influence",
+      "Melee Exposure",
+      "Melee Animosity",
+      "Melee Vortex",
+      "Melee Retaliation",
+      "Melee Fortification"
+    ],
+    "guideId": "farm-cavia-qorvex",
+    "summary": "Bird 3 sells rank-gated blueprints, melee Arcanes and adapters for Cavia standing.",
+    "steps": [
+      "Complete Whispers in the Walls for Sanctum access.",
+      "Collect Voca in Albrecht’s Laboratories and complete Fibonacci bounties. Reserve rank sacrifices before trading spare Voca to Loid.",
+      "Rank up the Cavia and purchase the specific Bird 3 offering. Blueprint purchases still need Foundry crafting."
+    ],
+    "method": "Cavia standing shop",
+    "sources": [
+      {
+        "label": "Bird 3 offerings",
+        "url": "https://wiki.warframe.com/w/Bird_3"
+      },
+      {
+        "label": "Cavia",
+        "url": "https://wiki.warframe.com/w/Cavia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Shrill Voca",
+      "Bellow Voca",
+      "Echo Voca"
+    ],
+    "guideId": "farm-cavia-qorvex",
+    "summary": "Find Voca in Albrecht’s Laboratories; Fibonacci bounty pools and limited Loid resource exchanges provide additional sources.",
+    "steps": [
+      "Enter an Albrecht’s Laboratories mission after Whispers in the Walls and search for Voca pickups.",
+      "Inspect Fibonacci bounty rewards or Loid’s limited resource-for-Voca offerings if a specific type is missing.",
+      "Keep the next Cavia rank sacrifice first; exchange spare Voca to Loid for standing within the daily cap."
+    ],
+    "method": "Laboratory pickups + bounty/vendor alternatives",
+    "sources": [
+      {
+        "label": "Loid Voca offerings",
+        "url": "https://wiki.warframe.com/w/Loid_(Original)"
+      },
+      {
+        "label": "Cavia",
+        "url": "https://wiki.warframe.com/w/Cavia"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Citrine",
+      "Steflos",
+      "Corufell",
+      "Belric Crystal Fragment",
+      "Rania Crystal Fragment"
+    ],
+    "guideId": "farm-citrine-mirror-defense",
+    "summary": "Tyana Pass Mirror Defense on Mars; missing rewards are sold by Otak for both crystal-fragment types.",
+    "steps": [
+      "Complete Heart of Deimos and unlock Tyana Pass.",
+      "Defend both crystals and collect Citrine’s Remnants for extra fragments; reach four full cycles for C and a Citrine blueprint roll.",
+      "After checking all drops, visit Otak → Unearth Citrine in the Necralisk and buy only the missing pieces."
+    ],
+    "method": "Mirror Defense + crystal shop",
+    "sources": [
+      {
+        "label": "Citrine",
+        "url": "https://wiki.warframe.com/w/Citrine"
+      },
+      {
+        "label": "Otak",
+        "url": "https://wiki.warframe.com/w/Otak"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Arcane Steadfast",
+      "Secondary Encumber",
+      "Primary Plated Round",
+      "Secondary Kinship",
+      "Arcane Double Back"
+    ],
+    "guideId": "farm-citrine-mirror-defense",
+    "summary": "Tyana Pass reward pools or direct purchases from Otak using Belric and Rania Crystal Fragments.",
+    "steps": [
+      "Farm Tyana Pass on Mars, collecting Remnants while defending.",
+      "Keep track of both fragment balances and check your natural Arcane drops.",
+      "Buy the desired Arcane from Otak’s Unearth Citrine offerings instead of waiting for another random copy."
+    ],
+    "method": "Mirror Defense + crystal shop",
+    "sources": [
+      {
+        "label": "Otak Arcane offerings",
+        "url": "https://wiki.warframe.com/w/Otak"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voruna",
+      "Perigale",
+      "Sarofang",
+      "Lua Thrax Plasm"
+    ],
+    "guideId": "farm-voruna-conjunction",
+    "summary": "Lua Conjunction Survival; buy missing blueprints from Archimedean Yonta using Lua Thrax Plasm.",
+    "steps": [
+      "Run Yuvarium or Circulus on Lua after The War Within.",
+      "Stay to 20 minutes for a first C reward when farming Voruna. Kill the interval Thrax and collect Lua Thrax Plasm.",
+      "After Angels of the Zariman, buy missing Yonta offerings in the Chrysalith. Save additional Plasm for the Foundry recipes."
+    ],
+    "method": "Conjunction Survival + Yonta shop",
+    "sources": [
+      {
+        "label": "Voruna",
+        "url": "https://wiki.warframe.com/w/Voruna"
+      },
+      {
+        "label": "Yonta",
+        "url": "https://wiki.warframe.com/w/Archimedean_Yonta"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dagath",
+      "Dorrclave",
+      "Vainthorn",
+      "Abyssal Beacon"
+    ],
+    "guideId": "farm-dagath-abyssal",
+    "summary": "Blueprints from Dagath’s Hollow in a Dojo; Vainthorn from Abyssal Zone on Ceres.",
+    "steps": [
+      "Replicate the recipes from Dagath’s Hollow.",
+      "At rank 2 with a main Relay faction, buy Abyssal Beacons for standing. Coordinate the mission initiator whose Beacon will be spent.",
+      "Clear Abyssal Zone and deliver Defixios. Farm 102 Vainthorn for Dagath’s components, plus 80 if building Dorrclave."
+    ],
+    "method": "Dojo blueprints + Abyssal Zone currency",
+    "sources": [
+      {
+        "label": "Dagath",
+        "url": "https://wiki.warframe.com/w/Dagath"
+      },
+      {
+        "label": "Dorrclave",
+        "url": "https://wiki.warframe.com/w/Dorrclave"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Jade",
+      "Harmony",
+      "Cantare",
+      "Evensong",
+      "Vestigial Motes"
+    ],
+    "guideId": "farm-jade-ascension",
+    "summary": "Brutus Ascension, Uranus; missing rewards are permanent Vestigial Mote purchases from Ordis.",
+    "steps": [
+      "Complete Jade Shadows and retain the quest’s Jade main blueprint.",
+      "Run Brutus. Collect all three Sister Beacons during the climb for the optional encounter and extra Motes.",
+      "After checking drops, spend Vestigial Motes on missing Ordis offerings in the Drifter’s Camp."
+    ],
+    "method": "Ascension + Vestigial Mote shop",
+    "sources": [
+      {
+        "label": "Jade",
+        "url": "https://wiki.warframe.com/w/Jade"
+      },
+      {
+        "label": "Ascension",
+        "url": "https://wiki.warframe.com/w/Ascension"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Koumei",
+      "Higasa",
+      "Amanata",
+      "Fate Pearl"
+    ],
+    "guideId": "farm-koumei-shrine",
+    "summary": "Saya’s Visions / Shrine Defense through Koumei’s Shrine in Cetus; Fate Pearls buy missing offerings.",
+    "steps": [
+      "Complete Once Awake and Saya’s Vigil.",
+      "Talk to Saya, select Saya’s Visions and locate Koumei’s Shrine. Complete Shrine Defense and defeat the Infested Oni.",
+      "Use Offer Fate Pearls for missing rewards. Reserve extra Pearls for crafting instead of spending the entire balance on blueprints."
+    ],
+    "method": "Shrine Defense + Fate Pearl shop",
+    "sources": [
+      {
+        "label": "Koumei",
+        "url": "https://wiki.warframe.com/w/Koumei/Main"
+      },
+      {
+        "label": "DE · Koumei & the Five Fates",
+        "url": "https://www.warframe.com/en/patch-notes/pc/37-0-0"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Protea"
+    ],
+    "guideId": "farm-protea-granum",
+    "summary": "Quest main blueprint; components from C rewards in three different Granum Void tiers.",
+    "steps": [
+      "Complete The Deadlock Protocol and retain Xoris.",
+      "Use basic Granum / Exemplar / Zenith Crowns for Neuroptics / Chassis / Systems respectively.",
+      "Reach rank 3 (75 kills solo, +25 per extra squad member) in each required tier and extract from the surrounding Corpus Ship mission."
+    ],
+    "method": "Quest + Granum Void C rewards",
+    "sources": [
+      {
+        "label": "Protea acquisition",
+        "url": "https://wiki.warframe.com/w/Protea"
+      },
+      {
+        "label": "Granum Void",
+        "url": "https://wiki.warframe.com/w/Granum_Void"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kullervo",
+      "Kullervo's Bane",
+      "Rauta"
+    ],
+    "guideId": "farm-kullervo-duviri",
+    "summary": "Defeat Kullervo and the Orowyrm in a qualifying Duviri Spiral; spend Bane at Acrithis.",
+    "steps": [
+      "Choose The Duviri Experience during Anger, Fear or Sorrow.",
+      "Complete Kullervo’s Hold combat and the Orowyrm to earn Bane.",
+      "Buy missing frame/weapon blueprints at Acrithis. Gather the separate Duviri crafting ingredients and retain Pathos Clamps for the recipes."
+    ],
+    "method": "Duviri boss currency shop",
+    "sources": [
+      {
+        "label": "Kullervo",
+        "url": "https://wiki.warframe.com/w/Kullervo"
+      },
+      {
+        "label": "Rauta",
+        "url": "https://wiki.warframe.com/w/Rauta"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Torid Incarnon Genesis",
+      "Lex Incarnon Genesis",
+      "Ceramic Dagger Incarnon Genesis",
+      "Braton Incarnon Genesis",
+      "Latron Incarnon Genesis",
+      "Strun Incarnon Genesis",
+      "Burston Incarnon Genesis",
+      "Dual Toxocyst Incarnon Genesis",
+      "Incarnon Genesis"
+    ],
+    "guideId": "farm-genesis-circuit",
+    "summary": "Select Genesis adapters in Steel Path Circuit; install them on separately owned compatible weapons at Cavalero.",
+    "steps": [
+      "Check the current Steel Path Circuit offerings and select the adapter as your tier-5 or tier-10 reward.",
+      "Claim it through Circuit progress; farm its Pathos Clamps and other Duviri materials separately.",
+      "After Angels of the Zariman, bring the adapter and compatible weapon to Cavalero, pay installation materials and complete evolution challenges."
+    ],
+    "method": "Weekly Circuit adapter + installation",
+    "sources": [
+      {
+        "label": "Circuit offerings",
+        "url": "https://wiki.warframe.com/w/The_Circuit"
+      },
+      {
+        "label": "Incarnon",
+        "url": "https://wiki.warframe.com/w/Incarnon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pathos Clamp",
+      "Syam",
+      "Azothane",
+      "Edun",
+      "Sampotes",
+      "Argo & Vel"
+    ],
+    "guideId": "farm-pathos-weapons",
+    "summary": "Complete Duviri boss runs for Clamps; buy melee unlocks in Teshin’s Cave and craft their Warframe blueprints.",
+    "steps": [
+      "Complete a Spiral and open its boss reward chest: 10 Clamps normally, 15 on Steel Path.",
+      "Use Clamps at the weapon in Teshin’s Cave. Syam/Azothane/Edun cost 50; Sampotes/Argo & Vel cost 60.",
+      "The purchase includes a Warframe weapon blueprint; craft it in the Foundry for your Arsenal."
+    ],
+    "method": "Duviri boss currency + Cave unlock",
+    "sources": [
+      {
+        "label": "Pathos Clamp sources and purchases",
+        "url": "https://wiki.warframe.com/w/Pathos_Clamp"
+      },
+      {
+        "label": "Orowyrm",
+        "url": "https://wiki.warframe.com/w/Orowyrm"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Voidrig",
+      "Bonewidow",
+      "Damaged Necramech Casing",
+      "Damaged Necramech Engine",
+      "Damaged Necramech Pod",
+      "Damaged Necramech Weapon Pod",
+      "Orokin Orientation Matrix",
+      "Orokin Ballistics Matrix",
+      "Orokin Animus Matrix"
+    ],
+    "guideId": "farm-necramech-build",
+    "summary": "Isolation Vault guardians drop damaged parts and Matrices; Necraloid Loid sells blueprints and missing damaged parts.",
+    "steps": [
+      "Unlock Necraloid after Heart of Deimos and The War Within.",
+      "Kill Isolation Vault guardians and collect drops. Trade Matrices to Loid and rank up, retaining rank sacrifices.",
+      "Buy missing damaged components, craft the repaired mech components and then build the main mech. Equip its summon in Gear."
+    ],
+    "method": "Isolation Vault drops + Necraloid shop",
+    "sources": [
+      {
+        "label": "Necraloid",
+        "url": "https://wiki.warframe.com/w/Necraloid"
+      },
+      {
+        "label": "Voidrig",
+        "url": "https://wiki.warframe.com/w/Voidrig"
+      },
+      {
+        "label": "Bonewidow",
+        "url": "https://wiki.warframe.com/w/Bonewidow"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sporothrix",
+      "Arum Spinosa"
+    ],
+    "guideId": "farm-isolation-arcana-weapons",
+    "summary": "Matching Isolation/Arcana Vault bounty pools, with Necraloid purchases for missing pieces.",
+    "steps": [
+      "Permanently unlock the Isolation Vault tiers with Mother.",
+      "For Arcana repeats, speak to the Mother outside the matching vault in the Cambion Drift; inspect the active part pool.",
+      "Check Necraloid Loid’s alternative offerings: Arum Spinosa at rank 2, Sporothrix at rank 3. Blueprint/component trades can also finish Sporothrix."
+    ],
+    "method": "Isolation/Arcana bounty + Necraloid shop",
+    "sources": [
+      {
+        "label": "Isolation Vault",
+        "url": "https://wiki.warframe.com/w/Isolation_Vault"
+      },
+      {
+        "label": "Sporothrix",
+        "url": "https://wiki.warframe.com/w/Sporothrix"
+      },
+      {
+        "label": "Necraloid offerings",
+        "url": "https://wiki.warframe.com/w/Necraloid"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mote Amp",
+      "Raplak Prism",
+      "Pencha Scaffold",
+      "Clapkra Brace",
+      "Intact Sentient Core",
+      "Exceptional Sentient Core",
+      "Flawless Sentient Core"
+    ],
+    "guideId": "farm-quills-amp",
+    "summary": "Quill Onkko in Cetus provides the Mote Amp and custom Amp progression funded by Sentient Cores.",
+    "steps": [
+      "Visit Onkko as Operator after The War Within.",
+      "Collect Sentient Cores, reserve rank sacrifices and trade spares for Quills standing.",
+      "Buy and craft a Prism, Scaffold and Brace, assemble at an Amp vendor, level to 30 and gild when eligible."
+    ],
+    "method": "Quills standing + modular assembly",
+    "sources": [
+      {
+        "label": "The Quills",
+        "url": "https://wiki.warframe.com/w/The_Quills"
+      },
+      {
+        "label": "Amp assembly",
+        "url": "https://wiki.warframe.com/w/Amp"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Vega Toroid",
+      "Calda Toroid",
+      "Sola Toroid",
+      "Crisma Toroid",
+      "Lazulite Toroid",
+      "Klamora Prism",
+      "Propa Scaffold",
+      "Certus Brace",
+      "Magus Lockdown",
+      "Magus Repair",
+      "Baruuk"
+    ],
+    "guideId": "farm-vox-toroids",
+    "summary": "Vox Solaris offerings use Little Duck’s standing and rank gates, funded by Toroids and other eligible turn-ins.",
+    "steps": [
+      "Unlock Little Duck. Farm Vega at Spaceport, Calda at Enrichment Labs, Sola at Temple of Profit; Orb bosses supply their separate Toroids.",
+      "Save the required rank-sacrifice items before converting resources to standing. Vox is separate from Solaris United.",
+      "Buy the desired blueprint or Arcane at the required rank. Craft Amp parts before assembly; Baruuk needs his components before the main craft."
+    ],
+    "method": "Vox Solaris standing shop",
+    "sources": [
+      {
+        "label": "Vox Solaris",
+        "url": "https://wiki.warframe.com/w/Vox_Solaris_(Syndicate)"
+      },
+      {
+        "label": "Baruuk",
+        "url": "https://wiki.warframe.com/w/Baruuk"
+      },
+      {
+        "label": "Amp parts",
+        "url": "https://wiki.warframe.com/w/Amp"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Xoris",
+      "Odonata"
+    ],
+    "guideId": "farm-simaris-replacement",
+    "summary": "Original quest rewards; eligible replacement blueprints/components are purchased from Cephalon Simaris after the quest.",
+    "steps": [
+      "Complete The Deadlock Protocol for Xoris or The Archwing for Odonata.",
+      "If rebuilding lost gear, inspect Simaris’s recovered offerings in a Relay for the exact missing blueprint/components.",
+      "Earn Synthesis standing with Synthesis Scanners, buy missing offerings and craft the recipe."
+    ],
+    "method": "Quest reward + Simaris replacement",
+    "sources": [
+      {
+        "label": "Simaris offerings",
+        "url": "https://wiki.warframe.com/w/Cephalon_Simaris"
+      },
+      {
+        "label": "DE Support · Quest tips",
+        "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Grendel",
+      "Grendel Neuroptics Locator",
+      "Grendel Chassis Locator",
+      "Grendel Systems Locator"
+    ],
+    "guideId": "farm-grendel-locators",
+    "summary": "Spend Vitus Essence on Locators and complete special Europa missions for guaranteed Grendel components.",
+    "steps": [
+      "Buy Grendel’s main blueprint from the Market.",
+      "Buy the three 25-Vitus Locators from Arbitration Honors, or join a prepared host who owns them.",
+      "Finish the restricted 20-minute Survival, 6-wave Defense and 800-Cryotic Excavation. Ordinary mods/Arcanes are disabled; read the dedicated guide before entering."
+    ],
+    "method": "Arbitration currency + guaranteed Locator missions",
+    "sources": [
+      {
+        "label": "Grendel",
+        "url": "https://wiki.warframe.com/w/Grendel"
+      },
+      {
+        "label": "Arbitrations",
+        "url": "https://wiki.warframe.com/w/Arbitrations"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Styanax",
+      "Afentis",
+      "Aegrit",
+      "Slaytra",
+      "Skaut",
+      "Stock",
+      "Archon Stretch",
+      "Archon Vitality",
+      "Archon Continuity",
+      "Archon Flow",
+      "Archon Intensify"
+    ],
+    "guideId": "farm-kahl-styanax",
+    "summary": "Kahl’s weekly Break Narmer advances camp rank; bonus-challenge Stock buys Chipper’s gear.",
+    "steps": [
+      "Finish Veilbreaker and visit Kahl in the Drifter’s Camp.",
+      "Complete the weekly mission for rank and its bonus challenges for Stock. Replay for missed challenges, not duplicate challenge awards.",
+      "Buy the rank-gated offering from Chipper. Styanax components unlock at ranks 2/3/4, main blueprint at rank 5. Craft the recipes afterward."
+    ],
+    "method": "Kahl weekly progression + Stock shop",
+    "sources": [
+      {
+        "label": "Styanax",
+        "url": "https://wiki.warframe.com/w/Styanax"
+      },
+      {
+        "label": "Kahl’s Garrison",
+        "url": "https://wiki.warframe.com/w/Kahl%27s_Garrison"
+      },
+      {
+        "label": "Chipper offerings",
+        "url": "https://wiki.warframe.com/w/Chipper"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Maw Fang",
+      "Ariette Scale",
+      "Nacreous Pebble"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Collect these fishing resources through Maw Feeding beside ponds in The Duviri Experience.",
+    "steps": [
+      "Unlock Duviri through The Duviri Paradox, then select The Duviri Experience from the Duviri menu. Maw Feeding is a side activity available in this mode.",
+      "Find a feeding platform beside a pond and interact with it to control the Golden Maw. Chase and eat fish to fill the feeding meter before time expires.",
+      "Complete the feeding activity and check the resources awarded. Repeat feeding at the same pond to farm more. The reward mix varies between attempts."
+    ],
+    "sources": [
+      {
+        "label": "Maw Fang acquisition and repeat farming",
+        "url": "https://wiki.warframe.com/w/Maw_Fang"
+      },
+      {
+        "label": "Duviri fishing",
+        "url": "https://wiki.warframe.com/w/Fishing#Maw_Feeding"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tasoma Extract"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search caves at Farbreeze Hamlet, Titan’s Rest and Custos Arch for Tasoma plants.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search caves at Farbreeze Hamlet, Titan’s Rest and Custos Arch for Tasoma plants. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Tasoma Extract acquisition",
+        "url": "https://wiki.warframe.com/w/Tasoma_Extract"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Connla Sprout"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search pools around Lunaro Court and Northwind Village for Connla Sprout plants.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search pools around Lunaro Court and Northwind Village for Connla Sprout plants. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Connla Sprout acquisition",
+        "url": "https://wiki.warframe.com/w/Connla_Sprout"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Kovnik"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search northwestern Duviri for Kovnik plants.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search northwestern Duviri for Kovnik plants. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Kovnik acquisition",
+        "url": "https://wiki.warframe.com/w/Kovnik"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Yao Shrub"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search the southeastern island, including Titan’s Rest, for Yao Shrubs.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search the southeastern island, including Titan’s Rest, for Yao Shrubs. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Yao Shrub acquisition",
+        "url": "https://wiki.warframe.com/w/Yao_Shrub"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Silphsela"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search for Sun Silph plants, particularly in northwestern Duviri.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search for Sun Silph plants, particularly in northwestern Duviri. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Silphsela acquisition",
+        "url": "https://wiki.warframe.com/w/Silphsela"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Eevani"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search the Amphitheatre and Archarbor when those islands are present in the current Spiral.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search the Amphitheatre and Archarbor when those islands are present in the current Spiral. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Eevani acquisition",
+        "url": "https://wiki.warframe.com/w/Eevani"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dracroot"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search Kullervo’s Hold, the central island and the Amphitheatre. Island availability varies with the Spiral.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search Kullervo’s Hold, the central island and the Amphitheatre. Island availability varies with the Spiral. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Dracroot acquisition",
+        "url": "https://wiki.warframe.com/w/Dracroot"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ueymag"
+    ],
+    "method": "Duviri gathering",
+    "guideId": "duviri-circuit",
+    "summary": "Search southern Duviri, Kullervo’s Hold and the Chamber of the Muses for Ueymag cactus.",
+    "steps": [
+      "Enter The Duviri Experience so you can explore and collect materials between story objectives.",
+      "Search southern Duviri, Kullervo’s Hold and the Chamber of the Muses for Ueymag cactus. Break the plant and collect the resource pickups.",
+      "Check the current Spiral if an island is missing. Repeat your gathering route on later visits for more materials."
+    ],
+    "sources": [
+      {
+        "label": "Ueymag acquisition",
+        "url": "https://wiki.warframe.com/w/Ueymag"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Adramal Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Adramal Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Adramal Alloy reference",
+        "url": "https://wiki.warframe.com/w/Adramal_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Adramalium"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Spitia Infested Cysts, and Rolizor Infested Cysts.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Spitia Infested Cysts, and Rolizor Infested Cysts.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Adramalium reference",
+        "url": "https://wiki.warframe.com/w/Adramalium"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Amarast"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Amarast reference",
+        "url": "https://wiki.warframe.com/w/Amarast"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Auron"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Auron reference",
+        "url": "https://wiki.warframe.com/w/Auron"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Auroxium Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Auroxium Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Auroxium Alloy reference",
+        "url": "https://wiki.warframe.com/w/Auroxium_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Axidite"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Axidite reference",
+        "url": "https://wiki.warframe.com/w/Axidite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Axidrol Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Axidrol Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Axidrol Alloy reference",
+        "url": "https://wiki.warframe.com/w/Axidrol_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Azurite"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Azurite reference",
+        "url": "https://wiki.warframe.com/w/Azurite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Bapholite"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Rolizor Infested Cysts, and Bonus Vaults in Isolation Vault Bounties.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Rolizor Infested Cysts, and Bonus Vaults in Isolation Vault Bounties.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Bapholite reference",
+        "url": "https://wiki.warframe.com/w/Bapholite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Benign Infested Tumor"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from all Cambion Drift fish via Daughter in the Necralisk (Deimos).",
+    "steps": [
+      "Source: Cut from all Cambion Drift fish via Daughter in the Necralisk (Deimos).",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Benign Infested Tumor reference",
+        "url": "https://wiki.warframe.com/w/Benign_Infested_Tumor"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Biotic Filter"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Aquapulmo and Duroid fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Duroid in Cambion Drift cave hotspots during Fass and Vome. Also drops from Requiem Obelisks and Auroron Entrati Caskets in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Aquapulmo and Duroid fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Duroid in Cambion Drift cave hotspots during Fass and Vome. Also drops from Requiem Obelisks and Auroron Entrati Caskets in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Biotic Filter reference",
+        "url": "https://wiki.warframe.com/w/Biotic_Filter"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cabochon Embolos"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Cabochon Embolos in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Cabochon Embolos reference",
+        "url": "https://wiki.warframe.com/w/Cabochon_Embolos"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Charc Electroplax"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Charc Eels via Fisher Hai-Luk in Cetus (Earth). Catch Charc Eels in the Plains of Eidolon lake at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Charc Eels via Fisher Hai-Luk in Cetus (Earth). Catch Charc Eels in the Plains of Eidolon lake at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Charc Electroplax reference",
+        "url": "https://wiki.warframe.com/w/Charc_Electroplax"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Coprite Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Coprite Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Coprite Alloy reference",
+        "url": "https://wiki.warframe.com/w/Coprite_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Coprun"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Red Mining Veins",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Red Mining Veins",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Coprun reference",
+        "url": "https://wiki.warframe.com/w/Coprun"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cranial Foremount"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Myxostomata fish via Daughter in the Necralisk (Deimos). Catch Myxostomata in Cambion Drift cave hotspots using Processed Vome Residue during Vome. Also drops from Requiem Obelisks in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Myxostomata fish via Daughter in the Necralisk (Deimos). Catch Myxostomata in Cambion Drift cave hotspots using Processed Vome Residue during Vome. Also drops from Requiem Obelisks in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Cranial Foremount reference",
+        "url": "https://wiki.warframe.com/w/Cranial_Foremount"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Crimzian"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Crimzian reference",
+        "url": "https://wiki.warframe.com/w/Crimzian"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Cuthol Tendrils"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Cuthol fish via Fisher Hai-Luk in Cetus (Earth). Catch Cuthol in Plains of Eidolon pond hotspots at Night. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Cuthol fish via Fisher Hai-Luk in Cetus (Earth). Catch Cuthol in Plains of Eidolon pond hotspots at Night. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Cuthol Tendrils reference",
+        "url": "https://wiki.warframe.com/w/Cuthol_Tendrils"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dagonic"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions, Sagiant Entrati Casket, and Bonus Vaults in Isolation Vault Bounties.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions, Sagiant Entrati Casket, and Bonus Vaults in Isolation Vault Bounties.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Dagonic reference",
+        "url": "https://wiki.warframe.com/w/Dagonic"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Dendrite Blastoma"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Vitreospina and Barbisteo fish via Daughter in the Necralisk (Deimos). Catch both Vitreospina and Barbisteo in Cambion Drift caves during Vome and Fass. Also drops from Spitia Infested Cysts in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Vitreospina and Barbisteo fish via Daughter in the Necralisk (Deimos). Catch both Vitreospina and Barbisteo in Cambion Drift caves during Vome and Fass. Also drops from Spitia Infested Cysts in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Dendrite Blastoma reference",
+        "url": "https://wiki.warframe.com/w/Dendrite_Blastoma"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Devar"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Devar reference",
+        "url": "https://wiki.warframe.com/w/Devar"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Devolved Namalon"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Devolved Namalon in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Devolved Namalon reference",
+        "url": "https://wiki.warframe.com/w/Devolved_Namalon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Embolos"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Embolos reference",
+        "url": "https://wiki.warframe.com/w/Embolos"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Esher Devar"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Esher Devar in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Esher Devar reference",
+        "url": "https://wiki.warframe.com/w/Esher_Devar"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Faceted Tiametrite"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Faceted Tiametrite in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Faceted Tiametrite reference",
+        "url": "https://wiki.warframe.com/w/Faceted_Tiametrite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ferment Bladder"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from the following Cambion Drift fish via Daughter in the Necralisk (Deimos):\nOstimyr\nAquapulmo\nVitreospina\nCryptosuctus\nBarbisteo\nKymaeros\nAmniophysi\nGlutinox",
+    "steps": [
+      "Source: Cut from the following Cambion Drift fish via Daughter in the Necralisk (Deimos):\nOstimyr\nAquapulmo\nVitreospina\nCryptosuctus\nBarbisteo\nKymaeros\nAmniophysi\nGlutinox",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Ferment Bladder reference",
+        "url": "https://wiki.warframe.com/w/Ferment_Bladder"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ferros"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Ferros reference",
+        "url": "https://wiki.warframe.com/w/Ferros"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Fersteel Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Fersteel Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Fersteel Alloy reference",
+        "url": "https://wiki.warframe.com/w/Fersteel_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Fish Meat"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+    "steps": [
+      "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Fish Meat reference",
+        "url": "https://wiki.warframe.com/w/Fish_Meat"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Fish Oil"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+    "steps": [
+      "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Fish Oil reference",
+        "url": "https://wiki.warframe.com/w/Fish_Oil"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Fish Scales"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+    "steps": [
+      "Source: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Fish Scales reference",
+        "url": "https://wiki.warframe.com/w/Fish_Scales"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Goblite"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Goblite reference",
+        "url": "https://wiki.warframe.com/w/Goblite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Goblite Tears"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Goblite Tears in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Goblite Tears reference",
+        "url": "https://wiki.warframe.com/w/Goblite_Tears"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Goopolla Spleen"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Goopolla fish via Fisher Hai-Luk in Cetus (Earth). Catch Goopolla in the Plains of Eidolon ocean at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Goopolla fish via Fisher Hai-Luk in Cetus (Earth). Catch Goopolla in the Plains of Eidolon ocean at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Goopolla Spleen reference",
+        "url": "https://wiki.warframe.com/w/Goopolla_Spleen"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Heart Noctrul"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Heart Noctrul in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Heart Noctrul reference",
+        "url": "https://wiki.warframe.com/w/Heart_Noctrul"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Heart Nyth"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Heart Nyth in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Heart Nyth reference",
+        "url": "https://wiki.warframe.com/w/Heart_Nyth"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Heciphron"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Heciphron reference",
+        "url": "https://wiki.warframe.com/w/Heciphron"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hespazym Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Hespazym Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Hespazym Alloy reference",
+        "url": "https://wiki.warframe.com/w/Hespazym_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Hesperon"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Hesperon reference",
+        "url": "https://wiki.warframe.com/w/Hesperon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Karkina Antenna"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Karkina fish via Fisher Hai-Luk in Cetus (Earth). Catch Karkina in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Karkina fish via Fisher Hai-Luk in Cetus (Earth). Catch Karkina in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Karkina Antenna reference",
+        "url": "https://wiki.warframe.com/w/Karkina_Antenna"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Khut-Khut Venom Sac"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Khut-Khut fish via Fisher Hai-Luk in Cetus (Earth). Catch Khut-Khut in Plains of Eidolon ponds during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Khut-Khut fish via Fisher Hai-Luk in Cetus (Earth). Catch Khut-Khut in Plains of Eidolon ponds during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Khut-Khut Venom Sac reference",
+        "url": "https://wiki.warframe.com/w/Khut-Khut_Venom_Sac"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Marquise Thyst"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Marquise Thyst in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Marquise Thyst reference",
+        "url": "https://wiki.warframe.com/w/Marquise_Thyst"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Marquise Veridos"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Marquise Veridos in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Marquise Veridos reference",
+        "url": "https://wiki.warframe.com/w/Marquise_Veridos"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mawfish Bones"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Mawfish via Fisher Hai-Luk in Cetus (Earth). Catch Mawfish in the Plains of Eidolon lake during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Mawfish via Fisher Hai-Luk in Cetus (Earth). Catch Mawfish in the Plains of Eidolon lake during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Mawfish Bones reference",
+        "url": "https://wiki.warframe.com/w/Mawfish_Bones"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Mortus Horn"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Mortus Lungfish via Fisher Hai-Luk in Cetus (Earth). Catch Mortus Lungfish in Plains of Eidolon ponds at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Mortus Lungfish via Fisher Hai-Luk in Cetus (Earth). Catch Mortus Lungfish in Plains of Eidolon ponds at any time of day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Mortus Horn reference",
+        "url": "https://wiki.warframe.com/w/Mortus_Horn"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Murkray Liver"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Murkray fish via Fisher Hai-Luk in Cetus (Earth). Catch Murkray in Plains of Eidolon ocean hotspots at any time of day using Murkray Bait. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Murkray fish via Fisher Hai-Luk in Cetus (Earth). Catch Murkray in Plains of Eidolon ocean hotspots at any time of day using Murkray Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Murkray Liver reference",
+        "url": "https://wiki.warframe.com/w/Murkray_Liver"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Namalon"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions and Bonus Vaults in Isolation Vault Bounties.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Yellow Mining Lesions and Bonus Vaults in Isolation Vault Bounties.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Namalon reference",
+        "url": "https://wiki.warframe.com/w/Namalon"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Necrathene"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions and Requiem Obelisks.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions and Requiem Obelisks.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Necrathene reference",
+        "url": "https://wiki.warframe.com/w/Necrathene"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Noctrul"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Noctrul reference",
+        "url": "https://wiki.warframe.com/w/Noctrul"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Norg Brain"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Norg fish via Fisher Hai-Luk in Cetus (Earth). Catch Norg in the Plains of Eidolon lake at Night using Norg Bait. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Norg fish via Fisher Hai-Luk in Cetus (Earth). Catch Norg in the Plains of Eidolon lake at Night using Norg Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Norg Brain reference",
+        "url": "https://wiki.warframe.com/w/Norg_Brain"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Nyth"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumper Bulls. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumper Bulls. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Nyth reference",
+        "url": "https://wiki.warframe.com/w/Nyth"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Ocular Stem-Root"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Flagellocanth fish via Daughter in the Necralisk (Deimos). Catch Flagellocanth in Cambion Drift surface hotspots using Processed Fass Residue during Fass and Vome. Also drops from Isolation Vault Bounties in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Flagellocanth fish via Daughter in the Necralisk (Deimos). Catch Flagellocanth in Cambion Drift surface hotspots using Processed Fass Residue during Fass and Vome. Also drops from Isolation Vault Bounties in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Ocular Stem-Root reference",
+        "url": "https://wiki.warframe.com/w/Ocular_Stem-Root"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Parasitic Tethermaw"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Lobotriscid fish via Daughter in the Necralisk (Deimos). Catch Lobotriscid on the Cambion Drift surface during Vome.  Also drops from Isolation Vault Bounties in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Lobotriscid fish via Daughter in the Necralisk (Deimos). Catch Lobotriscid on the Cambion Drift surface during Vome.  Also drops from Isolation Vault Bounties in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Parasitic Tethermaw reference",
+        "url": "https://wiki.warframe.com/w/Parasitic_Tethermaw"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Phasmin"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Phasmin reference",
+        "url": "https://wiki.warframe.com/w/Phasmin"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Purged Dagonic"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Purged Dagonic in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Purged Dagonic reference",
+        "url": "https://wiki.warframe.com/w/Purged_Dagonic"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Purified Heciphron"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Purified Heciphron in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Purified Heciphron reference",
+        "url": "https://wiki.warframe.com/w/Purified_Heciphron"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pustulent Cognitive Nodule"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Aquapulmo and Cryptosuctus fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Cryptosuctus on the Cambion Drift surface during Fass. Also drops from Requiem Obelisks and Rolizor Infested Cysts in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Aquapulmo and Cryptosuctus fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Cryptosuctus on the Cambion Drift surface during Fass. Also drops from Requiem Obelisks and Rolizor Infested Cysts in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Pustulent Cognitive Nodule reference",
+        "url": "https://wiki.warframe.com/w/Pustulent_Cognitive_Nodule"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pyrol"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Red Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Pyrol reference",
+        "url": "https://wiki.warframe.com/w/Pyrol"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Pyrotic Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Pyrotic Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Pyrotic Alloy reference",
+        "url": "https://wiki.warframe.com/w/Pyrotic_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Radian Sentirum"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Radian Sentirum in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Radian Sentirum reference",
+        "url": "https://wiki.warframe.com/w/Radian_Sentirum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Radiant Zodian"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Radiant Zodian in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Radiant Zodian reference",
+        "url": "https://wiki.warframe.com/w/Radiant_Zodian"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Saturated Muscle Mass"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Ostimyr and Kymaeros fish via Daughter in the Necralisk (Deimos). Catch Ostimyr in Cambion Drift surface hotspots during Fass, and Kymaeros on the Cambion Drift surface during Fass and Vome. Also drops from Infested Cysts in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Ostimyr and Kymaeros fish via Daughter in the Necralisk (Deimos). Catch Ostimyr in Cambion Drift surface hotspots during Fass, and Kymaeros on the Cambion Drift surface during Fass and Vome. Also drops from Infested Cysts in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Saturated Muscle Mass reference",
+        "url": "https://wiki.warframe.com/w/Saturated_Muscle_Mass"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sentirum"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumper Bulls. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumper Bulls. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Sentirum reference",
+        "url": "https://wiki.warframe.com/w/Sentirum"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Seram Beetle Shell"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Glappid fish via Fisher Hai-Luk in Cetus (Earth). Catch Glappid in the Plains of Eidolon ocean at Night using Glappid Bait. Also drops from Thumper Bulls in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Glappid fish via Fisher Hai-Luk in Cetus (Earth). Catch Glappid in the Plains of Eidolon ocean at Night using Glappid Bait. Also drops from Thumper Bulls in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Seram Beetle Shell reference",
+        "url": "https://wiki.warframe.com/w/Seram_Beetle_Shell"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sharrac Teeth"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Sharrac fish via Fisher Hai-Luk in Cetus (Earth). Catch Sharrac in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Sharrac fish via Fisher Hai-Luk in Cetus (Earth). Catch Sharrac in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Sharrac Teeth reference",
+        "url": "https://wiki.warframe.com/w/Sharrac_Teeth"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Smooth Phasmin"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Smooth Phasmin in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Smooth Phasmin reference",
+        "url": "https://wiki.warframe.com/w/Smooth_Phasmin"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Spinal Core Section"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Vitreospina and Chondricord fish via Daughter in the Necralisk (Deimos). Catch Vitreospina in Cambion Drift caves during Fass and Vome, and Chondricord in Cambion Drift cave hotspots during Fass and Vome. Also drops from Isolation Vault Bounties and Sagiant Entrati Caskets in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Vitreospina and Chondricord fish via Daughter in the Necralisk (Deimos). Catch Vitreospina in Cambion Drift caves during Fass and Vome, and Chondricord in Cambion Drift cave hotspots during Fass and Vome. Also drops from Isolation Vault Bounties and Sagiant Entrati Caskets in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Spinal Core Section reference",
+        "url": "https://wiki.warframe.com/w/Spinal_Core_Section"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Sporulate Sac"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Glutinox fish via Daughter in the Necralisk (Deimos). Catch Glutinox on the Cambion Drift surface during Vome.  Also drops from Requiem Obelisks and Infested Cysts in the Cambion Drift.",
+    "steps": [
+      "Source: Cut from Glutinox fish via Daughter in the Necralisk (Deimos). Catch Glutinox on the Cambion Drift surface during Vome.  Also drops from Requiem Obelisks and Infested Cysts in the Cambion Drift.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Sporulate Sac reference",
+        "url": "https://wiki.warframe.com/w/Sporulate_Sac"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Star Amarast"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Star Amarast in the Orbiter Foundry. This recipe produces 6 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Star Amarast reference",
+        "url": "https://wiki.warframe.com/w/Star_Amarast"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Star Crimzian"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Star Crimzian in the Orbiter Foundry. This recipe produces 6 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Star Crimzian reference",
+        "url": "https://wiki.warframe.com/w/Star_Crimzian"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Stellated Necrathene"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Stellated Necrathene in the Orbiter Foundry. This recipe produces 6 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Stellated Necrathene reference",
+        "url": "https://wiki.warframe.com/w/Stellated_Necrathene"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tear Azurite"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+    "steps": [
+      "Blueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Tear Azurite in the Orbiter Foundry. This recipe produces 10 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Tear Azurite reference",
+        "url": "https://wiki.warframe.com/w/Tear_Azurite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tempered Bapholite"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Tempered Bapholite in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Tempered Bapholite reference",
+        "url": "https://wiki.warframe.com/w/Tempered_Bapholite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Thaumic Distillate"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Thaumic Distillate in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Thaumic Distillate reference",
+        "url": "https://wiki.warframe.com/w/Thaumic_Distillate"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Thaumica"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Requiem Obelisks, and Spitia Infested Cysts.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Yellow Mining Lesions, Requiem Obelisks, and Spitia Infested Cysts.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Thaumica reference",
+        "url": "https://wiki.warframe.com/w/Thaumica"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Thyst"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins and the Exploiter Orb. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins and the Exploiter Orb. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Thyst reference",
+        "url": "https://wiki.warframe.com/w/Thyst"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tiametrite"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions, Sagiant Entrati Caskets, and Bonus Vaults in Isolation Vault Bounties.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions, Sagiant Entrati Caskets, and Bonus Vaults in Isolation Vault Bounties.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Tiametrite reference",
+        "url": "https://wiki.warframe.com/w/Tiametrite"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tralok Eyes"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Tralok fish via Fisher Hai-Luk in Cetus (Earth). Catch Tralok in the Plains of Eidolon ocean during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Tralok fish via Fisher Hai-Luk in Cetus (Earth). Catch Tralok in the Plains of Eidolon ocean during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Tralok Eyes reference",
+        "url": "https://wiki.warframe.com/w/Tralok_Eyes"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Trapezium Xenorhast"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Otak in the Necralisk on Deimos.",
+    "steps": [
+      "Blueprint sold by Otak in the Necralisk on Deimos.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Trapezium Xenorhast in the Orbiter Foundry. This recipe produces 3 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Trapezium Xenorhast reference",
+        "url": "https://wiki.warframe.com/w/Trapezium_Xenorhast"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Travocyte Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Travocyte Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Travocyte Alloy reference",
+        "url": "https://wiki.warframe.com/w/Travocyte_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Travoride"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Travoride reference",
+        "url": "https://wiki.warframe.com/w/Travoride"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Tubercular Gill System"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from the following Cambion Drift fish via Daughter in the Necralisk (Deimos):\nOstimyr\nAquapulmo\nVitreospina\nMyxostomata\nDuroid",
+    "steps": [
+      "Source: Cut from the following Cambion Drift fish via Daughter in the Necralisk (Deimos):\nOstimyr\nAquapulmo\nVitreospina\nMyxostomata\nDuroid",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Tubercular Gill System reference",
+        "url": "https://wiki.warframe.com/w/Tubercular_Gill_System"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Venerdo Alloy"
+    ],
+    "method": "Buy a refining blueprint and craft",
+    "guideId": "open-world-materials",
+    "summary": "Blueprint sold by Smokefinger in Fortuna on Venus.",
+    "steps": [
+      "Blueprint sold by Smokefinger in Fortuna on Venus.",
+      "Collect the recipe ingredients and quantities listed in Components below. Follow an ingredient’s link for its own acquisition sources.",
+      "Craft Venerdo Alloy in the Orbiter Foundry. This recipe produces 20 per build and takes 60 seconds. Claim the finished material before using it in another recipe."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Venerdo Alloy reference",
+        "url": "https://wiki.warframe.com/w/Venerdo_Alloy"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Venerol"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Venerol reference",
+        "url": "https://wiki.warframe.com/w/Venerol"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Veridos"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Veridos reference",
+        "url": "https://wiki.warframe.com/w/Veridos"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Waxen Sebum Deposit"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Amniophysi fish via Daughter in the Necralisk (Deimos). Catch Amniophysi in Cambion Drift caves during Vome and Fass.",
+    "steps": [
+      "Source: Cut from Amniophysi fish via Daughter in the Necralisk (Deimos). Catch Amniophysi in Cambion Drift caves during Vome and Fass.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Waxen Sebum Deposit reference",
+        "url": "https://wiki.warframe.com/w/Waxen_Sebum_Deposit"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Xenorhast"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Cambion Drift (Deimos) from Blue Mining Lesions. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Cambion Drift (Deimos) from Blue Mining Lesions. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Xenorhast reference",
+        "url": "https://wiki.warframe.com/w/Xenorhast"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Yogwun Stomach"
+    ],
+    "method": "Catch and cut fish",
+    "guideId": "open-world-materials",
+    "summary": "Source: Cut from Yogwun fish via Fisher Hai-Luk in Cetus (Earth). Catch Yogwun in Plains of Eidolon ponds during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+    "steps": [
+      "Source: Cut from Yogwun fish via Fisher Hai-Luk in Cetus (Earth). Catch Yogwun in Plains of Eidolon ponds during the Day. Also drops from Thumpers in the Plains of Eidolon.",
+      "Equip an appropriate fishing spear in your Gear Wheel before entering the landscape. Match the fish’s habitat, active time and any bait requirements listed in its acquisition reference.",
+      "Bring the catch to the fish vendor named above and choose Cut Fish to receive its parts. Check the preview before confirming."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Yogwun Stomach reference",
+        "url": "https://wiki.warframe.com/w/Yogwun_Stomach"
+      }
+    ]
+  },
+  {
+    "names": [
+      "Zodian"
+    ],
+    "method": "Mine open-world deposits",
+    "guideId": "open-world-materials",
+    "summary": "Location: Orb Vallis (Venus) from Blue Mining Veins and the Exploiter Orb. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+    "steps": [
+      "Equip a mining tool in your Gear Wheel. Buy a Nosam Cutter from Old Man Suumbaat in Cetus or a Sunpoint Plasma Drill from Smokefinger in Fortuna.",
+      "Location: Orb Vallis (Venus) from Blue Mining Veins and the Exploiter Orb. This Rare Gem can only be mined by the Advanced Nosam Cutter or Sunpoint Plasma Drill.",
+      "Use the tool to locate a deposit, aim at its marked points and complete the mining timing circles. Deposit rewards vary. Return through the settlement gate when finished."
+    ],
+    "sources": [
+      {
+        "label": "Extracted in-game resource descriptions and recipes",
+        "url": "https://github.com/WFCD/warframe-items"
+      },
+      {
+        "label": "Zodian reference",
+        "url": "https://wiki.warframe.com/w/Zodian"
+      }
+    ]
+  }
 ]
