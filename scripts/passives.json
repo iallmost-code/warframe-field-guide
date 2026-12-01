@@ -366,5 +366,83 @@
       "name": "Zephyr Prime",
       "text": "Zephyr moves faster and falls slower while airborne. Also gain 150% Critical Hit chance with weapons while airborne."
     }
-  }
+  },
+  "abilities": {
+    "/Lotus/Powersuits/SiriusOrion/SiriusSuit": [
+      {
+        "uniqueName": "/Lotus/Powersuits/SiriusOrion/Abilities/OrionScytheAbility",
+        "name": "Gravitic Slash",
+        "description": "Repel enemies with Orion's sinister scythe, dealing Slash Damage and Status Effect while reducing shields and armor.\n\n(HOLD) Swap to Sirius and use Coronal Ejection.",
+        "imageName": "OrionGraviticSlash.png"
+      },
+      {
+        "uniqueName": "/Lotus/Powersuits/SiriusOrion/Abilities/OrionBuffAbility",
+        "name": "Astral Shell",
+        "description": "Envelop Orion in an Astral Shell. Upon taking damage the shell becomes a decoy that draws fire until it's destroyed.\n\n(HOLD) Swap to Sirius and use Jade Stars."
+      },
+      {
+        "uniqueName": "/Lotus/Powersuits/SiriusOrion/Abilities/OrionVortexAbility",
+        "name": "Event Horizon",
+        "description": "Orion forms a drifting black hole, trapping enemies within its gravity. Hitting the black hole with Gravitic Slash or Coronal Ejection will extend its duration and change its trajectory: Gravitic Slash will direct it away from Orion, and Coronal Ejection will pull it towards Sirius.\n\n(HOLD) Swap to Sirius and use Light's Sanctuary.",
+        "imageName": "OrionVortex.png"
+      }
+    ]
+  },
+  "arcanes": [
+    {
+      "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/StatusChanceOnUltimateHit",
+      "name": "Zid-An Asheir",
+      "type": "Tektolyst Artifact Arcane",
+      "description": "6% Status chance for all Warframe weapons for each enemy hit with Tauron Strike, up to 300%. Buff lasts for 30s\n+18% Tauron Strike Initial Charge.",
+      "category": "Arcanes",
+      "rarity": "Rare",
+      "tradable": true,
+      "masterable": false,
+      "wikiaUrl": "https://wiki.warframe.com/w/Zid-An_Asheir"
+    },
+    {
+      "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/AmmoEfficencyDuringUltimate",
+      "name": "Zid-An Haras",
+      "type": "Tektolyst Artifact Arcane",
+      "description": "48% Warframe Ammo Efficiency for 30s after executing Tauron Strike\n+18% Amp Ammo Efficiency",
+      "category": "Arcanes",
+      "rarity": "Rare",
+      "tradable": true,
+      "masterable": false,
+      "wikiaUrl": "https://wiki.warframe.com/w/Zid-An_Haras"
+    },
+    {
+      "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/VoidSlingsOverguardStrip",
+      "name": "Zid-An Osbok",
+      "type": "Tektolyst Artifact Arcane",
+      "description": "Void Sling strips 30% of enemy Overguard.\nWhen Overguard is stripped: +3.0x Amp Critical Damage for 15s.",
+      "category": "Arcanes",
+      "rarity": "Rare",
+      "tradable": true,
+      "masterable": false,
+      "wikiaUrl": "https://wiki.warframe.com/w/Zid-An_Osbok"
+    },
+    {
+      "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/UltimateInvisibilty",
+      "name": "Zid-An Sek-Eel",
+      "type": "Tektolyst Artifact Arcane",
+      "description": "Gain invisibility for 30s after activating Tauron Strike\n+9% Tauron Strike Charge Rate",
+      "category": "Arcanes",
+      "rarity": "Rare",
+      "tradable": true,
+      "masterable": false,
+      "wikiaUrl": "https://wiki.warframe.com/w/Zid-An_Sek-Eel"
+    },
+    {
+      "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Antiques/HeatStatusProcOnUltimateKill",
+      "name": "Zid-An Uskos",
+      "type": "Tektolyst Artifact Arcane",
+      "description": "On Operator and Tauron Strike Kill: 2.4% Heat Damage for Secondary Weapon for duration of mission, max 250%",
+      "category": "Arcanes",
+      "rarity": "Rare",
+      "tradable": true,
+      "masterable": false,
+      "wikiaUrl": "https://wiki.warframe.com/w/Zid-An_Uskos"
+    }
+  ]
 }

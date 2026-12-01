@@ -188,8 +188,8 @@
         "body": "Open the Syndicates console to verify your active pledge. Open the Fissures tab to check current missions, and Prime Resurgence in the Market to see the rotating vaulted stock.",
         "bullets": [
           "Older Syndicate sigils are cosmetic. Change your pledge at the terminal when you want a different faction’s Affinity conversion.",
-          "Arbitrations unlock from the Eris Junction Focus Lens task. For Steel Path, check the required connected Star Chart nodes and then talk to Teshin.",
-          "An old relic in your inventory may still be opened in a matching Fissure. Look at the exact reward and vault status before spending it.",
+          "Arbitrations unlock from the Eris Junction Focus Lens task. Steel Path needs every connected node available before The New War, including quest-locked ones but not Mutalist Alad V, Jordas Golem or Brutus. Then ask Teshin in a Relay.",
+          "An old relic in your inventory may still be opened in a matching Fissure. The Prime Vault page here shows what it contains and whether it is vaulted.",
           "End the session with one completed unlock or one clearly identified Codex prerequisite for next time."
         ]
       }
@@ -1835,7 +1835,7 @@
           "Before using Forma, check if moving or ranking existing mods solves the problem. To add a polarity, use a ranked item through Upgrade → Actions; regular Forma resets equipment rank.",
           "If a higher-ranked mod will not fit, move it to a matching slot, lower the drain elsewhere or use a separately owned lower-ranked copy.",
           "If targets still take too long, compare time to defeat them on the same node. Test one change at a time and inspect the faction’s suggested vulnerabilities in Navigation.",
-          "If you rely on crowd control, focus an Eximus unit’s Overguard before using the control ability. For later upgrades, check Arbitration Honors for the applicable Galvanized mod."
+          "If you rely on crowd control, focus an Eximus unit’s Overguard before using the control ability. Later, Arbitration Honors sells the Galvanized mods for 20 Vitus Essence each."
         ]
       }
     ],
@@ -2281,20 +2281,19 @@
     "description": "Use Nightwave Cred for a direct source of this crafting material.",
     "sections": [
       {
-        "title": "Buy the Nightwave bundle",
-        "body": "Open Nightwave from the Orbiter or the Nightwave entry in Navigation. Go to Cred Offerings and look up Nitain Extract.",
+        "title": "Buy it from Nightwave",
+        "body": "Nightwave’s Cred Offerings always sell 5 Nitain Extract for 15 Cred, with no purchase limit. This is the main source.",
         "bullets": [
-          "1. If you need Cred, return to Acts and select challenges you can finish on unlocked missions. Inspect the reward track for the next Cred grant.",
-          "2. Complete acts, check the Nightwave rank and return to Cred Offerings. Buy the five-pack of Nitain Extract when your balance covers it.",
-          "3. Open the required Foundry recipe and verify its Nitain line. Keep enough for the current project before spending other Cred."
+          "Earn Cred by completing Nightwave Acts and ranking up.",
+          "Spend it before the season ends: leftover Cred cannot be used in the next season’s shop."
         ]
       },
       {
-        "title": "If you are short on Cred",
-        "body": "Read the active track and the store currency. A previous series’ Cred cannot pay the current store.",
+        "title": "Other sources",
+        "body": "All are slow. Use them only while doing something else.",
         "bullets": [
-          "The drop table includes low-probability Nitain sources such as some Sabotage cache reward pools. Check the exact mission and cache tier before taking that route.",
-          "If the missing item is an Orokin Reactor or Catalyst, inspect the separate Nightwave offer and compare how much Cred you need for both projects."
+          "Find all three resource caches in Reactor Sabotage or Exterminate (Rotation C): up to 2%, for example Cypress on Pluto, Rusalka on Sedna, Stribog in the Void and Dakata in the Kuva Fortress.",
+          "Ghoul Purge bounties in Cetus, while the event runs: 3.57% to 4.72% depending on the stage."
         ]
       }
     ],
@@ -3058,30 +3057,30 @@
     "description": "Find bulk materials early without paying Platinum for single resources.",
     "sections": [
       {
-        "title": "Read the recipe, then pick the planet",
-        "body": "Open the Foundry and write down the resources you lack. Check each one against an unlocked planet’s resource list.",
+        "title": "Where each one is",
         "bullets": [
-          "1. Start on Earth for Ferrite and Rubedo. Check a short node you already unlocked or Tikal if you can defend Excavators.",
-          "2. Take a Venus mission such as Malva Survival for Alloy Plate, Circuits and Polymer Bundle. Ceres combines Alloy Plate and Circuits with Dark Sector Credits when you unlock it.",
-          "3. Check Mars for Salvage. For a small request, break crates and open lockers in a mission you already need for progress."
+          "Ferrite: Earth, Mercury, Neptune, Lua, the Void and the Zariman.",
+          "Rubedo: Earth, Lua, Phobos, Europa, Pluto, Sedna and the Void.",
+          "Salvage: Mars, Jupiter and Sedna.",
+          "Alloy Plate: Venus, Phobos, Ceres, Jupiter, Pluto and Sedna.",
+          "Circuits: Venus, Ceres and the Kuva Fortress.",
+          "Polymer Bundle: Venus, Mercury and Uranus.",
+          "Nano Spores: Saturn, Neptune, Eris and Deimos.",
+          "Plastids: Phobos, Saturn, Uranus, Pluto and Eris."
         ]
       },
       {
-        "title": "Equip pickup help",
-        "body": "Bring your comfortable weapon so you can search the route without struggling with the objective.",
+        "title": "Fast early routes",
         "bullets": [
-          "After crafting Taxon, equip Vacuum on it at Arsenal → Companion → Upgrade. If your companion supports Fetch, it can fill the same pickup role.",
-          "If you own loot radar, equip it before a container route. Break crates and larger resource formations that appear along side corridors.",
-          "For a large batch, choose a low-level endless mission, stay near teammates and move through rooms to collect drops before extracting."
+          "Earth: Tikal (Excavation) for Ferrite, Rubedo and Neurodes.",
+          "Venus: Malva (Survival) for Alloy Plate, Circuits and Polymer Bundle.",
+          "Ceres: Gabii (Survival) or Seimeni (Defense) for Alloy Plate, Circuits and Credits.",
+          "Mars: Wahiba (Survival) for Salvage and Morphics."
         ]
       },
       {
-        "title": "Check the material actually arrived",
-        "body": "Read the resource list in mission results and reopen the exact Foundry recipe. If it still does not start, check the remaining ingredient and the Credit cost.",
-        "bullets": [
-          "For Rhino, start on Earth for Ferrite, Rubedo and Neurodes. Use Venus for Circuits, Alloy Plate and Polymer Bundle.",
-          "If a map’s resource panel lists the material but you found none, take a route with more time to break containers or fight enemies."
-        ]
+        "title": "Pick up more",
+        "body": "Equip Vacuum on Taxon or Fetch on another pet so drops come to you. Break lockers, crates and the larger resource deposits in side rooms. In an endless mission, stay with your team and move between rooms to collect before extracting."
       }
     ],
     "sources": [
@@ -3128,22 +3127,23 @@
     "description": "Find Aya through Void missions or bounties and exchange it for currently rotating relics.",
     "sections": [
       {
-        "title": "Check the relic first, then earn Aya",
-        "body": "Aya is the in-game currency used for rotating Prime Resurgence relics.",
+        "title": "Earn Aya",
+        "body": "Best listed chances in the official drop tables. Each is for one stage reward, so a whole bounty gives several rolls.",
         "bullets": [
-          "1. Find Varzia in Maroo’s Bazaar on Mars or open Market → Prime Resurgence. Identify the relic name and inspect its reward list.",
-          "2. For Aya, check eligible Void mission rewards in the official drop tables or inspect the reward preview at a bounty vendor. Bring a loadout that can reliably complete the chosen mission or bounty tier.",
-          "3. Run the mission to completion or finish the bounty stages. Check the mission results for Aya. You can also check Syndicate Offerings for a relic pack with a possible Aya roll.",
-          "4. Return to Varzia, exchange Aya for the desired relic and open it through the matching-tier Void Fissure."
+          "Mother, Cambion Drift level 40–60 and 100: up to 43.48%, on the pool A rotation.",
+          "Konzu, Cetus level 40–60 and 100: up to 38.78%, in every rotation.",
+          "Eudico, Orb Vallis level 30–50, 40–60 and 100: up to 33.33%, in every rotation.",
+          "Void missions and Relic Packs can give it too.",
+          "Clan Weekly Initiatives: 3 for tiers 1 and 2, 5 for tier 3."
         ]
       },
       {
-        "title": "Keep Aya, Regal Aya and the relic distinct",
-        "body": "Regular Aya buys the rotating relic. The relic then rolls a reward during a Fissure. Regal Aya is a separate premium purchase path for currently offered finished gear or cosmetics.",
+        "title": "Spend Aya",
+        "body": "Varzia in Maroo’s Bazaar (Mars), or Prime Resurgence in the Market, sells the current vaulted relics for Aya. Open the relic in a matching Void Fissure for a chance at its parts.",
         "bullets": [
-          "The amount listed at the shop is the relic’s price, and any desired part still has its listed reward rarity.",
-          "If the targeted relic is gone from the shop, check owned relics, alternate relic sources and eligible trades before farming more Aya.",
-          "Verify that your Aya balance went down and the exact relic appeared in the Orbiter’s Void Relic console after the exchange."
+          "The relic guarantees a roll, not the part you want.",
+          "Keep 2 Aya for rank 4 and 3 for rank 5 with each Relay faction you are climbing.",
+          "Regal Aya is bought with real money and pays for finished Prime gear and cosmetics. It is a separate currency."
         ]
       }
     ],
@@ -3159,6 +3159,10 @@
       {
         "label": "Digital Extremes · Prime Resurgence and vault FAQ",
         "url": "https://www.warframe.com/en/shop/prime/resurgence"
+      },
+      {
+        "label": "Warframe Wiki · Aya",
+        "url": "https://wiki.warframe.com/w/Aya"
       }
     ],
     "related": [
@@ -3444,32 +3448,40 @@
     "description": "Make progress with the six Relay factions while playing your normal missions.",
     "sections": [
       {
-        "title": "Pledge once, then earn standing in missions",
-        "body": "At Mastery Rank 3, the six Relay factions become available through the Syndicates console to the left of Navigation.",
+        "title": "How pledging works",
+        "body": "At Mastery Rank 3 the six factions appear on the Syndicates console. Pledge to one and 15% of the Affinity you earn becomes standing with it. Its ally gains 50% of that, one faction loses 50% and another loses 100%. The daily limit is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC."
+      },
+      {
+        "title": "Who likes whom",
+        "body": "Pledge: gains 50% / loses 50% / loses 100%.",
         "bullets": [
-          "1. Select a faction and inspect Offerings. Find one item you actually want, such as an augment for your frame or a relic pack.",
-          "2. On the same screen, check its ally, opposed faction and enemy. A pledge earns 50% with its ally and deducts 50% with the opposed faction and 100% with the enemy.",
-          "3. Confirm Pledge and play a normal mission. Check the terminal or mission summary for standing gained under your active pledge. The faction’s sigil is cosmetic."
+          "Steel Meridian: Red Veil / New Loka / The Perrin Sequence.",
+          "Arbiters of Hexis: Cephalon Suda / The Perrin Sequence / Red Veil.",
+          "Cephalon Suda: Arbiters of Hexis / Red Veil / New Loka.",
+          "The Perrin Sequence: New Loka / Arbiters of Hexis / Steel Meridian.",
+          "Red Veil: Steel Meridian / Cephalon Suda / Arbiters of Hexis.",
+          "New Loka: The Perrin Sequence / Steel Meridian / Cephalon Suda."
         ]
       },
       {
-        "title": "Earn a rank and use Medallions",
-        "body": "Standing is reputation you can spend. Rank increases by reaching the standing threshold and offering the listed first-time sacrifice.",
+        "title": "What every rank costs",
+        "body": "The pattern is the same for all six. Each faction’s own guide has its exact items.",
         "bullets": [
-          "1. In the terminal, review the next rank’s cost before using standing in Offerings.",
-          "2. Reach the threshold and confirm Rank Up with the required Credits or items. Check that the rank badge changes and inspect the newly available wares.",
-          "3. Once at Rank 1, check the Syndicate missions tab in Navigation. Search the tiles for hidden Medallions as you complete the mission.",
-          "4. Visit the matching faction room in a Relay to turn those Medallions into Standing. Check the reward on the turn-in screen."
+          "Initiation: 10,000 Credits and a common resource.",
+          "Rank 1: 5,000 standing, 30,000 Credits, 2 of one resource. Opens the daily Syndicate missions.",
+          "Rank 2: 22,000 standing, 50,000 Credits, 1 Forma. Opens relic packs at 20,000 standing.",
+          "Rank 3: 44,000 standing, 100,000 Credits, 1 Orokin Catalyst or Reactor.",
+          "Rank 4: 70,000 standing, 250,000 Credits, 2 Aya. Opens weapon augments.",
+          "Rank 5: 99,000 standing, 500,000 Credits, 3 Aya. Opens Warframe augments, special weapons and the Exilus Weapon Adapter blueprint."
         ]
       },
       {
-        "title": "Example and common problems",
-        "body": "If you want Steel Meridian’s offerings, pledge to Steel Meridian and see Red Veil gain allied standing while Perrin Sequence and New Loka lose it.",
+        "title": "Two pairs that work well",
+        "body": "Pick a faction and its ally and both rise together: Steel Meridian with Red Veil, Arbiters of Hexis with Cephalon Suda, or The Perrin Sequence with New Loka.",
         "bullets": [
-          "If the daily conversion limit is full, keep playing for other rewards or use eligible Medallion turn-ins.",
-          "If your faction is negative, a pledge can build standing back toward zero. Inspect the listed recovery sacrifice before planning the return.",
-          "If you need one tradeable augment from an enemy faction, compare player trading before giving up standing with your main faction.",
-          "Cetus, Fortuna, Deimos and later hubs have their own standing systems. Visit the local vendor or bounty board to see the specific currency."
+          "Medallions from Syndicate missions raise and lower the other factions in the same way as a pledge.",
+          "If a faction is at -5,000 or lower you may need to pay a Forma or a Catalyst or Reactor to recover its rank.",
+          "To get one item from a faction you are losing, buy it from another player. Augments and the special weapons can be traded."
         ]
       }
     ],
@@ -4981,7 +4993,7 @@
         "bullets": [
           "1. In this Field Guide, open Vault and search for the exact Prime name. Expand its parts and record the relic and its reward rarity for each item you still need.",
           "2. In-game, check the Orbiter Void Relic console for the same relic names. Match the whole name, including its tier and code. A Prime Warframe usually needs its main blueprint plus Chassis, Neuroptics and Systems blueprints.",
-          "3. Open Market → Prime Resurgence, or visit Varzia at Maroo’s Bazaar on Mars. Inspect the current stock and the end time shown in-game. Check each relic’s individual rewards before buying."
+          "3. Open Market → Prime Resurgence, or visit Varzia at Maroo’s Bazaar on Mars. The Prime Vault page here lists every relic’s rewards, so you can match Varzia’s relics to the part you need before spending Aya."
         ]
       },
       {
@@ -5066,7 +5078,7 @@
         "bullets": [
           "1. For a first job, use the Taxon blueprint from the Venus Junction checklist. For another example, open Market → Rhino and select the Credits Blueprint option.",
           "2. Open Foundry in the Orbiter. Search the exact name and select the recipe. Compare each required material and the Credits cost with your balance.",
-          "3. If a resource is missing, check the Field Guide for the material and Navigation for a planet that lists it. Extract from your next run and check your total.",
+          "3. If a resource is missing, search its name here for where to farm it. The resource is yours only after you extract.",
           "4. Choose Build, then leave the item in progress. You can run missions while the timer counts down."
         ]
       },

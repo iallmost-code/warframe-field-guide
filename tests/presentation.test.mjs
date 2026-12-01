@@ -45,3 +45,13 @@ test('a faction is only quoted with a rank it has', () => {
   }
   assert.ok(checked > 400);
 });
+
+test('Sirius & Orion has all seven abilities and the Zid-An Arcanes have a route', () => {
+  const frame = catalog.groups.warframes.find(item => item.name === 'Sirius & Orion');
+  assert.equal(frame.abilities.length, 7);
+  const arcanes = catalog.groups.arcanes.filter(item => /^Zid-An /.test(item.name));
+  assert.equal(arcanes.length, 5);
+  const routes = written.find(([name]) => name === 'advanced-acquisition.json')[1].flatMap(route => route.names);
+  assert.ok(arcanes.every(item => item.drops.length && routes.includes(item.name)));
+  assert.ok(Object.values(catalog.groups).flat().every(item => (item.abilities ?? []).every(ability => !/\|[A-Z_]+\|/.test(ability.description ?? ''))));
+});

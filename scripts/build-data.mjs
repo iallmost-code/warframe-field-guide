@@ -31,9 +31,15 @@ async function sourceFile(filename, download) {
 }
 
 // The public export leaves |PLACEHOLDER| codes in Warframe passives. These are the finished sentences from the wiki.
-const { passives } = JSON.parse(await readFile(new URL('./passives.json', import.meta.url), 'utf8'));
+// It also lists only half of Sirius & Orion's abilities and leaves out the Zid-An Arcanes.
+const { passives, abilities: extraAbilities, arcanes: extraArcanes } = JSON.parse(await readFile(new URL('./passives.json', import.meta.url), 'utf8'));
 const withPassive = (item) => /\|[A-Z_]+\|/.test(item.passiveDescription ?? '') && passives[item.uniqueName]
   ? { ...item, passiveDescription: passives[item.uniqueName].text } : item;
+const withAbilities = (item) => {
+  const extra = (extraAbilities[item.uniqueName] ?? []).filter(({ name }) => !item.abilities?.some((ability) => ability.name === name));
+  return extra.length ? [...item.abilities ?? [], ...extra] : item.abilities;
+};
+const readable = (text) => text?.replace(/\|[A-Z]+_TYPE\| /g, '').replace('|LEFT_ATTACK|', 'Left attack:').replace('|RIGHT_ATTACK|', 'Right attack:');
 // The community catalog repeats some Requiem rows under a relic it could not name.
 const namedDrops = (drops) => drops?.filter(({ location }) => !/undefined Relic/.test(location ?? ''));
 
@@ -176,7 +182,7 @@ function buildCatalog(items, official, metadata, imageManifest) {
       stats: select({ ...item, statusChance }, statsKeys),
       statusChance,
       damageByType,
-      abilities: item.abilities?.map(({ uniqueName, name, description, imageName }) => ({ uniqueName, name, description, ...image({ imageName }) })),
+      abilities: withAbilities(item)?.map(({ uniqueName, name, description, imageName }) => ({ uniqueName, name, description: readable(description), ...image({ imageName }) })),
       components: item.components?.map((part) => component(part, item)),
       drops: namedDrops(item.drops),
       ...extra,
@@ -273,7 +279,8 @@ function buildCatalog(items, official, metadata, imageManifest) {
     mods,
     relics,
     resources: [...named('Resources', 'resource').filter((item) => !internalMaterial(item)), ...additionalMaterials.map((item) => entry(item, 'resource', { category: 'Resources', sourceCategory: item.category }))],
-    arcanes: named('Arcanes', 'arcane'),
+    arcanes: [...named('Arcanes', 'arcane'), ...extraArcanes.filter(({ uniqueName }) => !items.Arcanes.some((item) => item.uniqueName === uniqueName))
+      .map((item) => entry({ ...item, drops: official.byItem[dropKey(item.name)]?.map(({ location, rotation, chance, rarity }) => ({ location: rotation ? `${location}, Rotation ${rotation}` : location, type: item.name, chance, rarity })) }, 'arcane'))],
     archwing: named('Archwing', 'archwing'),
     companions: [...named('Sentinels', 'companion'), ...named('Pets', 'companion')],
     railjack: items.Railjack.map(item => entry(item, 'railjack', { category: 'Railjack weapons', masterable: false })),
