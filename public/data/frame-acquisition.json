@@ -2708,10 +2708,10 @@
       "Seriglass Shard"
     ],
     "guideId": "frame-father-equipment",
-    "summary": "Grandmother sells one for 20 Grandmother Tokens; reserve one per Trumna or Sepulcrum assembly.",
+    "summary": "Grandmother sells one for 10 Grandmother Tokens; reserve one per Trumna or Sepulcrum assembly.",
     "steps": [
       "Unlock Necralisk vendors through Heart of Deimos.",
-      "Use Grandmother token exchanges to obtain 20 Grandmother Tokens.",
+      "Use Grandmother token exchanges to obtain 10 Grandmother Tokens.",
       "Buy one Seriglass Shard; this is separate from Father blueprint standing costs."
     ],
     "sources": [
