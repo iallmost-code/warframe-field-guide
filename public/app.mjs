@@ -97,7 +97,7 @@ function cover() {
     ['farming', 'Find a farm', 'Find the mission for a resource or reward you need.', guideCategory('Farming')],
     ['vault', 'Open the Prime Vault', 'See vaulted gear and what Varzia is offering now.', '#vault'],
   ];
-  main.innerHTML = artHeading('hero', 'Origin Atlas', 'Find your next quest, get the gear you want, and see exactly how to build it.', {
+  main.innerHTML = artHeading('hero', 'Warframe Relay', 'Find your next quest, get the gear you want, and see exactly how to build it.', {
     large: true, primary: [guideLink('first-hours'), 'Start the guide'], secondary: ['#search', 'Search the Codex'],
   }) + `
     <div class="group-heading"><h2>What do you want to do?</h2><a href="#subjects">Explore every subject</a></div>
@@ -636,7 +636,7 @@ async function route() {
   const value = decode(arg);
   document.body.dataset.page = view === 'codex' ? value : view;
   document.body.dataset.section = view === 'vault' || view === 'market' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
-  document.title = view === 'home' ? 'Origin Atlas' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'Star Chart', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Origin Atlas`;
+  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'Star Chart', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
   for (const nav of document.querySelectorAll('[data-route]')) {
     const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
     if (active) nav.setAttribute('aria-current', 'page');
