@@ -1,4 +1,4 @@
-import { activeWorldEntries, renderStarChart } from './world-chart.mjs?v=4';
+import { worldCycles } from './cycles.mjs?v=1';
 import { normalize, timeLeft } from './core.mjs?v=3';
 import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 
@@ -22,8 +22,20 @@ function timed(timestamp) {
   return `<span data-expiry="${escape(timestamp)}">${escape(timeLeft(timestamp))}</span>`;
 }
 
+// Entries the provider still lists but that have already ended, finished or not yet started are not shown.
+export function activeWorldEntries(rows, now = Date.now()) {
+  return (Array.isArray(rows) ? rows : []).filter(row => !row.completed && (!row.activation || Date.parse(row.activation) <= now) && (!row.expiry || Date.parse(row.expiry) > now));
+}
+
 function splitActive(rows) {
   return activeWorldEntries(rows);
+}
+
+const cycleName = state => state ? state.charAt(0).toUpperCase() + state.slice(1) : '';
+
+function cycleLine(cycle) {
+  if (cycle.pending) return `<strong>${escape(cycle.label)}</strong> · Waiting for WarframeStat.us to update`;
+  return `<strong>${escape(cycle.label)}</strong> · ${escape(cycleName(cycle.state))} · <span data-cycle-expiry="${escape(cycle.expiry)}">${timed(cycle.expiry)}</span>${cycle.projected ? ' <span class="muted" title="WarframeStat.us is behind, so this is worked out from the cycle\'s fixed length.">(estimated)</span>' : ''}`;
 }
 
 function panel(title, content) {
@@ -35,7 +47,7 @@ function list(rows, empty) {
 }
 
 export async function renderWorld(root, current) {
-  root.innerHTML = pageHeading('World & Star Chart', 'Navigate the Origin System. Find active fissures, invasions, alerts and the next world cycle.') +
+  root.innerHTML = pageHeading('World state', 'Find active fissures, invasions, alerts and the current world cycles.') +
     `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
     <div data-world></div>${sourcesTab([{ url: 'https://docs.warframestat.us/', label: 'WarframeStat.us community API' }])}`;
   const target = root.querySelector('[data-world]');
@@ -43,21 +55,20 @@ export async function renderWorld(root, current) {
   const button = root.querySelector('[data-refresh]');
   let data = localRead('wf-guide-world', null);
   let fissureMode = 'all';
-  const chartState = { region: 'all', kind: 'all' };
 
   const paint = () => {
     if (!data) return;
     const alerts = splitActive(data.alerts);
     const fissures = splitActive(data.fissures).filter(f => fissureMode === 'all' || (fissureMode === 'hard' ? f.isHard : fissureMode === 'storm' ? f.isStorm : !f.isHard && !f.isStorm));
     const invasions = splitActive(data.invasions);
-    const cycles = [['Cetus', data.cetusCycle], ['Orb Vallis', data.vallisCycle], ['Cambion Drift', data.cambionCycle], ['Duviri', data.duviriCycle], ['Zariman', data.zarimanCycle]];
+    const cycles = worldCycles(data);
     const trader = data.voidTrader;
     const traderText = trader?.active && Date.parse(trader.expiry) > Date.now()
       ? `<p>${escape(trader.location)} · Leaves in ${timed(trader.expiry)}</p>${list((trader.inventory ?? []).map(i => escape(`${i.item} · ${i.ducats} Ducats · ${i.credits.toLocaleString()} Credits`)), 'No inventory in this response.')}`
       : trader?.activation && Date.parse(trader.activation) > Date.now() ? `<p>Arrives at ${escape(trader.location)} in ${timed(trader.activation)}.</p>` : '<p class="muted">Next visit is unavailable in this response.</p>';
     const sortie = splitActive([data.sortie].filter(Boolean))[0];
     const archon = splitActive([data.archonHunt].filter(Boolean))[0];
-    target.innerHTML = `<div data-star-chart></div><h2 class="world-feed-heading">System overview</h2><div class="live-grid">${panel('World cycles', list(cycles.filter(([,v]) => v).map(([label, v]) => `<strong>${label}</strong> · ${escape(Date.parse(v.expiry) <= Date.now() ? 'Refresh pending' : v.state ?? (v.isCorpus ? 'Corpus' : 'Grineer'))} · ${timed(v.expiry)}`), 'No cycles available.'))}
+    target.innerHTML = `<h2 class="world-feed-heading">System overview</h2><div class="live-grid">${panel('World cycles', list(cycles.map(cycleLine), 'No cycles available.'))}
       ${panel('Alerts', list(alerts.map(a => `<strong>${escape(a.mission?.description || a.mission?.node || 'Alert')}</strong> · ${escape(a.mission?.node)} · ${escape(reward(a.mission?.reward))} · ${timed(a.expiry)}`), 'No active alerts in this response.'))}
       ${panel('Void Trader', traderText)}
       ${panel('The Steel Path', data.steelPath?.currentReward && Date.parse(data.steelPath.expiry) > Date.now() ? `<p>${escape(data.steelPath.currentReward.name)} · ${escape(data.steelPath.currentReward.cost)} Steel Essence · ${timed(data.steelPath.expiry)}</p>` : '<p class="muted">Rotation unavailable.</p>')}
@@ -67,7 +78,6 @@ export async function renderWorld(root, current) {
     ${panel('Void fissures', `<div class="toolbar"><label for="fissure-mode">Show</label><select id="fissure-mode"><option value="all">All fissures</option><option value="normal">Normal</option><option value="hard">Steel Path</option><option value="storm">Void Storm</option></select></div>${fissures.length ? table(['Tier', 'Mission', 'Mode', 'Time left'], fissures.map(f => [escape(f.tier), escape(`${f.node} · ${f.missionType}`), f.isHard ? 'Steel Path' : f.isStorm ? 'Void Storm' : 'Normal', timed(f.expiry)])) : '<p class="muted">No active fissures match.</p>'}`)}
     ${panel('Invasions', list(invasions.map(i => `<strong>${escape(i.node)}</strong> · ${escape(i.desc)} · ${escape([reward(i.attacker?.reward), reward(i.defender?.reward)].filter(Boolean).join(' / '))}`), 'No active invasions.'))}
     ${panel('Nightwave', list(splitActive(data.nightwave?.activeChallenges).map(a => `<strong>${escape(a.title)}</strong> · ${escape(a.desc)} · ${escape(a.reputation)} Standing`), 'No active challenges in this response.'))}`;
-    renderStarChart(target.querySelector('[data-star-chart]'), data, chartState);
     const selector = target.querySelector('#fissure-mode');
     selector.value = fissureMode;
     selector.addEventListener('change', () => { fissureMode = selector.value; paint(); target.querySelector('#fissure-mode')?.focus(); });
@@ -86,7 +96,9 @@ export async function renderWorld(root, current) {
       data = result;
       localWrite('wf-guide-world', data);
       const age = Date.now() - Date.parse(data.timestamp);
-      status.textContent = (age > 600000 ? 'Provider is delayed · ' : 'Connected · ') + 'PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
+      status.textContent = age > 600000
+        ? `WarframeStat.us has not updated since ${date(data.timestamp)}. Cycle timers are worked out from their fixed lengths; fissures, invasions and the sortie may be out of date. · Auto-refresh every minute`
+        : 'Connected · PC world state ' + date(data.timestamp) + ' · Auto-refresh every minute';
       paint();
     } catch (error) {
       if (!current()) return;
@@ -106,6 +118,7 @@ export async function renderWorld(root, current) {
   const interval = setInterval(() => {
     if (!current()) { clearInterval(interval); return; }
     for (const el of target.querySelectorAll('[data-expiry]')) el.textContent = timeLeft(el.dataset.expiry);
+    if ([...target.querySelectorAll('[data-cycle-expiry]')].some(el => Date.parse(el.dataset.cycleExpiry) <= Date.now())) paint();
   }, 15000);
   const refreshClock = setInterval(() => {
     if (!current()) { clearInterval(refreshClock); return; }

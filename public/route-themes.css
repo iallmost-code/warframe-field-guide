@@ -184,15 +184,6 @@ body[data-section="mods"] .catalog-gallery .gear-entry { border-radius: 10px 10p
 body[data-section="resources"] .catalog-gallery .gear-entry { border-radius: 15px 3px 15px 3px; }
 body[data-section="arcanes"] .catalog-gallery .gear-entry { border-radius: 18px 18px 4px 4px; }
 body[data-section="railjack"] .catalog-gallery .gear-entry { border-radius: 2px; }
-body[data-section="live"] .star-chart {
-  border-color: #5daab9;
-  box-shadow: 0 15px 42px #001019a8, inset 0 1px #89dbeb64;
-}
-body[data-section="live"] .chart-title {
-  border-bottom: 1px solid #6aafbd80;
-  background: linear-gradient(105deg, #13333e, #0b171f);
-}
-body[data-section="live"] .chart-mission { border-top-color: #508190; }
 body[data-section="live"] .page-heading h1 { color: #d7f6ff; }
 body[data-section="home"] .art-large { --photo: var(--section-art); }
 body[data-section="home"] .art-card { border-color: color-mix(in srgb, var(--accent) 48%, var(--deep)); }

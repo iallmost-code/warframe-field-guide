@@ -1,5 +1,5 @@
 import { findGuides, matchDrops, normalize, searchEntries } from './core.mjs?v=4';
-import { renderMarket, renderWorld } from './live.mjs?v=5';
+import { renderMarket, renderWorld } from './live.mjs?v=6';
 import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 import { acquisitionIndex, acquisitionPacks, contentPacks, sourceCoverage, subjectGuides, subjects, weaponFamily } from './knowledge.mjs?v=5';
 
@@ -636,7 +636,7 @@ async function route() {
   const value = decode(arg);
   document.body.dataset.page = view === 'codex' ? value : view;
   document.body.dataset.section = view === 'vault' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
-  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'Star Chart', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
+  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'World state', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
   for (const nav of document.querySelectorAll('[data-route]')) {
     const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
     if (active) nav.setAttribute('aria-current', 'page');
