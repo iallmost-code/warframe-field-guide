@@ -249,7 +249,10 @@ function buildCatalog(items, official, metadata, imageManifest) {
     return [entry(item, 'weapon', { category, sourceCategory: item.category, ...stats })];
   });
   const materialTypes = new Set(['Resource', 'Fish Part', 'Alloy', 'Medallion', 'Ayatan Star', 'Ayatan Sculpture', 'Eidolon Shard', 'Cut Gem', 'Pet Resource', 'Equipment Adapter']);
-  const additionalMaterials = items.Misc.filter((item) => materialTypes.has(item.type) && !item.excludeFromCodex && !item.uniqueName.startsWith('/Lotus/StoreItems/'));
+  // Reward bundles, dog tags, pigments and challenge strings are game-internal items, not materials a player can farm or hold.
+  const internalMaterial = (item) => /FusionBundle|EndoJackpotBundle|EndoTier|Endo(Common|Uncommon)$|AvionicsEndo$|(AutoShared|EntratiLab|HexSyndicate|Zariman)DogTag$|SyndicateDogTags\/DogTag$|DojoColorPigment$|\/Seasons\/|\/Plants\/MiscItems\/PlantItem$/.test(item.uniqueName);
+  const materialName = (item) => item.name === 'Dna Stabilizers' ? { ...item, name: 'DNA Stabilizers' } : item;
+  const additionalMaterials = items.Misc.filter((item) => materialTypes.has(item.type) && !item.excludeFromCodex && !item.uniqueName.startsWith('/Lotus/StoreItems/') && !internalMaterial(item)).map(materialName);
   const groups = {
     warframes: items.Warframes.filter(({ masterable, excludeFromCodex }) => masterable && !excludeFromCodex).map((item) => entry(item, 'warframe')),
     weapons: [
@@ -259,7 +262,7 @@ function buildCatalog(items, official, metadata, imageManifest) {
     ],
     mods,
     relics,
-    resources: [...named('Resources', 'resource'), ...additionalMaterials.map((item) => entry(item, 'resource', { category: 'Resources', sourceCategory: item.category }))],
+    resources: [...named('Resources', 'resource').filter((item) => !internalMaterial(item)), ...additionalMaterials.map((item) => entry(item, 'resource', { category: 'Resources', sourceCategory: item.category }))],
     arcanes: named('Arcanes', 'arcane'),
     archwing: named('Archwing', 'archwing'),
     companions: [...named('Sentinels', 'companion'), ...named('Pets', 'companion')],

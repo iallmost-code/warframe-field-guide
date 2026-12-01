@@ -79,7 +79,7 @@
       },
       {
         "title": "Feather values and sources",
-        "body": "Down: 500; Vane: 1,000; Crest: 2,000; Quill: 2,500; Pinion: 5,000 standing. Eight exploration pickups contain one guaranteed Crest, two guaranteed Vanes and five Down/Vane rolls. Normal Quinn bounty tiers award 1–5 Quills. Melica Accolade deliveries and Armageddon Ravenous Angels give Quills. Awakened dormant Angels give Pinions. A Crest is an exploration feather, not the dormant Angel reward."
+        "body": "Down: 500; Vane: 1,000; Crest: 2,000; Quill: 2,500; Pinion: 5,000 standing. Eight exploration pickups contain one guaranteed Crest, two guaranteed Vanes and five Down/Vane rolls. Normal Quinn bounty tiers award 1–5 Quills. Melica Accolade deliveries and Armageddon Ravenous Void Angels give Quills. Awakened dormant Angels give Pinions. A Crest is an exploration feather, not the dormant Angel reward."
       },
       {
         "title": "Reserve the next sacrifice",
@@ -204,7 +204,7 @@
     "sections": [
       {
         "title": "Choose the right Angel",
-        "body": "Interact with a stationary dormant Angel in a Zariman mission to awaken it when the squad can handle the fight. It rewards a Voidplume Pinion. Void Armageddon's mandatory Ravenous Angel rewards a Quill. Neither encounter is a guaranteed Crest source. A bounty explicitly asking for a dormant Angel can mark its location."
+        "body": "Interact with a stationary dormant Angel in a Zariman mission to awaken it when the squad can handle the fight. It rewards a Voidplume Pinion. Void Armageddon's mandatory Ravenous Void Angel rewards a Quill. Neither encounter is a guaranteed Crest source. A bounty explicitly asking for a dormant Angel can mark its location."
       },
       {
         "title": "Physical and ethereal phases",
@@ -216,7 +216,7 @@
       },
       {
         "title": "Repeatable Pinion route",
-        "body": "Suggested loop: run Halako or an appropriate bounty, locate the dormant figure, complete or stabilize the mission, fight all phases, collect the Pinion interaction, then extract. Reserve five for Angel rank plus your weapon recipe requirement. Armageddon's round-ending Ravenous Angels cannot replace this Pinion source."
+        "body": "Suggested loop: run Halako or an appropriate bounty, locate the dormant figure, complete or stabilize the mission, fight all phases, collect the Pinion interaction, then extract. Reserve five for Angel rank plus your weapon recipe requirement. Armageddon's round-ending Ravenous Void Angels cannot replace this Pinion source."
       },
       {
         "title": "Solve the actual bottleneck",
@@ -375,11 +375,11 @@
       },
       {
         "title": "One reward means three waves plus an Angel",
-        "body": "After three defense waves, defeat the Ravenous Angel, including its ethereal Amp phase. That full round awards one rotation. AABC means the first two Angel rounds are A, third B, fourth C. The first C therefore needs 12 waves and four Angels, not just three waves."
+        "body": "After three defense waves, defeat the Ravenous Void Angel, including its ethereal Amp phase. That full round awards one rotation. AABC means the first two Angel rounds are A, third B, fourth C. The first C therefore needs 12 waves and four Angels, not just three waves."
       },
       {
         "title": "Ravenous gives Quill, not Pinion",
-        "body": "The mandatory Ravenous Angel gives a Voidplume Quill. A separate dormant Angel supplies Pinions for rank sacrifices and Incarnon recipes. Keep the defense safe before awakening any optional target."
+        "body": "The mandatory Ravenous Void Angel gives a Voidplume Quill. A separate dormant Angel supplies Pinions for rank sacrifices and Incarnon recipes. Keep the defense safe before awakening any optional target."
       },
       {
         "title": "Current reward tables",
@@ -640,7 +640,7 @@
       },
       {
         "title": "Actual chance per kill",
-        "body": "For a specific arcane in the 15-item pool, 6.67% is the conditional selection chance after the enemy passes its arcane-table roll. Base unconditional results are approximately 1.6675% from Void Angel (25% × 6.67%), 0.667% from Ravenous Angel (10% × 6.67%), and 0.3335% from Thrax Centurion/Legatus (5% × 6.67%). Rounded displays show 1.67%, 0.67% and 0.33%. A Thrax does not have a 6.67% unconditional chance for each arcane."
+        "body": "For a specific arcane in the 15-item pool, 6.67% is the conditional selection chance after the enemy passes its arcane-table roll. Base unconditional results are approximately 1.6675% from Void Angel (25% × 6.67%), 0.667% from Ravenous Void Angel (10% × 6.67%), and 0.3335% from Thrax Centurion/Legatus (5% × 6.67%). Rounded displays show 1.67%, 0.67% and 0.33%. A Thrax does not have a 6.67% unconditional chance for each arcane."
       },
       {
         "title": "Farm density, buy missing copies",

@@ -595,7 +595,7 @@
     "summary": "Voidplume Quill: 2500 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
     "steps": [
       "Complete Angels of the Zariman.",
-      "Complete Quinn bounties (normal tiers award 1–5 Quills), deliver an Accolade to Melica, or kill Ravenous Angels in Armageddon.",
+      "Complete Quinn bounties (normal tiers award 1–5 Quills), deliver an Accolade to Melica, or kill Ravenous Void Angels in Armageddon.",
       "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
       "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
     ],
@@ -619,7 +619,7 @@
     "summary": "Voidplume Pinion: 5000 Holdfast standing at Yonta; obtain the correct tier before exchanging.",
     "steps": [
       "Complete Angels of the Zariman.",
-      "Awaken and defeat a dormant Void Angel and collect its Pinion. Armageddon Ravenous Angels give Quills. Reserve five Pinions for Angel rank plus weapon recipe costs.",
+      "Awaken and defeat a dormant Void Angel and collect its Pinion. Armageddon Ravenous Void Angels give Quills. Reserve five Pinions for Angel rank plus weapon recipe costs.",
       "Check Yonta’s eight-hour resource-for-plume exchange as a limited alternate purchase.",
       "Keep rank sacrifices and recipe reserves; exchange only surplus for daily-capped standing."
     ],
@@ -728,7 +728,7 @@
     "summary": "Molt Vigor: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -756,7 +756,7 @@
     "summary": "Eternal Eradicate: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -784,7 +784,7 @@
     "summary": "Cascadia Accuracy: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -812,7 +812,7 @@
     "summary": "Fractalized Reset: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -840,7 +840,7 @@
     "summary": "Emergence Savior: Cavalero rank 1 Fallen, 5000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 1 (Fallen); buy exact missing copies from Cavalero at 5000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -868,7 +868,7 @@
     "summary": "Eternal Onslaught: Cavalero rank 2 Watcher, 5500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 2 (Watcher); buy exact missing copies from Cavalero at 5500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -896,7 +896,7 @@
     "summary": "Cascadia Flare: Cavalero rank 2 Watcher, 5500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 2 (Watcher); buy exact missing copies from Cavalero at 5500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -924,7 +924,7 @@
     "summary": "Molt Efficiency: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -952,7 +952,7 @@
     "summary": "Cascadia Empowered: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -980,7 +980,7 @@
     "summary": "Emergence Renewed: Cavalero rank 3 Guardian, 7500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 3 (Guardian); buy exact missing copies from Cavalero at 7500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -1008,7 +1008,7 @@
     "summary": "Molt Reconstruct: Cavalero rank 4 Seraph, 8500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 4 (Seraph); buy exact missing copies from Cavalero at 8500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -1036,7 +1036,7 @@
     "summary": "Eternal Logistics: Cavalero rank 4 Seraph, 8500 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 4 (Seraph); buy exact missing copies from Cavalero at 8500 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -1064,7 +1064,7 @@
     "summary": "Molt Augmented: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -1092,7 +1092,7 @@
     "summary": "Cascadia Overcharge: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
@@ -1120,7 +1120,7 @@
     "summary": "Emergence Dissipate: Cavalero rank 5 Angel, 10000 standing per unranked copy; also an Angel/Thrax drop.",
     "steps": [
       "Reach Holdfast rank 5 (Angel); buy exact missing copies from Cavalero at 10000 standing each.",
-      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
+      "Alternative base per-kill chance for this specific arcane: Void Angel ≈1.67%, Ravenous Void Angel ≈0.67%, Thrax Centurion/Legatus ≈0.33%. Enemy drops do not require the vendor rank.",
       "Run Cascade for repeated Thrax if also collecting Plasm; collect loot and extract.",
       "Combine 21 copies to reach rank 5, then equip it in the correct arcane slot."
     ],
