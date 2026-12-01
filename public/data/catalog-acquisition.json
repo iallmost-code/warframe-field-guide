@@ -35750,11 +35750,9 @@
       "Safeguard"
     ],
     "method": "Vendor / research acquisition",
-    "summary": "Buy Safeguard from Arbiters of Hexis, Cephalon Suda, Red Veil or Steel Meridian.",
+    "summary": "Buy Safeguard from Cephalon Suda or Steel Meridian.",
     "steps": [
-      "Arbiters of Hexis sells it at the rank of Maxim for 25,000 Standing.",
       "Cephalon Suda sells it at the rank of Genius for 25,000 Standing.",
-      "Red Veil sells it at the rank of Exalted for 25,000 Standing.",
       "Steel Meridian sells it at the rank of General for 25,000 Standing.",
       "Pledge to the syndicate in a Relay and earn its standing first; the Relay Syndicates guide covers ranks and standing."
     ],
@@ -38882,7 +38880,7 @@
     "method": "Vendor / research acquisition",
     "summary": "Buy Spellbound Harvest from New Loka or Red Veil.",
     "steps": [
-      "New Loka sells it at the rank of Exalted for 25,000 Standing.",
+      "New Loka sells it at the rank of Flawless for 25,000 Standing.",
       "Red Veil sells it at the rank of Exalted for 25,000 Standing.",
       "Pledge to the syndicate in a Relay and earn its standing first; the Relay Syndicates guide covers ranks and standing."
     ],

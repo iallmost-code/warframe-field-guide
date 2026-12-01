@@ -33,3 +33,15 @@ test('the subject page list never takes the related gear list', async () => {
 test('the offline page is gone and nothing still links to it', async () => {
   for (const name of ['app.mjs', 'index.html', 'live.mjs', 'vault.mjs', 'sw.js']) assert.doesNotMatch(await read(name), /#offline|offlinePage|CACHE_OFFLINE/, name);
 });
+
+test('a faction is only quoted with a rank it has', () => {
+  const ranks = { 'Arbiters of Hexis': 'Principled|Authentic|Lawful|Crusader|Maxim', 'Cephalon Suda': 'Competent|Intriguing|Intelligent|Wise|Genius', 'New Loka': 'Humane|Bountiful|Benevolent|Pure|Flawless', 'The Perrin Sequence': 'Associate|Senior Associate|Executive|Senior Executive|Partner', 'Red Veil': 'Respected|Honored|Esteemed|Revered|Exalted', 'Steel Meridian': 'Brave|Valiant|Defender|Protector|General' };
+  let checked = 0;
+  for (const [name, records] of written) for (const text of strings(records)) {
+    const [, faction, rank] = /^(.+?) sells it at the rank of (.+?) for /.exec(text) ?? [];
+    if (!ranks[faction]) continue;
+    checked++;
+    assert.ok(ranks[faction].split('|').includes(rank), `${name}: ${text}`);
+  }
+  assert.ok(checked > 400);
+});
