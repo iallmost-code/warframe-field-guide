@@ -626,7 +626,7 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
+        "body": "Clear the Mars Junction on Earth first, since the quest unlocks from it. Then activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
       },
       {
         "title": "On completion",
@@ -679,7 +679,7 @@
       },
       {
         "title": "On completion",
-        "body": "Completing Natah satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
+        "body": "Completing Natah awards an Exilus Warframe Adapter and satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
       }
     ],
     "sources": [
