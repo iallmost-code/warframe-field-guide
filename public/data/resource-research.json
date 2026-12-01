@@ -48,30 +48,6 @@
     "catalogLocation": "Location: Obtained from crates and enemies in Perita Rebellion missions (Dark Refractory)."
   },
   {
-    "name": "Alertfusionbundlelarge",
-    "url": "https://wiki.warframe.com/w/Alertfusionbundlelarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:23.723Z"
-  },
-  {
-    "name": "Alertfusionbundlemedium",
-    "url": "https://wiki.warframe.com/w/Alertfusionbundlemedium",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:23.723Z"
-  },
-  {
-    "name": "Alertfusionbundlesmall",
-    "url": "https://wiki.warframe.com/w/Alertfusionbundlesmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:23.723Z"
-  },
-  {
-    "name": "Alertrewardfusionbundle",
-    "url": "https://wiki.warframe.com/w/Alertrewardfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:23.723Z"
-  },
-  {
     "name": "Alloy Plate",
     "url": "https://wiki.warframe.com/w/Alloy_Plate",
     "checkedAt": "2026-12-01T03:42:23.723Z",
@@ -166,12 +142,6 @@
     "status": "acquisition-excerpt",
     "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 7,500 Standing 7,500 , requiring the rank of Trusted with the Ostron .",
     "catalogLocation": ""
-  },
-  {
-    "name": "Autoshareddogtag",
-    "url": "https://wiki.warframe.com/w/Autoshareddogtag",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:23.723Z"
   },
   {
     "name": "Axidite",
@@ -450,42 +420,6 @@
     "catalogLocation": "Location: Plains of Eidolon on Earth"
   },
   {
-    "name": "Cetustieraendocommon",
-    "url": "https://wiki.warframe.com/w/Cetustieraendocommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:24.044Z"
-  },
-  {
-    "name": "Cetustieraendouncommon",
-    "url": "https://wiki.warframe.com/w/Cetustieraendouncommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:24.044Z"
-  },
-  {
-    "name": "Cetustierbendocommon",
-    "url": "https://wiki.warframe.com/w/Cetustierbendocommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
-    "name": "Cetustierbendouncommon",
-    "url": "https://wiki.warframe.com/w/Cetustierbendouncommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
-    "name": "Cetustiercendouncommon",
-    "url": "https://wiki.warframe.com/w/Cetustiercendouncommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
-    "name": "Cetustierdendouncommon",
-    "url": "https://wiki.warframe.com/w/Cetustierdendouncommon",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
     "name": "Charamote Sagan Module",
     "url": "https://wiki.warframe.com/w/Charamote_Sagan_Module",
     "checkedAt": "2026-12-01T03:36:36.025Z",
@@ -526,42 +460,12 @@
     "catalogLocation": "Location: 1999 (Höllvania)"
   },
   {
-    "name": "Circuitrepeatablenormalfusionbundle",
-    "url": "https://wiki.warframe.com/w/Circuitrepeatablenormalfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
-    "name": "Circuitrepeatablesteelpathfusionbundle",
-    "url": "https://wiki.warframe.com/w/Circuitrepeatablesteelpathfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.697Z"
-  },
-  {
     "name": "Circuits",
     "url": "https://wiki.warframe.com/w/Circuits",
     "checkedAt": "2026-12-01T03:42:25.697Z",
     "status": "reference-excerpt",
     "excerpt": "Circuits are an uncommon resource that can be found on Venus, Ceres, and the Kuva Fortress. They are usually found in quantities of 35 to …",
     "catalogLocation": "Location: Venus, Ceres, and the Kuva Fortress"
-  },
-  {
-    "name": "Circuitsilvernormalfusionbundle",
-    "url": "https://wiki.warframe.com/w/Circuitsilvernormalfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.698Z"
-  },
-  {
-    "name": "Circuitsilversteelpathfusionbundle",
-    "url": "https://wiki.warframe.com/w/Circuitsilversteelpathfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.698Z"
-  },
-  {
-    "name": "Commonfusionbundle",
-    "url": "https://wiki.warframe.com/w/Commonfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:25.698Z"
   },
   {
     "name": "Condroc Wing",
@@ -811,18 +715,6 @@
     "catalogLocation": "Obtained from Daughter in the Necralisk on Deimos."
   },
   {
-    "name": "Deepspacecommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Deepspacecommonavionicsendo",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:27.303Z"
-  },
-  {
-    "name": "Deepspaceuncommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Deepspaceuncommonavionicsendo",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:27.303Z"
-  },
-  {
     "name": "Defender Insignia",
     "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
     "checkedAt": "2026-12-01T03:42:27.303Z",
@@ -870,14 +762,8 @@
     "catalogLocation": ""
   },
   {
-    "name": "Dna Stabilizers",
+    "name": "DNA Stabilizers",
     "url": "https://wiki.warframe.com/w/Dna_Stabilizers",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.146Z"
-  },
-  {
-    "name": "Dogtag",
-    "url": "https://wiki.warframe.com/w/Dogtag",
     "status": "reference-unavailable",
     "checkedAt": "2026-12-01T03:42:28.146Z"
   },
@@ -904,18 +790,6 @@
     "status": "reference-excerpt",
     "excerpt": "Dusklight Sarracenias are Plants found only in Grineer Shipyards, which are most commonly found on Ceres within pools of toxic waste.",
     "catalogLocation": "Location: Obtained by gathering Dusklight Sarracenia plants growing in Grineer Shipyards found commonly on Ceres"
-  },
-  {
-    "name": "Earthcommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Earthcommonavionicsendo",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.146Z"
-  },
-  {
-    "name": "Earthuncommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Earthuncommonavionicsendo",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.146Z"
   },
   {
     "name": "Echo Voca",
@@ -953,30 +827,6 @@
     "checkedAt": "2026-12-01T03:37:23.706Z"
   },
   {
-    "name": "Elementary, My Dear",
-    "url": "https://wiki.warframe.com/w/Elementary%2C_My_Dear",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
-  },
-  {
-    "name": "Elitealertfusionbundlelarge",
-    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlelarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
-  },
-  {
-    "name": "Elitealertfusionbundlemedium",
-    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlemedium",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
-  },
-  {
-    "name": "Elitealertfusionbundlesmall",
-    "url": "https://wiki.warframe.com/w/Elitealertfusionbundlesmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
-  },
-  {
     "name": "Embolos",
     "url": "https://wiki.warframe.com/w/Embolos",
     "status": "reference-excerpt",
@@ -989,12 +839,6 @@
     "status": "acquisition-excerpt",
     "excerpt": "After completing Jade Shadows: Constellations , The Kuva Wytch node becomes available. The mission can be started either from within Pontis Tower , or directly …",
     "checkedAt": "2026-12-01T03:37:32.151Z"
-  },
-  {
-    "name": "Endojackpotbundle",
-    "url": "https://wiki.warframe.com/w/Endojackpotbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
   },
   {
     "name": "Enigma Gyrum",
@@ -1018,12 +862,6 @@
     "checkedAt": "2026-12-01T03:42:28.147Z"
   },
   {
-    "name": "Entratilabdogtag",
-    "url": "https://wiki.warframe.com/w/Entratilabdogtag",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
-  },
-  {
     "name": "Entropic Kuva",
     "url": "https://wiki.warframe.com/w/Entropic_Kuva",
     "status": "acquisition-excerpt",
@@ -1036,12 +874,6 @@
     "status": "acquisition-excerpt",
     "excerpt": "The reusable blueprint can be purchased from Old Man Suumbaat for 2,500 Standing 2,500 , requiring the rank of Offworlder with the Ostron .",
     "checkedAt": "2026-12-01T03:37:41.942Z"
-  },
-  {
-    "name": "Evergreenloginrewardfusionbundle",
-    "url": "https://wiki.warframe.com/w/Evergreenloginrewardfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:28.147Z"
   },
   {
     "name": "Exalted Mark",
@@ -1234,12 +1066,6 @@
     "checkedAt": "2026-12-01T03:42:29.168Z"
   },
   {
-    "name": "Genericdojocolorpigment",
-    "url": "https://wiki.warframe.com/w/Genericdojocolorpigment",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:29.168Z"
-  },
-  {
     "name": "Genetic Code Template",
     "url": "https://wiki.warframe.com/w/Genetic_Code_Template",
     "status": "reference-excerpt",
@@ -1358,12 +1184,6 @@
     "checkedAt": "2026-12-01T03:42:30.137Z"
   },
   {
-    "name": "Hexsyndicatedogtag",
-    "url": "https://wiki.warframe.com/w/Hexsyndicatedogtag",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.137Z"
-  },
-  {
     "name": "Höllvanian Pitchweave Fragment",
     "url": "https://wiki.warframe.com/w/H%C3%B6llvanian_Pitchweave_Fragment",
     "status": "reference-excerpt",
@@ -1427,18 +1247,6 @@
     "url": "https://wiki.warframe.com/w/Javlok_Capacitor",
     "status": "reference-excerpt",
     "excerpt": "The Javlok Capacitor is a special resource that is used exclusively for crafting the Javlok. Javlok Capacitors can be sold for 2,500. Alternatively, Helminth may …",
-    "checkedAt": "2026-12-01T03:42:30.137Z"
-  },
-  {
-    "name": "Junctionrewardnpfusionbundlea",
-    "url": "https://wiki.warframe.com/w/Junctionrewardnpfusionbundlea",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.137Z"
-  },
-  {
-    "name": "Junctionrewardnpfusionbundleb",
-    "url": "https://wiki.warframe.com/w/Junctionrewardnpfusionbundleb",
-    "status": "reference-unavailable",
     "checkedAt": "2026-12-01T03:42:30.137Z"
   },
   {
@@ -1546,12 +1354,6 @@
     "checkedAt": "2026-12-01T03:42:30.911Z"
   },
   {
-    "name": "Loginrewardfusionbundle",
-    "url": "https://wiki.warframe.com/w/Loginrewardfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
     "name": "Longwinder Lathe Coagulant",
     "url": "https://wiki.warframe.com/w/Longwinder_Lathe_Coagulant",
     "status": "acquisition-excerpt",
@@ -1604,42 +1406,6 @@
     "name": "Mark",
     "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
     "status": "related-reference",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier1crewshipfusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier1crewshipfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier1fusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier1fusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier2crewshipfusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier2crewshipfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier2fusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier2fusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier3crewshipfusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier3crewshipfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:30.911Z"
-  },
-  {
-    "name": "Markettier3fusionbundle",
-    "url": "https://wiki.warframe.com/w/Markettier3fusionbundle",
-    "status": "reference-unavailable",
     "checkedAt": "2026-12-01T03:42:30.911Z"
   },
   {
@@ -1752,18 +1518,6 @@
     "checkedAt": "2026-12-01T03:40:15.261Z"
   },
   {
-    "name": "Mpvdualpackfusionbundle",
-    "url": "https://wiki.warframe.com/w/Mpvdualpackfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.116Z"
-  },
-  {
-    "name": "Mpvsinglepackfusionbundle",
-    "url": "https://wiki.warframe.com/w/Mpvsinglepackfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.116Z"
-  },
-  {
     "name": "Murkray Liver",
     "url": "https://wiki.warframe.com/w/Murkray_Liver",
     "status": "acquisition-excerpt",
@@ -1853,12 +1607,6 @@
     "status": "acquisition-excerpt",
     "excerpt": "Nightmare Tatters can be obtained by:",
     "checkedAt": "2026-12-01T03:40:36.886Z"
-  },
-  {
-    "name": "Nightwatchfusionbundle",
-    "url": "https://wiki.warframe.com/w/Nightwatchfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.116Z"
   },
   {
     "name": "Nistlepod",
@@ -1998,12 +1746,6 @@
     "checkedAt": "2026-12-01T03:41:08.258Z"
   },
   {
-    "name": "Plantitem",
-    "url": "https://wiki.warframe.com/w/Plantitem",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.780Z"
-  },
-  {
     "name": "Plastids",
     "url": "https://wiki.warframe.com/w/Plastids",
     "status": "reference-excerpt",
@@ -2015,24 +1757,6 @@
     "url": "https://wiki.warframe.com/w/Polymer_Bundle",
     "status": "reference-excerpt",
     "excerpt": "Polymer Bundle is an uncommon resource that can be found on Mercury, Venus and Uranus. It is usually found in quantities of 40 to 75. …",
-    "checkedAt": "2026-12-01T03:42:32.780Z"
-  },
-  {
-    "name": "Purgatoryblacktokenfusionbundle",
-    "url": "https://wiki.warframe.com/w/Purgatoryblacktokenfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.780Z"
-  },
-  {
-    "name": "Purgatorybluetokenfusionbundle",
-    "url": "https://wiki.warframe.com/w/Purgatorybluetokenfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.780Z"
-  },
-  {
-    "name": "Purgatorygoldtokenfusionbundle",
-    "url": "https://wiki.warframe.com/w/Purgatorygoldtokenfusionbundle",
-    "status": "reference-unavailable",
     "checkedAt": "2026-12-01T03:42:32.780Z"
   },
   {
@@ -2119,60 +1843,6 @@
     "checkedAt": "2026-12-01T03:41:33.100Z"
   },
   {
-    "name": "Railjackendotieralarge",
-    "url": "https://wiki.warframe.com/w/Railjackendotieralarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:32.780Z"
-  },
-  {
-    "name": "Railjackendotierasmall",
-    "url": "https://wiki.warframe.com/w/Railjackendotierasmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotierblarge",
-    "url": "https://wiki.warframe.com/w/Railjackendotierblarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotierbsmall",
-    "url": "https://wiki.warframe.com/w/Railjackendotierbsmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotierclarge",
-    "url": "https://wiki.warframe.com/w/Railjackendotierclarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotiercsmall",
-    "url": "https://wiki.warframe.com/w/Railjackendotiercsmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotierdlarge",
-    "url": "https://wiki.warframe.com/w/Railjackendotierdlarge",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Railjackendotierdsmall",
-    "url": "https://wiki.warframe.com/w/Railjackendotierdsmall",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Rarefusionbundle",
-    "url": "https://wiki.warframe.com/w/Rarefusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
     "name": "Recaster Neural Relay",
     "url": "https://wiki.warframe.com/w/Recaster_Neural_Relay",
     "status": "acquisition-excerpt",
@@ -2254,18 +1924,6 @@
     "url": "https://wiki.warframe.com/w/Saturated_Muscle_Mass",
     "status": "reference-excerpt",
     "excerpt": "Saturated Muscle Mass is a resource that can be obtained by filleting Deimos fish.",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Saturncommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Saturncommonavionicsendo",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:33.290Z"
-  },
-  {
-    "name": "Saturnuncommonavionicsendo",
-    "url": "https://wiki.warframe.com/w/Saturnuncommonavionicsendo",
-    "status": "reference-unavailable",
     "checkedAt": "2026-12-01T03:42:33.290Z"
   },
   {
@@ -2687,12 +2345,6 @@
     "excerpt": "Umbra Forma is a special variant of Forma that can be used to apply an Umbra Polarity to any Warframe or Melee Weapon to reduce …"
   },
   {
-    "name": "Uncommonfusionbundle",
-    "url": "https://wiki.warframe.com/w/Uncommonfusionbundle",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:35.377Z"
-  },
-  {
     "name": "Universal Medallion",
     "url": "https://wiki.warframe.com/w/Syndicate_Medallions",
     "status": "related-reference",
@@ -2861,12 +2513,6 @@
     "status": "reference-excerpt",
     "checkedAt": "2026-12-01T03:42:36.337Z",
     "excerpt": "The Yogwun Stomach is a Resource extracted from Yogwun, a freshwater fish found in lakes around Cetus."
-  },
-  {
-    "name": "Zarimandogtag",
-    "url": "https://wiki.warframe.com/w/Zarimandogtag",
-    "status": "reference-unavailable",
-    "checkedAt": "2026-12-01T03:42:36.337Z"
   },
   {
     "name": "Zodian",
