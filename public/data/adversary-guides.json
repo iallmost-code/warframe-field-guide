@@ -240,7 +240,13 @@
         "body": "The Warframe that performs the generating Larvling/Candidate Mercy determines the weapon bonus element. Prime variants share the base Warframe's element. This chooses neither weapon model nor bonus percentage.",
         "bullets": [
           "Impact example: Rhino. Heat: Ember. Cold: Frost. Electricity: Volt. Toxin: Saryn. Magnetic: Mag. Radiation: Loki.",
-          "See the linked current progenitor table for every Warframe, including newer releases.",
+          "Cold: Frost, Gara, Hildryn, Koumei, Narin, Revenant, Styanax, Titania, Trinity.",
+          "Electricity: Banshee, Caliban, Excalibur, Follie, Gyre, Limbo, Nova, Valkyr, Volt.",
+          "Heat: Chroma, Ember, Inaros, Jade, Kullervo, Nezha, Protea, Temple, Uriel, Vauban, Wisp.",
+          "Impact: Baruuk, Dante, Gauss, Grendel, Rhino, Sevagoth, Sirius & Orion, Wukong, Zephyr.",
+          "Magnetic: Citrine, Cyte-09, Harrow, Hydroid, Lavos, Mag, Mesa, Xaku, Yareli.",
+          "Radiation: Ash, Equinox, Garuda, Loki, Mirage, Nyx, Octavia, Qorvex, Voruna.",
+          "Toxin: Atlas, Dagath, Ivara, Khora, Nekros, Nidus, Nokko, Oberon, Oraxia, Saryn.",
           "Progenitor element also affects adversary abilities and the possible Ephemera type."
         ]
       },

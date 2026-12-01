@@ -30,6 +30,19 @@ async function sourceFile(filename, download) {
   }
 }
 
+// The public export leaves |PLACEHOLDER| codes in Warframe passives. These are the finished sentences from the wiki.
+// It also lists only half of Sirius & Orion's abilities and leaves out the Zid-An Arcanes.
+const { passives, abilities: extraAbilities, arcanes: extraArcanes } = JSON.parse(await readFile(new URL('./passives.json', import.meta.url), 'utf8'));
+const withPassive = (item) => /\|[A-Z_]+\|/.test(item.passiveDescription ?? '') && passives[item.uniqueName]
+  ? { ...item, passiveDescription: passives[item.uniqueName].text } : item;
+const withAbilities = (item) => {
+  const extra = (extraAbilities[item.uniqueName] ?? []).filter(({ name }) => !item.abilities?.some((ability) => ability.name === name));
+  return extra.length ? [...item.abilities ?? [], ...extra] : item.abilities;
+};
+const readable = (text) => text?.replace(/\|[A-Z]+_TYPE\| /g, '').replace('|LEFT_ATTACK|', 'Left attack:').replace('|RIGHT_ATTACK|', 'Right attack:');
+// The community catalog repeats some Requiem rows under a relic it could not name.
+const namedDrops = (drops) => drops?.filter(({ location }) => !/undefined Relic/.test(location ?? ''));
+
 const dropText = (html) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const dropKey = (name) => name.normalize('NFKC').toLowerCase().trim();
 const statsKeys = ['health', 'shield', 'armor', 'power', 'sprintSpeed', 'strength', 'range', 'totalDamage', 'criticalChance', 'criticalMultiplier', 'procChance', 'statusChance', 'fireRate', 'accuracy', 'reloadTime', 'magazineSize', 'multishot', 'followThrough', 'comboDuration', 'blockingAngle', 'slamAttack', 'heavyAttackDamage', 'baseDrain', 'fusionLimit', 'disposition'];
@@ -146,11 +159,12 @@ function buildCatalog(items, official, metadata, imageManifest) {
       part: found.name,
       itemCount: reference.itemCount,
       ...image(found),
-      drops: found.category === 'Components' ? found.drops : undefined,
+      drops: found.category === 'Components' ? namedDrops(found.drops) : undefined,
     };
   }
 
-  function entry(item, group, extra = {}) {
+  function entry(source, group, extra = {}) {
+    const item = withPassive(source);
     const description = item.description ?? item.levelStats?.at(-1)?.stats?.join('\n') ?? '';
     const statusChance = item.procChance;
     const damageByType = item.damage && Object.fromEntries(Object.entries(item.damage).filter(([key, value]) => key !== 'total' && value > 0));
@@ -168,9 +182,9 @@ function buildCatalog(items, official, metadata, imageManifest) {
       stats: select({ ...item, statusChance }, statsKeys),
       statusChance,
       damageByType,
-      abilities: item.abilities?.map(({ uniqueName, name, description, imageName }) => ({ uniqueName, name, description, ...image({ imageName }) })),
+      abilities: withAbilities(item)?.map(({ uniqueName, name, description, imageName }) => ({ uniqueName, name, description: readable(description), ...image({ imageName }) })),
       components: item.components?.map((part) => component(part, item)),
-      drops: item.drops,
+      drops: namedDrops(item.drops),
       ...extra,
     };
   }
@@ -265,7 +279,8 @@ function buildCatalog(items, official, metadata, imageManifest) {
     mods,
     relics,
     resources: [...named('Resources', 'resource').filter((item) => !internalMaterial(item)), ...additionalMaterials.map((item) => entry(item, 'resource', { category: 'Resources', sourceCategory: item.category }))],
-    arcanes: named('Arcanes', 'arcane'),
+    arcanes: [...named('Arcanes', 'arcane'), ...extraArcanes.filter(({ uniqueName }) => !items.Arcanes.some((item) => item.uniqueName === uniqueName))
+      .map((item) => entry({ ...item, drops: official.byItem[dropKey(item.name)]?.map(({ location, rotation, chance, rarity }) => ({ location: rotation ? `${location}, Rotation ${rotation}` : location, type: item.name, chance, rarity })) }, 'arcane'))],
     archwing: named('Archwing', 'archwing'),
     companions: [...named('Sentinels', 'companion'), ...named('Pets', 'companion')],
     railjack: items.Railjack.map(item => entry(item, 'railjack', { category: 'Railjack weapons', masterable: false })),

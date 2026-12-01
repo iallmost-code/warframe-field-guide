@@ -1332,5 +1332,34 @@
       }
     ],
     "method": "Eidolon boss rewards · capture-specific shards"
+  },
+  {
+    "names": [
+      "Zid-An Asheir",
+      "Zid-An Haras",
+      "Zid-An Osbok",
+      "Zid-An Sek-Eel",
+      "Zid-An Uskos"
+    ],
+    "guideId": "advanced-old-peace-loops",
+    "method": "Perita Rebellion · Tektolyst Arcanes",
+    "summary": "The Perita Rebellion awards one of the five Zid-An Arcanes for completing the mission: 20% each on its completion reward (Rotation C), with any of the three Recall targets.",
+    "steps": [
+      "Finish The Old Peace, then open The Perita Rebellion from the Dark Refractory.",
+      "Complete Orders for twelve minutes, then defeat the chosen boss and extract. Completing the mission is what gives the Rotation C roll.",
+      "On The Steel Path, the Commandeered Primes that appear every three Orders also drop a Tektolyst Arcane.",
+      "Marie’s rotating shop can sell them for Perita resources.",
+      "They fit Tektolyst Artifacts, and 21 unranked copies make one rank 5."
+    ],
+    "sources": [
+      {
+        "label": "Warframe Wiki · The Perita Rebellion",
+        "url": "https://wiki.warframe.com/w/The_Perita_Rebellion"
+      },
+      {
+        "label": "Digital Extremes official drop tables",
+        "url": "https://www.warframe.com/droptables"
+      }
+    ]
   }
 ]

@@ -23,7 +23,7 @@ const pageSize = 24;
 const sortName = (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true });
 const groupRank = Object.keys(groups);
 const storeKey = name => String(name ?? '').replace(/^\/Lotus\/StoreItems\//, '/Lotus/');
-const searchLink = name => `<a href="#search/${encodeURIComponent(name)}">${escape(name)}</a>`;
+const searchLink = name => `<a href="#search/${encodeURIComponent(name.replace(/^[\d,]+X /i, ''))}">${escape(name)}</a>`;
 const dropLink = (name, label = 'Official drops') => `<a href="#drops/${encodeURIComponent(name)}">${escape(label)}</a>`;
 
 export function createVaultIndex(catalog) {
@@ -150,7 +150,7 @@ function gearDetails(item, status, rotating) {
     searchLink(part.name), partSources(part, rotating), dropLink(part.name),
   ]));
   else if (item.name === 'Gotva Prime') acquisition = '<p>Baro Ki’Teer can stock this weapon. Check his inventory when he visits.</p>';
-  else acquisition = '<p>The catalog has no relic component list for this item. Check its Codex or Wiki acquisition notes.</p>';
+  else acquisition = '<p>The catalog has no relic component list for this item. No confirmed relic source is recorded.</p>';
   return note + acquisition;
 }
 
@@ -163,13 +163,13 @@ function entryCard(item, rotating, refinement) {
 }
 
 function shopPanel(rotation, live) {
-  if (!rotation) return `<p class="muted">${live === null ? 'Checking Varzia’s current rotation…' : 'Current shop data is unavailable. Check the official shop or visit Varzia in Maroo’s Bazaar.'}</p>`;
+  if (!rotation) return `<p class="muted">${live === null ? 'Checking Varzia’s current rotation…' : 'Current shop data is unavailable. Visit Varzia in Maroo’s Bazaar.'}</p>`;
   const gear = rotation.offers.filter(({ entry }) => entry.group !== 'relics');
   const relics = rotation.offers.filter(({ entry }) => entry.group === 'relics');
   return `<p class="muted">${live ? 'PC world state' : 'PC world-state snapshot'} from ${dateText(rotation.timestamp, true)} · Listed through ${dateText(rotation.expiry, true)}</p>
     ${gear.length ? `<div class="vault-offers" aria-label="Featured Prime gear">${gear.map(({ entry }) => `<a class="secondary-button" href="#search/${encodeURIComponent(entry.name)}">${thumb(entry)}${escape(entry.name)}</a>`).join('')}</div>` : ''}
     ${relics.length ? `<p><strong>Relics for Aya</strong> ${relics.map(({ entry }) => searchLink(entry.name)).join(' · ')}</p>` : ''}
-    ${rotation.offers.length ? '' : '<p class="muted">This rotation’s offers could not be matched to the catalog. Check the official shop or Varzia in-game.</p>'}`;
+    ${rotation.offers.length ? '' : '<p class="muted">This rotation’s offers could not be matched to the catalog. Check Varzia in-game.</p>'}`;
 }
 
 async function readLiveWorld() {
@@ -214,7 +214,7 @@ export async function renderVault(root, catalog, current, query = '') {
         <select aria-label="Relic era" data-vault-era><option value="">Every relic era</option>${['Lith', 'Meso', 'Neo', 'Axi', 'Vanguard'].map(era => `<option value="${era}">${era === 'Vanguard' ? 'Vanguard · Axi class' : era}</option>`).join('')}</select>
         <select aria-label="Relic refinement" data-vault-refinement>${[['Intact', 0], ['Exceptional', 25], ['Flawless', 50], ['Radiant', 100]].map(([name, traces]) => `<option value="${name}">${name} · ${traces} Traces</option>`).join('')}</select>
       </div>
-      <p class="muted">Era filtering shows relics only. Refinement changes the displayed reward odds. Confirm current relic sources in the linked drops or Varzia’s live inventory. For Requiem acquisition, see ${searchLink('Requiem Eterna Relic')}.</p>
+      <p class="muted">Era filtering shows relics only. Refinement changes the displayed reward odds. Current sources are in the drop tables and Varzia’s inventory. For Requiem acquisition, see ${searchLink('Requiem Eterna Relic')}.</p>
       <p class="count" role="status" data-vault-count></p><div class="card-list" data-vault-entries></div>
       <div class="catalog-footer"><button type="button" class="secondary-button" data-vault-more hidden>Load more</button></div>
     </section>

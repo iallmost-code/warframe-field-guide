@@ -111,7 +111,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Cerulean Fungus Extract exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Items/Plants/MiscItems/OroFungusAPlantItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
@@ -133,7 +133,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Frostcap exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Gameplay/Venus/Resources/VenusMushroomItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
@@ -155,7 +155,7 @@
     "method": "Catalog-only entry · source unverified",
     "summary": "Orokin Monitor exists in the export, but no current acquisition source was verified. Treat it as unavailable for planning until the live game establishes a source.",
     "steps": [
-      "The exported identity is /Lotus/Types/Gameplay/Venus/Resources/OrokinSensorItem.",
+      "It appears in the game’s item data, but nothing in the game is confirmed to award it.",
       "Do not farm similarly named live resources expecting this entry; no location, vendor price, or drop chance is verified."
     ],
     "sources": [
@@ -3716,7 +3716,7 @@
     ],
     "guideId": "open-world-materials",
     "method": "Reusable refining blueprint",
-    "summary": "Buy Auroxium Alloy’s reusable blueprint from Old Man Suumbaat in Cetus for 7,500 standing at Ostron rank 3 Trusted.",
+    "summary": "Buy Auroxium Alloy’s reusable blueprint from Old Man Suumbaat in Cetus for 7,000 standing at Ostron rank 3 Trusted.",
     "steps": [
       "Unlock Cetus’s services and reach Ostron rank 3 Trusted.",
       "Buy the blueprint, gather the recipe quantities shown in Components, then craft it at the Orbiter Foundry.",
@@ -4178,7 +4178,7 @@
     ],
     "guideId": "open-world-materials",
     "method": "Reusable refining blueprint",
-    "summary": "Buy Star Crimzian’s reusable blueprint from Old Man Suumbaat in Cetus for 7,500 standing at Ostron rank 3 Trusted.",
+    "summary": "Buy Star Crimzian’s reusable blueprint from Old Man Suumbaat in Cetus for 7,000 standing at Ostron rank 3 Trusted.",
     "steps": [
       "Unlock Cetus’s services and reach Ostron rank 3 Trusted.",
       "Buy the blueprint, gather the recipe quantities shown in Components, then craft it at the Orbiter Foundry.",

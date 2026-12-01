@@ -6,7 +6,7 @@ An unofficial, free Warframe fan guide with a searchable Codex, official PC drop
 
 Use Node.js 24 or later and run `node scripts/serve.mjs`. Open the printed local address. The site has no runtime package dependencies.
 
-Use the Offline database page to store the catalog, guides, drop tables and price snapshot. Saves are browser-local and are scoped to the site address. Use the player tools' JSON exports to move progress to another browser or the hosted version.
+Saves are browser-local and are scoped to the site address. Use the player tools' JSON exports to move progress to another browser or the hosted version.
 
 ## Update and publish
 

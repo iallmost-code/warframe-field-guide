@@ -188,8 +188,8 @@
         "body": "Open the Syndicates console to verify your active pledge. Open the Fissures tab to check current missions, and Prime Resurgence in the Market to see the rotating vaulted stock.",
         "bullets": [
           "Older Syndicate sigils are cosmetic. Change your pledge at the terminal when you want a different faction’s Affinity conversion.",
-          "Arbitrations unlock from the Eris Junction Focus Lens task. For Steel Path, check the required connected Star Chart nodes and then talk to Teshin.",
-          "An old relic in your inventory may still be opened in a matching Fissure. Look at the exact reward and vault status before spending it.",
+          "Arbitrations unlock from the Eris Junction Focus Lens task. Steel Path needs every connected node available before The New War, including quest-locked ones but not Mutalist Alad V, Jordas Golem or Brutus. Then ask Teshin in a Relay.",
+          "An old relic in your inventory may still be opened in a matching Fissure. The Prime Vault page here shows what it contains and whether it is vaulted.",
           "End the session with one completed unlock or one clearly identified Codex prerequisite for next time."
         ]
       }
@@ -365,7 +365,7 @@
     "sections": [
       {
         "title": "Before you commit",
-        "body": "Complete The Sacrifice and all three Prelude to War chapters. The quest supplies a loaner Railjack and a loaner Voidrig if you do not own them, but you need your own Operator Amp: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”.",
+        "body": "Complete The Sacrifice and all three Prelude to War chapters. The quest supplies a loaner Railjack and a loaner Necramech if you do not own them, but you need your own Operator Amp: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”.",
         "bullets": [
           "If you have access to Earth Proxima, one mission can help you practice repairs, ship movement and the Forward Artillery.",
           "Upgrade one comfortably survivable Warframe and your most dependable weapons. You can take breaks at checkpoints, with regular activities locked until you finish."
@@ -460,17 +460,31 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Begin a new account and follow the first set of mission markers. Choose your starting Warframe and weapons as the game introduces the controls."
+        "body": "A new account starts here. After the opening cinematic, choose Excalibur (balanced melee and mobility), Mag (crowd control) or Volt (speed and Electricity). You can earn the other two later."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Use your first ability to clear the Grineer around you. Vor has attached a control device, the Ascaris, to your Warframe.",
+          "Follow the markers through the movement and combat lessons: jumping, melee, sliding, secondary weapon, bullet jump, primary weapon, aim glide and hacking.",
+          "Pick your weapons as they appear: Skana or Bo, Lato or Kunai, Braton or Paris. You can take only one of each kind here, but the primary you leave behind is added to your inventory afterward.",
+          "At the first extraction point Vor destroys the craft. Fight him until his shields are gone and he withdraws.",
+          "Reach the impounded ship, meet Ordis, and hold off the Grineer for a couple of minutes while the engines charge."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Your starter loadout is available for Vor’s Prize. You can earn the other starting frames and weapons later."
+        "body": "You keep your starter Warframe and weapons, and Vor’s Prize begins immediately."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 42.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/42-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Awakening"
       }
     ]
   },
@@ -482,17 +496,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Begin from the new-player introduction and follow the marked missions. Check the Orbiter’s stations as they become available."
+        "body": "Starts automatically after Awakening. Your Orbiter has been looted, so each mission recovers one of its systems. Follow the white and yellow markers."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "E Prime, Earth: break into the Grineer data vault, hack the console and take the Communications segment. Installing it opens the Market and matchmaking.",
+          "Mariana, Earth: rescue Darvo. He rewards you with the Ascaris Negator blueprint.",
+          "Mantle, Earth: recover the Foundry segment and exterminate the Grineer.",
+          "Gaia, Earth: open the three Corpus supply caches for materials.",
+          "In the Foundry, build the Ascaris Negator: 100 Credits, 1 Morphics, 450 Salvage and 240 Polymer Bundle. It takes 10 seconds.",
+          "Pacific, Earth: take the Navigation segment from the galleon. You may then destroy the reactor to save a colonist convoy (you get 5 minutes to leave) or extract straight away.",
+          "Install the segment, then defeat Vor at Cambria, Earth. The Ascaris is disarmed."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest opens the Arsenal, Foundry, Codex and Navigation. Open The Teacher in the Codex after completion."
+        "body": "Your Arsenal, Market, Foundry, Codex and Navigation work. You receive 25,000 Credits and the Burston blueprint with most of its materials; farm the Ferrite on Earth. The Teacher is then in the Codex."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Vor’s Prize",
         "url": "https://www.warframe.com/en/guides/quest-guide/vors-prize"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Vor%27s_Prize"
       }
     ]
   },
@@ -504,17 +534,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Start it in the Codex immediately after Vor’s Prize. Follow the modding prompts and use the training rifle for the supplied exercises."
+        "body": "Available in the Codex straight after Vor’s Prize. It cannot be started while the Backroom is your base of operations."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Earth: follow the marker to the Orokin relic, touch it and defeat the Corpus reinforcements.",
+          "Take the Thornbak rifle and duel Teshin. Your abilities and other weapons are off. Keep your distance, avoid the marked lines and circles, and back away when his blade burns orange. The duel ends after two of his three health bars.",
+          "The first drones only take Electricity damage. At the yellow Arsenal console choose Upgrade on Thornbak and fit Stormbringer.",
+          "The second drones only take Magnetic damage. Add Cryo Rounds: Electricity and Cold combine into Magnetic.",
+          "Fight off a Corpus wave, fit Vitality to your Warframe, and clear the second wave.",
+          "Take the Mod Segment and leave within one minute. Your weapons and abilities come back on the way out.",
+          "In the Orbiter, install the segment, dissolve the spare Stormbringers into Endo, and use that Endo to rank up the equipped copy.",
+          "Board the Corpus ship, defeat the Wardens and hack Teshin free. Then capture him, hack the two terminals by the reactor, destroy the core and extract."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Earn Thornbak, starter Mods and access to the Mod Station. The quest is part of the Venus Junction checklist."
+        "body": "You keep Thornbak and gain the Mod Segment, Pressure Point, Fury, Serration, Hornet Strike, Heated Charge, Continuity, Equilibrium, Redirection, 500 Endo and 30,000 Credits. Cetus and Nightwave open. Next, clear the Venus Junction and go to Fortuna for Vox Solaris."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Teacher",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-teacher"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Teacher"
       }
     ]
   },
@@ -526,11 +573,23 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Visit Konzu in Cetus on Earth after opening the hub. Complete the requested bounty, then follow the quest prompt."
+        "body": "After Vor’s Prize, speak to Konzu in Cetus and finish a single-stage bounty on the Plains. Return to him and the quest begins. It is solo only, and a side quest."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Speak to Saya at the marker in Cetus and accept.",
+          "Plains: go west of the gate, clear the drill site, destroy the drill’s weak points and collect the Ostron Coffer from the cave. Extract at the green marker.",
+          "In the Orbiter, examine the coffer in the Codex. The Lotus gives you 25 Codex Scanners. Equip them in your Gear; the next mission will not start without them.",
+          "Plains by day: scan the three Shatter-lock shards inside the yellow circle. They glow orange through the scanner. Then clear the reinforcements and destroy the Bolkor gunship.",
+          "Pacific, Earth: survive the ambush in the shuttle bay. Aim for the Nox’s head, because the rest of its body takes far less damage. Hack the vault and scan the shard.",
+          "Plains by night: avoid the fight between the Grineer and the Teralyst. In the cave by the lake, remove the round stone on the mound, scan the last shard and leave by the other opening.",
+          "Return to the Orbiter to open the coffer."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest awards Gara’s main blueprint. Her component blueprints are available through Plains bounties."
+        "body": "You receive Gara’s main blueprint; her parts come from Konzu’s bounties. With Once Awake also finished, the Shrine Defense mission opens, which awards Koumei, Higasa and Amanata blueprints."
       }
     ],
     "sources": [
@@ -541,6 +600,10 @@
       {
         "label": "Digital Extremes · Saya’s Vigil quest changes",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Saya%27s_Vigil"
       }
     ]
   },
@@ -552,17 +615,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Access Venus, enter Fortuna and speak to Eudico. For the excavation stage, defeat the Power Carriers and deliver cells to the marked drill."
+        "body": "After The Teacher, clear the Venus Junction, enter Fortuna on Venus and speak to Eudico. The quest is solo only. Puncture and Magnetic damage are good against Corpus shields, and Toxin ignores them."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Speak to Thursby, then loot three caches inside the marked area of the Orb Vallis. Each gives off black smoke.",
+          "Shoot down the spy drone and kill 20 Corpus while Eudico erases its recording.",
+          "Speak to The Business. Enter the bunker and hack the terminal without being seen by cameras or drones.",
+          "Find the four agents inside the yellow circle.",
+          "Hack the terminal at the holding site and defend it. Terra Jailers drop data keys that speed up the hack.",
+          "Return to Eudico. Kill Power Carriers and deliver their cells to keep the excavator running for 100 seconds, then head for the coolant tower.",
+          "Return to Fortuna, take the package and detonate it at the Corpus line outside. Fight until you are told to retreat from the Profit-Taker Orb.",
+          "Take the K-Drive past the Orb, hack the tower’s control terminal and defend it, then deliver the Amarast."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Solaris United loop and provides a basic K-Drive for the Vallis."
+        "body": "You receive the K-Drive Launcher and Garuda’s main blueprint. Solaris United and Fortuna’s bounties open. The Mercury Junction is next: it asks for this quest, a Rhino blueprint bought for Credits, the Jackal defeated at Fossa, and a Rhino component started in the Foundry."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Vox Solaris",
         "url": "https://www.warframe.com/en/guides/quest-guide/vox-solaris"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Vox_Solaris_(Quest)"
       }
     ]
   },
@@ -574,11 +654,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete the Mercury Junction, then choose Once Awake in the Codex. Inside Spy vaults, avoid beams and blast doors and prioritize the terminal if an alarm starts."
+        "body": "Clear the Mercury Junction, then start it from the Codex. Bring a melee weapon or area damage. Infested are weak to Slash and Heat, and their Toxin ignores your shields, so carry healing."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "M Prime, Mercury (Spy): hack the three data vaults and extract. If an alarm starts, go straight to the terminal before the timer ends. The mission counts with at least one vault recovered.",
+          "Terminus, Mercury (Exterminate): clear the Infested from the galleon. This awards the Molten Impact mod.",
+          "Lares, Mercury (Defense): protect the power core for eight waves. The Infested have only two ways in."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion awards the Heat Sword blueprint and Molten Impact. Check the Star Chart and Codex for the next marked objective."
+        "body": "You receive the Heat Sword blueprint. The Mars Junction on Earth is next: it asks for this quest, a look at the Side Quest section of the Codex, a mission with the Boltor, and an MK1 weapon bought from the Market. If Saya’s Vigil is done, Shrine Defense opens."
       }
     ],
     "sources": [
@@ -589,6 +677,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Once_Awake"
       }
     ]
   },
@@ -600,11 +692,26 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After opening the Mars route and reaching the Deimos quest access, read Loid’s Inbox message and activate the quest. A loaner fishing spear is available during the relevant stage."
+        "body": "Clear the Mars Junction on Earth and read Loid’s Inbox message, then start it from the Codex. To reach Deimos, finish Ares, Augustus and War on Mars, pass the Deimos Junction (no tasks), then clear Horend and Phlegyas. The quest is solo only."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Destroy the two Infested hives in the Cambion Drift, killing what each one spawns, to be let into the Necralisk.",
+          "Ask Mother all three of her questions.",
+          "Search the Drift for Father, then return and speak to Daughter.",
+          "Collect 10 Fass Residue and spear 3 fish. They can only be hit while out of the exocrine. A spear is supplied if you have none.",
+          "Clear the ambush at the Necralisk door, then take the passage down toward the Heart.",
+          "Vault door: memorize the four symbols and activate the matching crystals from top to bottom. You can retry.",
+          "After the rogue Necramech disables your Warframe, walk back to the surface. You cannot fail this part, because you respawn.",
+          "Take the loaner Voidrig, destroy the three hives on the way, stand on the panels that light up, and repair the Heart with the Omni.",
+          "Defeat the rogue Necramech: hit its shoulders, face plate and the blue crack on its back.",
+          "Return to the Necralisk and speak to Grandmother."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Entrati progression loop and awards Xaku’s main blueprint. Look for Xaku’s component blueprints in Cambion Drift bounties."
+        "body": "You receive Xaku’s main blueprint and the Voidrig blueprints. The Entrati, their bounties and Mirror Defense open. Mother’s bounties award Xaku’s parts."
       }
     ],
     "sources": [
@@ -615,6 +722,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/218290327-Quest-Tips-Up-to-Second-Dream-Minimal-Spoilers"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Heart_of_Deimos"
       }
     ]
   },
@@ -626,17 +737,31 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Clear the Mars Junction on Earth first, since the quest unlocks from it. Then activate the quest in the Codex and finish the marked excavations for the Odonata components. Craft each component and the completed Archwing in the Foundry."
+        "body": "Clear the Mars Junction on Earth, then activate the quest in the Codex. Heart of Deimos comes before it on the main route. You receive the Odonata blueprint by Inbox."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Tessera, Venus (Orokin Sabotage): defend the generator to reverse the portal, take the Void Key from the Lynx, find the marked cache with the archive, then overload the Torsion Beam Device.",
+          "Excavate for the Odonata parts at Aphrodite (Venus), Mantle (Earth) and E Gate (Venus). Each needs only one completed dig, with four Power Cells to fill the excavator and 100 seconds to finish. You cannot use your primary while carrying a cell.",
+          "Build the Harness, Wings and Systems in the Foundry, then the Odonata itself.",
+          "Montes, Venus: exterminate until the mission turns into an escape and you launch in your Archwing. Weapons are supplied.",
+          "Destroy the Zeplens that cast energy nets, stay out of the Fomorian’s line of fire, and reach extraction."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Finish the introductory flight to open Archwing missions. Equip the awarded Archwing Launcher in your Gear Wheel for supported open landscapes."
+        "body": "You receive the Odonata, Imperator, Veritux and the Archwing Launcher for open landscapes. Archwing missions and the Empyrean (Railjack) section of the Star Chart open, and Natah becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Archwing",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-archwing"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Archwing"
       }
     ]
   },
@@ -648,11 +773,22 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish the Saturn-to-Uranus Junction and choose the quest in the Codex. You can complete it immediately or return before The Hex."
+        "body": "Available once you clear the Uranus Junction on Saturn. It is solo only and can wait, but it is required before The Hex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Follow the Guiding Hand and avoid combat at first, using Smoke Screen if needed. You are weak at this point.",
+          "Find your Kaithe, ride to the objectives, and buy the Summon Kaithe intrinsic when asked.",
+          "Complete the combat lessons with Sun & Moon. Block or parry ordinary attacks, dodge the ones marked with a red braided circle, and shoot your sidearm to stop attacks that show a target symbol.",
+          "Reflect ranged attacks by blocking as the blue circle closes. A parried melee attack opens the enemy to a finishing strike.",
+          "Continue through the Drifter and Warframe sections. The Warframes and weapons are supplied.",
+          "Fight to the stronghold on foot, then control the Orowyrm: jump pitches it up, crouch pitches it down, and fire breathes flame."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The quest opens Duviri’s replayable activities, including the Circuit. Start the Circuit in its normal mode to find weekly Warframe reward paths."
+        "body": "You receive the Sun & Moon blueprint, the Mountain’s Edge stance and the Kaithe. The Duviri Experience, The Lone Story and The Circuit open. Drifter Intrinsics are permanent; Decrees reset when you leave Duviri."
       }
     ],
     "sources": [
@@ -663,6 +799,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Duviri_Paradox"
       }
     ],
     "spoiler": true
@@ -675,11 +815,21 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "The Archwing unlocks Natah under the current progression route. Select its marked mission and equip Codex Scanners in the Gear Wheel."
+        "body": "It appears after The Archwing, but its missions reach Saturn and Uranus, so clear the Uranus Junction first. Equip Codex Scanners. If your Codex entry for the Oculyst is already complete, bring a Synthesis Scanner instead, because an ordinary scanner will no longer register it."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Scan the strange drones and the wreckage at the marker, then the two further targets. Missing one of those fails the mission. The wiki places this at Gaia on Earth, while the official guide describes it on the Grineer Sealab tileset of Uranus; follow the quest marker.",
+          "Cassini, Saturn: hack three consoles and defend each one for Teshin.",
+          "Sycorax, Uranus: find and capture Sergeant Scur, a Drahk Master with a Grakata.",
+          "Ariel, Uranus: survive 10 minutes.",
+          "Desdemona, Uranus: defend for 5 waves. The objective can move between four places after each wave, so be ready to run."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing Natah awards an Exilus Warframe Adapter and satisfies a Neptune Junction requirement. Finish the Junction to open The Second Dream."
+        "body": "You receive an Exilus Warframe Adapter. The Neptune Junction on Uranus is next: it asks for this quest, Tyl Regor defeated at Titania, a Uranus mission with only a melee weapon equipped, and a Rescue at Caliban."
       }
     ],
     "sources": [
@@ -690,6 +840,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Natah_(Quest)"
       }
     ],
     "spoiler": true
@@ -702,17 +856,35 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open the Codex after unlocking Neptune. Prepare a familiar loadout and set aside time for the cinematic sequence."
+        "body": "Clear the Neptune Junction, then start it from the Codex. Bring a primary, secondary and melee weapon you trust, a working Archwing, and time for a long story. Be comfortable with hacking."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Umbriel, Uranus (Archwing Spy): hack both vaults. Both are required.",
+          "Cressida, Uranus (Archwing): search the shipwreck for a tunnel blocked by rocks, break it open and reach the fragment. If you take about five minutes, the place is marked for you.",
+          "Neso, Neptune: defeat the Sentient in the portal room, put its Void Key in the Torsion Beam Device and go through.",
+          "In the tower, use the navigation console, then hack the hidden console in the generator room. Four panels open; destroy the blue vial in each. Only one is free of electricity at a time.",
+          "Plato, Lua: hack the center console and stand close to each of the three void compasses in turn, letting it drain your shields. The Shadow Stalker attacks here.",
+          "Break the four Pendula by making the floating Security Eye’s energy hit them. Your weapons cannot hurt either one.",
+          "Grimaldi, Lua (solo): reach the Reservoir. Afterward you move slowly with no weapons, but the figure you carry can fire a beam; use it on the Sentients and walk to extraction.",
+          "In the Orbiter, go to the room at the rear and fill the Somatic Link three times while the Stalker attacks.",
+          "Customize your Operator and choose a Focus school. The earlier answers only change the order the schools are shown in."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens Lua and Focus progression. Check the Pluto Junction checklist next."
+        "body": "You unlock the Operator, Focus and Lua, and receive Broken War. The Pluto Junction is next: it asks for this quest, the Hyena Pack defeated at Psamathe, the Archwing Launcher in your Gear, and the same Invasion played three times for one side."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Second Dream",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-second-dream"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Second_Dream"
       }
     ],
     "spoiler": true
@@ -725,11 +897,26 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Second Dream and the Neptune-to-Pluto Junction, then start the quest from the Codex."
+        "body": "Finish The Second Dream and clear the Pluto Junction, then start it from the Codex. Bring an Archwing and a good melee weapon: the final fight allows melee only."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Zeipel, Lua: follow Teshin, then down and capture his Specter. It fights back.",
+          "Carpo, Jupiter: down and capture a second Specter.",
+          "Naga, Sedna (solo, Archwing): stay behind the moving transport so it shields you from the red scanners. Defend the hangar console for 2 minutes and clear the room. The game then asks before locking you in; you cannot change gear after this.",
+          "Kuva Fortress: sneak past or run through the scanners. Find three Elevator Keys and insert all three to go down.",
+          "Aboard the Orbiter, fire your Void Beam at the Somatic Link, then reach the front of the ship within 1 minute, avoiding the Sentinel and steam vents.",
+          "Mountain Pass: follow the path to the cave, break the ice on the Ayatan sculpture with your beam and activate it.",
+          "Cross the bone chambers without staying on the bones. You learn Void Sling, then Void Mode, then Transference. In the last chamber, Void Sling into a Golden Maw to stun it and take control.",
+          "Queens’ chamber: Void Sling through each Kuva Guardian to disarm it, then damage it. After each group dies, three red braids can be destroyed with your beam. Repeat until all nine are gone.",
+          "Defeat Teshin with your Warframe’s melee. Then wait for the Queen to lower her shield to fire, and Void Sling into her. The choice that follows only changes the scene.",
+          "Return to the Mountain Pass and climb to the summit with Void Sling."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion expands your abilities and awards the Personal Quarters Segment blueprint. Craft the segment when preparing for Apostasy Prologue."
+        "body": "Transference is yours permanently. You also receive Broken Scepter, the Orvius blueprint, a Riven mod and the Personal Quarters Segment blueprint, which you will need for Apostasy Prologue. Sorties, the Kuva Fortress, Kuva Liches, the Quills, Vox Solaris and Rising Tide open."
       }
     ],
     "sources": [
@@ -740,6 +927,10 @@
       {
         "label": "Digital Extremes · Update 39.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/39-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_War_Within"
       }
     ],
     "spoiler": true
@@ -752,17 +943,35 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After the quest appears, read the Inbox for the Railjack Cephalon blueprint. Craft it in the Foundry and install it at a Relay or Dojo Dry Dock."
+        "body": "Finish The War Within and start it from the Codex. It can be played with a squad. Build the Railjack Cephalon: 5,000 Credits, 15 Mutagen Sample, 15 Detonite Ampule and 15 Fieldron Sample (10 seconds). Install it at a Dry Dock, in your Dojo or at the Kronia (Saturn) or Orcus (Pluto) Relay."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Each recovery mission works the same way: plant the beacon, stay in the circle, keep enemies out of it, and kill the Interference Drones that stop the scan. Then deposit the repair materials at the Dry Dock. Each repair costs 25,000 Credits.",
+          "Fuselage, Ares (Mars): 250 Plastids, 1,250 Rubedo, 3 Neural Sensors.",
+          "Propulsion, Cervantes (Earth): 250 Cryotic, 1 Orokin Cell, 1,250 Nano Spores.",
+          "Port Nacelle, Plato (Lua): 400 Circuits, 2,000 Alloy Plate, 500 Polymer Bundle.",
+          "Starboard Nacelle, Tessera (Venus): 400 Circuits, 2,000 Alloy Plate, 500 Polymer Bundle.",
+          "Tail Section, Berehynia (Sedna): 750 Ferrite, 300 Polymer Bundle, 250 Cryotic.",
+          "Engine Cowling, Orias (Europa): 10 Detonite Ampule, 750 Ferrite, 1,000 Salvage.",
+          "Confirm Cephalon Cy’s integration at the Dry Dock console. Older guides ask for Carbides and Cubic Diodes; those were removed from the repairs.",
+          "Board the Railjack, use the Reliquary Drive, collect the Void Key on Lua and bring it back. The ship cannot fly missions until you do."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Repair the recovered pieces and follow the power-source objective. A personal Railjack opens your own Proxima runs."
+        "body": "You own a Railjack and can play Empyrean missions. Chains of Harrow becomes available after you visit Onkko in Cetus."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Rising Tide",
         "url": "https://www.warframe.com/en/guides/quest-guide/rising-tide"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Rising_Tide"
       }
     ],
     "spoiler": true
@@ -775,11 +984,24 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The War Within, visit Onkko, the Quills representative, in Cetus and get the Mote Amp. He is behind a door in a rocky alley behind Konzu, the bounty giver, and the door only opens while you are in Operator form. Once both are done, the quest appears in the Codex. Bring Kinetic Siphon Traps from Simaris for the later marked objectives."
+        "body": "Finish The War Within, then visit Onkko in Cetus and get the Mote Amp. His door is in the rocky alley behind Konzu and opens only in Operator form. The quest then appears in the Codex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Pacific, Earth: search the two marked areas of the dark ship, reach Palladino and defend her until the timer ends.",
+          "Iron Wake, Earth: use Transference to enter her quarters as your Operator.",
+          "Hydra, Pluto: find and take Rell’s relic, the Donda.",
+          "Iron Wake: match each drawn face to its emotion.",
+          "Buy Kinetic Siphon Traps with Credits from Cephalon Simaris on any Relay and put several in your Gear.",
+          "Exequias (Deimos), Stephano (Uranus) and Everest (Earth): in each, trap three black figures with drawn white faces and kill them quickly before they teleport. Rell’s own apparition cannot be killed; stay away from it.",
+          "Tiwaz, Void: enter the hole at the base of the red tree and continue as your Operator.",
+          "Altar: kill all the Red Veil Fanatics, then use your Void Beam on the chains that turn blue. Repeat until every chain is gone."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion awards Harrow’s main blueprint and opens the route toward Apostasy Prologue."
+        "body": "You receive Harrow’s main blueprint and permanent access to Iron Wake. Follie’s Hunt opens. Build and install the Personal Quarters Segment before Apostasy Prologue."
       }
     ],
     "sources": [
@@ -790,6 +1012,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Chains_of_Harrow"
       }
     ],
     "spoiler": true
@@ -802,17 +1028,29 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish Chains of Harrow, craft and install the Personal Quarters Segment, and follow the interact prompt in the Quarters. Set your matchmaking to Solo first, or you cannot reach the glowing orb."
+        "body": "Finish Chains of Harrow, then build and install the Personal Quarters Segment from The War Within. You cannot be in a squad, so set matchmaking to Solo."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Enter the Personal Quarters at the rear port side of the Orbiter and touch the glowing orb by the window.",
+          "On Lua, approach the second orb and follow the purple trail.",
+          "Drop into the pit at the end, continue as your Operator and approach the pod at the end of the hall."
+        ]
       },
       {
         "title": "On completion",
-        "body": "The Sacrifice becomes available after the prologue."
+        "body": "The Sacrifice becomes available. There is no combat and no item reward."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Apostasy Prologue",
         "url": "https://www.warframe.com/en/guides/quest-guide/apostasy-prologue"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Apostasy_Prologue"
       }
     ],
     "spoiler": true
@@ -825,17 +1063,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Start it from the Codex after completing Apostasy Prologue, then go to your Personal Quarters and interact with the helmet to begin the cinematic. Read the on-screen puzzle prompts and have your starter Amp equipped if that is the one you own."
+        "body": "Finish Apostasy Prologue, start it from the Codex, then touch the helmet in your Personal Quarters. Equip Codex or Synthesis Scanners. An Amp better than the Mote Amp helps."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Lith, Earth: clear the vines from the Orokin door, survive the Ghouls and scan four objects in the grove: the sword by the tree, the helmet down the steps from it near a large rock, the debris in the grass near the entrance, and the cloth on the stone pillar.",
+          "Pavlov, Lua: find every symbol in the marked area before using each Orokin cipher. The correct answer does not work until you have found them all. A second cipher uses four pairs.",
+          "Insert the Vitruvian in the Orbiter and build Excalibur Umbra: 10,000 Credits, 1 Orokin Cell, 60 Kuva, 1,200 Nano Spores and 1,600 Alloy Plate (10 seconds). Equip him to continue.",
+          "Nuovo, Ceres: find Umbra. Your Warframe cannot damage him: stun him with Void Sling, then use Transference.",
+          "Triton, Neptune: this time he has shields. Break them with your Void Beam, stun him with Void Sling, then use Transference.",
+          "Tycho, Lua: do the same as your Operator alone, then walk to the tree and choose a response.",
+          "Lith, Earth: return with Umbra and defeat the Sentients."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens Prelude to War. Excalibur Umbra can be crafted during the quest, but it only becomes fully usable once the quest is complete. Check your Arsenal and Inbox after the finale for the gear you earned."
+        "body": "You keep Excalibur Umbra at rank 30 with Skiajati, Umbral Intensify, Umbral Fiber, Umbral Vitality, Sacrificial Steel and Sacrificial Pressure. Prelude to War becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The Sacrifice",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-sacrifice"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Sacrifice"
       }
     ],
     "spoiler": true
@@ -848,17 +1102,29 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Sacrifice, open Prelude to War under Main Quests in the Codex."
+        "body": "After The Sacrifice, open Prelude to War under Main Quests in the Codex. It has three short chapters, played in order."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Chimera Prologue: a chase on Lua with three short fights. Awards the Paracesis blueprint.",
+          "Erra: starts in your Personal Quarters. Awards the Shedu blueprint.",
+          "The Maker: a cutscene only."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Complete Chimera Prologue, Erra and The Maker in that order. Finish the entire group to satisfy the Prelude requirement."
+        "body": "The New War becomes available. Read its entry before you start, because it locks you out of other activities."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Prelude_to_War"
       }
     ],
     "spoiler": true
@@ -874,8 +1140,17 @@
         "body": "After The Sacrifice, open Prelude to War in the Codex and select Chimera Prologue."
       },
       {
+        "title": "Walkthrough",
+        "bullets": [
+          "Touch the Lotus’s headgear in your Personal Quarters.",
+          "On Lua, follow the figure. Three times it traps you in a barrier with shadows of the Lotus; defeat them to continue.",
+          "Enter the portal at the end of the chamber.",
+          "In the Sentient chamber, press fire to Void Sling to each glowing spot."
+        ]
+      },
+      {
         "title": "On completion",
-        "body": "The first chapter awards the Paracesis blueprint and opens Erra."
+        "body": "You receive the Paracesis blueprint, and the Ropalolyst fight opens. Erra is next."
       }
     ],
     "sources": [
@@ -886,6 +1161,10 @@
       {
         "label": "Warframe Support · Quest Tips",
         "url": "https://support.warframe.com/hc/en-us/articles/9503863772557-Quest-Tips-Post-Second-Dream-Spoilers-Warning"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Chimera_Prologue"
       }
     ],
     "spoiler": true
@@ -898,17 +1177,28 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open Prelude to War in the Codex after finishing Chimera Prologue and choose Erra."
+        "body": "After Chimera Prologue, open Prelude to War in the Codex and choose Erra."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Touch the glowing headgear in your Personal Quarters.",
+          "Watch the flashback and follow any prompts to the end."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Finish the cinematic, then return to Prelude to War for The Maker."
+        "body": "You receive the Shedu blueprint. The Maker is next."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Erra_(Quest)"
       }
     ],
     "spoiler": true
@@ -921,17 +1211,27 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Open Prelude to War in the Codex after completing Erra and choose The Maker."
+        "body": "After Erra, open Prelude to War in the Codex and choose The Maker."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Watch the cutscene. There is no mission."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check the Main Quests list for The New War when all three Prelude chapters show as completed."
+        "body": "All of Prelude to War is complete and The New War becomes available."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · Prelude to War",
         "url": "https://www.warframe.com/en/guides/quest-guide/prelude-to-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Maker"
       }
     ],
     "spoiler": true
@@ -944,17 +1244,39 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete Prelude to War and start the quest only when you have time for a longer story. The current official guide confirms loaner Railjack and Necramech equipment if either is missing. You do need an Operator Amp of your own: without one the game stops you with “You must obtain an Operator Amp to begin this Quest”."
+        "body": "Finish Prelude to War and own an Amp. Without one the game says “You must obtain an Operator Amp to begin this Quest”. The official guide says a Railjack and Necramech are lent if you lack them, while the wiki lists owning a Railjack as required, so finish Rising Tide first to be safe. Expect 2 to 6 hours. Progress saves between missions, but other activities are locked until you finish and your loadout is limited. Type NEWWAR to confirm."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Kahl: fight across the Plains, sneak past the Sentient patrols, take the bomb and reach the Condrix. He has grenades and deployable cover, and refills at ammo dispensers.",
+          "Veso: use Breacher MOAs to reach terminals and clear debris, and Shield Drones to get past turrets. Against the Jackal, shoot its front legs until it fires its laser, break its shields, then detonate a Breacher MOA beneath it while it repairs.",
+          "Railjack: fight the Sentient fleet, clear the boarding party that sabotages the slingshot, wait for it to repair, then face the mothership and launch Teshin.",
+          "Teshin: match your element to each Sentient’s shield (first ability Heat, second Cold, third Electricity). Break the energy locks with the thrown Orvius; you have 25 seconds between locks.",
+          "Drifter: infiltrate the Narmer outpost, then slip past the Deacons in Fortuna and the Spaceport without being noticed.",
+          "Uranus: reach Hunhow, take the Nataruk bow and fight back out. Releasing slightly before full draw is the strongest shot.",
+          "Answer the classroom questions. There is no penalty for a wrong answer.",
+          "Archons: Boreal (Earth), Amar (Mars) and Nira (Jupiter) can be fought in any order, and two are needed to continue. Break their grapple by pressing melee quickly. Abort the mission if you want to choose a different one.",
+          "Choose the Drifter or the Operator. This only changes appearance and dialogue.",
+          "Cetus and the Murex: free the Ostrons, climb the Unum’s tower by hitting the reactive crystals, and activate the two at the top within 60 seconds.",
+          "Praghasa: shelter your Railjack behind wreckage during heat waves, then clear the way in a Necramech. Destroy the three Orphix generators and defeat the last Archon.",
+          "Final fight: stand so that the Lotus’s beam, and later Ballas’s, hits the Narmer lenses, then attack Ballas with your Void Beam when his shield drops.",
+          "Choose who the Lotus becomes. The name cannot be changed later."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Normal activities are unavailable until completion, with progress saved in segments. Check your Inbox afterward for Nataruk and the other quest rewards."
+        "body": "You receive the Sirocco Amp, Nataruk, Rumblejack and 3-day Affinity and Credit Boosters, and unlock the Drifter. Narmer and Deepmines bounties open, along with Angels of the Zariman, Veilbreaker, Jade Shadows and Whispers in the Walls."
       }
     ],
     "sources": [
       {
         "label": "Official Quest Guide · The New War",
         "url": "https://www.warframe.com/en/guides/quest-guide/the-new-war"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_New_War"
       }
     ],
     "spoiler": true
@@ -967,17 +1289,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The New War, then start Angels of the Zariman from the Codex. Follow the tutorial prompts for the marked missions."
+        "body": "Finish The New War, then start it from the Codex. It is solo only and cannot be replayed. Spend any Focus points and equip a better Amp than the Mote Amp, such as Sirocco."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Search the Zariman for the source of the song and meet the Holdfasts.",
+          "Void Cascade: close the three rifts on each Exolizer with Void damage or Void Sling, destroy the manifestation above it, then kill the Thrax. Beat its body first, then finish its spectral form with Void damage.",
+          "Speak to Quinn.",
+          "Void Flood: collect Vitoplast and deposit it at three Void Ruptures. Sealing one lowers the danger gauge by 30%. Defeat the Thrax and extract.",
+          "Void Armageddon: collect Argozene and build a turret to protect the Exodampers. Costs are Mazuka 40, Faradon 50, Corralizer 60 and Giottica 60.",
+          "After two Exodampers, fight Kira. Empty her first health bar, jump into the bubble above her, and attack her ethereal form as your Operator. Break the two protecting spheres with Void Sling. Then finish her body.",
+          "Return to Quinn and place the memorial."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens Zariman bounties, Voidplume standing and Cavalero’s Incarnon offerings."
+        "body": "The Zariman’s missions, the Holdfasts and the Chrysalith open, along with your Dormizone. You receive a Voidplume Pinion and Voidshell sets. Quinn’s bounties award Gyre, Aeolak and Hespar parts, and Cavalero sells Incarnon weapons."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 31.5.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/31-5-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Angels_of_the_Zariman"
       }
     ],
     "spoiler": true
@@ -990,17 +1328,34 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The New War, select Veilbreaker in the Codex and follow the solo mission prompts."
+        "body": "Finish The New War, then start it from the Codex. It is a solo side quest and you mostly play as Kahl."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Aboard the Murex, disable the Medusa Hub by shooting its nine energy nodes in order in under a minute.",
+          "As Kahl, pick up the Grakata. Its ammo does not run out, and enemies may drop grenades.",
+          "Free prisoners by standing in each dissipation field until the gauge fills. The field moves.",
+          "Command freed soldiers: the waypoint button enters command mode, fire gives the order and aim calls them back. They can blow up debris, focus a target, hold a spot or revive an ally.",
+          "Use the jetpack you find, then have your squad hold separate fields at the same time.",
+          "Blow up the nodes around the trapped Bolkor, fire its gun during the flight, and continue on foot after the crash.",
+          "Free two more Grineer and reach the hangar.",
+          "Return to the Drifter’s Camp and speak to Kahl."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the Archon Hunt route and starts the camp’s Garrison progression. Check your Inbox and the camp after the quest."
+        "body": "Archon Hunts, Kahl’s Garrison and his weekly Break Narmer missions open. An Inbox message contains the Helminth Archon Shard Segment blueprint."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 32.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/32-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Veilbreaker"
       }
     ],
     "spoiler": true
@@ -1013,11 +1368,25 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The New War, choose Jade Shadows from the Codex. Reserve time to finish the self-contained quest before doing other activities."
+        "body": "Finish The New War, then start it from the Codex. It is not required for the main story, but Constellations needs it. You play as the Stalker."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Follow the green feathers and markers, then board his ship.",
+          "Learn his abilities: Teleport finishes an enemy, Marked stuns one and makes it explode on death, Smoke Screen hides him, and Punishment reflects damage while healing him. He deals far more critical damage while unseen.",
+          "Bioplasma: hack at least three of the four vaults and extract. He hacks terminals automatically, so run for the terminal if you are caught.",
+          "Inject the medicine and defeat the Corpus.",
+          "Orbiter: avoid Ordis’s orange light. The rear door opens only for him, so wait until he approaches it and slip in behind.",
+          "Defeat the Juggernaut Behemoth. Hit its underbelly when it rears up, and use Punishment to heal.",
+          "Press the matching button as the marker crosses each dot in the rhythm section.",
+          "Escape with the charged scythe. You cannot be harmed here.",
+          "Walk forward under the bombardment and make the final choice. It carries into Constellations."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens Ascension at Brutus and the later Jade Shadows: Constellations quest."
+        "body": "You receive Jade’s blueprint and the Stalker’s Lair scene and portraits. Ascension at Brutus and Constellations open."
       }
     ],
     "sources": [
@@ -1028,6 +1397,10 @@
       {
         "label": "Digital Extremes · Update 36.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Jade_Shadows"
       }
     ],
     "spoiler": true
@@ -1040,17 +1413,33 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Jade Shadows, activate Constellations in the Codex. Digital Extremes estimates roughly 30–40 minutes and regular content is unavailable until it is complete."
+        "body": "Finish Jade Shadows, then start it from the Codex. It takes about 30 to 40 minutes, locks other activities until complete, and cannot be replayed. Type FATHER to confirm."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Fight the two Warframes over the Orb Vallis as the Stalker. Revives are unlimited. When one runs out of health, interact and press melee for the clash.",
+          "Speak to Hunhow, then board the Orbiter and use the Helminth to distract Ordis so you can enter the Personal Quarters.",
+          "Venus: complete one round of Interception with Umbra.",
+          "Choose which mentor to hunt first; you fight both. Vena: a Spy mission with Blood Binds on the terminals, then the fight. Ryoku: avoid the laser grids, defeat the Shadow Clones in the lockdown, then the fight.",
+          "Between hunts you can switch to Umbra’s weapons.",
+          "Uranus Proxima: clear the Murmur, defeat the false Jade (she can disable Smoke Screen), take the Void Spark and extract.",
+          "Return to the lair, deliver the Spark and follow the closing scenes."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Unlock Pontis Tower and two Uranus Proxima missions. Check the Inbox for the Sirius & Orion main blueprint."
+        "body": "The Inbox contains the Sirius & Orion main blueprint. Pontis Tower and two Uranus Proxima missions open."
       }
     ],
     "sources": [
       {
         "label": "Digital Extremes · Update 43.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/43-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Jade_Shadows:_Constellations"
       }
     ],
     "spoiler": true
@@ -1063,11 +1452,23 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish The New War and Heart of Deimos, then use the Codex to start the quest. Follow the objective markers through its introductory mission modes."
+        "body": "Finish Heart of Deimos and The New War, then meet Loid in the Necralisk. Bring a strong primary, because you lose your secondary for part of the quest. The Murmur are usually weak to Electricity and Radiation and resist Viral."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Explore Albrecht’s Laboratories and take the Grimoire. Its alternate fire throws a large orb, which recharges faster as you land hits.",
+          "Survive the first Murmur attack and wake the Sleeper. In the 1999 section you play as Arthur.",
+          "Mirror Defense: protect the two objectives in turn for two waves, and collect Vosphene Glyphs to strengthen them.",
+          "Netracell: get the Keyglyph, hack the three marked terminals to find the vault, then clear enemies and destroy each Necramite. With this Keyglyph, enemies explode with Void energy when they die.",
+          "Build the Jahu Gargoyle in the Foundry: 19 Credits and 1 Shrill Voca, 99 seconds.",
+          "Exterminate to recover the missing page.",
+          "Defend the Sanctum and defeat the Fragmented Suzerain. Aim for the teal spheres it exposes."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Earn the Grimoire and open the Sanctum Anatomica, Cavia and associated mission modes."
+        "body": "You receive the Grimoire at rank 30 with a Catalyst and slot, Qorvex’s blueprint, a Melee Upgrade Segment, Mentor’s Legacy and a Melee Arcane Adapter. The Cavia and their missions open, and The Lotus Eaters is next."
       }
     ],
     "sources": [
@@ -1078,6 +1479,10 @@
       {
         "label": "Digital Extremes · Update 35.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/35-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Whispers_in_the_Walls"
       }
     ],
     "spoiler": true
@@ -1090,11 +1495,18 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Whispers in the Walls, start the quest from the Codex. Allow time for a brief cinematic with no demanding combat."
+        "body": "Finish Whispers in the Walls, then start it from the Codex. It is a short, solo story scene that cannot be replayed, with no combat or puzzles."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Go to the cliff edge in Sanctum Anatomica and meet the Lotus.",
+          "Answer the pager, then follow the Kavat through the mall to the second one."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the quest opens The Old Peace and checks a prerequisite for The Hex."
+        "body": "The Old Peace becomes available. The Hex also needs The Duviri Paradox."
       }
     ],
     "sources": [
@@ -1105,6 +1517,10 @@
       {
         "label": "Digital Extremes · Update 36.1.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/36-1-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Lotus_Eaters"
       }
     ],
     "spoiler": true
@@ -1117,11 +1533,25 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Lotus Eaters and The Duviri Paradox, then start The Hex in the Codex. Most sections provide gear or characters specific to the quest."
+        "body": "Finish The Lotus Eaters and The Duviri Paradox, then start it from the Codex. It takes about an hour and a half and locks other activities. Type KALYMOS to confirm. Most sections supply characters and gear, but short ones use your own loadout."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Ride the Atomicycle as Arthur. Its abilities are a boost, homing missiles, a cloaked dismount and a bomb. Recall it from the Gear Wheel.",
+          "H-04 Efervon Tank: destroy the eight vents above its treads, pick up the Scaldra rocket launcher and fire until the prompt appears to finish it.",
+          "Enter the cave and continue to the clash with the Warframe.",
+          "Exterminate the Scaldra as the Drifter with the supplied Excalibur.",
+          "Hell-Scrub: survive 10 minutes. Shoot the blue growth off infested Hell-Scrubbers before they turn hostile.",
+          "Follow Kalymos to the Backroom and enter KALYMOS at the computer.",
+          "Convoy: free Aoi, board the truck and continue.",
+          "Choose Arthur, Amir, Leticia or Aoi for the next fight, then play Eleanor’s section and destroy the Rotpods.",
+          "Finish the Zariman and reactor sections."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check the Inbox for Cyte-09’s blueprint. The Höllvania hub, bounties and Hex relationship system become available."
+        "body": "You receive Cyte-09’s blueprint, Magnetic Might and a built Forma. Höllvania, its bounties and the Hex open. The Finale follows when you reach Liked with all six members."
       }
     ],
     "sources": [
@@ -1132,6 +1562,10 @@
       {
         "label": "Digital Extremes · Update 38.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/38-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Hex_(Quest)"
       }
     ],
     "spoiler": true
@@ -1144,11 +1578,18 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Hex, advance the Syndicate and reach Liked with all six original members using the relationship system. Follow the resulting quest prompt."
+        "body": "After The Hex, reach Rank 3 (2-for-1) with the Syndicate, then Liked with all six members. Raise chemistry by chatting or sending gifts on KIM and by running each member’s bounties, once a day each. Then choose “Attempt New Year’s Eve Again?” in the Backroom. Allow at least 15 minutes, with other activities locked."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "On the Zariman, fight the Murmur and reach each member’s moment to change what happens to them.",
+          "Continue until the sequence is complete."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the Finale allows you to reach Rank 4 with The Hex when you meet its other requirements."
+        "body": "You receive The Hex Noggle Collection and can advance to Rank 4 (Hot & Fresh) when you meet its other costs."
       }
     ],
     "sources": [
@@ -1159,6 +1600,10 @@
       {
         "label": "Warframe Wiki · The Hex Finale",
         "url": "https://wiki.warframe.com/w/The_Hex_%28Syndicate%29"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Hex_(Quest)"
       }
     ],
     "spoiler": true
@@ -1171,11 +1616,27 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After The Lotus Eaters, choose The Old Peace from the Codex and launch its new Star Chart mission."
+        "body": "Finish The Lotus Eaters, choose The Old Peace in the Codex and launch its new Star Chart mission. It cannot be started with the Backroom as your base. Bring a Warframe that can handle the Murmur, for a section in the present day. In most other places, dying returns you to a checkpoint without a revive."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Reach the Hunhullus, avoiding its beams and quietly killing the small Sentients with your bow.",
+          "Hunhullus: break the weak points on its knees, then damage the body. Dead Sentients leave grapple points, which also add Void damage to your attacks. Empty two of its three health bars.",
+          "Explore the Tauron Academy. No dialogue choice fails.",
+          "Boro Overlook: defeat the Dax, use Tauron Strike on the Makvoss Cannon, then defeat the Dacolyst. Jump its rotating projectiles and kill its summons quickly.",
+          "Gharman Plains: down and interrogate each marked Lustratus. Before the third, collect three codes from Anarchs while the targeting node fills.",
+          "Perintol Crater: stay beside the palanquin so it keeps moving, then defeat the Typholyst.",
+          "Defend Itzam.",
+          "Take a buff from the spectral Warframe (90 seconds) and defeat Commandeered Protea Prime. Then, on Deimos, do the same with Commandeered Caliban Prime.",
+          "Fight the Hunhullus again and empty all three health bars.",
+          "Burn down the Grineer and gunships with your Operator’s beam.",
+          "Walk to the marker and take control of Uriel. Use Infernalis to break blocked doors, then decide Daklo’s fate."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completion opens the update’s replayable modes and counts toward Prologue to Tau."
+        "body": "You receive Uriel’s blueprint, 75 each of Lyroic Bridge, Ren Hypercore and Ascaris Prime, and an Operator accessory. The Dark Refractory (The Perita Rebellion and The Descendia) and La Cathédrale open. With The Hex also done, Prologue to Tau is next."
       }
     ],
     "sources": [
@@ -1186,6 +1647,10 @@
       {
         "label": "Digital Extremes · Update 41.0.0",
         "url": "https://www.warframe.com/en/patch-notes/pc/41-0-0"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/The_Old_Peace"
       }
     ],
     "spoiler": true
@@ -1198,11 +1663,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Finish both The Hex and The Old Peace. Open Prologue to Tau in the Codex and complete Lua, Vessel and Eris Mortem in order."
+        "body": "Finish both The Hex and The Old Peace, then open Prologue to Tau in the Codex. It has three short chapters, played in order."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Lua: a memory played as the Lotus.",
+          "Vessel: pilot a Vessel on Eris.",
+          "Eris Mortem: a cutscene."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Completing the series prepares your account for the next cinematic quest announced for Warframe: Tau."
+        "body": "The current main story is complete. After Eris Mortem, Eris appears as a debris field, but its Infested Ship missions remain."
       }
     ],
     "sources": [
@@ -1213,6 +1686,10 @@
       {
         "label": "Digital Extremes · Update 44.1.2",
         "url": "https://www.warframe.com/en/patch-notes/pc/44-1-2"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Prologue_to_Tau"
       }
     ],
     "spoiler": true
@@ -1225,11 +1702,19 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete The Hex and The Old Peace, then select Lua from the Prologue to Tau entry in the Codex."
+        "body": "Finish The Hex and The Old Peace, then choose Lua under Prologue to Tau in the Codex."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "In Sanctum Anatomica, go to the Dark Refractory, use Transference and speak to the Operator.",
+          "Enter the pool.",
+          "As the Lotus, fight through the Sentients to the Void Pendula. Ability 1 fires a projectile and ability 2 releases a shockwave. She has no weapons and can only dash."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Return to the Codex afterward for the second chapter, Vessel."
+        "body": "Vessel follows immediately."
       }
     ],
     "sources": [
@@ -1252,11 +1737,20 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "Complete Lua and start Vessel from the same Prologue to Tau Codex entry."
+        "body": "Starts straight after Lua."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Go to the Dry Dock at Kronia Relay, Saturn, and customize your Vessel. The wiki reports that you cannot change it at a Dry Dock afterward, while the official guide says you can, so take your time here.",
+          "Deploy to Eris Dermacrust.",
+          "Walk the Vessel to the Moonflesh. It cannot be harmed. Ability 1 stomps and ability 2 fires a continuous beam.",
+          "Defeat the Wyrm and watch the scene."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Follow the mission’s objective prompts and return to the Codex to continue the series."
+        "body": "Eris Mortem is next."
       }
     ],
     "sources": [
@@ -1279,11 +1773,17 @@
     "sections": [
       {
         "title": "How to start",
-        "body": "After Vessel, start Eris Mortem from Prologue to Tau in the Codex."
+        "body": "Available as soon as Vessel is complete."
+      },
+      {
+        "title": "Walkthrough",
+        "bullets": [
+          "Watch the cutscene. There is no mission."
+        ]
       },
       {
         "title": "On completion",
-        "body": "Check that the full Prologue to Tau shows as complete before starting the next Tau story release."
+        "body": "You receive the Praghasa Awakened Scene. Eris becomes a debris field on the Star Chart, and its Infested Ship missions remain playable."
       }
     ],
     "sources": [
@@ -1294,6 +1794,10 @@
       {
         "label": "Digital Extremes · Iceblade Known Issues",
         "url": "https://forums.warframe.com/topic/1523875-known-issues-iceblade-of-narin-updated-nov-12/"
+      },
+      {
+        "label": "Warframe Wiki · quest page",
+        "url": "https://wiki.warframe.com/w/Eris_Mortem"
       }
     ],
     "spoiler": true
@@ -1331,7 +1835,7 @@
           "Before using Forma, check if moving or ranking existing mods solves the problem. To add a polarity, use a ranked item through Upgrade → Actions; regular Forma resets equipment rank.",
           "If a higher-ranked mod will not fit, move it to a matching slot, lower the drain elsewhere or use a separately owned lower-ranked copy.",
           "If targets still take too long, compare time to defeat them on the same node. Test one change at a time and inspect the faction’s suggested vulnerabilities in Navigation.",
-          "If you rely on crowd control, focus an Eximus unit’s Overguard before using the control ability. For later upgrades, check Arbitration Honors for the applicable Galvanized mod."
+          "If you rely on crowd control, focus an Eximus unit’s Overguard before using the control ability. Later, Arbitration Honors sells the Galvanized mods for 20 Vitus Essence each."
         ]
       }
     ],
@@ -1777,20 +2281,19 @@
     "description": "Use Nightwave Cred for a direct source of this crafting material.",
     "sections": [
       {
-        "title": "Buy the Nightwave bundle",
-        "body": "Open Nightwave from the Orbiter or the Nightwave entry in Navigation. Go to Cred Offerings and look up Nitain Extract.",
+        "title": "Buy it from Nightwave",
+        "body": "Nightwave’s Cred Offerings always sell 5 Nitain Extract for 15 Cred, with no purchase limit. This is the main source.",
         "bullets": [
-          "1. If you need Cred, return to Acts and select challenges you can finish on unlocked missions. Inspect the reward track for the next Cred grant.",
-          "2. Complete acts, check the Nightwave rank and return to Cred Offerings. Buy the five-pack of Nitain Extract when your balance covers it.",
-          "3. Open the required Foundry recipe and verify its Nitain line. Keep enough for the current project before spending other Cred."
+          "Earn Cred by completing Nightwave Acts and ranking up.",
+          "Spend it before the season ends: leftover Cred cannot be used in the next season’s shop."
         ]
       },
       {
-        "title": "If you are short on Cred",
-        "body": "Read the active track and the store currency. A previous series’ Cred cannot pay the current store.",
+        "title": "Other sources",
+        "body": "All are slow. Use them only while doing something else.",
         "bullets": [
-          "The drop table includes low-probability Nitain sources such as some Sabotage cache reward pools. Check the exact mission and cache tier before taking that route.",
-          "If the missing item is an Orokin Reactor or Catalyst, inspect the separate Nightwave offer and compare how much Cred you need for both projects."
+          "Find all three resource caches in Reactor Sabotage or Exterminate (Rotation C): up to 2%, for example Cypress on Pluto, Rusalka on Sedna, Stribog in the Void and Dakata in the Kuva Fortress.",
+          "Ghoul Purge bounties in Cetus, while the event runs: 3.57% to 4.72% depending on the stage."
         ]
       }
     ],
@@ -2554,30 +3057,30 @@
     "description": "Find bulk materials early without paying Platinum for single resources.",
     "sections": [
       {
-        "title": "Read the recipe, then pick the planet",
-        "body": "Open the Foundry and write down the resources you lack. Check each one against an unlocked planet’s resource list.",
+        "title": "Where each one is",
         "bullets": [
-          "1. Start on Earth for Ferrite and Rubedo. Check a short node you already unlocked or Tikal if you can defend Excavators.",
-          "2. Take a Venus mission such as Malva Survival for Alloy Plate, Circuits and Polymer Bundle. Ceres combines Alloy Plate and Circuits with Dark Sector Credits when you unlock it.",
-          "3. Check Mars for Salvage. For a small request, break crates and open lockers in a mission you already need for progress."
+          "Ferrite: Earth, Mercury, Neptune, Lua, the Void and the Zariman.",
+          "Rubedo: Earth, Lua, Phobos, Europa, Pluto, Sedna and the Void.",
+          "Salvage: Mars, Jupiter and Sedna.",
+          "Alloy Plate: Venus, Phobos, Ceres, Jupiter, Pluto and Sedna.",
+          "Circuits: Venus, Ceres and the Kuva Fortress.",
+          "Polymer Bundle: Venus, Mercury and Uranus.",
+          "Nano Spores: Saturn, Neptune, Eris and Deimos.",
+          "Plastids: Phobos, Saturn, Uranus, Pluto and Eris."
         ]
       },
       {
-        "title": "Equip pickup help",
-        "body": "Bring your comfortable weapon so you can search the route without struggling with the objective.",
+        "title": "Fast early routes",
         "bullets": [
-          "After crafting Taxon, equip Vacuum on it at Arsenal → Companion → Upgrade. If your companion supports Fetch, it can fill the same pickup role.",
-          "If you own loot radar, equip it before a container route. Break crates and larger resource formations that appear along side corridors.",
-          "For a large batch, choose a low-level endless mission, stay near teammates and move through rooms to collect drops before extracting."
+          "Earth: Tikal (Excavation) for Ferrite, Rubedo and Neurodes.",
+          "Venus: Malva (Survival) for Alloy Plate, Circuits and Polymer Bundle.",
+          "Ceres: Gabii (Survival) or Seimeni (Defense) for Alloy Plate, Circuits and Credits.",
+          "Mars: Wahiba (Survival) for Salvage and Morphics."
         ]
       },
       {
-        "title": "Check the material actually arrived",
-        "body": "Read the resource list in mission results and reopen the exact Foundry recipe. If it still does not start, check the remaining ingredient and the Credit cost.",
-        "bullets": [
-          "For Rhino, start on Earth for Ferrite, Rubedo and Neurodes. Use Venus for Circuits, Alloy Plate and Polymer Bundle.",
-          "If a map’s resource panel lists the material but you found none, take a route with more time to break containers or fight enemies."
-        ]
+        "title": "Pick up more",
+        "body": "Equip Vacuum on Taxon or Fetch on another pet so drops come to you. Break lockers, crates and the larger resource deposits in side rooms. In an endless mission, stay with your team and move between rooms to collect before extracting."
       }
     ],
     "sources": [
@@ -2624,22 +3127,23 @@
     "description": "Find Aya through Void missions or bounties and exchange it for currently rotating relics.",
     "sections": [
       {
-        "title": "Check the relic first, then earn Aya",
-        "body": "Aya is the in-game currency used for rotating Prime Resurgence relics.",
+        "title": "Earn Aya",
+        "body": "Best listed chances in the official drop tables. Each is for one stage reward, so a whole bounty gives several rolls.",
         "bullets": [
-          "1. Find Varzia in Maroo’s Bazaar on Mars or open Market → Prime Resurgence. Identify the relic name and inspect its reward list.",
-          "2. For Aya, check eligible Void mission rewards in the official drop tables or inspect the reward preview at a bounty vendor. Bring a loadout that can reliably complete the chosen mission or bounty tier.",
-          "3. Run the mission to completion or finish the bounty stages. Check the mission results for Aya. You can also check Syndicate Offerings for a relic pack with a possible Aya roll.",
-          "4. Return to Varzia, exchange Aya for the desired relic and open it through the matching-tier Void Fissure."
+          "Mother, Cambion Drift level 40–60 and 100: up to 43.48%, on the pool A rotation.",
+          "Konzu, Cetus level 40–60 and 100: up to 38.78%, in every rotation.",
+          "Eudico, Orb Vallis level 30–50, 40–60 and 100: up to 33.33%, in every rotation.",
+          "Void missions and Relic Packs can give it too.",
+          "Clan Weekly Initiatives: 3 for tiers 1 and 2, 5 for tier 3."
         ]
       },
       {
-        "title": "Keep Aya, Regal Aya and the relic distinct",
-        "body": "Regular Aya buys the rotating relic. The relic then rolls a reward during a Fissure. Regal Aya is a separate premium purchase path for currently offered finished gear or cosmetics.",
+        "title": "Spend Aya",
+        "body": "Varzia in Maroo’s Bazaar (Mars), or Prime Resurgence in the Market, sells the current vaulted relics for Aya. Open the relic in a matching Void Fissure for a chance at its parts.",
         "bullets": [
-          "The amount listed at the shop is the relic’s price, and any desired part still has its listed reward rarity.",
-          "If the targeted relic is gone from the shop, check owned relics, alternate relic sources and eligible trades before farming more Aya.",
-          "Verify that your Aya balance went down and the exact relic appeared in the Orbiter’s Void Relic console after the exchange."
+          "The relic guarantees a roll, not the part you want.",
+          "Keep 2 Aya for rank 4 and 3 for rank 5 with each Relay faction you are climbing.",
+          "Regal Aya is bought with real money and pays for finished Prime gear and cosmetics. It is a separate currency."
         ]
       }
     ],
@@ -2655,6 +3159,10 @@
       {
         "label": "Digital Extremes · Prime Resurgence and vault FAQ",
         "url": "https://www.warframe.com/en/shop/prime/resurgence"
+      },
+      {
+        "label": "Warframe Wiki · Aya",
+        "url": "https://wiki.warframe.com/w/Aya"
       }
     ],
     "related": [
@@ -2679,16 +3187,34 @@
     "description": "Gather a supply for Riven rerolls and recipes through the Kuva Fortress and reward vendors.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "After The War Within, find Kuva Siphon and Kuva Flood alerts, or use Taveuni Survival in the Kuva Fortress where you can convert life-support towers into Kuva Harvesters."
+        "title": "Unlock",
+        "body": "Finish The War Within and reach Mastery Rank 5."
       },
       {
-        "title": "Alternative route",
-        "body": "Compare vendor offerings from Arbitration Honors, Teshin and other unlocked vendors against the currencies you need for equipment. Some offers have purchase limits."
+        "title": "Siphons and Floods",
+        "body": "Kuva missions appear on up to two planets near the Kuva Fortress, marked with a Kuva icon. They are never endless.",
+        "bullets": [
+          "Up to six are available. Five are level 25 to 35 and give 550 to 700 Kuva each.",
+          "The sixth is the harder Kuva Flood, which gives 1,100 to 1,400.",
+          "Intercept the Kuva clouds as your Operator to break the Siphon’s Braids. The payout is the same however many clouds it catches."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Keep your current Riven roll if the new roll is worse. Read the disposition and weapon variant before committing to a Riven project."
+        "title": "Survival",
+        "body": "Taveuni in the Kuva Fortress: use life-support towers as Kuva harvesters and defend each one."
+      },
+      {
+        "title": "Buy it",
+        "bullets": [
+          "Teshin: 10,000 Kuva for 15 Steel Essence.",
+          "Arbitration Honors: 10,000 for 25 Vitus Essence.",
+          "Yonta: 35,000 for five Voidplume Pinions, once a week.",
+          "Acrithis sometimes sells 5,000 for 10 Pathos Clamps."
+        ]
+      },
+      {
+        "title": "What it costs",
+        "body": "Cycling a Riven starts at 900 Kuva and rises to 3,500. The first nine cycles cost 16,450 in total."
       }
     ],
     "sources": [
@@ -2703,6 +3229,14 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Warframe Wiki · Kuva Siphon",
+        "url": "https://wiki.warframe.com/w/Kuva_Siphon"
+      },
+      {
+        "label": "Warframe Wiki · Riven Mods",
+        "url": "https://wiki.warframe.com/w/Riven_Mods"
       }
     ]
   },
@@ -2713,16 +3247,30 @@
     "description": "Collect Zariman tokens for The Holdfasts without emptying your rank-up reserves.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "After Angels of the Zariman, open a Zariman bounty whose Voidplume reward matches your goal. Complete the special bounty objective as well as the mission."
+        "title": "What each Voidplume is worth",
+        "body": "Trade them to Yonta in the Chrysalith after Angels of the Zariman.",
+        "bullets": [
+          "Down: 500 standing.",
+          "Vane: 1,000.",
+          "Crest: 2,000.",
+          "Quill: 2,500.",
+          "Pinion: 5,000."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Explore side rooms for hidden Voidplumes, use Zarium Accolades at Cephalon Melica kiosks for a Quill, and fight Void Angels for Pinions."
+        "title": "Where each one comes from",
+        "bullets": [
+          "Down, Vane and Crest: eight hidden pickups per Zariman mission. One is always a Crest, two are always Vanes, and five are Down or Vane.",
+          "Quill: Quinn’s bounties give 1 to 5 by tier. Each Zarium Accolade delivered to a Melica cache gives one, as does the Ravenous Void Angel in Void Armageddon.",
+          "Pinion: wake and defeat a dormant Void Angel."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "Save the rarer Voidplumes for a rank sacrifice or Incarnon project before spending excess for standing."
+        "title": "Keep these before trading",
+        "bullets": [
+          "Holdfast ranks use 5 Down, 10 Vane, 10 Crest, 15 Quill and 5 Pinion in total.",
+          "The five Incarnon weapons use 46 Pinions and 80 Quills together: Laetum 1 and 5, Innodem 5 and 10, Phenmor 15 and 20, Felarx 10 and 15, Praedos 15 and 30."
+        ]
       }
     ],
     "sources": [
@@ -2748,16 +3296,34 @@
     "description": "Collect uncommon crafting materials in the late Deimos and Zariman missions.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "On the Zariman, run bounties that list Lanthorns and break containers along the way. In the Sanctum, check Netracell completion and Gruzzling drops as repeatable Lanthorn sources."
+        "title": "Entrati Lanthorn",
+        "bullets": [
+          "Netracell: one guaranteed per run, even after your five weekly rewarded runs.",
+          "Halako Perimeter (Zariman Exterminate): 8.89% on completion.",
+          "Everview Arc and Tuvul Commons: 5.75% on rotation B.",
+          "Persto (Survival), Cambire (Alchemy) and Munio (Defense) on Deimos: 5% on rotation B.",
+          "Gruzzlings in the laboratories can leave a pickup worth three. Zariman storage containers rarely hold one."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "Run Labs bounties and collect enemy and environment drops for Necracoils and Stela. Look for destructible Murmur Sarcophages for Stela."
+        "title": "Necracoil",
+        "body": "Enemies and storage containers in Albrecht’s Laboratories. Run any laboratory bounty and break containers on the way."
       },
       {
-        "title": "What to watch",
-        "body": "Keep the materials required for Cavia or Holdfasts rank sacrifices before building multiple recipes. Check bounty rotation and source first."
+        "title": "Stela",
+        "bullets": [
+          "Murmur Sarcophages in the laboratories’ Murmur areas always give it. Look for six fingers holding a container shut, with faint brown dust, often on ledges above or below you.",
+          "Murmur enemies drop it occasionally (Rogue Necramechs do not).",
+          "In laboratory Mirror Defense, collecting 50 Vosphene Glyphs also gives some."
+        ]
+      },
+      {
+        "title": "Keep these before crafting",
+        "bullets": [
+          "Cavia ranks use 15 Lanthorn, 52 Necracoil and 56 Stela in total.",
+          "Holdfast ranks use 30 Lanthorn.",
+          "Combining Archon Shards costs 50 Stela, and upgrading three into a Tauforged costs 100."
+        ]
       }
     ],
     "sources": [
@@ -2772,6 +3338,14 @@
       {
         "label": "Warframe Wiki · Resources",
         "url": "https://wiki.warframe.com/w/Resources"
+      },
+      {
+        "label": "Warframe Wiki · Stela",
+        "url": "https://wiki.warframe.com/w/Stela"
+      },
+      {
+        "label": "Warframe Wiki · Necracoil",
+        "url": "https://wiki.warframe.com/w/Necracoil"
       }
     ],
     "spoiler": true
@@ -2788,7 +3362,7 @@
       },
       {
         "title": "Alternative route",
-        "body": "Plasm comes from the mode’s completion intervals and Thrax drops. Check the official table if you are also targeting a Voruna component in a specific rotation."
+        "body": "Plasm comes from the mode’s completion intervals and Thrax drops. Voruna’s parts are on rotation C of both missions. Circulus: main blueprint 11.54%, Chassis, Neuroptics and Systems 7.69% each. Yuvarium: main blueprint 6.12%, the three parts 4.08% each."
       },
       {
         "title": "What to watch",
@@ -2818,16 +3392,30 @@
     "description": "Collect the materials used by Cetus, Fortuna and Necralisk without spending away rank requirements.",
     "sections": [
       {
-        "title": "Where to start",
-        "body": "For ores and gems, equip a Cutter or Sunpoint Plasma Drill and follow deposit cues. Buy individual refining blueprints where your recipe requires a processed material."
+        "title": "Fishing",
+        "body": "Buy a spear, equip it in your Gear, and use the right bait for rare fish. Have the vendor cut the catch into parts.",
+        "bullets": [
+          "Cetus (Hai-Luk): Lanzo, Tulok and Peram spears, 500 each. Bait: Peppered 50, Twilight 100 (rank 1), Murkray 200 (rank 2), Norg 300 (rank 3), Cuthol 400 (rank 4), Glappid 500 (rank 5).",
+          "Fortuna (The Business): Shockprod spear 500, Stunna 5,000 (rank 3). Bait: Broad-Spectrum 50, Kriller and Narrow-Spectrum 100 (rank 1), Mirewinder and Longwinder 200 (rank 2), Tromyzon and Charamote 300 (rank 3), Synathid 400 (rank 4).",
+          "Necralisk: Daughter handles fishing. Fass or Vome Residue works as bait."
+        ]
       },
       {
-        "title": "Alternative route",
-        "body": "For fish, equip the local spear and check the location, weather or cycle, and bait required for the species. Have the vendor cut spare catches for components after reserving rank requirements."
+        "title": "Mining",
+        "bullets": [
+          "Sunpoint Plasma Drill (Smokefinger, Fortuna): 2,500 standing at Neutral. It is the best tool and works without rank.",
+          "Nosam Cutters (Suumbaat, Cetus): 500, then 750 at rank 2 and 1,000 at rank 4.",
+          "Refining blueprints: Cetus 500 to 10,000, Fortuna 1,000 to 12,000, Necralisk 1,000 to 8,000, by rank. They can be reused."
+        ]
       },
       {
-        "title": "What to watch",
-        "body": "For tags, use the local Tranq Rifle and check the named species or subspecies. For Deimos standing, run Mother bounties, then exchange surplus tokens with Grandmother."
+        "title": "Conservation",
+        "body": "You need a Tranq Rifle: 500 from The Business or Son. Echo-Lures are reusable and let you track a chosen animal; pheromones are optional and used once.",
+        "bullets": [
+          "Cetus lures (Teasonai): Kuaka 500, Condroc 1,000 (rank 1), Mergoo 2,000 (rank 2), Vasca Kavat 3,000 (rank 3).",
+          "Fortuna lures (The Business): Pobbers 500, Virmink 1,000 (rank 1), Sawgaw 2,000 (rank 2), Bolarola 4,000 (rank 3), Horrasque and Stover 8,000 (rank 4), Kubrodon 10,000 (rank 5).",
+          "Necralisk lures (Son): Cryptilex 500, Vulpaphyla and Predasite 1,000 (rank 1), Avichaea 2,000 (rank 2), Undazoa 3,000 (rank 3)."
+        ]
       }
     ],
     "sources": [
@@ -2838,6 +3426,18 @@
       {
         "label": "Digital Extremes official drop tables",
         "url": "https://www.warframe.com/droptables"
+      },
+      {
+        "label": "Warframe Wiki · Fishing",
+        "url": "https://wiki.warframe.com/w/Fishing"
+      },
+      {
+        "label": "Warframe Wiki · Mining",
+        "url": "https://wiki.warframe.com/w/Mining"
+      },
+      {
+        "label": "Warframe Wiki · Conservation",
+        "url": "https://wiki.warframe.com/w/Conservation"
       }
     ]
   },
@@ -2848,32 +3448,40 @@
     "description": "Make progress with the six Relay factions while playing your normal missions.",
     "sections": [
       {
-        "title": "Pledge once, then earn standing in missions",
-        "body": "At Mastery Rank 3, the six Relay factions become available through the Syndicates console to the left of Navigation.",
+        "title": "How pledging works",
+        "body": "At Mastery Rank 3 the six factions appear on the Syndicates console. Pledge to one and 15% of the Affinity you earn becomes standing with it. Its ally gains 50% of that, one faction loses 50% and another loses 100%. The daily limit is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC."
+      },
+      {
+        "title": "Who likes whom",
+        "body": "Pledge: gains 50% / loses 50% / loses 100%.",
         "bullets": [
-          "1. Select a faction and inspect Offerings. Find one item you actually want, such as an augment for your frame or a relic pack.",
-          "2. On the same screen, check its ally, opposed faction and enemy. A pledge earns 50% with its ally and deducts 50% with the opposed faction and 100% with the enemy.",
-          "3. Confirm Pledge and play a normal mission. Check the terminal or mission summary for standing gained under your active pledge. The faction’s sigil is cosmetic."
+          "Steel Meridian: Red Veil / New Loka / The Perrin Sequence.",
+          "Arbiters of Hexis: Cephalon Suda / The Perrin Sequence / Red Veil.",
+          "Cephalon Suda: Arbiters of Hexis / Red Veil / New Loka.",
+          "The Perrin Sequence: New Loka / Arbiters of Hexis / Steel Meridian.",
+          "Red Veil: Steel Meridian / Cephalon Suda / Arbiters of Hexis.",
+          "New Loka: The Perrin Sequence / Steel Meridian / Cephalon Suda."
         ]
       },
       {
-        "title": "Earn a rank and use Medallions",
-        "body": "Standing is reputation you can spend. Rank increases by reaching the standing threshold and offering the listed first-time sacrifice.",
+        "title": "What every rank costs",
+        "body": "The pattern is the same for all six. Each faction’s own guide has its exact items.",
         "bullets": [
-          "1. In the terminal, review the next rank’s cost before using standing in Offerings.",
-          "2. Reach the threshold and confirm Rank Up with the required Credits or items. Check that the rank badge changes and inspect the newly available wares.",
-          "3. Once at Rank 1, check the Syndicate missions tab in Navigation. Search the tiles for hidden Medallions as you complete the mission.",
-          "4. Visit the matching faction room in a Relay to turn those Medallions into Standing. Check the reward on the turn-in screen."
+          "Initiation: 10,000 Credits and a common resource.",
+          "Rank 1: 5,000 standing, 30,000 Credits, 2 of one resource. Opens the daily Syndicate missions.",
+          "Rank 2: 22,000 standing, 50,000 Credits, 1 Forma. Opens relic packs at 20,000 standing.",
+          "Rank 3: 44,000 standing, 100,000 Credits, 1 Orokin Catalyst or Reactor.",
+          "Rank 4: 70,000 standing, 250,000 Credits, 2 Aya. Opens weapon augments.",
+          "Rank 5: 99,000 standing, 500,000 Credits, 3 Aya. Opens Warframe augments, special weapons and the Exilus Weapon Adapter blueprint."
         ]
       },
       {
-        "title": "Example and common problems",
-        "body": "If you want Steel Meridian’s offerings, pledge to Steel Meridian and see Red Veil gain allied standing while Perrin Sequence and New Loka lose it.",
+        "title": "Two pairs that work well",
+        "body": "Pick a faction and its ally and both rise together: Steel Meridian with Red Veil, Arbiters of Hexis with Cephalon Suda, or The Perrin Sequence with New Loka.",
         "bullets": [
-          "If the daily conversion limit is full, keep playing for other rewards or use eligible Medallion turn-ins.",
-          "If your faction is negative, a pledge can build standing back toward zero. Inspect the listed recovery sacrifice before planning the return.",
-          "If you need one tradeable augment from an enemy faction, compare player trading before giving up standing with your main faction.",
-          "Cetus, Fortuna, Deimos and later hubs have their own standing systems. Visit the local vendor or bounty board to see the specific currency."
+          "Medallions from Syndicate missions raise and lower the other factions in the same way as a pledge.",
+          "If a faction is at -5,000 or lower you may need to pay a Forma or a Catalyst or Reactor to recover its rank.",
+          "To get one item from a faction you are losing, buy it from another player. Augments and the special weapons can be traded."
         ]
       }
     ],
@@ -2921,20 +3529,26 @@
     "description": "Cetus standing unlocks Plains equipment, Zaw parts and access to higher-tier local wares.",
     "sections": [
       {
-        "title": "Earn standing in the Plains",
-        "body": "Run Konzu’s bounties, turn in fish or gems to the appropriate local vendor, or complete conservation captures. Read bounty stages first so you can combine them with other Plains goals.",
+        "title": "Earn standing",
+        "body": "After reaching Cetus, run Konzu’s bounties, or turn in fish (Hai-Luk), gems (Old Man Suumbaat) and conservation captures (Master Teasonai)."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Keep these items aside; do not sell them for standing. Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Save fish parts and refined gems that appear in your next sacrifice. Buy fishing tools or refining blueprints when your recipe needs them.",
-          "For Zaws, inspect Hok’s parts and gilding requirements before committing to a build."
+          "Rank 1, Offworlder: 5,000 standing, 10,000 Credits, 25 Nistlepod, 25 Iradite, 25 Grokdrul.",
+          "Rank 2, Visitor: 22,000 standing, 25,000 Credits, 10 Tear Azurite, 40 Pyrol, 60 Fish Scales.",
+          "Rank 3, Trusted: 44,000 standing, 50,000 Credits, 1 Cetus Wisp, 5 Maprico. Opens Zaw gilding.",
+          "Rank 4, Surah: 70,000 standing, 100,000 Credits, 10 Maprico, 40 Fersteel Alloy, 5 Murkray Liver.",
+          "Rank 5, Kin: 99,000 standing, 200,000 Credits, 1 Nyth, 1 Sentirum, 1 Norg Brain, 1 Cuthol Tendrils."
         ]
       },
       {
-        "title": "Run your first Cetus standing loop",
-        "body": "Complete the Cetus introduction, then speak to Konzu at the Plains gate.",
+        "title": "Tools to buy first",
         "bullets": [
-          "1. Choose an unlocked bounty tier whose enemy level you handle reliably. Read the featured reward and the enemy level before accepting.",
-          "2. Enter the Plains, complete the marked stages and return through Cetus’s gate when ready to leave. Check the stage payout and standing earned.",
-          "3. Find Konzu in town and inspect the next rank. Reserve required fish parts, gems and the Credits before buying optional equipment."
+          "Lanzo, Tulok and Peram fishing spears: 500 each, no rank needed.",
+          "Nosam Cutter: 500. Focused: 750 at rank 2. Advanced: 1,000 at rank 4.",
+          "Refining blueprints from Suumbaat: 500 at Neutral, 2,500 at rank 1, 5,000 at rank 2, 7,000 at rank 3, 10,000 at rank 4."
         ]
       }
     ],
@@ -2970,20 +3584,32 @@
     "description": "Start Amp progression with core turn-ins at the Quills’ room.",
     "sections": [
       {
-        "title": "Claim your first Amp",
-        "body": "After The War Within, check the Quills’ invitation and enter their room in Cetus as directed. The first visit can give you the Mote Amp. Improve it with a crafted Amp as you unlock parts.",
+        "title": "Unlock",
+        "body": "After The War Within, enter the hidden cave behind Konzu in Cetus as your Operator and speak to Onkko. He provides the Mote Amp. This standing is separate from Ostron."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Trade Sentient Cores to Onkko. At night on the Plains, damage Vomvalysts and finish their spectral form with your Amp. Sentients on Lua drop cores too."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Keep the cores and shards for the next rank.",
         "bullets": [
-          "Trade spare Sentient Cores for standing and retain the ones listed for your next sacrifice.",
-          "Use Plains night cycles if you are gathering Cores from Vomvalysts or organizing Eidolon hunts."
+          "Rank 1, Mote: 5,000 standing, 30,000 Credits, 10 Intact Sentient Cores.",
+          "Rank 2, Observer: 22,000 standing, 50,000 Credits, 20 Intact Sentient Cores. Opens Mask of the Revenant.",
+          "Rank 3, Adherent: 44,000 standing, 100,000 Credits, 10 Eidolon Shards. Opens Amp gilding.",
+          "Rank 4, Instrument: 70,000 standing, 250,000 Credits, 20 Eidolon Shards.",
+          "Rank 5, Architect: 99,000 standing, 500,000 Credits, 30 Eidolon Shards. Sells Cetus Wisps (2,000)."
         ]
       },
       {
-        "title": "Turn a first batch of Sentient Cores into progress",
-        "body": "Use the Plains day/night display to plan a Vomvalyst run. You can also check whether your Junction rewards granted Cores.",
+        "title": "Amp parts",
+        "body": "One Prism, one Scaffold and one Brace make an Amp.",
         "bullets": [
-          "1. In Cetus, use the Operator to approach the Quills’ door after the required story unlock. Speak to Onkko and check any Amp onboarding prompt.",
-          "2. At night in the Plains, look for Vomvalysts. After making one spectral, finish it with Amp fire and collect its Core.",
-          "3. Return to Onkko. Check the Core value and spend only what you can spare after reading the next rank’s needs."
+          "Rank 1, 1,000 each: Raplak Prism, Pencha Scaffold, Clapkra Brace.",
+          "Rank 2, 1,500 each: Shwaak Prism, Shraksun Scaffold, Juttni Brace.",
+          "Rank 3, 2,000 each: Granmu Prism, Klebrik Scaffold, Lohrin Brace.",
+          "Rank 4, 2,500 each: Rahn Prism, Phahd Scaffold, Anspatha Brace."
         ]
       }
     ],
@@ -3020,20 +3646,37 @@
     "description": "Build an Orb Vallis standing loop and reserve your Debt-Bonds for promotion.",
     "sections": [
       {
-        "title": "Complete Vox Solaris",
-        "body": "Run Eudico’s bounties to earn standing and check their reward preview for the Debt-Bond tier you need. Visit Ticker for rotating debt offers paid with Credits and materials.",
+        "title": "Earn standing",
+        "body": "Finish Vox Solaris, then run Eudico’s bounties or turn in fish, gems and conservation captures. Debt-Bonds can also be traded for standing, but keep the ones below."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Stock the next rank’s Debt-Bonds first. Trade excess or use conservation, fishing and mining turn-ins for daily standing.",
-          "Rank 5, Old Mate, opens the standard Profit-Taker Heist path. It also opens late local equipment purchases."
+          "Rank 1, Outworlder: 5,000 standing, 10,000 Credits, 2 Training Debt-Bonds.",
+          "Rank 2, Rapscallion: 22,000 standing, 25,000 Credits, 3 Shelter and 2 Training.",
+          "Rank 3, Doer: 44,000 standing, 50,000 Credits, 4 Medical, 3 Shelter and 2 Training. Opens gilding.",
+          "Rank 4, Cove: 70,000 standing, 100,000 Credits, 5 Advances, 4 Medical and 3 Shelter.",
+          "Rank 5, Old Mate: 99,000 standing, 200,000 Credits, 5 Familial, 5 Advances and 3 Medical. Opens Heists.",
+          "Total: 6 Training, 9 Shelter, 11 Medical, 10 Advances and 5 Familial."
         ]
       },
       {
-        "title": "Target one Debt-Bond tier at a time",
-        "body": "Visit Eudico in Fortuna after Vox Solaris. Read the rank-up item names before choosing the reward pool.",
+        "title": "Where each Debt-Bond drops",
+        "body": "Eudico’s first five bounty tiers each hold one type, and the final stage has the best chance. Ticker also sells bonds for Credits and materials.",
         "bullets": [
-          "1. Check Eudico’s bounty reward preview for the named Debt-Bond. Equip a frame and weapon that can keep bounty objectives alive at that tier.",
-          "2. Run the bounty and check the reward after each stage. Return through Fortuna’s elevator when you have finished the bounty.",
-          "3. Check Ticker for that exact bond tier before making another run. Compare the offered bond count with the quoted Credits and materials, then keep the rank-up portion in reserve."
+          "Training: bounty 1, 46.00% on the final stage.",
+          "Shelter: bounty 2, 37.50%.",
+          "Medical: bounty 3, 37.50%.",
+          "Advances: bounty 4, 33.33%.",
+          "Familial: bounty 5."
+        ]
+      },
+      {
+        "title": "Tools to buy first",
+        "bullets": [
+          "Tranq Rifle (The Business): 500. Shockprod Fishing Spear: 500.",
+          "Sunpoint Plasma Drill (Smokefinger): 2,500, no rank needed."
         ]
       }
     ],
@@ -3045,6 +3688,10 @@
       {
         "label": "Warframe Wiki · Solaris United",
         "url": "https://wiki.warframe.com/w/Solaris_United"
+      },
+      {
+        "label": "Warframe Wiki · Debt-Bond",
+        "url": "https://wiki.warframe.com/w/Debt-Bond"
       }
     ],
     "related": [
@@ -3073,11 +3720,38 @@
     "description": "Progress a separate Fortuna Syndicate for Amp parts, Arcanes and higher-tier items.",
     "sections": [
       {
-        "title": "Start with rewards you can repeat",
-        "body": "Speak to Little Duck using the required character mode after the relevant quests. Redeem Toroids or other eligible items for standing and check which systems each rank requires.",
+        "title": "Unlock",
+        "body": "Finish Vox Solaris and The War Within and visit Onkko in Cetus. Then speak to Little Duck in Fortuna as your Operator or Drifter."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Vega, Calda and Sola Toroids are worth 1,000 standing each.",
         "bullets": [
-          "For basic Toroids, Corpus facility farms in the Vallis are useful. Check the official table for the boss-specific Toroids and which Heist phase drops a requested component.",
-          "Solaris United ranks govern access to some Heists. Advance that standing loop alongside your Vox Solaris targets."
+          "Vega: Spaceport enemies, about 2% per kill.",
+          "Calda: Enrichment Labs enemies, about 2%; Scyto Raknoids, 20%.",
+          "Sola: Temple of Profit enemies, about 2%; Kyta Raknoids, 20%.",
+          "Toroids can also be found in Orb Vallis caves. A rank-30 Amp can be traded in for standing too."
+        ]
+      },
+      {
+        "title": "Every rank, with its cost",
+        "bullets": [
+          "Rank 1, Operative: 5,000 standing, 50,000 Credits, 1 Vega, 1 Calda and 1 Sola Toroid.",
+          "Rank 2, Agent: 22,000 standing, 100,000 Credits, 1 Gyromag Systems, 1 Vega Toroid.",
+          "Rank 3, Hand: 44,000 standing, 250,000 Credits, 1 Atmo Systems, 1 Calda Toroid.",
+          "Rank 4, Instrument: 70,000 standing, 500,000 Credits, 1 Repeller Systems, 1 Sola Toroid.",
+          "Rank 5, Shadow: 99,000 standing, 1,000,000 Credits, 1 Crisma Toroid (from Profit-Taker).",
+          "Little Duck sells Gyromag Systems (1,000), Atmo Systems (2,500) and Repeller Systems (5,000). Each rank also gives one free offering of that rank."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Rank 2: Cantic Prism, Exard Scaffold and Sao Brace blueprints (3,000 each); Baruuk and Hildryn main blueprints (5,000 each); Virtuos Surge and Spike (5,000 each).",
+          "Rank 3: Lega Prism, Dissic Scaffold and Plaga Brace blueprints (3,000 each); Baruuk Chassis, Neuroptics and Systems blueprints (5,000 each); Virtuos Forge and Trojan (7,500 each).",
+          "Rank 4: Klamora Prism, Propa Scaffold and Certus Brace blueprints (3,000 each); Magus Anomaly, Destruct, Lockdown, Firewall, Drive (10,000 each).",
+          "Rank 5, 10,000 each: Magus Repair, Melt, Overload, Accelerant, Glitch, Revert.",
+          "All of Baruuk costs 20,000 standing. Hildryn’s parts come from the Exploiter Orb."
         ]
       }
     ],
@@ -3089,6 +3763,10 @@
       {
         "label": "Warframe Wiki · Vox Solaris (Syndicate)",
         "url": "https://wiki.warframe.com/w/Vox_Solaris_(Syndicate)"
+      },
+      {
+        "label": "Warframe Wiki · Toroid",
+        "url": "https://wiki.warframe.com/w/Toroid"
       }
     ],
     "spoiler": true
@@ -3100,11 +3778,36 @@
     "description": "Advance K-Drive gear through Fortuna’s trick and race standing loop.",
     "sections": [
       {
-        "title": "Start with races",
-        "body": "Enter Orb Vallis with K-Drive access and look for active races or use terrain to chain tricks. Repeating a short route you can finish cleanly makes a good standing session.",
+        "title": "Earn standing",
+        "body": "Boon runs races in the Orb Vallis (22 locations) and Grandmother runs them in the Cambion Drift (8). Five are active in each place, changing daily.",
         "bullets": [
-          "Spend early standing on a complete modular board setup if that is your goal. Save higher-rank standing for the specific K-Drive mods and parts you want.",
-          "Waverider asks for specific maneuvers. Read each page goal and practice that maneuver away from enemy traffic."
+          "A race costs 5 standing per gate to enter and pays 200 per gate when you finish. A 10-gate race costs 50 and pays 2,000.",
+          "Trick chains pay 25% of their score. One chain counts for 3,000 points at most by default, which is 750 standing, so races are faster.",
+          "Each gate adds 5 seconds and 500 K-Drive Affinity; the last gate adds 2,500 Affinity.",
+          "Pick one short race you can finish cleanly and repeat it."
+        ]
+      },
+      {
+        "title": "Every rank",
+        "body": "Ventkids ranks need standing only, with no items. Each rank lets you choose one free offering of that rank.",
+        "bullets": [
+          "Rank 1, Glinty: 5,000.",
+          "Rank 2, Whozit: 22,000.",
+          "Rank 3, Proper Felon: 44,000.",
+          "Rank 4, Primo: 70,000.",
+          "Rank 5, Logical: 99,000."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Neutral, 5,000 each: Bad Baby, Coldfusor, Beaky and Twin Kavats blueprints, a full board.",
+          "Rank 1, 7,500 each: Air Time, Trail Blazer, Mag Locks, Rail Guards.",
+          "Rank 2: Flatbelly, Arc Twelve, Wingnut and Step Tens blueprints (10,000 each); Poppin’ Vert, Pop Top and Perfect Balance (7,500 each).",
+          "Rank 3, 12,500 each: Kinetic Friction, Venerdo Hoverdrive, Inertia Dampeners, Slay Board.",
+          "Rank 4, 15,000 each: Needlenose, Hothead, Dink-A-Donk and Fatboys blueprints, Cold Arrival, Mad Stack, Quick Escape.",
+          "Rank 5: Runway, Highbrow, Two-Sloops and Thugs blueprints (15,000 each); Sonic Boost, Extreme Velocity, Nitro Boost, Thrash Landing, Vapor Trail, Primo Flair, Juice and Bomb The Landin’ (20,000 each).",
+          "Kompressa, rank 5: the main, Barrel and Receiver blueprints cost 25,000 each, 75,000 in total."
         ]
       }
     ],
@@ -3116,6 +3819,10 @@
       {
         "label": "Warframe Wiki · Ventkids",
         "url": "https://wiki.warframe.com/w/Ventkids"
+      },
+      {
+        "label": "Warframe Wiki · K-Drive Race",
+        "url": "https://wiki.warframe.com/w/K-Drive_Race"
       }
     ]
   },
@@ -3126,20 +3833,28 @@
     "description": "Use Mother Tokens and targeted conservation or fishing to climb the Necralisk ranks.",
     "sections": [
       {
-        "title": "Turn in only what you need",
-        "body": "Run Mother bounties in Cambion Drift and exchange tokens with Grandmother up to your cap. Check the next rank’s sacrifice first, since several ranks ask for a mix of specific tags, tokens and blueprints.",
+        "title": "Earn standing",
+        "body": "Finish Heart of Deimos, run Mother’s bounties for Mother Tokens, and exchange tokens with Grandmother."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Rank 3, Associate, unlocks Son’s Helminth Segment blueprint at Mastery Rank 8. It is a useful stopping point if subsuming abilities is your goal.",
-          "Do the local fishing or conservation when the next rank calls for it. Keep surplus materials for future crafting."
+          "Rank 1, Stranger: 5,000 standing, 6 Benign Infested Tumor, 6 Ferment Bladder.",
+          "Rank 2, Acquaintance: 22,000 standing, 1 Keratinos Blade blueprint, 1 Father Token, 1 Daughter Token.",
+          "Rank 3, Associate: 44,000 standing, 3 Sly Vulpaphyla Tags, 3 Vizier Predasite Tags, 1 Mother Token, 1 Son Token.",
+          "Rank 4, Friend: 70,000 standing, 1 Zarim Mutagen blueprint, 1 Arioli Mutagen blueprint, 1 Father Token, 1 Son Token.",
+          "Rank 5, Family: 99,000 standing, 1 Seriglass Shard (10 Grandmother Tokens), 1 Mother Token, 1 Father Token.",
+          "Son sells the Zarim and Arioli Mutagen blueprints for 4,000 each at rank 3."
         ]
       },
       {
-        "title": "Go from Necralisk to your next Entrati rank",
-        "body": "Finish Heart of Deimos. Decide if your next target is standing, a rank sacrifice or a recipe before going into Cambion Drift.",
+        "title": "Best stopping points",
         "bullets": [
-          "1. Speak to Mother and choose a bounty at a manageable level. Complete its stages and check how many Mother Tokens you received.",
-          "2. In Necralisk, visit Grandmother and choose the token turn-in. Save the specific tokens and materials requested by your next rank.",
-          "3. Return to Mother to review the rank and confirm the required sacrifice. At Associate, check Son’s Offerings for the Helminth Segment and its Mastery requirement."
+          "Rank 2: Lavos main and Sepulcrum blueprints from Father.",
+          "Rank 3: Helminth Segment blueprint from Son (15,000, Mastery Rank 8), the Lavos parts, and Trumna.",
+          "Rank 4: Cedo main blueprint. Rank 5: Cedo’s parts and the Helminth Invigoration Segment.",
+          "Son’s Tranq Rifle costs 500 and needs no rank."
         ]
       }
     ],
@@ -3183,11 +3898,35 @@
     "description": "Earn Necraloid standing and groundwork for owning a Necramech.",
     "sections": [
       {
-        "title": "Run Isolation Vaults",
-        "body": "After the appropriate Deimos and story unlocks, speak to Loid in the Necralisk through the side entrance in the required character mode. Complete Isolation Vault bounties and collect Orokin Matrices from their Necramechs.",
+        "title": "Unlock",
+        "body": "Finish Heart of Deimos and The War Within, then enter the Necralisk’s back room as your Operator and speak to Loid."
+      },
+      {
+        "title": "Earn standing",
+        "body": "Run Mother’s Isolation Vault bounties in the Cambion Drift and trade Orokin Matrices to Loid.",
         "bullets": [
-          "Trade the right matrices to Loid for standing and preserve what the next sacrifice asks for.",
-          "Read Foundry requirements for damaged components and refined materials before targeting a complete Voidrig build. The New War supplies a loaner if you do the quest first."
+          "Tier 1: Orokin Orientation Matrix, 1,000 standing each.",
+          "Tier 2: Orokin Ballistics Matrix, 2,500 each.",
+          "Tier 3: Orokin Animus Matrix, 5,000 each.",
+          "The Necramechs in the last stage each drop one, and finishing the bounty can add more."
+        ]
+      },
+      {
+        "title": "Every rank, with its cost",
+        "bullets": [
+          "Rank 1, Agnesis: 5,000 standing, 10 Orientation Matrix, 150 Void Traces, 1 Zymos Barrel blueprint, 20 Father Tokens.",
+          "Rank 2, Modus: 22,000 standing, 15 Ballistics Matrix, 250 Void Traces, 1 Sepulcrum Barrel blueprint, 20 Father Tokens.",
+          "Rank 3, Odima: 44,000 standing, 15 Animus Matrix, 350 Void Traces, 1 Trumna Barrel blueprint, 20 Father Tokens."
+        ]
+      },
+      {
+        "title": "What each rank sells",
+        "bullets": [
+          "Rank 1: Voidrig Casing, Engine, Capsule and Weapon Pod blueprints (2,000 each).",
+          "Rank 2: Voidrig blueprint (5,000); Bonewidow Casing, Engine, Capsule and Weapon Pod blueprints (3,500 each); Cortege and Morgha Barrel, Receiver and Stock blueprints (4,000 each); Arum Spinosa (8,000, parts 6,000 each); Necramech Vitality and Refuel (10,000 each).",
+          "Rank 3: Bonewidow blueprint (10,000); Cortege and Morgha blueprints (8,000 each); Sporothrix (8,000, parts 6,000 each); Necramech Intensify, Pressure Point, Efficiency, Drift, Friction and Flow (25,000 each).",
+          "A whole Voidrig costs 13,000 standing in blueprints, before the free ones you pick at ranks 1 and 2. Heart of Deimos also awards a Voidrig set.",
+          "Damaged Necramech parts come from the vault Necramechs or from Father (2,000 Entrati standing each)."
         ]
       }
     ],
@@ -3199,6 +3938,10 @@
       {
         "label": "Warframe Wiki · Necraloid",
         "url": "https://wiki.warframe.com/w/Necraloid"
+      },
+      {
+        "label": "Warframe Wiki · Orokin Matrix",
+        "url": "https://wiki.warframe.com/w/Orokin_Matrix"
       }
     ],
     "spoiler": true
@@ -3259,20 +4002,28 @@
     "description": "Rank the Sanctum for Labs vendors, melee Arcanes and Deep Archimedea.",
     "sections": [
       {
-        "title": "Run bounties and collect Voca",
-        "body": "After Whispers in the Walls, use Fibonacci’s bounties and pick up Shrill, Bellow and Echo Voca in the Labs. Trade spares to Loid. Keep the next sacrifice’s Voca and Lab resources in reserve.",
+        "title": "Earn standing",
+        "body": "After Whispers in the Walls, run Fibonacci’s bounties and trade Voca to Loid: Shrill 500, Bellow 1,000, Echo 2,000. Netracells and Deep Archimedea also give standing."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Each rank also gives one free offering of that rank.",
         "bullets": [
-          "Netracells and Deep Archimedea can also give Cavia standing. At Rank 5, Illuminate, check the required completed Netracell to open Deep Archimedea.",
-          "Plan Necracoil, Stela and Entrati Lanthorn around both rank sacrifices and crafting."
+          "Rank 1, Assistant: 5,000 standing, 10,000 Credits, 3 Shrill Voca, 300 Entrati Obols, 1,100 Rubedo.",
+          "Rank 2, Researcher: 22,000 standing, 25,000 Credits, 5 Shrill Voca, 60 Voidgel Orb, 12 Necracoil, 8 Stela.",
+          "Rank 3, Colleague: 44,000 standing, 50,000 Credits, 2 Bellow Voca, 8 Shrill Voca, 15 Necracoil, 16 Stela.",
+          "Rank 4, Scholar: 70,000 standing, 100,000 Credits, 1 Echo Voca, 10 Bellow Voca, 1,500 Entrati Obols, 5 Entrati Lanthorn.",
+          "Rank 5, Illuminate: 99,000 standing, 200,000 Credits, 10 Echo Voca, 25 Necracoil, 10 Entrati Lanthorn, 32 Stela. Opens Deep Archimedea.",
+          "Voidgel Orbs come from the Zariman."
         ]
       },
       {
-        "title": "Use a bounty and targeted Voca turn-ins",
-        "body": "Return to Sanctum Anatomica after Whispers in the Walls.",
+        "title": "What Bird 3 sells",
         "bullets": [
-          "1. Read the next Cavia rank requirements before touring the Labs. Pick a manageable Fibonacci bounty and check its extra objective.",
-          "2. Search side rooms for Voca as you complete the normal mission. Mark pickups for your squad when helpful.",
-          "3. Return to Sanctum and use Loid’s trade screen for spare Voca. Keep the rarer Voca or crafting materials shown in the rank sacrifice."
+          "Rank 2: Qorvex parts (20,000 each), Helminth Coalescent Segment blueprint (30,000).",
+          "Rank 3: Melee Arcane Adapter (50,000), Melee Retaliation and Fortification (5,000 each), Ekhein.",
+          "Rank 4: Qorvex main blueprint (50,000), Melee Exposure and Influence (7,500 each).",
+          "Rank 5: one rotating Archon Shard a week (30,000)."
         ]
       }
     ],
@@ -3312,11 +4063,26 @@
     "description": "Build Hex standing for 1999 vendor gear and Temporal Archimedea.",
     "sections": [
       {
-        "title": "Combine bounties and pickups",
-        "body": "After The Hex, take Höllvania bounties, look for Syndicate treasures and trade eligible ones with Leticia. Reserve the requested rank-up items before trading them away.",
+        "title": "Earn standing",
+        "body": "After The Hex, run Höllvania bounties (1,000 to 6,000 standing by tier; the Antivirus bounty pays 7,500) and trade Syndicate treasures with Lettie. Keep the treasures listed below."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Ranks cost Höllars instead of Credits, and each gives one free offering of that rank.",
         "bullets": [
-          "Reach Liked with all six original members to trigger The Hex Finale and open Rank 4. Use daily KIM conversations, gifts or the relevant bounties alongside regular standing.",
-          "Rank 5, Pizza Party, opens Temporal Archimedea. Talk to Kaya and plan your shared Search Pulses before spending them on other activities."
+          "Rank 1, Leftovers: 5,000 standing, 10,000 Höllars, 15 Efervon Sample, 15 Höllvanian Pitchweave Fragment.",
+          "Rank 2, Fresh Slice: 22,000 standing, 25,000 Höllars, 5 Experimental Arc-Relay, 12 Entrati Obols, 25 Höllvanian Pitchweave Fragment.",
+          "Rank 3, 2-For-1: 44,000 standing, 50,000 Höllars, and 1 each of The Countessa Comic, On-lyne CD, Chuggin’ Along Sixpack, Mood Crystal, Cheddar Crowns Cereal and 35mm Film.",
+          "Rank 4, Hot & Fresh: 70,000 standing, 100,000 Höllars, 25 Techrot Chitin, 25 Necracoil, 40 Efervon Sample. You must also be Liked by all six members and finish The Hex Finale.",
+          "Rank 5, Pizza Party: 99,000 standing, 200,000 Höllars, 5 Techrot Motherboard, and 1 each of the six treasures from rank 3. Opens Temporal Archimedea."
+        ]
+      },
+      {
+        "title": "What to aim for",
+        "bullets": [
+          "Rank 2: Cyte-09 parts from Amir (20,000 each).",
+          "Rank 4: Stage Defense and Flare’s shop, Cyte-09 main blueprint (50,000), Reconifex (15,000, parts 5,000 each).",
+          "Rank 5: Elemental Vice (50,000) from Eleanor, and Minerva’s weapons (main 15,000, parts 5,000 each)."
         ]
       }
     ],
@@ -3391,11 +4157,28 @@
     "description": "Unlock a weekly Stock loop through Veilbreaker.",
     "sections": [
       {
-        "title": "Complete a weekly mission",
-        "body": "Finish Veilbreaker after The New War and visit Kahl at the camp. Break Narmer missions advance the Garrison through weekly completions, with challenge objectives that contribute Stock.",
+        "title": "How it works",
+        "body": "Finish Veilbreaker, then speak to Kahl in the Drifter’s Camp. There is no standing: completing the weekly Break Narmer mission raises the Garrison one rank, so reaching the top takes four weeks. Missions are solo and rotate Sneaky Sabotage, Junk Run, Prison Break, changing Monday 00:00 UTC."
+      },
+      {
+        "title": "Earn Stock",
+        "body": "Six bonus challenges pay 105 Stock a week.",
         "bullets": [
-          "Inspect this week’s prerequisites before committing to the run. Mark progression using the Garrison rank screen.",
-          "Chipper’s catalog includes Archon Mods and other gear, with purchase requirements shown in-game."
+          "Deathless pays 30. The other five pay 15 each.",
+          "Challenge progress and Stock are kept even if you abort, and you can replay the mission that week to finish the rest.",
+          "Blue Stock crates pay 2 each, up to 5 per run. You must extract to keep them, and they return on replays."
+        ]
+      },
+      {
+        "title": "What Chipper sells",
+        "body": "Chipper joins at rank 2.",
+        "bullets": [
+          "Rank 2, Encampment: Styanax Systems (60), Slaytra blueprint (30).",
+          "Rank 3, Fort: Styanax Neuroptics (60); Archon Continuity, Stretch, Intensify, Vitality and Flow (40 each).",
+          "Rank 4, Settlement: Styanax Chassis (60), Aegrit blueprint (30). You can also start Archon Hunts here.",
+          "Rank 5, Home: Styanax blueprint (90), Afentis blueprint (60), Skaut landing craft (120), Fog of War, Shard Hex and Shard Bane Ephemeras (45 each).",
+          "All four Styanax blueprints cost 270 Stock: three weeks of full challenges.",
+          "The weekly Archon Shard is now sold by Bird 3 in Sanctum Anatomica, not here."
         ]
       }
     ],
@@ -3407,6 +4190,10 @@
       {
         "label": "Warframe Wiki · Kahl's Garrison",
         "url": "https://wiki.warframe.com/w/Kahl%27s_Garrison"
+      },
+      {
+        "label": "Warframe Wiki · Break Narmer",
+        "url": "https://wiki.warframe.com/w/Break_Narmer"
       }
     ],
     "spoiler": true
@@ -3449,15 +4236,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Steel Meridian helps Red Veil. It reduces standing with New Loka at 50% and The Perrin Sequence at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Steel Meridian also gives Red Veil 50% of the standing you earn. New Loka loses 50% and The Perrin Sequence loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 1,000 Salvage.",
+          "Rank 1, Brave: 5,000 standing, 30,000 Credits and 2 Morphics. Opens Roller Specters and the daily Syndicate missions.",
+          "Rank 2, Valiant: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Defender: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Health Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Protector: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, General: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Vaykor Hek or Vaykor Marelok. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Vaykor Marelok: 100,000 standing.",
+          "Vaykor Hek: 125,000 standing.",
+          "Vaykor Sydon: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Steel Meridian room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3483,15 +4291,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Arbiters of Hexis helps Cephalon Suda. It reduces standing with The Perrin Sequence at 50% and Red Veil at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Arbiters of Hexis also gives Cephalon Suda 50% of the standing you earn. The Perrin Sequence loses 50% and Red Veil loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Alloy Plate.",
+          "Rank 1, Principled: 5,000 standing, 30,000 Credits and 2 Gallium. Opens Corrupted Lancer Specters and the daily Syndicate missions.",
+          "Rank 2, Authentic: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Lawful: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Energy Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Crusader: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Maxim: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Telos Boltor or Telos Akbolto. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Telos Akbolto: 100,000 standing.",
+          "Telos Boltor: 125,000 standing.",
+          "Telos Boltace: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Arbiters of Hexis room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3517,15 +4346,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Cephalon Suda helps Arbiters of Hexis. It reduces standing with Red Veil at 50% and New Loka at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Cephalon Suda also gives Arbiters of Hexis 50% of the standing you earn. Red Veil loses 50% and New Loka loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Circuits.",
+          "Rank 1, Competent: 5,000 standing, 30,000 Credits and 2 Control Modules. Opens Shield Osprey Specters and the daily Syndicate missions.",
+          "Rank 2, Intriguing: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Intelligent: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Shield Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Wise: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Genius: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Synoid Simulor or Synoid Gammacor. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Synoid Gammacor: 100,000 standing.",
+          "Synoid Simulor: 125,000 standing.",
+          "Synoid Heliocor: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Cephalon Suda room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3551,15 +4401,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to The Perrin Sequence helps New Loka. It reduces standing with Arbiters of Hexis at 50% and Steel Meridian at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to The Perrin Sequence also gives New Loka 50% of the standing you earn. Arbiters of Hexis loses 50% and Steel Meridian loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 100 Polymer Bundle.",
+          "Rank 1, Associate: 5,000 standing, 30,000 Credits and 2 Detonite Ampules. Opens MOA Specters and the daily Syndicate missions.",
+          "Rank 2, Senior Associate: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Executive: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Energy Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Senior Executive: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Partner: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Secura Penta or Secura Dual Cestra. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Secura Dual Cestra: 100,000 standing.",
+          "Secura Penta: 125,000 standing.",
+          "Secura Lecta: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the The Perrin Sequence room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3585,15 +4456,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to Red Veil helps Steel Meridian. It reduces standing with Cephalon Suda at 50% and Arbiters of Hexis at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to Red Veil also gives Steel Meridian 50% of the standing you earn. Cephalon Suda loses 50% and Arbiters of Hexis loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 500 Alloy Plate.",
+          "Rank 1, Respected: 5,000 standing, 30,000 Credits and 2 Gallium. Opens Charger Specters and the daily Syndicate missions.",
+          "Rank 2, Honored: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Esteemed: 44,000 standing, 100,000 Credits and 1 Orokin Catalyst. Opens the Squad Ammo Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Revered: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Exalted: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Rakta Cernos or Rakta Ballistica. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Rakta Ballistica: 100,000 standing.",
+          "Rakta Cernos: 125,000 standing.",
+          "Rakta Dark Dagger: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the Red Veil room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3619,15 +4511,36 @@
     "sections": [
       {
         "title": "Standing and allies",
-        "body": "A pledge to New Loka helps The Perrin Sequence. It reduces standing with Steel Meridian at 50% and Cephalon Suda at 100%. Check existing faction ranks before changing a pledge.",
+        "body": "Pledging to New Loka also gives The Perrin Sequence 50% of the standing you earn. Steel Meridian loses 50% and Cephalon Suda loses 100%. Pledges open at Mastery Rank 3, on the Syndicates console."
+      },
+      {
+        "title": "Every rank, with its cost",
+        "body": "Reach the standing shown, then pay the Credits and item once.",
         "bullets": [
-          "Rank 1 opens the daily missions. Soak up normal-play Affinity and collect medallions when you want more standing.",
-          "Use the next-rank window to plan your first-time rank sacrifice before buying offerings."
+          "Initiation: 10,000 Credits and 1,000 Ferrite.",
+          "Rank 1, Humane: 5,000 standing, 30,000 Credits and 2 Fieldron Samples. Opens Ancient Protector Specters and the daily Syndicate missions.",
+          "Rank 2, Bountiful: 22,000 standing, 50,000 Credits and 1 Forma. Opens the relic pack (20,000 standing for 3 random relics), Abyssal Beacons (5,000) and some Archwing weapon parts.",
+          "Rank 3, Benevolent: 44,000 standing, 100,000 Credits and 1 Orokin Reactor. Opens the Squad Health Restore (Large) blueprint (25,000) and the remaining Archwing weapon parts.",
+          "Rank 4, Pure: 70,000 standing, 250,000 Credits and 2 Aya. Opens weapon augment mods (25,000 each).",
+          "Rank 5, Flawless: 99,000 standing, 500,000 Credits and 3 Aya. Opens Warframe augment mods (25,000 each), the Exilus Weapon Adapter blueprint (75,000) and the weapons below. Standing can be held up to 132,000."
         ]
       },
       {
-        "title": "Reward goals",
-        "body": "Compare the augment list to your active Warframe builds. The weapon catalog includes Sancti Tigris or Sancti Castanas. Trade eligible augments and weapons when you need an opposing faction’s rewards."
+        "title": "Weapons at rank 5",
+        "bullets": [
+          "Sancti Castanas: 100,000 standing.",
+          "Sancti Tigris: 125,000 standing.",
+          "Sancti Magistar: 125,000 standing."
+        ]
+      },
+      {
+        "title": "Earn standing faster",
+        "body": "The daily limit on pledge standing is 16,000 plus 500 per Mastery Rank, resetting at 00:00 UTC.",
+        "bullets": [
+          "Syndicate missions hold up to 8 medallions each: one worth 5,000, two worth 1,000, and five worth 500 or 1,000.",
+          "Turn medallions in at the New Loka room in a Relay. They raise and lower the same other factions as a pledge does.",
+          "Augments and the weapons can be traded, so buy from other players instead of switching factions for one item."
+        ]
       }
     ],
     "sources": [
@@ -3683,19 +4596,35 @@
     "description": "Unlock harder Star Chart missions and build up Steel Path rewards.",
     "sections": [
       {
-        "title": "Finish the required Star Chart nodes",
-        "body": "Clear the connected normal Star Chart nodes accessible before The New War that count toward Steel Path, then speak with Teshin at a Relay. If you are stuck, check remaining nodes via the in-game completion prompts or the Arbitration representative.",
+        "title": "Unlock",
+        "body": "Complete every connected Star Chart node available before The New War, then ask Teshin “Steel Path?” in any Relay. Mutalist Alad V, Jordas Golem and Brutus are not needed.",
         "bullets": [
-          "Start with an Incursion in a mission type you know. You can collect Steel Essence while learning how much damage and survivability your build needs.",
-          "When an Acolyte arrives, pay attention to its attacks and collect the Arcane and Steel Essence drops before extraction."
+          "Quest-locked nodes do count, including Tyana Pass, Follie’s Hunt, the Ropalolyst, Saya’s Visions, and all of Lua and the Kuva Fortress.",
+          "For Duviri, also finish The Duviri Paradox and play its three base nodes once: The Duviri Experience, The Lone Story and The Circuit.",
+          "Switch it on with the toggle on the right of the Star Chart."
         ]
       },
       {
-        "title": "Tune for one failure at a time",
-        "body": "Kill an ordinary group, handle an Eximus and keep the mission objective intact. Improve the most obvious failure first with a weapon upgrade, better element, crowd control or a repeatable defensive loop.",
+        "title": "Earn Steel Essence",
         "bullets": [
-          "Use Steel Essence with Teshin. Check his current wares and planned Arcane Adapter needs before spending it on a rotating purchase."
+          "Incursions: six a day, 5 Essence each, 30 in total, new at 00:00 UTC. You can play one on a node you have not unlocked, and finishing it unlocks that node.",
+          "Acolytes: 2 Essence each. Pick it up within a minute or so; it can disappear.",
+          "Eidolons: 1 Essence each, killed or captured."
         ]
+      },
+      {
+        "title": "Spend it with Teshin",
+        "bullets": [
+          "Primary or Secondary Arcane Adapter: 15 each.",
+          "10,000 Kuva: 15. Relic pack: 15.",
+          "Stance Forma blueprint: 10.",
+          "Veiled Riven Cipher: 20.",
+          "Umbra Forma blueprint: 150, once every eight weeks in the weekly rotation."
+        ]
+      },
+      {
+        "title": "Make your build ready",
+        "body": "Test against one ordinary group and one Eximus before staying long. If you die, add defense. If enemies live, add damage or the right element. If the objective fails, add crowd control."
       }
     ],
     "sources": [
@@ -3714,6 +4643,10 @@
       {
         "label": "Hotfix 38.5.3 · Steel Path node requirements",
         "url": "https://www.warframe.com/en/patch-notes/pc/38-5-3"
+      },
+      {
+        "label": "Warframe Wiki · Steel Essence",
+        "url": "https://wiki.warframe.com/w/Steel_Essence"
       }
     ]
   },
@@ -3762,12 +4695,35 @@
     "description": "Pick a daily or weekly challenge and use its reward economy to upgrade a core loadout.",
     "sections": [
       {
-        "title": "Daily and weekly objectives",
-        "body": "The War Within opens Sorties. Check all three modifiers or mission rules before setting your loadout. After Veilbreaker, Archon Hunts offer a weekly three-mission sequence and an Archon Shard for completing it.",
+        "title": "Sorties (daily)",
+        "body": "Needs Mastery Rank 5, The War Within, and Oro on Earth completed. Your Warframe must be rank 30. Three missions, starting at level 50 to 60 and rising. They reset at noon Eastern Time."
+      },
+      {
+        "title": "Archon Hunts (weekly)",
+        "body": "Needs Veilbreaker and a rank-30 Warframe. Three missions at level 130 to 150, reset Monday 00:00 UTC. Ciphers do not work.",
         "bullets": [
-          "For a weekly hunt, plan for limited revives and a long boss encounter. Stay close to allies when someone needs help.",
-          "The Helminth Archon Shard Segment is used to install shards. The Coalescent segment enables additional fusion options.",
-          "Netracells and Archimedea can add other chances at Shards. Check the currently offered reward track and shared Search Pulses."
+          "Mission 1: Capture, Exterminate, Mobile Defense, Rescue, Sabotage or Spy (all three vaults).",
+          "Mission 2: Defense (6 waves), Disruption (8 conduits), Excavation (500 Cryotic), Interception (2 waves) or Survival (10 minutes).",
+          "Mission 3: the Archon.",
+          "You cannot revive yourself. Teammates can pick you up, but each bleedout is shorter, down to 5 seconds, and dying puts you out of the mission. Bring a full squad."
+        ]
+      },
+      {
+        "title": "Which shard you get",
+        "body": "Boreal, Amar and Nira rotate weekly.",
+        "bullets": [
+          "Archon Boreal (Earth): Azure.",
+          "Archon Amar (Mars): Crimson.",
+          "Archon Nira (Jupiter): Amber.",
+          "Tauforged chance starts at 20% and rises 20 points each time you get a normal one. Each color is tracked separately."
+        ]
+      },
+      {
+        "title": "Use and upgrade shards",
+        "bullets": [
+          "Install the Helminth Archon Shard Segment from Veilbreaker. Each Warframe has five slots.",
+          "Coalescent Segment blueprint: Bird 3, 30,000 standing at Cavia rank 2. It combines two colors (50 Stela) or three of one color into a Tauforged (100 Stela).",
+          "Other sources: Netracells, Deep and Temporal Archimedea, and Bird 3’s weekly shard (30,000 standing at Cavia rank 5)."
         ]
       }
     ],
@@ -3787,6 +4743,18 @@
       {
         "label": "Update 44 · Iceblade of Narin",
         "url": "https://www.warframe.com/en/patch-notes/pc/44-0-0"
+      },
+      {
+        "label": "Warframe Wiki · Archon Hunt",
+        "url": "https://wiki.warframe.com/w/Archon_Hunt"
+      },
+      {
+        "label": "Warframe Wiki · Sortie",
+        "url": "https://wiki.warframe.com/w/Sortie"
+      },
+      {
+        "label": "Warframe Wiki · Archon Shard",
+        "url": "https://wiki.warframe.com/w/Archon_Shard"
       }
     ],
     "spoiler": true
@@ -4025,7 +4993,7 @@
         "bullets": [
           "1. In this Field Guide, open Vault and search for the exact Prime name. Expand its parts and record the relic and its reward rarity for each item you still need.",
           "2. In-game, check the Orbiter Void Relic console for the same relic names. Match the whole name, including its tier and code. A Prime Warframe usually needs its main blueprint plus Chassis, Neuroptics and Systems blueprints.",
-          "3. Open Market → Prime Resurgence, or visit Varzia at Maroo’s Bazaar on Mars. Inspect the current stock and the end time shown in-game. Check each relic’s individual rewards before buying."
+          "3. Open Market → Prime Resurgence, or visit Varzia at Maroo’s Bazaar on Mars. The Prime Vault page here lists every relic’s rewards, so you can match Varzia’s relics to the part you need before spending Aya."
         ]
       },
       {
@@ -4110,7 +5078,7 @@
         "bullets": [
           "1. For a first job, use the Taxon blueprint from the Venus Junction checklist. For another example, open Market → Rhino and select the Credits Blueprint option.",
           "2. Open Foundry in the Orbiter. Search the exact name and select the recipe. Compare each required material and the Credits cost with your balance.",
-          "3. If a resource is missing, check the Field Guide for the material and Navigation for a planet that lists it. Extract from your next run and check your total.",
+          "3. If a resource is missing, search its name here for where to farm it. The resource is yours only after you extract.",
           "4. Choose Build, then leave the item in progress. You can run missions while the timer counts down."
         ]
       },

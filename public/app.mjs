@@ -72,13 +72,17 @@ const guideLink = id => '#guide/' + encodeURIComponent(id);
 const guideCategory = type => '#guides/' + encodeURIComponent(type);
 
 function credits() {
-  return `<p class="footnote source-line">Unofficial Warframe fan guide · Artwork © Digital Extremes · <a href="#offline">Data &amp; artwork sources</a></p>`;
+  return `<p class="footnote source-line">Unofficial Warframe fan guide · Artwork © Digital Extremes · <a href="#coverage">Sources</a></p>`;
 }
 
 const dropLink = value => `<a href="#drops/${encodeURIComponent(value)}">${escape(value)}</a>`;
 
+const linkTargets = new Map();
+// Rewards such as “1200X Kuva” search by item name. A reward with no catalog entry opens its drop rows instead.
 function queryLink(value) {
-  return `<a href="${escape(searchLink(value))}">${escape(value)}</a>`;
+  const name = String(value ?? '').replace(/^[\d,]+X /i, '');
+  if (loaded && !linkTargets.has(name)) linkTargets.set(name, searchEntries(entries, name).length ? searchLink(name) : '#drops/' + encodeURIComponent(name));
+  return `<a href="${escape(linkTargets.get(name) ?? searchLink(name))}">${escape(value)}</a>`;
 }
 
 function formatDate(value) {
@@ -286,6 +290,8 @@ function renderGear(detail, item) {
   const image = imageSrc(item);
   const statRows = Object.entries(item.stats ?? {}).flatMap(([k, v]) => {
     if (!Number.isFinite(v)) return [];
+    // Modular parts are published with zeroed critical and status stats: a zero multiplier is missing data, not a value.
+    if (item.stats.criticalMultiplier === 0 && /^(critical|proc|status)/i.test(k)) return [];
     const formatted = /Chance$/i.test(k) && v >= 0 && v <= 1 ? `${Number((v * 100).toFixed(2))}%` : Number(v.toFixed(4)).toLocaleString();
     return [[escape(statLabel(k)), formatted]];
   });
@@ -297,7 +303,7 @@ function renderGear(detail, item) {
     ['Critical multiplier', Number.isFinite(attack.crit_mult) ? escape(attack.crit_mult) + '×' : '—'],
     ['Status chance', Number.isFinite(attack.status_chance) ? ratio(attack.status_chance) : '—'],
     ...Object.entries(attack.damage ?? {}).filter(([, value]) => Number.isFinite(value) && value > 0).map(([type, value]) => [escape(statLabel(type)) + ' damage', escape(value)]),
-    ...(attack.falloff ? [['Falloff', `${escape(attack.falloff.start)}–${escape(attack.falloff.end)} m · ${ratio(attack.falloff.reduction * 100)} maximum reduction`]] : []),
+    ...(attack.falloff ? [['Falloff', `${escape(attack.falloff.start)}–${escape(attack.falloff.end)} m${Number.isFinite(attack.falloff.reduction) ? ` · ${ratio(attack.falloff.reduction * 100)} maximum reduction` : ''}`]] : []),
   ])}</section>`).join('');
   const specialties = Object.entries(item.refinements ?? {});
   const relicTable = (label, rewards) => `<section><h4>${escape(label)}</h4>${table(['Reward', 'Rarity', 'Chance'], rewards.map(r => [queryLink(r.name ?? r.item), escape(r.rarity ?? '—'), ratio(r.chance)]))}</section>`;
@@ -339,9 +345,9 @@ function renderGear(detail, item) {
     const componentDrops = (item.components ?? []).filter(part => part.drops?.length);
     configured.innerHTML = '<h3>Published reward sources</h3>' + (found.length
       ? table(['Location', 'Rotation', 'Chance'], found.map(d => [dropLink(d.location), escape(d.rotation || d.stage || '—'), dropChance(d)])) + sourceLink
-      : fallback.length ? `<p class="muted">${data.source ? 'Supplemental catalog sources' : 'Offline catalog sources'}</p>` + table(['Location', 'Rarity', 'Chance'], fallback.map(d => [escape(d.location ?? d.name), escape(d.rarity ?? '—'), ratio(d.chance)]))
+      : fallback.length ? `<p class="muted">${data.source ? 'Supplemental catalog sources' : 'Catalog sources'}</p>` + table(['Location', 'Rarity', 'Chance'], fallback.map(d => [escape(d.location ?? d.name), escape(d.rarity ?? '—'), ratio(d.chance)]))
         : componentDrops.length ? `<p>Craft this item from its components. Each component has its own source.</p>` + componentDrops.map(part => `<details class="component-source"><summary>${escape(part.name)}</summary>${table(['Source', 'Rotation or reward', 'Chance'], part.drops.slice(0, 15).map(drop => [dropLink(drop.location), escape(drop.type ?? drop.rarity ?? '—'), ratio(drop.chance)]))}<p><a href="#drops/${encodeURIComponent(part.name)}">All official rows for this component</a></p></details>`).join('')
-          : `<p class="muted">This snapshot has no exact-name reward row. ${acquisition.has(normalize(item.name)) ? 'Follow the acquisition route above for this item’s vendor, quest or activity.' : 'The item’s acquisition route still needs a dedicated review. Use its linked Wiki reference and check the in-game Codex before farming.'}</p>`);
+          : `<p class="muted">This snapshot has no exact-name reward row. ${acquisition.has(normalize(item.name)) ? 'Follow the acquisition route above for this item’s vendor, quest or activity.' : 'The item’s acquisition route still needs a dedicated review. No confirmed source is recorded yet.'}</p>`);
   });
 }
 
@@ -366,7 +372,7 @@ function resourceInfoHtml(item) {
   const rewardBundle = /\/FusionBundles\//i.test(item.uniqueName ?? '');
   return `<section class="panel"><h3>Resource locations &amp; source notes</h3>
     ${rewardBundle ? `<p>This is an internal Endo reward-bundle entry in the catalog. ${queryLink('Endo')} has the material’s farming instructions.</p>` : ''}
-    ${location ? `<p>${escape(location)}</p><p class="footnote">Location supplied by the ${link('https://github.com/WFCD/warframe-items', 'game-data catalog')}.</p>` : ''}
+    ${location ? `<p>${escape(location)}</p>` : ''}
     ${research?.excerpt ? `<blockquote>${escape(research.excerpt)}</blockquote><p class="footnote">${research.status === 'acquisition-excerpt' ? 'Acquisition' : 'Reference'} excerpt from the Warframe Wiki · Checked ${escape(formatDate(research.checkedAt))}</p>${sourcesTab([{ url: research.url, label: 'Warframe Wiki' }])}` : ''}
     ${!acquisition.has(normalize(item.name)) ? `<p class="availability-note">A full farming walkthrough for this resource is still under review.</p>${sourcesTab([{ url: research?.url ?? itemWiki(item), label: 'Warframe Wiki' }])}` : ''}
     ${item.components?.length ? '<p>This resource has a crafting recipe. Check its ingredients and quantities below before gathering materials.</p>' : ''}
@@ -381,7 +387,8 @@ function listPage({ title, intro, records, labelSet, initial = '', query = '', s
     <div class="card-list${gallery ? ' catalog-gallery' : ''}"></div><div class="catalog-footer"><button class="secondary-button" data-more>Load more</button></div>`;
   const box = main.querySelector('#within-search');
   if (box) box.value = query;
-  const list = main.querySelector('.card-list');
+  // A subject page also has a gear list above this one, so do not take the first .card-list on the page.
+  const list = main.querySelector('.card-list:not([data-subject-gear])');
   const count = main.querySelector('.count');
   const more = main.querySelector('[data-more]');
   const internalRecords = main.querySelector('[data-internal-records]');
@@ -480,12 +487,20 @@ function subjectPage(id) {
 
 function coveragePage() {
   const groups = Object.entries(catalog.groups).map(([group, items]) => ({ group, items, report: sourceCoverage(items, acquisition) }));
-  main.innerHTML = artHeading('guides', 'Source coverage', 'See which catalog entries have acquisition walkthroughs, published source rows, or a route still awaiting review.') +
+  main.innerHTML = artHeading('guides', 'Sources', 'Every reference behind the guide, and which catalog entries have acquisition walkthroughs, published source rows, or a route still awaiting review.') +
     `<section class="panel"><h2>What these counts mean</h2><p>Acquisition routes explain how to obtain an item using its source data. Archived and internal records have availability explanations. Source rows identify drops for an item or its components. Entries under review still require acquisition evidence.</p>
     <p>${guides.length} guides across ${subjects.length} subjects. ${acquisitionLoadErrors.length ? `Some content failed to load: ${acquisitionLoadErrors.map(escape).join(', ')}. Reload to retry.` : 'All bundled guide and acquisition files loaded.'}</p></section>` +
     table(['Category','Entries','Acquisition route','Archived / internal','Source rows only','Needs review'], groups.map(({ group, items, report }) => [escape(categories[group] ?? group), items.length, report.detailed.length, report.classified.length, report.sourceOnly.length, report.missing.length])) +
     groups.filter(({ report }) => report.missing.length).map(({ group, report }) => `<details class="entry-card"><summary><span class="entry-meta"><strong>${escape(categories[group] ?? group)}</strong><small>${report.missing.length} acquisition routes need review</small></span></summary><div class="entry-body">${report.missing.map(item => queryLink(item.name)).join(' · ')}</div></details>`).join('') +
-    `<p class="footnote">Drop snapshot ${escape(catalog.source?.dropUpdatedAt ?? 'date unavailable')}</p>` + sourcesTab([{ url: catalog.source?.url, label: 'Catalog source' }, { url: 'https://www.warframe.com/en/patch-notes', label: 'Official patch notes' }]);
+    `<p class="footnote">Drop snapshot ${escape(catalog.source?.dropUpdatedAt ?? 'date unavailable')}</p>` + sourcesTab([{ url: catalog.source?.url, label: 'Catalog source' }, { url: 'https://www.warframe.com/en/patch-notes', label: 'Official patch notes' },
+      { url: 'https://www.warframe.com/droptables', label: 'Official drop tables' }, { url: 'https://www.warframe.com/en/guides/quest-guide', label: 'Official quest guide' },
+      { url: 'https://wiki.warframe.com/', label: 'Warframe Wiki' }, { url: 'https://www.warframe.com/en/news/warframe-fansite-kit', label: 'Digital Extremes Fan Kit' },
+      { url: 'https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes', label: 'In-game theme references' }]) +
+    '<details class="component-source sources-tab"><summary>Artwork credits</summary><ul data-art-credits></ul></details>';
+  const creditList = main.querySelector('[data-art-credits]');
+  fetch('./assets/visuals/sources.json', { signal: AbortSignal.timeout(8000) }).then(response => response.json())
+    .then(art => { creditList.innerHTML = art.map(item => `<li>${link(item.source, item.description)}</li>`).join(''); })
+    .catch(() => { creditList.innerHTML = '<li>Artwork credits could not load.</li>'; });
 }
 
 function readGuide(id) {
@@ -574,61 +589,6 @@ async function dropsPage(query, current) {
   update();
 }
 
-function offlinePage() {
-  main.innerHTML = artHeading('guides', 'Offline database', 'Take the reference library with you. Download the catalog, farming guides and source snapshots into this browser.') +
-    `<section class="panel"><h2>Store a local copy</h2><p>Includes the catalog, official drop snapshot, written guides and the latest bundled price sample. Live feeds need a connection to refresh. Some item art loads from its source when online.</p>
-    <button class="primary-button" type="button" data-save>Download offline database</button>
-    <p data-offline-status class="count" role="status"></p></section>
-    <section class="panel"><h2>Data sources</h2><p>${link('https://www.warframe.com/droptables', 'Official drop tables')} ·
-    ${link('https://github.com/WFCD/warframe-items', 'WFCD Warframe Items')} ·
-    ${link('https://www.warframe.com/en/guides/quest-guide', 'Official quest guide')}</p>
-    <p>Keep a separate backup of saved builds and Mastery from their respective tools. Browser storage can be cleared by browser settings.</p></section>
-    <section class="panel"><h2>Artwork &amp; themes</h2><p>Warframe art and screenshots © Digital Extremes.</p>
-    <p>${link('https://www.warframe.com/en/news/warframe-fansite-kit', 'Digital Extremes Fan Kit')} ·
-    ${link('https://wiki.warframe.com/w/Settings/Interface/Backgrounds_and_Themes', 'In-game theme references')}</p>
-    <details class="spoiler-content"><summary>Credits for section artwork</summary><ul data-art-credits><li>Loading artwork credits…</li></ul></details></section>`;
-  const creditList = main.querySelector('[data-art-credits]');
-  fetch('./assets/visuals/sources.json', { signal: AbortSignal.timeout(8000) }).then(response => {
-    if (!response.ok) throw new Error('Credit list unavailable');
-    return response.json();
-  }).then(art => {
-    creditList.innerHTML = art.map(item => `<li>${link(item.source, item.description)}</li>`).join('');
-  }).catch(() => { creditList.innerHTML = '<li><a href="./assets/visuals/sources.json">Open the artwork source list</a></li>'; });
-  const status = main.querySelector('[data-offline-status]');
-  const button = main.querySelector('[data-save]');
-  if (!('serviceWorker' in navigator)) {
-    status.textContent = 'Offline storage requires opening the site over HTTPS or localhost.';
-    button.disabled = true;
-    return;
-  }
-  const previous = localRead('wf-guide-offline', '');
-  if (previous) status.textContent = 'Last downloaded ' + new Date(previous).toLocaleString();
-  button.onclick = async () => {
-    button.disabled = true;
-    status.textContent = 'Downloading database…';
-    const timer = setTimeout(() => {
-      button.disabled = false;
-      status.textContent = 'Download timed out. Check the connection and retry.';
-    }, 40000);
-    try {
-      const worker = (await navigator.serviceWorker.ready).active;
-      const channel = new MessageChannel();
-      channel.port1.onmessage = ({ data }) => {
-        clearTimeout(timer);
-        channel.port1.close();
-        button.disabled = false;
-        if (data.ok) localWrite('wf-guide-offline', new Date().toISOString());
-        status.textContent = data.ok ? 'Ready for offline use on this browser.' : 'Download failed. Reconnect and retry.';
-      };
-      worker.postMessage({ kind: 'CACHE_OFFLINE' }, [channel.port2]);
-    } catch {
-      clearTimeout(timer);
-      status.textContent = 'Offline storage is unavailable in this browser session.';
-      button.disabled = false;
-    }
-  };
-}
-
 async function route() {
   const version = ++renderVersion;
   const current = () => version === renderVersion;
@@ -636,7 +596,7 @@ async function route() {
   const value = decode(arg);
   document.body.dataset.page = view === 'codex' ? value : view;
   document.body.dataset.section = view === 'vault' || view === 'codex' && value === 'relics' ? 'prime' : view === 'codex' ? value : view;
-  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'World state', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', offline: 'Offline database', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
+  document.title = view === 'home' ? 'Warframe Relay' : `${view === 'codex' ? categories[value] ?? 'Codex' : ({ live: 'World state', vault: 'Prime Vault', market: 'Platinum prices', drops: 'Drop tables', build: 'Build calculator', mastery: 'Mastery tracker', coverage: 'Sources', guides: 'Guides', subjects: 'All subjects', search: 'Search' })[view] ?? 'Guide'} · Warframe Relay`;
   for (const nav of document.querySelectorAll('[data-route]')) {
     const active = nav.dataset.route === (view === 'codex' ? `${view}/${arg}` : view === 'guide' ? 'guides' : view);
     if (active) nav.setAttribute('aria-current', 'page');
@@ -646,7 +606,6 @@ async function route() {
   if (view === 'drops') return dropsPage(value, current);
   if (view === 'live') return renderWorld(main, current);
   if (view === 'market') return renderMarket(main, value, current);
-  if (view === 'offline') return offlinePage();
   if (!loaded) { main.innerHTML = '<p class="loading" role="status">Loading the Codex…</p>'; return; }
   if (view === 'guide') return readGuide(value);
   if (view === 'subjects') return subjectPage(value);
@@ -654,7 +613,7 @@ async function route() {
   if (view === 'vault') {
     main.innerHTML = artHeading('vault', 'Prime Vault', 'Browse vaulted Prime gear and relics.') + '<p class="loading" role="status">Loading Vault records…</p>';
     try {
-      const { renderVault } = await import('./vault.mjs?v=5');
+      const { renderVault } = await import('./vault.mjs?v=6');
       if (current()) await renderVault(main, catalog, current, value);
     } catch (error) {
       if (current()) main.insertAdjacentHTML('beforeend', '<p>The Prime Vault could not load. Reload the page to try again.</p>');
@@ -695,7 +654,7 @@ async function route() {
       title: categories[value], intro: catalogError ? 'The catalog snapshot failed to load.' : catalogVisuals[value].text,
       art: value === 'relics' ? 'vault' : value === 'resources' ? 'farming' : value === 'warframes' ? 'hero' : 'endgame',
       gallery: true, images: value === 'warframes' ? catalogArtwork(value).slice(0, 2) : [],
-      before: catalogNavigation(value) + (value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '') + `<p class="footnote catalog-date">${records.length.toLocaleString()} catalog records · Source snapshot ${escape(formatDate(catalog.updatedAt))} · <a href="#offline">Sources &amp; offline access</a></p>`,
+      before: catalogNavigation(value) + (value === 'relics' ? '<p class="browse-back"><a href="#vault">Open the Prime Vault</a> to check vaulted gear and Varzia’s rotation.</p>' : '') + `<p class="footnote catalog-date">${records.length.toLocaleString()} catalog records · Source snapshot ${escape(formatDate(catalog.updatedAt))} · <a href="#coverage">Sources</a></p>`,
       records, labelSet: [['', 'All'], ...weaponFamilies, ...types.map(type => [type, type])], query: decode(extra),
     });
   }

@@ -22241,7 +22241,7 @@
     "summary": "No current normal acquisition route is established. Catalog presence does not mean a mod is released or farmable.",
     "steps": [
       "Treat this entry as archived or unreleased; do not spend resources on a purported mission farm.",
-      "Use the linked Wiki or current release notes to confirm a return. Helminth Ferocity was superseded by Proboscis; historical exploit availability is not a current source."
+      "Helminth Ferocity was superseded by Proboscis. There is no confirmed way to earn it now."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -25286,7 +25286,6 @@
     "summary": "Acquire Lohk from Requiem I Relic · Lohk (11% per listed roll).",
     "steps": [
       "Target Requiem I Relic · Lohk (11% per listed roll).",
-      "Target Requiem undefined Relic · Lohk (11% per listed roll).",
       "Target Requiem I Relic (Exceptional) · Lohk (13% per listed roll).",
       "Target Requiem I Relic (Flawless) · Lohk (17% per listed roll).",
       "Target Requiem I Relic (Radiant) · Lohk (20% per listed roll).",
@@ -31368,10 +31367,10 @@
       "Primed Charged Chamber"
     ],
     "method": "Source not verified · catalog-only entry",
-    "summary": "The catalog has no acquisition source for this exact name and its Wiki page does not establish a current route.",
+    "summary": "No acquisition source is confirmed for this exact name.",
     "steps": [
       "Check the exact in-game mod name and Codex entry before planning a farm; unreleased or renamed records can remain in the catalog.",
-      "Use the linked source to verify current availability. No specific vendor, drop chance or mission is asserted here."
+      "No vendor, drop chance or mission is confirmed for it."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -31671,7 +31670,7 @@
     "summary": "No current normal acquisition route is established. Catalog presence does not mean a mod is released or farmable.",
     "steps": [
       "Treat this entry as archived or unreleased; do not spend resources on a purported mission farm.",
-      "Use the linked Wiki or current release notes to confirm a return. Helminth Ferocity was superseded by Proboscis; historical exploit availability is not a current source."
+      "There is no confirmed way to earn it now."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -31791,7 +31790,7 @@
     "summary": "No current normal acquisition route is established. Catalog presence does not mean a mod is released or farmable.",
     "steps": [
       "Treat this entry as archived or unreleased; do not spend resources on a purported mission farm.",
-      "Use the linked Wiki or current release notes to confirm a return. Helminth Ferocity was superseded by Proboscis; historical exploit availability is not a current source."
+      "There is no confirmed way to earn it now."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -32491,7 +32490,7 @@
     "summary": "No current normal acquisition route is established. Catalog presence does not mean a mod is released or farmable.",
     "steps": [
       "Treat this entry as archived or unreleased; do not spend resources on a purported mission farm.",
-      "Use the linked Wiki or current release notes to confirm a return. Helminth Ferocity was superseded by Proboscis; historical exploit availability is not a current source."
+      "There is no confirmed way to earn it now."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -34651,7 +34650,7 @@
     "summary": "No current normal acquisition route is established. Catalog presence does not mean a mod is released or farmable.",
     "steps": [
       "Treat this entry as archived or unreleased; do not spend resources on a purported mission farm.",
-      "Use the linked Wiki or current release notes to confirm a return. Helminth Ferocity was superseded by Proboscis; historical exploit availability is not a current source."
+      "There is no confirmed way to earn it now."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -35751,11 +35750,9 @@
       "Safeguard"
     ],
     "method": "Vendor / research acquisition",
-    "summary": "Buy Safeguard from Arbiters of Hexis, Cephalon Suda, Red Veil or Steel Meridian.",
+    "summary": "Buy Safeguard from Cephalon Suda or Steel Meridian.",
     "steps": [
-      "Arbiters of Hexis sells it at the rank of Maxim for 25,000 Standing.",
       "Cephalon Suda sells it at the rank of Genius for 25,000 Standing.",
-      "Red Veil sells it at the rank of Exalted for 25,000 Standing.",
       "Steel Meridian sells it at the rank of General for 25,000 Standing.",
       "Pledge to the syndicate in a Relay and earn its standing first; the Relay Syndicates guide covers ranks and standing."
     ],
@@ -38549,10 +38546,10 @@
       "Soaring Truth"
     ],
     "method": "Source not verified · catalog-only entry",
-    "summary": "The catalog has no acquisition source for this exact name and its Wiki page does not establish a current route.",
+    "summary": "No acquisition source is confirmed for this exact name.",
     "steps": [
       "Check the exact in-game mod name and Codex entry before planning a farm; unreleased or renamed records can remain in the catalog.",
-      "Use the linked source to verify current availability. No specific vendor, drop chance or mission is asserted here."
+      "No vendor, drop chance or mission is confirmed for it."
     ],
     "guideId": "mods-capacity",
     "sources": [
@@ -38883,7 +38880,7 @@
     "method": "Vendor / research acquisition",
     "summary": "Buy Spellbound Harvest from New Loka or Red Veil.",
     "steps": [
-      "New Loka sells it at the rank of Exalted for 25,000 Standing.",
+      "New Loka sells it at the rank of Flawless for 25,000 Standing.",
       "Red Veil sells it at the rank of Exalted for 25,000 Standing.",
       "Pledge to the syndicate in a Relay and earn its standing first; the Relay Syndicates guide covers ranks and standing."
     ],
@@ -44876,7 +44873,6 @@
     "summary": "Acquire Xata from Requiem I Relic · Xata (11% per listed roll).",
     "steps": [
       "Target Requiem I Relic · Xata (11% per listed roll).",
-      "Target Requiem undefined Relic · Xata (11% per listed roll).",
       "Target Requiem I Relic (Exceptional) · Xata (13% per listed roll).",
       "Target Requiem I Relic (Flawless) · Xata (17% per listed roll).",
       "Target Requiem I Relic (Radiant) · Xata (20% per listed roll).",
@@ -72729,7 +72725,7 @@
     "steps": [
       "During Star Days, inspect Ticker’s Fortuna offerings; the documented blueprint costs 8 Advances Debt-Bonds.",
       "During Operation: Plague Star, inspect Nakak’s Operational Supply offerings in Cetus; the documented blueprint costs 3,000 event Standing and 5,000 Credits.",
-      "Buy the blueprint while an eligible event shop stocks it, collect the Foundry materials and build Snipetron. Check official announcements for the next event window."
+      "Buy the blueprint while an eligible event shop stocks it, collect the Foundry materials and build Snipetron. It is unavailable between event windows."
     ],
     "overrides": true,
     "checkedAt": "2026-11-30",
