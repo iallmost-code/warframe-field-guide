@@ -62,7 +62,21 @@ test('guides and routes never tell the reader to leave for a link',()=>{
 });
 
 test('purchases from syndicates and vendors are never described as mission drops',()=>{
- const vendors=/^Target (Steel Meridian|Red Veil|New Loka|Arbiters of Hexis|The Perrin Sequence|Cephalon Suda|Cephalon Simaris)\b/;
+ const vendors=/^Target (Steel Meridian|Red Veil|New Loka|Arbiters of Hexis|The Perrin Sequence|Cephalon Suda|Cephalon Simaris|Ventkids|Solaris United|NecraLoid|Entrati \(|Ostron \(|Operational Supply|The Quills|Vox Solaris|The Holdfasts)/;
  for(const route of routes)for(const step of route.steps??[])
   assert.doesNotMatch(step,vendors,`${route.names[0]} describes a syndicate purchase as a mission target`);
+});
+
+test('every per-roll chance in a generated route matches the official drop tables',async()=>{
+ const drops=await read('drops');
+ const values=new Map(Object.entries(drops.byItem).map(([name,rows])=>[normalize(name),rows.flatMap(r=>[r.chance,r.overallChance].filter(v=>v!==undefined))]));
+ let checked=0;
+ for(const route of routes)for(const step of route.steps??[])
+  for(const m of step.matchAll(/Target [^·]+? · ([^()]+?(?: \([^)]*\))?) \(([\d.]+)% per listed roll\)/g)){
+   const own=values.get(normalize(m[1].trim()))??values.get(normalize(route.names[0]));
+   if(!own)continue;
+   checked++;
+   assert.ok(own.some(v=>Math.abs(v-Number(m[2]))<0.011),`${route.names[0]} quotes ${m[2]}% for ${m[1]}`);
+  }
+ assert.ok(checked>3000,'expected thousands of checked chances');
 });

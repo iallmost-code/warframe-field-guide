@@ -9220,24 +9220,19 @@
       "Aerial Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Aerial Bond from Solaris United (The Business), Doer · Aerial Bond (companion) (100% per listed roll).",
+    "summary": "Buy Aerial Bond from The Business (Solaris United).",
     "steps": [
-      "Target Solaris United (The Business), Doer · Aerial Bond (companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "The Business (Solaris United) sells it at the rank of Doer for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Aerial_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -9526,24 +9521,19 @@
       "Air Time"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Air Time from Ventkids, Glinty · Air Time (100% per listed roll).",
+    "summary": "Buy Air Time from Ventkids.",
     "steps": [
-      "Target Ventkids, Glinty · Air Time (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Glinty.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Air_Time"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -12421,24 +12411,19 @@
       "Bomb The Landin'"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Bomb The Landin' from Ventkids, Logical · Bomb The Landin' (100% per listed roll).",
+    "summary": "Buy Bomb The Landin' from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Bomb The Landin' (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Bomb_The_Landin'"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -13008,10 +12993,11 @@
       "Butcher's Revelry"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Butcher's Revelry from Ghoul Rictus · Butcher's Revelry (0.1% per listed roll).",
+    "summary": "Buy Butcher's Revelry from Operational Supply, or farm its published drops.",
     "steps": [
+      "Operational Supply sells it at the rank of Champion.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Ghoul Rictus · Butcher's Revelry (0.1% per listed roll).",
-      "Target Operational Supply, Champion · Butcher's Revelry (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -13026,7 +13012,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -14156,24 +14142,19 @@
       "Cold Arrival"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Cold Arrival from Ventkids, Primo · Cold Arrival (100% per listed roll).",
+    "summary": "Buy Cold Arrival from Ventkids.",
     "steps": [
-      "Target Ventkids, Primo · Cold Arrival (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Primo.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Cold_Arrival"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -14768,24 +14749,19 @@
       "Contagious Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Contagious Bond from Entrati (Son), Associate · Contagious Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Contagious Bond from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Associate · Contagious Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Associate.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Contagious_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -15179,24 +15155,19 @@
       "Covert Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Covert Bond from Ostron (Master Teasonai), Trusted · Covert Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Covert Bond from Master Teasonai (Ostron).",
     "steps": [
-      "Target Ostron (Master Teasonai), Trusted · Covert Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Master Teasonai (Ostron) sells it at the rank of Trusted for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Covert_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -15983,24 +15954,19 @@
       "Damzav-Vati"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Damzav-Vati from Entrati (Father), Friend · Damzav-Vati (Akbronco Prime) (100% per listed roll).",
+    "summary": "Buy Damzav-Vati from Father (Entrati).",
     "steps": [
-      "Target Entrati (Father), Friend · Damzav-Vati (Akbronco Prime) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Father (Entrati) sells it at the rank of Friend.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Damzav-Vati"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -17073,24 +17039,19 @@
       "Duplex Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Duplex Bond from Entrati (Son), Associate · Duplex Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Duplex Bond from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Associate · Duplex Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Associate.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Duplex_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -18715,24 +18676,19 @@
       "Extreme Velocity"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Extreme Velocity from Ventkids, Logical · Extreme Velocity (100% per listed roll).",
+    "summary": "Buy Extreme Velocity from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Extreme Velocity (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Extreme_Velocity"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -19388,13 +19344,14 @@
       "Firewall"
     ],
     "method": "Vendor / research acquisition",
-    "summary": "Acquire Firewall from Neptune/Brom Cluster (Skirmish), Rotation A · Firewall (10% per listed roll).",
+    "summary": "Buy Firewall from Vox Solaris, or farm its published drops.",
     "steps": [
+      "Vox Solaris sells it at the rank of Instrument for 10,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Neptune/Brom Cluster (Skirmish), Rotation A · Firewall (10% per listed roll).",
       "Target Pluto/Peregrine Axis (Skirmish), Rotation A · Firewall (10% per listed roll).",
       "Target Veil Proxima/Sabmir Cloud (Skirmish), Rotation A · Firewall (10% per listed roll).",
       "Target Venus/Orvin-Haarc (Skirmish), Rotation A · Firewall (10% per listed roll).",
-      "Target Vox Solaris, Instrument · Magus Firewall (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -19409,7 +19366,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -20235,11 +20192,12 @@
       "Fulmination"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Fulmination from Duviri/Endless: Tier 6 (Normal) · Fulmination (1.03% per listed roll).",
+    "summary": "Buy Fulmination from Operational Supply, or farm its published drops.",
     "steps": [
+      "Operational Supply sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Duviri/Endless: Tier 6 (Normal) · Fulmination (1.03% per listed roll).",
       "Target Duviri/Endless: Tier 4 (Normal) · Fulmination (1.49% per listed roll).",
-      "Target Operational Supply, Neutral · Fulmination (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -20254,7 +20212,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -20821,12 +20779,13 @@
       "Ghost"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Ghost from Deimos Runner · Ghost (0.76% per listed roll).",
+    "summary": "Buy Ghost from The Quills, or farm its published drops.",
     "steps": [
+      "The Quills sells it at the rank of Architect for 10,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Deimos Runner · Ghost (0.76% per listed roll).",
       "Target Orphid Husks · Ghost (0.76% per listed roll).",
       "Target Volatile Runner · Ghost (0.76% per listed roll).",
-      "Target The Quills, Architect · Virtuos Ghost (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -20841,7 +20800,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -21823,24 +21782,19 @@
       "Hata-Satya"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Hata-Satya from Entrati (Father), Friend · Hata-Satya (Soma Prime) (100% per listed roll).",
+    "summary": "Buy Hata-Satya from Father (Entrati).",
     "steps": [
-      "Target Entrati (Father), Friend · Hata-Satya (Soma Prime) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Father (Entrati) sells it at the rank of Friend.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Hata-Satya"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -22622,14 +22576,15 @@
       "Hunt"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Hunt from Corrupted Drahk · Hunt (0.01% per listed roll).",
+    "summary": "Buy Hunt from Hok (Ostron), or farm its published drops.",
     "steps": [
+      "Hok (Ostron) sells it at the rank of Kin.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Corrupted Drahk · Hunt (0.01% per listed roll).",
       "Target Drahk · Hunt (0.01% per listed roll).",
       "Target Kubrow · Hunt (0.01% per listed roll).",
       "Target Kuva Drahk · Hunt (0.01% per listed roll).",
       "Target Tamm · Hunt (0.01% per listed roll).",
-      "Target Ostron (Hok), Kin · Exodia Hunt (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -22644,7 +22599,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -23473,24 +23428,19 @@
       "Inertia Dampeners"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Inertia Dampeners from Ventkids, Proper Felon · Inertia Dampeners (100% per listed roll).",
+    "summary": "Buy Inertia Dampeners from Ventkids.",
     "steps": [
-      "Target Ventkids, Proper Felon · Inertia Dampeners (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Proper Felon.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Inertia_Dampeners"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -24358,24 +24308,19 @@
       "Juice"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Juice from Ventkids, Logical · Juice (100% per listed roll).",
+    "summary": "Buy Juice from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Juice (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Juice"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -24648,24 +24593,19 @@
       "Kinetic Friction"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Kinetic Friction from Ventkids, Proper Felon · Kinetic Friction (100% per listed roll).",
+    "summary": "Buy Kinetic Friction from Ventkids.",
     "steps": [
-      "Target Ventkids, Proper Felon · Kinetic Friction (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Proper Felon.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Kinetic_Friction"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -25670,24 +25610,19 @@
       "Mad Stack"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Mad Stack from Ventkids, Primo · Mad Stack (100% per listed roll).",
+    "summary": "Buy Mad Stack from Ventkids.",
     "steps": [
-      "Target Ventkids, Primo · Mad Stack (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Primo.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Mad_Stack"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -25740,24 +25675,19 @@
       "Mag Locks"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Mag Locks from Ventkids, Glinty · Mag Locks (100% per listed roll).",
+    "summary": "Buy Mag Locks from Ventkids.",
     "steps": [
-      "Target Ventkids, Glinty · Mag Locks (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Glinty.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Mag_Locks"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -26270,24 +26200,19 @@
       "Manifold Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Manifold Bond from Ostron (Master Teasonai), Trusted · Manifold Bond (Robotic) (100% per listed roll).",
+    "summary": "Buy Manifold Bond from Master Teasonai (Ostron).",
     "steps": [
-      "Target Ostron (Master Teasonai), Trusted · Manifold Bond (Robotic) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Master Teasonai (Ostron) sells it at the rank of Trusted for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Manifold_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -26363,24 +26288,19 @@
       "Martyr Symbiosis"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Martyr Symbiosis from Entrati (Son), Friend · Martyr Symbiosis (Vulpaphyla) (100% per listed roll).",
+    "summary": "Buy Martyr Symbiosis from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Friend · Martyr Symbiosis (Vulpaphyla) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Friend.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Martyr_Symbiosis"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -27405,24 +27325,19 @@
       "Momentous Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Momentous Bond from Solaris United (The Business), Doer · Momentous Bond (companion) (100% per listed roll).",
+    "summary": "Buy Momentous Bond from The Business (Solaris United).",
     "steps": [
-      "Target Solaris United (The Business), Doer · Momentous Bond (companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "The Business (Solaris United) sells it at the rank of Doer for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Momentous_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -27650,24 +27565,19 @@
       "Mystic Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Mystic Bond from Ostron (Master Teasonai), Trusted · Mystic Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Mystic Bond from Master Teasonai (Ostron).",
     "steps": [
-      "Target Ostron (Master Teasonai), Trusted · Mystic Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Master Teasonai (Ostron) sells it at the rank of Trusted for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Mystic_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -27984,10 +27894,11 @@
       "Necramech Drift"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Drift from Necramech (Tier 2) · Necramech Drift (1.66% per listed roll).",
+    "summary": "Buy Necramech Drift from Loid (NecraLoid), or farm its published drops.",
     "steps": [
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Necramech (Tier 2) · Necramech Drift (1.66% per listed roll).",
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Drift (100% per listed roll).",
       "Target Deimos/Cambion Drift (Level 40 - 50 Arcana Isolation Vault), Rotation C · Necramech Drift (15% per listed roll).",
       "Target Deimos/Cambion Drift (Level 40 - 50 Isolation Vault), Rotation C · Necramech Drift (7.5% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
@@ -28004,16 +27915,17 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Necramech Efficiency"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Efficiency from NecraLoid (Loid), Clearance Odima · Necramech Efficiency (100% per listed roll).",
+    "summary": "Buy Necramech Efficiency from Loid (NecraLoid), or farm its published drops.",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Efficiency (100% per listed roll).",
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Deimos/Cambion Drift (Level 30 - 40 Arcana Isolation Vault), Rotation B · Necramech Efficiency (15% per listed roll).",
       "Target Necramech (Tier 1) · Necramech Efficiency (3.32% per listed roll).",
       "Target Deimos/Cambion Drift (Level 30 - 40 Isolation Vault), Rotation B · Necramech Efficiency (7.5% per listed roll).",
@@ -28031,7 +27943,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -28064,34 +27976,30 @@
       "Necramech Flow"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Flow from NecraLoid (Loid), Clearance Odima · Necramech Flow (100% per listed roll).",
+    "summary": "Buy Necramech Flow from Loid (NecraLoid).",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Flow (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Necramech_Flow"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Necramech Friction"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Friction from Necramech (Tier 3) · Necramech Friction (0.74% per listed roll).",
+    "summary": "Buy Necramech Friction from Loid (NecraLoid), or farm its published drops.",
     "steps": [
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy.",
       "Target Necramech (Tier 3) · Necramech Friction (0.74% per listed roll).",
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Friction (100% per listed roll).",
       "Target Deimos/Cambion Drift (Level 50 - 60 Arcana Isolation Vault), Rotation C · Necramech Friction (15% per listed roll).",
       "Target Deimos/Cambion Drift (Level 50 - 60 Isolation Vault), Rotation C · Necramech Friction (7.5% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
@@ -28108,7 +28016,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -28170,48 +28078,38 @@
       "Necramech Intensify"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Intensify from NecraLoid (Loid), Clearance Odima · Necramech Intensify (100% per listed roll).",
+    "summary": "Buy Necramech Intensify from Loid (NecraLoid).",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Intensify (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Necramech_Intensify"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Necramech Pressure Point"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Pressure Point from NecraLoid (Loid), Clearance Odima · Necramech Pressure Point (100% per listed roll).",
+    "summary": "Buy Necramech Pressure Point from Loid (NecraLoid).",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Odima · Necramech Pressure Point (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Loid (NecraLoid) sells it at the rank of Clearance Odima.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Necramech_Pressure_Point"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -28325,24 +28223,19 @@
       "Necramech Refuel"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Refuel from NecraLoid (Loid), Clearance Modus · Necramech Refuel (100% per listed roll).",
+    "summary": "Buy Necramech Refuel from Loid (NecraLoid).",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Modus · Necramech Refuel (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Loid (NecraLoid) sells it at the rank of Clearance Modus.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Necramech_Refuel"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -28540,24 +28433,19 @@
       "Necramech Vitality"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Necramech Vitality from NecraLoid (Loid), Clearance Modus · Necramech Vitality (100% per listed roll).",
+    "summary": "Buy Necramech Vitality from Loid (NecraLoid).",
     "steps": [
-      "Target NecraLoid (Loid), Clearance Modus · Necramech Vitality (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Loid (NecraLoid) sells it at the rank of Clearance Modus.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Necramech_Vitality"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -28904,24 +28792,19 @@
       "Nitro Boost"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Nitro Boost from Ventkids, Logical · Nitro Boost (100% per listed roll).",
+    "summary": "Buy Nitro Boost from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Nitro Boost (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Nitro_Boost"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -30041,24 +29924,19 @@
       "Perfect Balance"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Perfect Balance from Ventkids, Whozit · Perfect Balance (100% per listed roll).",
+    "summary": "Buy Perfect Balance from Ventkids.",
     "steps": [
-      "Target Ventkids, Whozit · Perfect Balance (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Whozit.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Perfect_Balance"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -30847,48 +30725,38 @@
       "Pop Top"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Pop Top from Ventkids, Whozit · Pop Top (100% per listed roll).",
+    "summary": "Buy Pop Top from Ventkids.",
     "steps": [
-      "Target Ventkids, Whozit · Pop Top (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Whozit.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Pop_Top"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Poppin' Vert"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Poppin' Vert from Ventkids, Whozit · Poppin' Vert (100% per listed roll).",
+    "summary": "Buy Poppin' Vert from Ventkids.",
     "steps": [
-      "Target Ventkids, Whozit · Poppin' Vert (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Whozit.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Poppin'_Vert"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -32740,24 +32608,19 @@
       "Primo Flair"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Primo Flair from Ventkids, Logical · Primo Flair (100% per listed roll).",
+    "summary": "Buy Primo Flair from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Primo Flair (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Primo_Flair"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -33343,24 +33206,19 @@
       "Quick Escape"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Quick Escape from Ventkids, Primo · Quick Escape (100% per listed roll).",
+    "summary": "Buy Quick Escape from Ventkids.",
     "steps": [
-      "Target Ventkids, Primo · Quick Escape (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Primo.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Quick_Escape"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -33678,24 +33536,19 @@
       "Rail Guards"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Rail Guards from Ventkids, Glinty · Rail Guards (100% per listed roll).",
+    "summary": "Buy Rail Guards from Ventkids.",
     "steps": [
-      "Target Ventkids, Glinty · Rail Guards (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Glinty.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Rail_Guards"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -34448,24 +34301,19 @@
       "Reinforced Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Reinforced Bond from Solaris United (The Business), Doer · Reinforced Bond (companion) (100% per listed roll).",
+    "summary": "Buy Reinforced Bond from The Business (Solaris United).",
     "steps": [
-      "Target Solaris United (The Business), Doer · Reinforced Bond (companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "The Business (Solaris United) sells it at the rank of Doer for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Reinforced_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -34897,24 +34745,19 @@
       "Restorative Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Restorative Bond from Ostron (Master Teasonai), Trusted · Restorative Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Restorative Bond from Master Teasonai (Ostron).",
     "steps": [
-      "Target Ostron (Master Teasonai), Trusted · Restorative Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Master Teasonai (Ostron) sells it at the rank of Trusted for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Restorative_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -35819,24 +35662,19 @@
       "Sacrifice"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Sacrifice from Operational Supply, Neutral · Sacrifice (100% per listed roll).",
+    "summary": "Buy Sacrifice from Operational Supply.",
     "steps": [
-      "Target Operational Supply, Neutral · Sacrifice (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Operational Supply sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Sacrifice"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -36675,24 +36513,19 @@
       "Seismic Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Seismic Bond from Entrati (Son), Associate · Seismic Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Seismic Bond from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Associate · Seismic Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Associate.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Seismic_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -38310,24 +38143,19 @@
       "Slay Board"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Slay Board from Ventkids, Proper Felon · Slay Board (100% per listed roll).",
+    "summary": "Buy Slay Board from Ventkids.",
     "steps": [
-      "Target Ventkids, Proper Felon · Slay Board (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Proper Felon.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Slay_Board"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -38795,24 +38623,19 @@
       "Sonic Boost"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Sonic Boost from Ventkids, Logical · Sonic Boost (100% per listed roll).",
+    "summary": "Buy Sonic Boost from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Sonic Boost (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Sonic_Boost"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -41110,24 +40933,19 @@
       "Tandem Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Tandem Bond from Ostron (Master Teasonai), Trusted · Tandem Bond (Beast) (100% per listed roll).",
+    "summary": "Buy Tandem Bond from Master Teasonai (Ostron).",
     "steps": [
-      "Target Ostron (Master Teasonai), Trusted · Tandem Bond (Beast) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Master Teasonai (Ostron) sells it at the rank of Trusted for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Tandem_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -41634,24 +41452,19 @@
       "Tenacious Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Tenacious Bond from Solaris United (The Business), Doer · Tenacious Bond (companion) (100% per listed roll).",
+    "summary": "Buy Tenacious Bond from The Business (Solaris United).",
     "steps": [
-      "Target Solaris United (The Business), Doer · Tenacious Bond (companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "The Business (Solaris United) sells it at the rank of Doer for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Tenacious_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -41996,24 +41809,19 @@
       "Thrash Landing"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Thrash Landing from Ventkids, Logical · Thrash Landing (100% per listed roll).",
+    "summary": "Buy Thrash Landing from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Thrash Landing (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Thrash_Landing"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -42360,24 +42168,19 @@
       "Trail Blazer"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Trail Blazer from Ventkids, Glinty · Trail Blazer (100% per listed roll).",
+    "summary": "Buy Trail Blazer from Ventkids.",
     "steps": [
-      "Target Ventkids, Glinty · Trail Blazer (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Glinty.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Trail_Blazer"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -43259,24 +43062,19 @@
       "Vapor Trail"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Vapor Trail from Ventkids, Logical · Vapor Trail (100% per listed roll).",
+    "summary": "Buy Vapor Trail from Ventkids.",
     "steps": [
-      "Target Ventkids, Logical · Vapor Trail (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Logical.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Vapor_Trail"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -43381,24 +43179,19 @@
       "Venerdo Hoverdrive"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Venerdo Hoverdrive from Ventkids, Proper Felon · Venerdo Hoverdrive (100% per listed roll).",
+    "summary": "Buy Venerdo Hoverdrive from Ventkids.",
     "steps": [
-      "Target Ventkids, Proper Felon · Venerdo Hoverdrive (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Ventkids sells it at the rank of Proper Felon.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Venerdo_Hoverdrive"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -43620,24 +43413,19 @@
       "Vicious Bond"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Vicious Bond from Entrati (Son), Associate · Vicious Bond (Companion) (100% per listed roll).",
+    "summary": "Buy Vicious Bond from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Associate · Vicious Bond (Companion) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Associate.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Vicious_Bond"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -43880,14 +43668,14 @@
       "Vigor"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Vigor from Thrax Centurion · Molt Vigor (0.33% per listed roll).",
+    "summary": "Buy Vigor from Cavalero (The Holdfasts) or The Quills, or farm its published drops.",
     "steps": [
+      "Cavalero (The Holdfasts) sells it at the rank of Fallen.",
+      "The Quills sells it at the rank of Mote for 2,500 Standing.",
       "Target Thrax Centurion · Molt Vigor (0.33% per listed roll).",
       "Target Thrax Legatus · Molt Vigor (0.33% per listed roll).",
       "Target Ravenous Void Angel · Molt Vigor (0.67% per listed roll).",
       "Target Void Angel · Molt Vigor (1.67% per listed roll).",
-      "Target The Holdfasts (Cavalero), Fallen · Molt Vigor (100% per listed roll).",
-      "Target The Quills, Mote · Magus Vigor (100% per listed roll).",
       "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
       "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
     ],
@@ -43902,7 +43690,7 @@
         "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -44265,24 +44053,19 @@
       "Volatile Parasite"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Volatile Parasite from Entrati (Son), Friend · Volatile Parasite (Predasite) (100% per listed roll).",
+    "summary": "Buy Volatile Parasite from Son (Entrati).",
     "steps": [
-      "Target Entrati (Son), Friend · Volatile Parasite (Predasite) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Son (Entrati) sells it at the rank of Friend.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Volatile_Parasite"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -45167,24 +44950,19 @@
       "Zazvat-Kar"
     ],
     "method": "Mission or enemy blueprint rewards",
-    "summary": "Acquire Zazvat-Kar from Entrati (Father), Friend · Zazvat-Kar (Akstiletto Prime) (100% per listed roll).",
+    "summary": "Buy Zazvat-Kar from Father (Entrati).",
     "steps": [
-      "Target Entrati (Father), Friend · Zazvat-Kar (Akstiletto Prime) (100% per listed roll).",
-      "Collect the dropped reward and extract successfully. An enemy drop and a mission reward roll are separate reward checks.",
-      "Match the exact reward rotation when one is listed: endless modes do not all use the same AABC sequence. Use the Mission Rewards guide before committing to a long run."
+      "Father (Entrati) sells it at the rank of Friend.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "mission-rewards",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Zazvat-Kar"
-      },
-      {
-        "label": "Official published rewards",
-        "url": "https://www.warframe.com/droptables"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -68652,75 +68430,57 @@
       "Aegron Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Aegron Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Aegron Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Rapscallion · Aegron Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Rapscallion.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Aegron_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Alcrom Core"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Alcrom Core blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Alcrom Core from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Rapscallion · Alcrom Core Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Rapscallion.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Alcrom_Core"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Atheca Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Atheca Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Atheca Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Cove · Atheca Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Cove.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Atheca_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -68783,100 +68543,76 @@
       "Drex Core"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Drex Core blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Drex Core from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Neutral · Drex Core Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Drex_Core"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Drimper Bracket"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Drimper Bracket blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Drimper Bracket from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Neutral · Drimper Bracket Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Drimper_Bracket"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Gauth Bracket"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Gauth Bracket blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Gauth Bracket from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Rapscallion · Gauth Bracket Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Rapscallion.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Gauth_Bracket"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Harpen Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Harpen Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Harpen Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Outworlder · Harpen Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Outworlder.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Harpen_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -68911,150 +68647,114 @@
       "Hextra Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Hextra Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Hextra Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Doer · Hextra Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Doer.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Hextra_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Hona Bracket"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Hona Bracket blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Hona Bracket from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Doer · Hona Bracket Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Doer.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Hona_Bracket"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Jonsin Bracket"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Jonsin Bracket blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Jonsin Bracket from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Outworlder · Jonsin Bracket Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Outworlder.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Jonsin_Bracket"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Krisys Core"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Krisys Core blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Krisys Core from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Outworlder · Krisys Core Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Outworlder.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Krisys_Core"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Lehan Core"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Lehan Core blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Lehan Core from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Cove · Lehan Core Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Cove.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Lehan_Core"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Munit Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Munit Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Munit Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Doer · Munit Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Doer.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Munit_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -69119,50 +68819,38 @@
       "Oxylus"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Oxylus blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Oxylus from The Business (Solaris United).",
     "steps": [
-      "Target Solaris United (The Business), Old Mate · Oxylus Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "The Business (Solaris United) sells it at the rank of Old Mate for 20,000 Standing.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Oxylus"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Phazor Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Phazor Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Phazor Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Cove · Phazor Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Cove.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Phazor_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
@@ -69197,75 +68885,57 @@
       "Tian Bracket"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Tian Bracket blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Tian Bracket from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Neutral · Tian Bracket Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Tian_Bracket"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Trux Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Trux Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Trux Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Neutral · Trux Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Neutral.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Trux_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
       "Tyli Gyro"
     ],
     "method": "Modular companion blueprint · vendor and assembly",
-    "summary": "Acquire the Tyli Gyro blueprint from the named vendor, build the component, then assemble the matching robotic companion.",
+    "summary": "Buy Tyli Gyro from Legs (Solaris United).",
     "steps": [
-      "Target Solaris United (Legs), Cove · Tyli Gyro Blueprint (100% per listed roll).",
-      "Collect the materials listed in this component’s recipe and build it in your Foundry. A standalone core, gyro or bracket is not a usable companion.",
-      "Take the finished components to Legs in Fortuna and choose assembly. MOAs need a model, core, gyro and bracket; Hounds use a model, core, bracket and stabilizer.",
-      "Level the assembled companion and use the vendor’s gilding service when eligible to complete its Mastery progression."
+      "Legs (Solaris United) sells it at the rank of Cove.",
+      "Open the vendor's offerings and check the listed price before you buy."
     ],
     "guideId": "companion-acquisition",
     "sources": [
       {
         "label": "Item mechanics and acquisition",
         "url": "https://wiki.warframe.com/w/Tyli_Gyro"
-      },
-      {
-        "label": "MOA construction",
-        "url": "https://wiki.warframe.com/w/MOA_(Companion)"
       }
     ],
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   {
     "names": [
