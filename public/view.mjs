@@ -7,6 +7,11 @@ export function link(url, label) {
   return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
 }
 
+export function sourcesTab(sources = []) {
+  const links = sources.filter(source => source?.url).map(source => link(source.url, source.label));
+  return links.length ? `<details class="component-source sources-tab"><summary>Sources</summary><p class="footnote">${links.join(' · ')}</p></details>` : '';
+}
+
 export function pageHeading(title, text) {
   return `<header class="page-heading"><h1>${escape(title)}</h1><p>${escape(text)}</p></header>`;
 }

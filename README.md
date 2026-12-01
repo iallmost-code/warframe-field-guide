@@ -12,7 +12,8 @@ Use the Offline database page to store the catalog, guides, drop tables and pric
 
 - Run `node --test` to check the application logic and data contracts.
 - Run `node scripts/market.mjs` for a new PC crossplay Prime set snapshot. It respects the market API request limit and records asks and bids separately. GitHub Pages refreshes the snapshot on its scheduled workflow, using the preceding deployed snapshot to preserve history.
-- The catalog refresh script documents the official drop table and WFCD inputs. Review the resulting snapshot date, counts and warnings before publishing a refresh.
+- Run `node scripts/build-data.mjs` to refresh the catalog and drop tables. Review the resulting snapshot date, counts and warnings before publishing a refresh.
+- The deploy workflow refreshes the catalog first and runs the tests. If the refreshed data fails them, it deploys the committed data instead.
 - GitHub Pages uses the included workflow. Set the Pages source to GitHub Actions in repository settings. It publishes `public/` without a build step.
 
 ## Sources

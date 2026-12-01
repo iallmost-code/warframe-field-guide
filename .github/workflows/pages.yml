@@ -28,6 +28,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Refresh the item catalog and drop tables
+        id: refresh
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/build-data.mjs
+          npm test
+      - name: Keep the committed data if the refresh failed validation
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          git checkout -- public/data
+          echo "::warning::The catalog refresh failed validation, so the committed data is being deployed."
       - name: Validate the app and data
         run: npm test
       - name: Configure Pages

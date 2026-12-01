@@ -1,6 +1,6 @@
 import { activeWorldEntries, renderStarChart } from './world-chart.mjs?v=4';
 import { normalize, timeLeft } from './core.mjs?v=3';
-import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs?v=3';
+import { artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 
 const worldSource = 'https://api.warframestat.us/pc';
 const marketSource = 'https://warframe.market/items/';
@@ -37,7 +37,7 @@ function list(rows, empty) {
 export async function renderWorld(root, current) {
   root.innerHTML = pageHeading('World & Star Chart', 'Navigate the Origin System. Find active fissures, invasions, alerts and the next world cycle.') +
     `<div class="toolbar"><button type="button" class="secondary-button" data-refresh>Refresh now</button><span class="count" role="status" data-wire-status></span></div>
-    <div data-world></div><p class="footnote">${link('https://docs.warframestat.us/', 'WarframeStat.us community API')}</p>`;
+    <div data-world></div>${sourcesTab([{ url: 'https://docs.warframestat.us/', label: 'WarframeStat.us community API' }])}`;
   const target = root.querySelector('[data-world]');
   const status = root.querySelector('[data-wire-status]');
   const button = root.querySelector('[data-refresh]');
@@ -126,11 +126,11 @@ function price(value) {
 }
 
 function observations(item) {
-  const source = link(marketSource + encodeURIComponent(item.slug), 'View current listings on Warframe.market');
+  const source = sourcesTab([{ url: marketSource + encodeURIComponent(item.slug), label: 'View current listings on Warframe.market' }]);
   const valid = (item.history ?? []).filter(point => Number.isFinite(point.ask)).slice(-24);
   const top = Math.max(...valid.map(point => point.ask), 1);
   const bars = valid.map(point => `<span style="--bar-height:${Math.max(2, Math.round(point.ask / top * 110))}px" title="${escape(date(point.at) + ' · ' + price(point.ask))}"></span>`).join('');
-  return `<p><strong>${escape(marketSampleFreshness(item.sampledAt).label)}</strong> · ${escape(date(item.sampledAt))}. ${source}</p>
+  return `<p><strong>${escape(marketSampleFreshness(item.sampledAt).label)}</strong> · ${escape(date(item.sampledAt))}.</p>${source}
     ${valid.length > 1 ? `<h4>Lowest observed asks over time</h4><div class="market-bars" aria-hidden="true">${bars}</div>` : ''}
     ${table(['Observed', 'Lowest asking', 'Highest bid'], (item.history ?? []).slice(-7).reverse().map(point => [escape(date(point.at)), price(point.ask), price(point.bid)]))}`;
 }
@@ -140,7 +140,7 @@ export async function renderMarket(root, query, current) {
   root.innerHTML = heading + '<p class="loading" role="status">Loading price snapshots…</p>';
   let data;
   try { data = await readData('market'); } catch {
-    if (current()) root.innerHTML = heading + `<p class="error">The price snapshot is unavailable.</p><p>${link('https://warframe.market/', 'Browse Warframe.market')}</p>`;
+    if (current()) root.innerHTML = heading + `<p class="error">The price snapshot is unavailable.</p>${sourcesTab([{ url: 'https://warframe.market/', label: 'Browse Warframe.market' }])}`;
     return;
   }
   if (!current()) return;
@@ -151,7 +151,7 @@ export async function renderMarket(root, query, current) {
     <label class="quest-check"><input type="checkbox" data-watch-only> Watchlist only</label>
     <select aria-label="Sort prices" id="market-sort"><option value="name">Name</option><option value="lowest">Lowest ask</option><option value="highest">Highest ask</option></select></div>
     <p role="status" data-market-freshness></p><p class="count" role="status"></p><div class="card-list"></div>
-    <p class="footnote">Provider ${link('https://warframe.market/', 'Warframe.market')}. This guide adds farm and acquisition context. Most recent listings may differ from the sampled prices.</p>`;
+    <p class="footnote">Prices come from Warframe.market samples. This guide adds farm and acquisition context. Most recent listings may differ from the sampled prices.</p>${sourcesTab([{ url: 'https://warframe.market/', label: 'Warframe.market' }])}`;
   const search = root.querySelector('#market-search');
   const sort = root.querySelector('#market-sort');
   const watchOnly = root.querySelector('[data-watch-only]');

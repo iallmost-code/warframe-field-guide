@@ -1,6 +1,6 @@
 import { findGuides, matchDrops, normalize, searchEntries } from './core.mjs?v=4';
-import { renderMarket, renderWorld } from './live.mjs?v=4';
-import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, table } from './view.mjs?v=4';
+import { renderMarket, renderWorld } from './live.mjs?v=5';
+import { artCard, artHeading, escape, link, localRead, localWrite, pageHeading, readData, sourcesTab, table } from './view.mjs?v=5';
 import { acquisitionIndex, acquisitionPacks, contentPacks, sourceCoverage, subjectGuides, subjects, weaponFamily } from './knowledge.mjs?v=5';
 
 const main = document.querySelector('main');
@@ -253,7 +253,7 @@ function renderGuide(detail, item) {
     (!standalone ? `<p><a href="${guideLink(item.id)}">Open full guide</a></p>` : '') +
     (item.spoiler && item.type === 'Quest' ? `<details class="spoiler-content"><summary>Show walkthrough with story spoilers</summary><div>${chapterNav}${sectionList}</div></details>` : chapterNav + sectionList) +
     (related.length ? `<section class="guide-next"><h3>Related guides</h3><div class="buttons">${related.join('')}</div></section>` : '') +
-    `<p class="footnote">${(item.sources ?? []).map(s => link(s.url, s.label)).join(' · ')}</p>`;
+    sourcesTab(item.sources);
   for (const button of detail.querySelectorAll('[data-chapter]')) {
     button.onclick = () => {
       const target = detail.querySelector(`[data-guide-section="${button.dataset.chapter}"]`);
@@ -318,7 +318,6 @@ function renderGear(detail, item) {
       <a class="secondary-button" href="#drops/${encodeURIComponent(item.name)}">Search official drops</a>
       ${item.family && ['Kuva weapons', 'Tenet weapons', 'Coda weapons', 'Zariman weapons'].includes(item.family) ? `<a class="secondary-button" href="#subjects/${({ 'Kuva weapons': 'kuva', 'Tenet weapons': 'sisters', 'Coda weapons': 'coda', 'Zariman weapons': 'zariman' })[item.family]}">Explore this farming system</a>` : ''}
       ${marketMatch ? `<a class="secondary-button" href="#market/${encodeURIComponent(item.name)}">Check Platinum prices</a>` : ''}
-      ${link(itemWiki(item), 'Warframe Wiki')}
     </div>
     ${statRows.length ? `<section><h3>Stats</h3>${table(['Stat', 'Value'], statRows)}</section>` : ''}
     ${attackStats ? `<details class="component-source"><summary>Damage types and firing modes</summary>${attackStats}</details>` : ''}
@@ -328,7 +327,8 @@ function renderGear(detail, item) {
     ${componentRows.length ? `<section><h3>Components</h3>${crafting.length ? `<p>${crafting.map(escape).join(' · ')}</p>` : ''}${table(['Component', 'Count', 'Catalog source'], componentRows)}</section>` : ''}
     ${specialties.length ? `<section><h3>Relic rewards</h3>${specialties.map(([label, values]) => relicTable(label, values)).join('')}</section>` : Array.isArray(item.rewards) && item.rewards.length ? relicTable('Rewards', item.rewards) : ''}
     <section data-gear-drops><h3>Published reward sources</h3><p class="muted">Checking official drop tables…</p></section>
-    ${item.imageSource ? `<p class="footnote">In-game artwork © Digital Extremes. ${/^https:\/\//.test(item.imageSource) ? link(item.imageSource, 'Image source') : escape(item.imageSource)}</p>` : ''}`;
+    ${item.imageSource ? '<p class="footnote">In-game artwork © Digital Extremes.</p>' : ''}
+    ${sourcesTab([{ url: itemWiki(item), label: 'Warframe Wiki' }, ...(/^https:\/\//.test(item.imageSource ?? '') ? [{ url: item.imageSource, label: 'Image source' }] : [])])}`;
   const expandedImage = detail.querySelector('.hero-detail');
   expandedImage?.addEventListener('error', () => expandedImage.remove(), { once: true });
   const configured = detail.querySelector('[data-gear-drops]');
@@ -355,7 +355,7 @@ function acquisitionHtml(item) {
     return `<div class="acquisition-method"><p class="method-label">${escape(method.method)}</p><p>${escape(method.summary)}</p>
       <ol>${(method.steps ?? []).map(step => `<li>${escape(step)}</li>`).join('')}</ol>
       ${guide ? `<p><a class="primary-button" href="${guideLink(guide.id)}">${escape(guide.name)}</a></p>` : ''}
-      <p class="footnote">${(method.sources ?? []).map(source => link(source.url, source.label)).join(' · ')}</p></div>`;
+      ${sourcesTab(method.sources)}</div>`;
   }).join('')}</section>`;
 }
 
@@ -367,8 +367,8 @@ function resourceInfoHtml(item) {
   return `<section class="panel"><h3>Resource locations &amp; source notes</h3>
     ${rewardBundle ? `<p>This is an internal Endo reward-bundle entry in the catalog. ${queryLink('Endo')} has the material’s farming instructions.</p>` : ''}
     ${location ? `<p>${escape(location)}</p><p class="footnote">Location supplied by the ${link('https://github.com/WFCD/warframe-items', 'game-data catalog')}.</p>` : ''}
-    ${research?.excerpt ? `<blockquote>${escape(research.excerpt)}</blockquote><p class="footnote">${research.status === 'acquisition-excerpt' ? 'Acquisition' : 'Reference'} excerpt from ${link(research.url, 'Warframe Wiki')} · Checked ${escape(formatDate(research.checkedAt))}</p>` : ''}
-    ${!acquisition.has(normalize(item.name)) ? `<p class="availability-note">A full farming walkthrough for this resource is still under review. ${link(research?.url ?? itemWiki(item), 'Read the item’s acquisition reference')}.</p>` : ''}
+    ${research?.excerpt ? `<blockquote>${escape(research.excerpt)}</blockquote><p class="footnote">${research.status === 'acquisition-excerpt' ? 'Acquisition' : 'Reference'} excerpt from the Warframe Wiki · Checked ${escape(formatDate(research.checkedAt))}</p>${sourcesTab([{ url: research.url, label: 'Warframe Wiki' }])}` : ''}
+    ${!acquisition.has(normalize(item.name)) ? `<p class="availability-note">A full farming walkthrough for this resource is still under review.</p>${sourcesTab([{ url: research?.url ?? itemWiki(item), label: 'Warframe Wiki' }])}` : ''}
     ${item.components?.length ? '<p>This resource has a crafting recipe. Check its ingredients and quantities below before gathering materials.</p>' : ''}
     </section>`;
 }
@@ -485,7 +485,7 @@ function coveragePage() {
     <p>${guides.length} guides across ${subjects.length} subjects. ${acquisitionLoadErrors.length ? `Some content failed to load: ${acquisitionLoadErrors.map(escape).join(', ')}. Reload to retry.` : 'All bundled guide and acquisition files loaded.'}</p></section>` +
     table(['Category','Entries','Acquisition route','Archived / internal','Source rows only','Needs review'], groups.map(({ group, items, report }) => [escape(categories[group] ?? group), items.length, report.detailed.length, report.classified.length, report.sourceOnly.length, report.missing.length])) +
     groups.filter(({ report }) => report.missing.length).map(({ group, report }) => `<details class="entry-card"><summary><span class="entry-meta"><strong>${escape(categories[group] ?? group)}</strong><small>${report.missing.length} acquisition routes need review</small></span></summary><div class="entry-body">${report.missing.map(item => queryLink(item.name)).join(' · ')}</div></details>`).join('') +
-    `<p class="footnote">Drop snapshot ${escape(catalog.source?.dropUpdatedAt ?? 'date unavailable')} · ${link(catalog.source?.url, 'Catalog source')} · ${link('https://www.warframe.com/en/patch-notes', 'Official patch notes')}</p>`;
+    `<p class="footnote">Drop snapshot ${escape(catalog.source?.dropUpdatedAt ?? 'date unavailable')}</p>` + sourcesTab([{ url: catalog.source?.url, label: 'Catalog source' }, { url: 'https://www.warframe.com/en/patch-notes', label: 'Official patch notes' }]);
 }
 
 function readGuide(id) {
@@ -536,7 +536,7 @@ async function dropsPage(query, current) {
     <div class="toolbar"><input id="drop-search" type="search" aria-label="Search drop tables" placeholder="Try Orokin Cell or Hydron">
       <select id="drop-section" aria-label="Drop category"><option value="">All drop categories</option>${(data.sections ?? []).map(s => `<option>${escape(s.name)}</option>`).join('')}</select></div>
     <div data-acquisition-results></div><p class="count" role="status"></p><div data-results></div><button class="secondary-button" data-more>Load more</button>
-    <p class="footnote">${data.updatedAt ? `Official snapshot ${escape(formatDate(data.updatedAt))} · ` : ''}${link('https://www.warframe.com/droptables', 'Digital Extremes drop tables')}</p>`;
+    ${data.updatedAt ? `<p class="footnote">Official snapshot ${escape(formatDate(data.updatedAt))}</p>` : ''}${sourcesTab([{ url: 'https://www.warframe.com/droptables', label: 'Digital Extremes drop tables' }])}`;
   const search = main.querySelector('#drop-search');
   const select = main.querySelector('#drop-section');
   const count = main.querySelector('.count');
@@ -654,7 +654,7 @@ async function route() {
   if (view === 'vault') {
     main.innerHTML = artHeading('vault', 'Prime Vault', 'Browse vaulted Prime gear and relics.') + '<p class="loading" role="status">Loading Vault records…</p>';
     try {
-      const { renderVault } = await import('./vault.mjs?v=4');
+      const { renderVault } = await import('./vault.mjs?v=5');
       if (current()) await renderVault(main, catalog, current, value);
     } catch (error) {
       if (current()) main.insertAdjacentHTML('beforeend', '<p>The Prime Vault could not load. Reload the page to try again.</p>');

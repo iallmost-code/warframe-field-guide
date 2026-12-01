@@ -1,5 +1,5 @@
 import { normalize, searchEntries } from './core.mjs?v=3';
-import { artHeading, escape, link, readData, table } from './view.mjs?v=3';
+import { artHeading, escape, link, readData, sourcesTab, table } from './view.mjs?v=5';
 
 const shop = 'https://www.warframe.com/en/shop/prime/resurgence';
 const faq = 'https://support.warframe.com/hc/en-us/articles/4413725645453-Prime-Resurgence-FAQ';
@@ -159,7 +159,7 @@ function entryCard(item, rotating, refinement) {
   const original = status === 'resurgence' && item.status === 'vaulted' ? ' · Vaulted from regular pool' : '';
   const detail = item.group === 'relics' ? relicDetails(item, status, refinement) : gearDetails(item, status, rotating);
   return `<details class="entry-card" data-vault-entry="${escape(item.name)}"><summary>${thumb(item)}<span class="entry-meta"><strong>${escape(item.name)}</strong><small>${escape(groups[item.group])} · <span class="vault-tag" data-vault-tag="${status}">${statusLabels[status]}</span>${original}</small></span></summary>
-    <div class="entry-body">${detail}<div class="buttons">${searchLink(item.name)}${item.group === 'relics' ? dropLink(item.name) : link(item.wikiUrl, 'Warframe Wiki')}</div></div></details>`;
+    <div class="entry-body">${detail}<div class="buttons">${searchLink(item.name)}${item.group === 'relics' ? dropLink(item.name) : ''}</div>${item.group === 'relics' ? '' : sourcesTab([{ url: item.wikiUrl, label: 'Warframe Wiki' }])}</div></details>`;
 }
 
 function shopPanel(rotation, live) {
@@ -202,9 +202,9 @@ export async function renderVault(root, catalog, current, query = '') {
     <div class="toolbar"><button type="button" class="primary-button" data-vault-jump>Browse vaulted gear</button></div>
     <div class="live-grid vault-overview">
       <section class="panel"><h2>What vaulted means</h2><p>The relic has rotated out of regular rewards. Copies you own still work in Void Fissures, and you can trade eligible relics and Prime parts with other players.</p><p>Some Prime items and relics also have special sources, such as Baro Ki’Teer.</p></section>
-      <section class="panel"><h2>How Prime Resurgence works</h2><p>Earn Aya from Void missions and bounties, then exchange it for rotating relics at Varzia in Maroo’s Bazaar. Regal Aya is the paid route for gear and cosmetics.</p><p>${searchLink('Excalibur Prime')}, ${searchLink('Skana Prime')}, and ${searchLink('Lato Prime')} are exclusive to the original Founders program. ${link(faq, 'Official FAQ')}</p></section>
+      <section class="panel"><h2>How Prime Resurgence works</h2><p>Earn Aya from Void missions and bounties, then exchange it for rotating relics at Varzia in Maroo’s Bazaar. Regal Aya is the paid route for gear and cosmetics.</p><p>${searchLink('Excalibur Prime')}, ${searchLink('Skana Prime')}, and ${searchLink('Lato Prime')} are exclusive to the original Founders program.</p>${sourcesTab([{ url: faq, label: 'Official FAQ' }])}</section>
     </div>
-    <section class="panel vault-rotation"><div class="group-heading"><h2>Varzia’s rotation</h2><button type="button" class="secondary-button" data-vault-refresh>Refresh inventory</button></div><div data-vault-shop aria-live="polite"></div><p class="muted">Refreshes every 60 seconds while this page is active. ${link(shop, 'See the official Prime Resurgence shop')}</p></section>
+    <section class="panel vault-rotation"><div class="group-heading"><h2>Varzia’s rotation</h2><button type="button" class="secondary-button" data-vault-refresh>Refresh inventory</button></div><div data-vault-shop aria-live="polite"></div><p class="muted">Refreshes every 60 seconds while this page is active.</p>${sourcesTab([{ url: shop, label: 'Official Prime Resurgence shop' }])}</section>
     <section class="panel vault-route"><h2>From collection to Foundry</h2><ol><li><strong>Choose the exact Prime.</strong> Open its card and find each required blueprint or component.</li><li><strong>Choose a relic.</strong> Compare its reward tier and current acquisition evidence. A vaulted copy you own still opens.</li><li><strong>Refine for your reward.</strong> Standard rare-part odds rise from 2% Intact to 10% Radiant; common parts favor Intact. A squad’s shared reward choices can improve your options.</li><li><strong>Open and assemble.</strong> Collect 10 Reactant in the matching Fissure, select the part, then complete its Foundry recipe.</li></ol></section>
     <section aria-labelledby="vault-browser"><div class="group-heading"><h2 id="vault-browser">Browse Prime gear and relics</h2></div>
       <div class="toolbar">
@@ -218,7 +218,7 @@ export async function renderVault(root, catalog, current, query = '') {
       <p class="count" role="status" data-vault-count></p><div class="card-list" data-vault-entries></div>
       <div class="catalog-footer"><button type="button" class="secondary-button" data-vault-more hidden>Load more</button></div>
     </section>
-    <p class="footnote">The regular pool and vault labels use the ${link(catalog.source?.url, 'community catalog')}${catalog.updatedAt ? ` snapshot from ${dateText(catalog.updatedAt)}` : ''}. Official drop tables${catalog.source?.dropUpdatedAt ? ` are dated ${dateText(catalog.source.dropUpdatedAt)}` : ' are linked per item'}. ${link('https://docs.warframestat.us/', 'Varzia data via WarframeStat.us')}.</p>`;
+    <p class="footnote">The regular pool and vault labels use the community catalog${catalog.updatedAt ? ` snapshot from ${dateText(catalog.updatedAt)}` : ''}. Official drop tables${catalog.source?.dropUpdatedAt ? ` are dated ${dateText(catalog.source.dropUpdatedAt)}` : ' are listed per item'}. Varzia's rotation comes from WarframeStat.us.</p>${sourcesTab([{ url: catalog.source?.url, label: 'Community catalog' }, { url: 'https://docs.warframestat.us/', label: 'Varzia data via WarframeStat.us' }])}`;
 
   const search = root.querySelector('[data-vault-search]');
   const group = root.querySelector('[data-vault-group]');
